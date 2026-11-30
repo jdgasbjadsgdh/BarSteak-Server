@@ -1,0 +1,6234 @@
+{
+ "actions": {
+  "HomeAction": 1
+ },
+ "ammo_spent": 0,
+ "charges": [],
+ "counts": {
+  "acts": 1,
+  "enemy_shots_gone": 0,
+  "gu": 56,
+  "marks": 0,
+  "samples": 188,
+  "spawns": 1,
+  "target_hp": 0
+ },
+ "damage_events": [
+  {
+   "armor": 0,
+   "crit": 1,
+   "fx": "",
+   "gt": 499,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 565,
+   "ty": "damage",
+   "val": 199,
+   "x": 24,
+   "y": -7
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 549,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 565,
+   "ty": "damage",
+   "val": 33,
+   "x": 6,
+   "y": -79
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 549,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 565,
+   "ty": "damage",
+   "val": 33,
+   "x": 29,
+   "y": -57
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 899,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 911,
+   "ty": "damage",
+   "val": 19,
+   "x": 31,
+   "y": -25
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 899,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 911,
+   "ty": "damage",
+   "val": 16,
+   "x": 25,
+   "y": -81
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 965,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 945,
+   "ty": "damage",
+   "val": 20,
+   "x": 31,
+   "y": -87
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1015,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1011,
+   "ty": "damage",
+   "val": 26,
+   "x": 9,
+   "y": -38
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1015,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1011,
+   "ty": "damage",
+   "val": 16,
+   "x": 5,
+   "y": -46
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1015,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1011,
+   "ty": "damage",
+   "val": 19,
+   "x": 23,
+   "y": -52
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1015,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1011,
+   "ty": "damage",
+   "val": 20,
+   "x": 3,
+   "y": -48
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1015,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1011,
+   "ty": "damage",
+   "val": 27,
+   "x": 5,
+   "y": -57
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1065,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1042,
+   "ty": "damage",
+   "val": 26,
+   "x": 31,
+   "y": -50
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1117,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1087,
+   "ty": "damage",
+   "val": 16,
+   "x": 24,
+   "y": -44
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1117,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1087,
+   "ty": "damage",
+   "val": 29,
+   "x": 13,
+   "y": -68
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1117,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1087,
+   "ty": "damage",
+   "val": 27,
+   "x": 17,
+   "y": -62
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1117,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1087,
+   "ty": "damage",
+   "val": 21,
+   "x": -18,
+   "y": -91
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1165,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1174,
+   "ty": "damage",
+   "val": 23,
+   "x": 31,
+   "y": -24
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1165,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1174,
+   "ty": "damage",
+   "val": 21,
+   "x": -18,
+   "y": -96
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1182,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1174,
+   "ty": "damage",
+   "val": 19,
+   "x": 31,
+   "y": -40
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1182,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 3835,
+   "t": 1174,
+   "ty": "damage",
+   "val": 20,
+   "x": 31,
+   "y": -63
+  }
+ ],
+ "end": {
+  "errors": {},
+  "k": "end",
+  "lines": 779,
+  "samples": 187,
+  "skipped": 332,
+  "t": 6063,
+  "wall": 1790796220.128,
+  "why": "left the game"
+ },
+ "errors": [],
+ "file": "quaestor_20260930_152331.jsonl.gz",
+ "hammer_projectiles": [],
+ "hurt": [],
+ "item_states": [
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9648,
+   "t": 565
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9582,
+   "t": 631
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9566,
+   "t": 647
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9550,
+   "t": 663
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9532,
+   "t": 681
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9517,
+   "t": 696
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9501,
+   "t": 712
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9485,
+   "t": 728
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9453,
+   "t": 760
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9437,
+   "t": 776
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9427,
+   "t": 786
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9409,
+   "t": 804
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9398,
+   "t": 815
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9382,
+   "t": 831
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9366,
+   "t": 847
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9350,
+   "t": 863
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9335,
+   "t": 878
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9320,
+   "t": 893
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9302,
+   "t": 911
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9286,
+   "t": 927
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9268,
+   "t": 945
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9258,
+   "t": 955
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9243,
+   "t": 970
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9227,
+   "t": 986
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9212,
+   "t": 1001
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9202,
+   "t": 1011
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9186,
+   "t": 1027
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9171,
+   "t": 1042
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9157,
+   "t": 1056
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9139,
+   "t": 1074
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9126,
+   "t": 1087
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9116,
+   "t": 1097
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9099,
+   "t": 1114
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9089,
+   "t": 1124
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9074,
+   "t": 1139
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9039,
+   "t": 1174
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9025,
+   "t": 1188
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9010,
+   "t": 1203
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8995,
+   "t": 1218
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8980,
+   "t": 1233
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8965,
+   "t": 1248
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8950,
+   "t": 1263
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8906,
+   "t": 1307
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8892,
+   "t": 1321
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8877,
+   "t": 1336
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8862,
+   "t": 1351
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8847,
+   "t": 1366
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8832,
+   "t": 1381
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9987,
+   "t": 192
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9972,
+   "t": 207
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9960,
+   "t": 219
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9948,
+   "t": 231
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9935,
+   "t": 244
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9923,
+   "t": 256
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9910,
+   "t": 269
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9898,
+   "t": 281
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9886,
+   "t": 293
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9873,
+   "t": 306
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9859,
+   "t": 320
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9846,
+   "t": 333
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9832,
+   "t": 347
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9819,
+   "t": 360
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9806,
+   "t": 373
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9792,
+   "t": 387
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9779,
+   "t": 400
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9767,
+   "t": 412
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9754,
+   "t": 425
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9740,
+   "t": 439
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9727,
+   "t": 452
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9715,
+   "t": 464
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9703,
+   "t": 476
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9691,
+   "t": 488
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9678,
+   "t": 501
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9666,
+   "t": 513
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9653,
+   "t": 526
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9641,
+   "t": 538
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9629,
+   "t": 550
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9617,
+   "t": 562
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9605,
+   "t": 574
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9592,
+   "t": 587
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9579,
+   "t": 600
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9566,
+   "t": 613
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9553,
+   "t": 626
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9540,
+   "t": 639
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9527,
+   "t": 652
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9514,
+   "t": 665
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9501,
+   "t": 678
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9488,
+   "t": 691
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9475,
+   "t": 704
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9463,
+   "t": 716
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9450,
+   "t": 729
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9437,
+   "t": 742
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9424,
+   "t": 755
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9410,
+   "t": 769
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9397,
+   "t": 782
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9385,
+   "t": 794
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9373,
+   "t": 806
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9361,
+   "t": 818
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9348,
+   "t": 831
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9336,
+   "t": 843
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9323,
+   "t": 856
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9310,
+   "t": 869
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9298,
+   "t": 881
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9284,
+   "t": 895
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9270,
+   "t": 909
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9257,
+   "t": 922
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9246,
+   "t": 933
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9233,
+   "t": 946
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9220,
+   "t": 959
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9207,
+   "t": 972
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9195,
+   "t": 984
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9183,
+   "t": 996
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9171,
+   "t": 1008
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9158,
+   "t": 1021
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9146,
+   "t": 1033
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9133,
+   "t": 1046
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9120,
+   "t": 1059
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9108,
+   "t": 1071
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9096,
+   "t": 1083
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9083,
+   "t": 1096
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9071,
+   "t": 1108
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9058,
+   "t": 1121
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9046,
+   "t": 1133
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9034,
+   "t": 1145
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9021,
+   "t": 1158
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9007,
+   "t": 1172
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8995,
+   "t": 1184
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8984,
+   "t": 1195
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8971,
+   "t": 1208
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8958,
+   "t": 1221
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8946,
+   "t": 1233
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8933,
+   "t": 1246
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8920,
+   "t": 1259
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8907,
+   "t": 1272
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8895,
+   "t": 1284
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8883,
+   "t": 1296
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8871,
+   "t": 1308
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8859,
+   "t": 1320
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8848,
+   "t": 1331
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8834,
+   "t": 1345
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8821,
+   "t": 1358
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8809,
+   "t": 1370
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8797,
+   "t": 1382
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8785,
+   "t": 1394
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8772,
+   "t": 1407
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8759,
+   "t": 1420
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8747,
+   "t": 1432
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8734,
+   "t": 1445
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8722,
+   "t": 1457
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8711,
+   "t": 1468
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8699,
+   "t": 1480
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8687,
+   "t": 1492
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8675,
+   "t": 1504
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8663,
+   "t": 1516
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8652,
+   "t": 1527
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8640,
+   "t": 1539
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8628,
+   "t": 1551
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8616,
+   "t": 1563
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8604,
+   "t": 1575
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8592,
+   "t": 1587
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8580,
+   "t": 1599
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8568,
+   "t": 1611
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8552,
+   "t": 1627
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8540,
+   "t": 1639
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8527,
+   "t": 1652
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8513,
+   "t": 1666
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8501,
+   "t": 1678
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8489,
+   "t": 1690
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8476,
+   "t": 1703
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8463,
+   "t": 1716
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8451,
+   "t": 1728
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8438,
+   "t": 1741
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8425,
+   "t": 1754
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8412,
+   "t": 1767
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8400,
+   "t": 1779
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8387,
+   "t": 1792
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8374,
+   "t": 1805
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8362,
+   "t": 1817
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8350,
+   "t": 1829
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8337,
+   "t": 1842
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8324,
+   "t": 1855
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8310,
+   "t": 1869
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8297,
+   "t": 1882
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8285,
+   "t": 1894
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8273,
+   "t": 1906
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8260,
+   "t": 1919
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8248,
+   "t": 1931
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8236,
+   "t": 1943
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8223,
+   "t": 1956
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8210,
+   "t": 1969
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8198,
+   "t": 1981
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8185,
+   "t": 1994
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8172,
+   "t": 2007
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8159,
+   "t": 2020
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8147,
+   "t": 2032
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8134,
+   "t": 2045
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8121,
+   "t": 2058
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8108,
+   "t": 2071
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8094,
+   "t": 2085
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8082,
+   "t": 2097
+  }
+ ],
+ "items": {
+  "Body Resilient Plating": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Item",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2575,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 0,
+    "itemclass_name": "ITEM",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-icbody5",
+    "maxheat": 0,
+    "name": "Resilient Plating",
+    "numsubs": 1,
+    "obj": [],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 1024,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "ARMOR",
+      "stat": 10,
+      "sub": -1,
+      "substr": "",
+      "val": 40
+     },
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "WALKSPEED",
+      "stat": 11,
+      "sub": -1,
+      "substr": "",
+      "val": -4
+     }
+    ],
+    "tier": 5,
+    "type": 246,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Resilient Plating",
+   "prng": [
+    616353412,
+    179,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 1024,
+   "slot_name": "Body",
+   "slot_pos": 1024,
+   "statboosts": [
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "WALKSPEED",
+     "stat": 11,
+     "sub": -1,
+     "substr": "",
+     "val": 5
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "DAMAGEBONUS",
+     "stat": 18,
+     "sub": -1,
+     "substr": "",
+     "val": 5
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "DAMAGEBONUS",
+     "stat": 18,
+     "sub": -1,
+     "substr": "",
+     "val": 5
+    }
+   ],
+   "type": 246
+  },
+  "Implant Salites": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Item",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 1,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2591,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 0,
+    "itemclass_name": "ITEM",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-salites",
+    "maxheat": 0,
+    "name": "Salites",
+    "numsubs": 1,
+    "obj": [],
+    "price": 25000,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 1536,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "MAXHP",
+      "stat": 2,
+      "sub": -1,
+      "substr": "",
+      "val": 40
+     }
+    ],
+    "tier": 5,
+    "type": 77,
+    "unhitcancel": 0,
+    "usableby": []
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Salites",
+   "prng": [
+    616353412,
+    179,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 1536,
+   "slot_name": "Implant",
+   "slot_pos": 1536,
+   "statboosts": [],
+   "type": 77
+  },
+  "Main Corrupt Sledge": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 20
+   },
+   "cls": "Hammer",
+   "desc": {
+    "aaid": "csledge",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     4655695,
+     0
+    ],
+    "imagemap": "sledge5",
+    "itemclass": 6,
+    "itemclass_name": "HAMMER",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-sledge5",
+    "maxheat": 0,
+    "name": "Corrupt Sledge",
+    "numsubs": 0,
+    "obj": [
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "sledge5fx",
+      "dist": 0,
+      "h": 0,
+      "hb": 131120,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 0,
+      "maxdamage": 250,
+      "mindamage": 130,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 256,
+    "sound": "pc.ironclad.csledge",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 5,
+    "type": 223,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Corrupt Sledge",
+   "prng": [
+    616353412,
+    179,
+    362436069,
+    521288629
+   ],
+   "runtime": {
+    "currs": 0
+   },
+   "slot": 256,
+   "slot_name": "Main",
+   "slot_pos": 256,
+   "statboosts": [
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "SPEED",
+     "stat": 37,
+     "sub": -1,
+     "substr": "",
+     "val": 20
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "KNOCKBACKRESIST",
+     "stat": 22,
+     "sub": -1,
+     "substr": "",
+     "val": 50
+    }
+   ],
+   "type": 223
+  },
+  "Main Quaestor": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 1,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 2,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 20
+   },
+   "cls": "Hammer",
+   "desc": {
+    "aaid": "adjudicator",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 1,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     4655695,
+     0
+    ],
+    "imagemap": "adjudicator2",
+    "itemclass": 6,
+    "itemclass_name": "HAMMER",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-adjudicator2",
+    "maxheat": 0,
+    "name": "Quaestor",
+    "numsubs": 4,
+    "obj": [
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "adjudicator2fx",
+      "dist": 0,
+      "h": 0,
+      "hb": 131120,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 0,
+      "maxdamage": 140,
+      "mindamage": 80,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     },
+     {
+      "accel": 120,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "pc.ironclad.adjparticle",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 20,
+      "hb": 295630,
+      "hitpoints": 0,
+      "jitter": 30,
+      "lifetime": 1000,
+      "maxdamage": 0,
+      "mindamage": 0,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 200,
+      "speedjitter": 0,
+      "vid": "adjudicator2b",
+      "w": 20
+     },
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 60,
+      "hb": 78,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 300,
+      "maxdamage": 0,
+      "mindamage": 0,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "adjudicator2x",
+      "w": 60
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 256,
+    "sound": "pc.ironclad.adjudicator",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 5,
+    "type": 224,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Quaestor",
+   "prng": [
+    616353412,
+    213,
+    362436069,
+    521288629
+   ],
+   "runtime": {
+    "currs": 0
+   },
+   "slot": 256,
+   "slot_name": "Main",
+   "slot_pos": 256,
+   "statboosts": [
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "SPEED",
+     "stat": 37,
+     "sub": -1,
+     "substr": "",
+     "val": 20
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "NUMSUBS",
+     "stat": 36,
+     "sub": -1,
+     "substr": "",
+     "val": 2
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "EXTRAHIT",
+     "stat": 51,
+     "sub": -1,
+     "substr": "",
+     "val": 1
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "KNOCKBACKRESIST",
+     "stat": 22,
+     "sub": -1,
+     "substr": "",
+     "val": 50
+    }
+   ],
+   "type": 224
+  },
+  "Mobility Overloaded Boosters": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Booster",
+   "desc": {
+    "aaid": "booster",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 1,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     68175,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 21,
+    "itemclass_name": "BOOSTER",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-boosters4",
+    "maxheat": 0,
+    "name": "Overloaded Boosters",
+    "numsubs": 1,
+    "obj": [
+     {
+      "accel": -600,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 0,
+      "hb": 704,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 750,
+      "maxdamage": 0,
+      "mindamage": 0,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": -150,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 1280,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 5,
+    "type": 274,
+    "unhitcancel": 0,
+    "usableby": [
+     3,
+     5
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Overloaded Boosters",
+   "prng": [
+    616353412,
+    179,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 1280,
+   "slot_name": "Mobility",
+   "slot_pos": 1280,
+   "statboosts": [],
+   "type": 274
+  },
+  "Second Locust": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Rocket",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 1,
+    "candrop": 1,
+    "cooldown": 500,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     6556239,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 7,
+    "itemclass_name": "ROCKET",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-swarmer2",
+    "maxheat": 0,
+    "name": "Locust",
+    "numsubs": 7,
+    "obj": [
+     {
+      "accel": 40,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 16,
+      "hb": 33406,
+      "hitpoints": 0,
+      "jitter": 160,
+      "lifetime": 2000,
+      "maxdamage": 45,
+      "mindamage": 15,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "swarmer2",
+      "w": 16
+     },
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "pc.ironclad.swarmerx",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 40,
+      "hb": 262270,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 700,
+      "maxdamage": 100,
+      "mindamage": 50,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "swarmer2x",
+      "w": 40
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 512,
+    "sound": "pc.ironclad.launch",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 5,
+    "type": 227,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Locust",
+   "prng": [
+    616353412,
+    179,
+    362436069,
+    521288629
+   ],
+   "runtime": {
+    "untilUse": 0
+   },
+   "slot": 512,
+   "slot_name": "Second",
+   "slot_pos": 512,
+   "statboosts": [],
+   "type": 227
+  },
+  "Special Eternal Mantlet": {
+   "boost": {
+    "accelBoost": 40,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 40
+   },
+   "cls": "Shield",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2639,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 19,
+    "itemclass_name": "SHIELD",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-mantlet5",
+    "maxheat": 0,
+    "name": "Eternal Mantlet",
+    "numsubs": 1,
+    "obj": [
+     {
+      "accel": 40,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 0,
+      "hb": 2736,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 0,
+      "maxdamage": 110,
+      "mindamage": 90,
+      "movetime": 400,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 140,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 768,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "ARMOR",
+      "stat": 10,
+      "sub": -1,
+      "substr": "",
+      "val": 20
+     }
+    ],
+    "tier": 5,
+    "type": 228,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 1,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Eternal Mantlet",
+   "prng": [
+    616353412,
+    179,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 768,
+   "slot_name": "Special",
+   "slot_pos": 768,
+   "statboosts": [
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "KNOCKBACKRESIST",
+     "stat": 22,
+     "sub": -1,
+     "substr": "",
+     "val": 50
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "ACCEL",
+     "stat": 42,
+     "sub": -1,
+     "substr": "",
+     "val": 40
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "SPEED",
+     "stat": 37,
+     "sub": -1,
+     "substr": "",
+     "val": 40
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "REFLECT",
+     "stat": 52,
+     "sub": -1,
+     "substr": "",
+     "val": 0
+    }
+   ],
+   "type": 228
+  }
+ },
+ "looks": [
+  {
+   "drawmods": {
+    "anchored": [],
+    "imagemap": []
+   },
+   "image_map": "",
+   "k": "look",
+   "prop_drawmods": {
+    "anchored": [],
+    "imagemap": [
+     "adjudicator2"
+    ]
+   },
+   "t": 565,
+   "vid": "heavy"
+  },
+  {
+   "drawmods": {
+    "anchored": [],
+    "imagemap": []
+   },
+   "image_map": "",
+   "k": "look",
+   "prop_drawmods": {
+    "anchored": [],
+    "imagemap": [
+     "empty"
+    ]
+   },
+   "t": 2670,
+   "vid": "heavy"
+  },
+  {
+   "drawmods": {
+    "anchored": [],
+    "imagemap": []
+   },
+   "image_map": "",
+   "k": "look",
+   "prop_drawmods": {
+    "anchored": [],
+    "imagemap": [
+     "sledge5"
+    ]
+   },
+   "t": 3390,
+   "vid": "heavy"
+  }
+ ],
+ "marks": [],
+ "missile_groups": {},
+ "missiles": [],
+ "movement": {
+  "jump_launch_vy": [
+   [
+    -46498,
+    1
+   ]
+  ],
+  "walk_lpxs": [
+   [
+    169.92,
+    86
+   ]
+  ],
+  "walk_vx_units": [
+   [
+    22272,
+    86
+   ]
+  ]
+ },
+ "notes": [],
+ "pages": [
+  {
+   "k": "page",
+   "kind": "inventory",
+   "rows": [
+    [
+     "Level:",
+     ""
+    ],
+    [
+     "Max Level:",
+     ""
+    ],
+    [
+     "Shell:",
+     ""
+    ],
+    [
+     "MK:",
+     ""
+    ],
+    [
+     "Armor:",
+     ""
+    ],
+    [
+     "Movement Speed:",
+     ""
+    ],
+    [
+     "Jump Height:",
+     ""
+    ],
+    [
+     "Damage Bonus:",
+     ""
+    ],
+    [
+     "Crit Chance:",
+     ""
+    ],
+    [
+     "Crit Damage:",
+     ""
+    ],
+    [
+     "Air Jumps:",
+     ""
+    ],
+    [
+     "Knockback Resist:",
+     ""
+    ]
+   ],
+   "t": 1627
+  },
+  {
+   "k": "page",
+   "kind": "inventory",
+   "rows": [
+    [
+     "Level:",
+     "16"
+    ],
+    [
+     "Max Level:",
+     "20"
+    ],
+    [
+     "Shell:",
+     "Ironclad"
+    ],
+    [
+     "MK:",
+     "IV"
+    ],
+    [
+     "Armor:",
+     "82"
+    ],
+    [
+     "Movement Speed:",
+     "37"
+    ],
+    [
+     "Jump Height:",
+     "36"
+    ],
+    [
+     "Damage Bonus:",
+     "+46%"
+    ],
+    [
+     "Crit Chance:",
+     "3.5%"
+    ],
+    [
+     "Crit Damage:",
+     "3.4x"
+    ],
+    [
+     "Air Jumps:",
+     "0"
+    ],
+    [
+     "Knockback Resist:",
+     "100%"
+    ]
+   ],
+   "t": 1639
+  },
+  {
+   "k": "page",
+   "kind": "inventory",
+   "rows": [
+    [
+     "Level:",
+     "16"
+    ],
+    [
+     "Max Level:",
+     "20"
+    ],
+    [
+     "Shell:",
+     "Ironclad"
+    ],
+    [
+     "MK:",
+     "IV"
+    ],
+    [
+     "Armor:",
+     "82"
+    ],
+    [
+     "Movement Speed:",
+     "37"
+    ],
+    [
+     "Jump Height:",
+     "36"
+    ],
+    [
+     "Damage Bonus:",
+     "+46%"
+    ],
+    [
+     "Crit Chance:",
+     "3.5%"
+    ],
+    [
+     "Crit Damage:",
+     "3.4x"
+    ],
+    [
+     "Air Jumps:",
+     "0"
+    ],
+    [
+     "Knockback Resist:",
+     "50%"
+    ]
+   ],
+   "t": 2682
+  },
+  {
+   "k": "page",
+   "kind": "inventory",
+   "rows": [
+    [
+     "Level:",
+     "16"
+    ],
+    [
+     "Max Level:",
+     "20"
+    ],
+    [
+     "Shell:",
+     "Ironclad"
+    ],
+    [
+     "MK:",
+     "IV"
+    ],
+    [
+     "Armor:",
+     "82"
+    ],
+    [
+     "Movement Speed:",
+     "37"
+    ],
+    [
+     "Jump Height:",
+     "36"
+    ],
+    [
+     "Damage Bonus:",
+     "+46%"
+    ],
+    [
+     "Crit Chance:",
+     "3.5%"
+    ],
+    [
+     "Crit Damage:",
+     "3.4x"
+    ],
+    [
+     "Air Jumps:",
+     "0"
+    ],
+    [
+     "Knockback Resist:",
+     "100%"
+    ]
+   ],
+   "t": 3402
+  }
+ ],
+ "plugin": "quaestor_capture",
+ "recorded_by": "1.0.1",
+ "rig": {
+  "anim_map": [
+   [
+    0,
+    "base",
+    [
+     [
+      1,
+      "air",
+      [
+       1
+      ]
+     ],
+     [
+      3,
+      "fly_vert",
+      [
+       4
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       5
+      ]
+     ],
+     [
+      5,
+      "walk",
+      [
+       8
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       6
+      ]
+     ]
+    ]
+   ],
+   [
+    1,
+    "hit",
+    [
+     [
+      1,
+      "air",
+      [
+       15
+      ]
+     ]
+    ]
+   ],
+   [
+    62,
+    "destroy_hitpoints",
+    [
+     [
+      1,
+      "air",
+      [
+       16
+      ]
+     ]
+    ]
+   ],
+   [
+    69,
+    "special",
+    [
+     [
+      1,
+      "air",
+      [
+       18
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       19
+      ]
+     ]
+    ]
+   ],
+   [
+    79,
+    "specialstart",
+    [
+     [
+      1,
+      "air",
+      [
+       17
+      ]
+     ]
+    ]
+   ],
+   [
+    80,
+    "specialend",
+    [
+     [
+      1,
+      "air",
+      [
+       22
+      ]
+     ]
+    ]
+   ],
+   [
+    81,
+    "specialhit",
+    [
+     [
+      1,
+      "air",
+      [
+       21
+      ]
+     ]
+    ]
+   ],
+   [
+    82,
+    "slot",
+    [
+     [
+      1,
+      "air",
+      [
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    258276175,
+    258276175,
+    [
+     [
+      1,
+      "air",
+      [
+       7
+      ]
+     ]
+    ]
+   ],
+   [
+    307630280,
+    307630280,
+    [
+     [
+      1,
+      "air",
+      [
+       3
+      ]
+     ]
+    ]
+   ],
+   [
+    319502482,
+    319502482,
+    [
+     [
+      1,
+      "air",
+      [
+       53
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       56
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       58
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       54
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       57
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       55
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       59
+      ]
+     ]
+    ]
+   ],
+   [
+    1393164345,
+    1393164345,
+    [
+     [
+      1,
+      "air",
+      [
+       39
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       42
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       44
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       40
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       43
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       41
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       45
+      ]
+     ]
+    ]
+   ],
+   [
+    1795914146,
+    1795914146,
+    [
+     [
+      1,
+      "air",
+      [
+       37
+      ]
+     ]
+    ]
+   ],
+   [
+    1840265570,
+    1840265570,
+    [
+     [
+      1,
+      "air",
+      [
+       38
+      ]
+     ]
+    ]
+   ],
+   [
+    2092255249,
+    2092255249,
+    [
+     [
+      1,
+      "air",
+      [
+       23
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       26
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       28
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       24
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       27
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       25
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       29
+      ]
+     ]
+    ]
+   ],
+   [
+    2222464362,
+    2222464362,
+    [
+     [
+      1,
+      "air",
+      [
+       20
+      ]
+     ]
+    ]
+   ],
+   [
+    2330174414,
+    2330174414,
+    [
+     [
+      1,
+      "air",
+      [
+       46
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       49
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       51
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       47
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       50
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       48
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       52
+      ]
+     ]
+    ]
+   ],
+   [
+    2474763531,
+    2474763531,
+    [
+     [
+      1,
+      "air",
+      [
+       30
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       33
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       35
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       31
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       34
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       32
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       36
+      ]
+     ]
+    ]
+   ]
+  ],
+  "anims": [
+   [
+    0,
+    82,
+    "slot",
+    1,
+    "air",
+    1584,
+    0,
+    0,
+    0,
+    {}
+   ],
+   [
+    1,
+    0,
+    "base",
+    1,
+    "air",
+    66,
+    1,
+    0,
+    0,
+    {
+     "anchor_back": 1,
+     "anchor_head": 1,
+     "aura": 1,
+     "pos": 1
+    }
+   ],
+   [
+    2,
+    0,
+    "base",
+    1,
+    "air",
+    198,
+    3,
+    0,
+    0,
+    {
+     "anchor_back": 1,
+     "anchor_head": 3,
+     "aura": 3,
+     "pos": 3
+    }
+   ],
+   [
+    3,
+    307630280,
+    307630280,
+    1,
+    "air",
+    396,
+    0,
+    0,
+    0,
+    {
+     "aura": 6
+    }
+   ],
+   [
+    4,
+    0,
+    "base",
+    3,
+    "fly_vert",
+    66,
+    1,
+    0,
+    0,
+    {
+     "anchor_back": 1,
+     "anchor_head": 1,
+     "aura": 1,
+     "pos": 1
+    }
+   ],
+   [
+    5,
+    0,
+    "base",
+    4,
+    "stand",
+    1584,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 13,
+     "anchor_head": 13,
+     "aura": 13,
+     "pos": 13
+    }
+   ],
+   [
+    6,
+    0,
+    "base",
+    7,
+    "crouch",
+    1584,
+    24,
+    0,
+    24,
+    {
+     "anchor_back": 24,
+     "anchor_head": 1,
+     "aura": 24,
+     "pos": 24
+    }
+   ],
+   [
+    7,
+    258276175,
+    258276175,
+    1,
+    "air",
+    1584,
+    3,
+    0,
+    2,
+    {
+     "anchor_back": 3,
+     "anchor_head": 3,
+     "aura": 3,
+     "pos": 3
+    }
+   ],
+   [
+    8,
+    0,
+    "base",
+    5,
+    "walk",
+    792,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "pos": 6
+    }
+   ],
+   [
+    9,
+    0,
+    "base",
+    7,
+    "crouch",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    10,
+    0,
+    "base",
+    29,
+    "crouch-down",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    11,
+    0,
+    "base",
+    7,
+    "crouch",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    12,
+    0,
+    "base",
+    29,
+    "crouch-down",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    13,
+    0,
+    "base",
+    7,
+    "crouch",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 3,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    14,
+    0,
+    "base",
+    29,
+    "crouch-down",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 3,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    15,
+    1,
+    "hit",
+    1,
+    "air",
+    594,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9
+    }
+   ],
+   [
+    16,
+    62,
+    "destroy_hitpoints",
+    1,
+    "air",
+    990,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 5
+    }
+   ],
+   [
+    17,
+    79,
+    "specialstart",
+    1,
+    "air",
+    726,
+    0,
+    7,
+    7,
+    {
+     "anchor_back": 11,
+     "anchor_head": 11,
+     "aura": 11,
+     "pos": 11
+    }
+   ],
+   [
+    18,
+    69,
+    "special",
+    1,
+    "air",
+    396,
+    0,
+    6,
+    6,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "pos": 6
+    }
+   ],
+   [
+    19,
+    69,
+    "special",
+    4,
+    "stand",
+    396,
+    0,
+    6,
+    6,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "pos": 6
+    }
+   ],
+   [
+    20,
+    2222464362,
+    2222464362,
+    1,
+    "air",
+    1980,
+    0,
+    26,
+    26,
+    {
+     "anchor_head": 26,
+     "aura": 26,
+     "pos": 26
+    }
+   ],
+   [
+    21,
+    81,
+    "specialhit",
+    1,
+    "air",
+    1980,
+    0,
+    0,
+    30,
+    {
+     "anchor_back": 30,
+     "anchor_head": 30,
+     "aura": 30,
+     "pos": 30
+    }
+   ],
+   [
+    22,
+    80,
+    "specialend",
+    1,
+    "air",
+    462,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    23,
+    2092255249,
+    2092255249,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "pos": 8
+    }
+   ],
+   [
+    24,
+    2092255249,
+    2092255249,
+    12,
+    "air-up",
+    594,
+    7,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    25,
+    2092255249,
+    2092255249,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    26,
+    2092255249,
+    2092255249,
+    4,
+    "stand",
+    594,
+    9,
+    3,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    27,
+    2092255249,
+    2092255249,
+    15,
+    "stand-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    28,
+    2092255249,
+    2092255249,
+    7,
+    "crouch",
+    462,
+    7,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    29,
+    2092255249,
+    2092255249,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    30,
+    2474763531,
+    2474763531,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "pos": 8
+    }
+   ],
+   [
+    31,
+    2474763531,
+    2474763531,
+    12,
+    "air-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    32,
+    2474763531,
+    2474763531,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    33,
+    2474763531,
+    2474763531,
+    4,
+    "stand",
+    594,
+    9,
+    3,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    34,
+    2474763531,
+    2474763531,
+    15,
+    "stand-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    35,
+    2474763531,
+    2474763531,
+    7,
+    "crouch",
+    462,
+    7,
+    5,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    36,
+    2474763531,
+    2474763531,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    37,
+    1795914146,
+    1795914146,
+    1,
+    "air",
+    264,
+    0,
+    3,
+    0,
+    {
+     "emit": 1
+    }
+   ],
+   [
+    38,
+    1840265570,
+    1840265570,
+    1,
+    "air",
+    594,
+    0,
+    0,
+    0,
+    {}
+   ],
+   [
+    39,
+    1393164345,
+    1393164345,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "emit": 1,
+     "pos": 8
+    }
+   ],
+   [
+    40,
+    1393164345,
+    1393164345,
+    12,
+    "air-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    41,
+    1393164345,
+    1393164345,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    42,
+    1393164345,
+    1393164345,
+    4,
+    "stand",
+    594,
+    9,
+    5,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    43,
+    1393164345,
+    1393164345,
+    15,
+    "stand-up",
+    594,
+    0,
+    5,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    44,
+    1393164345,
+    1393164345,
+    7,
+    "crouch",
+    462,
+    7,
+    5,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    45,
+    1393164345,
+    1393164345,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    46,
+    2330174414,
+    2330174414,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "emit": 1,
+     "pos": 8
+    }
+   ],
+   [
+    47,
+    2330174414,
+    2330174414,
+    12,
+    "air-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    48,
+    2330174414,
+    2330174414,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    49,
+    2330174414,
+    2330174414,
+    4,
+    "stand",
+    594,
+    9,
+    3,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    50,
+    2330174414,
+    2330174414,
+    15,
+    "stand-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    51,
+    2330174414,
+    2330174414,
+    7,
+    "crouch",
+    462,
+    7,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    52,
+    2330174414,
+    2330174414,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    53,
+    319502482,
+    319502482,
+    1,
+    "air",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    54,
+    319502482,
+    319502482,
+    12,
+    "air-up",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 2,
+     "pos": 6
+    }
+   ],
+   [
+    55,
+    319502482,
+    319502482,
+    23,
+    "air-down",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    56,
+    319502482,
+    319502482,
+    4,
+    "stand",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    57,
+    319502482,
+    319502482,
+    15,
+    "stand-up",
+    396,
+    0,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 2,
+     "pos": 6
+    }
+   ],
+   [
+    58,
+    319502482,
+    319502482,
+    7,
+    "crouch",
+    396,
+    6,
+    4,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    59,
+    319502482,
+    319502482,
+    29,
+    "crouch-down",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ]
+  ],
+  "anims_fields": [
+   "index",
+   "ganim",
+   "ganim name",
+   "fp",
+   "fp name",
+   "len ms",
+   "vul boxes",
+   "hit boxes",
+   "shield boxes",
+   "points"
+  ],
+  "base_by_pose": {
+   "air": [
+    1,
+    "lists"
+   ],
+   "air-down": [
+    1,
+    "lists"
+   ],
+   "air-up": [
+    1,
+    "lists"
+   ],
+   "crouch": [
+    6,
+    "lists"
+   ],
+   "crouch-down": [
+    6,
+    "lists"
+   ],
+   "crouch-up": [
+    6,
+    "lists"
+   ],
+   "fly_vert": [
+    4,
+    "lists"
+   ],
+   "stand": [
+    5,
+    "lists"
+   ],
+   "stand-down": [
+    5,
+    "lists"
+   ],
+   "stand-up": [
+    5,
+    "lists"
+   ],
+   "walk": [
+    8,
+    "lists"
+   ]
+  },
+  "shield_boxes": 1,
+  "trans_map": [
+   [
+    1,
+    "air",
+    [
+     [
+      3,
+      "fly_vert",
+      2
+     ]
+    ]
+   ],
+   [
+    7,
+    "crouch",
+    [
+     [
+      4,
+      "stand",
+      9
+     ],
+     [
+      5,
+      "walk",
+      11
+     ],
+     [
+      7,
+      "crouch",
+      13
+     ]
+    ]
+   ],
+   [
+    29,
+    "crouch-down",
+    [
+     [
+      4,
+      "stand",
+      10
+     ],
+     [
+      5,
+      "walk",
+      12
+     ],
+     [
+      7,
+      "crouch",
+      14
+     ]
+    ]
+   ]
+  ],
+  "vid": "heavy"
+ },
+ "schema": 1,
+ "shell": {
+  "accel": {
+   "air": 65535,
+   "gravity": 86,
+   "instant_walk_decel": 1,
+   "walk": 65535
+  },
+  "armor_prop": 0,
+  "changes": 3,
+  "cls": "Ironclad",
+  "desc": {
+   "airaccel": 65535,
+   "auravid": "auraironclad",
+   "canhome": 1,
+   "climbspeed": 30,
+   "deathsound": "pc.ironclad.death",
+   "h": 84,
+   "hasbodyslot": 1,
+   "hasmobslot": 1,
+   "hasspecialslot": 1,
+   "hb": 973078591,
+   "hitsound": "pc.ironclad.hit",
+   "jumpsound": "pc.ironclad.jump",
+   "lockfacingincrouch": 1,
+   "portraitvid": "ui.portironclad",
+   "startingitems": [
+    "Sledge",
+    "Kyeser",
+    "Mantlet"
+   ],
+   "type": 3,
+   "usecharstats": 1,
+   "vid": "heavy",
+   "w": 60,
+   "walkaccel": 65535
+  },
+  "desc_size_cpx": [
+   60,
+   84
+  ],
+  "hp": [
+   190,
+   190
+  ],
+  "image_map": "",
+  "knockbackResist": 100,
+  "maxAirDashes": 1,
+  "maxAirJumps": 0,
+  "maxAirMobility": 1,
+  "size_lpx": [
+   30.0,
+   42.0
+  ],
+  "size_mp": [
+   15360,
+   21504
+  ],
+  "statvals": {
+   "armor": [
+    22,
+    60
+   ],
+   "critChance": [
+    350,
+    0
+   ],
+   "critMult": [
+    340,
+    0
+   ],
+   "damageBonus": [
+    36,
+    10
+   ],
+   "jumpSpeed": [
+    186,
+    0
+   ],
+   "maxAmmo": [
+    7,
+    0
+   ],
+   "maxHitpoints": [
+    150,
+    40
+   ],
+   "walkSpeed": [
+    86,
+    1
+   ]
+  },
+  "tables": {
+   "armor": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30
+   ],
+   "critchance": [
+    0,
+    75,
+    150,
+    225,
+    300,
+    375
+   ],
+   "critmult": [
+    140,
+    180,
+    220,
+    260,
+    300,
+    340
+   ],
+   "damagebonus": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "impslots": [
+    0,
+    1
+   ],
+   "invslots": [
+    8
+   ],
+   "jumpspeed": [
+    170,
+    174,
+    178,
+    182,
+    186,
+    190
+   ],
+   "mainslots": [
+    1
+   ],
+   "maxammo": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "maxhitpoints": [
+    100,
+    110,
+    120,
+    130,
+    140,
+    150
+   ],
+   "secslots": [
+    1
+   ],
+   "walkspeed": [
+    66,
+    70,
+    74,
+    78,
+    82,
+    86
+   ]
+  },
+  "vid": "heavy"
+ },
+ "shield": {
+  "by_removetype": {},
+  "crouch_fps": {},
+  "crouch_frames": 0,
+  "crouch_moving_frames": 0,
+  "enemy_shots_gone_near": 0,
+  "examples": [],
+  "gone_in_shield": 0,
+  "gone_in_shield_but_hp_lost": 0,
+  "shield_by_anim": {},
+  "shield_destroys": []
+ },
+ "spawn_classes": {
+  "OverlaidAnimation homingfx": 1
+ },
+ "swing_groups": {},
+ "swings": [],
+ "symbols": {
+  "k": "symbols",
+  "near_names": [
+   [
+    "pose::getFullPose",
+    4532208
+   ],
+   [
+    "pose::getFullPoseList",
+    4532240
+   ],
+   [
+    "_GLOBAL__sub_I__ZN4pose11getFullPoseE4Pose5PoseV",
+    6530032
+   ],
+   [
+    "AnimationDescription::kFullPoseFieldNumber",
+    6750184
+   ]
+  ],
+  "pose_lists": {
+   "layout": "2d[10]",
+   "lists": [
+    [
+     0,
+     []
+    ],
+    [
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     2,
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     3,
+     [
+      3,
+      1
+     ]
+    ],
+    [
+     4,
+     [
+      4,
+      1
+     ]
+    ],
+    [
+     5,
+     [
+      5,
+      4,
+      1
+     ]
+    ],
+    [
+     6,
+     [
+      6,
+      5,
+      4,
+      1
+     ]
+    ],
+    [
+     7,
+     [
+      7,
+      4,
+      1
+     ]
+    ],
+    [
+     8,
+     [
+      8,
+      1
+     ]
+    ],
+    [
+     9,
+     [
+      9,
+      8,
+      1
+     ]
+    ],
+    [
+     10,
+     [
+      10,
+      8,
+      1
+     ]
+    ],
+    [
+     11,
+     []
+    ],
+    [
+     12,
+     [
+      12,
+      1
+     ]
+    ],
+    [
+     13,
+     [
+      13,
+      2,
+      12,
+      1
+     ]
+    ],
+    [
+     14,
+     [
+      14,
+      3,
+      12,
+      1
+     ]
+    ],
+    [
+     15,
+     [
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     16,
+     [
+      16,
+      5,
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     17,
+     [
+      17,
+      6,
+      16,
+      5,
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     18,
+     [
+      18,
+      7,
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     19,
+     [
+      19,
+      8,
+      12,
+      1
+     ]
+    ],
+    [
+     20,
+     [
+      20,
+      9,
+      19,
+      8,
+      12,
+      1
+     ]
+    ],
+    [
+     21,
+     [
+      21,
+      10,
+      19,
+      8,
+      12,
+      1
+     ]
+    ],
+    [
+     22,
+     []
+    ],
+    [
+     23,
+     [
+      23,
+      1
+     ]
+    ],
+    [
+     24,
+     [
+      24,
+      2,
+      23,
+      1
+     ]
+    ],
+    [
+     25,
+     [
+      25,
+      3,
+      23,
+      1
+     ]
+    ],
+    [
+     26,
+     [
+      26,
+      29,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     27,
+     [
+      27,
+      5,
+      26,
+      29,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     28,
+     [
+      28,
+      6,
+      27,
+      5,
+      26,
+      29,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     29,
+     [
+      29,
+      7,
+      26,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     30,
+     [
+      30,
+      8,
+      23,
+      1
+     ]
+    ],
+    [
+     31,
+     [
+      31,
+      9,
+      30,
+      8,
+      23,
+      1
+     ]
+    ],
+    [
+     32,
+     [
+      32,
+      10,
+      30,
+      8,
+      23,
+      1
+     ]
+    ]
+   ],
+   "symbol": "pose::lists"
+  },
+  "pose_lists_status": "read (2d[10], pose::lists)",
+  "status": "cached",
+  "t": 565,
+  "texture_manager": 6909248,
+  "tried": [
+   [
+    "pose::lists",
+    6578624,
+    1344,
+    1
+   ]
+  ]
+ },
+ "target_hp": [],
+ "version": "1.0.1",
+ "worlds": [
+  {
+   "floor": 0,
+   "gdv": 0,
+   "gravity": 100,
+   "invultime": 1500,
+   "me": 2861,
+   "movemult": 100,
+   "music": "lobby",
+   "my_sw": 2861,
+   "safe": 1,
+   "server_sw": 1,
+   "zone": ""
+  },
+  {
+   "floor": 0,
+   "gdv": 0,
+   "gravity": 100,
+   "invultime": 1500,
+   "me": 2,
+   "movemult": 100,
+   "music": "home",
+   "my_sw": 2,
+   "safe": 1,
+   "server_sw": 1,
+   "zone": "home"
+  }
+ ]
+}

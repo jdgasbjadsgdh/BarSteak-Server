@@ -1,0 +1,9 @@
+{
+  "note": "Fabricator body items the pinned reference (fabricator_body_reference.json) lacks. USER-REQUESTED 2026-11-11 (relayed): plain Blockers. items: MEASURED, the live catalogue row (game/runtime/sc_reference.zip data/catalogue/item_descriptions.jsonl, type 191). affixes: INFERRED, the other Blockers' pool (192 Enraged, 257 Enlarged: stat 46 Blockers, step 1); the reference's item-affix-guide.json has no entry for 191.",
+  "items": {
+    "191": {"type_": 191, "name_": "Blockers", "build_": 1, "tier_": 2, "itemclass_": 20, "itemsubclass_": 0, "slot_": 1024, "usableby_": [5], "lootvid_": "loot-blockers", "numsubs_": 2, "obj_": [{"vid_": "blocker", "w_": 20, "h_": 20}]}
+  },
+  "affixes": {
+    "191": {"name": "Blockers", "family": "blockers", "pool": [{"stat": 46, "defaultValue": 1}], "inferred": true}
+  }
+}

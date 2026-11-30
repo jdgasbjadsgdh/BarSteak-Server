@@ -1,0 +1,167 @@
+{
+  "schema": 2,
+  "session": "20261021-222245-135976000-31939",
+  "native_status": {
+    "schema": 2,
+    "closed_cleanly": true,
+    "failed": false,
+    "records_written": 139,
+    "lost_records": 0,
+    "asset_files": 10,
+    "asset_errors": 0
+  },
+  "counts": {
+    "10": 1,
+    "12": 66,
+    "256": 24,
+    "259": 6,
+    "258": 5,
+    "38": 3,
+    "37": 34
+  },
+  "uncompressed_bytes": {
+    "10": 8541,
+    "12": 12689,
+    "256": 2547708,
+    "259": 332,
+    "258": 2120,
+    "38": 2865,
+    "37": 1394
+  },
+  "errors": [],
+  "sheets": {
+    "11": {
+      "page": 0,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "0.qL0rBMlFn6ac60uUrvSc0w"
+    },
+    "12": {
+      "page": 1,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "1.j_z_6z4bG7QN93eXF12ccw"
+    },
+    "7": {
+      "page": 0,
+      "pack": "cave",
+      "desc": "d.etZoP3OJMY-ratnQ7xyL1Q",
+      "image": "0.jQ16KOfzXSMMr5Y0-o1IGg"
+    },
+    "8": {
+      "page": 1,
+      "pack": "cave",
+      "desc": "d.etZoP3OJMY-ratnQ7xyL1Q",
+      "image": "1.C0QTOviwmqHpdp1yJOiEBA"
+    },
+    "9": {
+      "page": 2,
+      "pack": "cave",
+      "desc": "d.etZoP3OJMY-ratnQ7xyL1Q",
+      "image": "2.RzGZ8Sm5RZtCOgyhBokLgA"
+    }
+  },
+  "rooms": [
+    {
+      "visit": 1,
+      "first_ns": 30967808933000,
+      "last_ns": 30969123177000,
+      "frames": 24,
+      "draw_frames": 0,
+      "props": {
+        "zoneid": 3604575081,
+        "gameid": 3604575081,
+        "zone": "caveHard",
+        "floor": 0,
+        "gdv": 1,
+        "seed": 1096442415,
+        "music": "cave",
+        "allowteleport": true
+      },
+      "initial_objects": 440,
+      "initial_types": {
+        "cave.hostileshroom": 4,
+        "cave.meleenative": 14,
+        "cave.flingernative": 9,
+        "cave.darterspawnerdown": 2,
+        "cave.drillbat": 9,
+        "cave.rangednative": 7,
+        "cave.munchroom": 2,
+        "cave.dripslime": 1,
+        "cave.lungeroom": 2,
+        "cave.nativeswarmer": 12,
+        "cave.mushroomspore": 26,
+        "cave.slimedriptele": 2
+      },
+      "creates": {
+        "cave.mushroomspore": 32,
+        "cave.slimedrip": 1,
+        "cave.nativespear": 2,
+        "cave.slimedriptele": 2
+      },
+      "shots": {
+        "cave.hostileshroom -> cave.mushroomspore": 32,
+        "cave.dripslime -> cave.slimedrip": 1,
+        "cave.flingernative -> cave.nativespear": 2,
+        "cave.dripslime -> cave.slimedriptele": 2
+      },
+      "max_characters": 2,
+      "character_census": {
+        "2:1:3:soldier": 24,
+        "3:1:2:heavy": 21
+      },
+      "velocities": {
+        "cave.mushroomspore": {
+          "{\"xvel\": -926, \"yaccel\": 20, \"yvel\": -24565}": 1,
+          "{\"xvel\": -2412, \"yaccel\": 20, \"yvel\": -23312}": 1,
+          "{\"xvel\": -6377, \"yaccel\": 20, \"yvel\": -23500}": 1,
+          "{\"xvel\": -3950, \"yaccel\": 20, \"yvel\": -21084}": 1,
+          "{\"xvel\": 5454, \"yaccel\": 20, \"yvel\": -24887}": 1,
+          "{\"xvel\": -6153, \"yaccel\": 20, \"yvel\": -21533}": 1,
+          "{\"xvel\": 622, \"yaccel\": 20, \"yvel\": -21160}": 1,
+          "{\"xvel\": -6785, \"yaccel\": 20, \"yvel\": -20720}": 1,
+          "{\"xvel\": 2610, \"yaccel\": 20, \"yvel\": -20474}": 1,
+          "{\"xvel\": 2509, \"yaccel\": 20, \"yvel\": -21694}": 1,
+          "{\"xvel\": 5832, \"yaccel\": 20, \"yvel\": -22374}": 1,
+          "{\"xvel\": -2287, \"yaccel\": 20, \"yvel\": -24765}": 1,
+          "{\"xvel\": 3387, \"yaccel\": 20, \"yvel\": -24908}": 1,
+          "{\"xvel\": -3811, \"yaccel\": 20, \"yvel\": -21503}": 1,
+          "{\"xvel\": 303, \"yaccel\": 20, \"yvel\": -22602}": 1,
+          "{\"xvel\": 6882, \"yaccel\": 20, \"yvel\": -24793}": 1,
+          "{\"xvel\": 5874, \"yaccel\": 20, \"yvel\": -24025}": 1,
+          "{\"xvel\": -4889, \"yaccel\": 20, \"yvel\": -22963}": 1,
+          "{\"xvel\": -968, \"yaccel\": 20, \"yvel\": -20026}": 1,
+          "{\"xvel\": -5342, \"yaccel\": 20, \"yvel\": -21900}": 1,
+          "{\"xvel\": 5344, \"yaccel\": 20, \"yvel\": -24722}": 1,
+          "{\"xvel\": -2599, \"yaccel\": 20, \"yvel\": -23179}": 1,
+          "{\"xvel\": 6181, \"yaccel\": 20, \"yvel\": -24615}": 1,
+          "{\"xvel\": -4340, \"yaccel\": 20, \"yvel\": -21996}": 1,
+          "{\"xvel\": -5794, \"yaccel\": 20, \"yvel\": -20344}": 1,
+          "{\"xvel\": -3523, \"yaccel\": 20, \"yvel\": -24211}": 1,
+          "{\"xvel\": 826, \"yaccel\": 20, \"yvel\": -20475}": 1,
+          "{\"xvel\": 6194, \"yaccel\": 20, \"yvel\": -24249}": 1,
+          "{\"xvel\": -3191, \"yaccel\": 20, \"yvel\": -21494}": 1,
+          "{\"xvel\": 135, \"yaccel\": 20, \"yvel\": -21440}": 1,
+          "{\"xvel\": -4684, \"yaccel\": 20, \"yvel\": -23046}": 1,
+          "{\"xvel\": -3558, \"yaccel\": 20, \"yvel\": -20397}": 1
+        },
+        "cave.nativespear": {
+          "{\"xvel\": 6896, \"yaccel\": 60, \"yvel\": -33236}": 1,
+          "{\"xvel\": 18851, \"yaccel\": 60, \"yvel\": -7674}": 1
+        }
+      },
+      "poses": {
+        "cave.lungeroom": {
+          "1": 2,
+          "5": 3,
+          "3": 1
+        },
+        "cave.munchroom": {
+          "1": 2,
+          "5": 1,
+          "3": 1
+        }
+      }
+    }
+  ]
+}

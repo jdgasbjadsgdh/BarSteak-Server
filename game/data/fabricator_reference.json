@@ -1,0 +1,1814 @@
+{
+  "source": "https://github.com/yosukira/starbreak-singleplayer",
+  "commit": "13ee4aa59ec43a409557e047a30f8fda306ac6cf",
+  "character": {
+    "type": 5,
+    "w": 30,
+    "h": 80,
+    "walkaccel": 65535,
+    "airaccel": 65535,
+    "climbspeed": 30,
+    "hasspecialslot": true,
+    "hasbodyslot": true,
+    "hasmobslot": true,
+    "canhome": true,
+    "lockfacingincrouch": false,
+    "usecharstats": true,
+    "vid": "fabricator",
+    "maxhitpoints": [
+      60,
+      70,
+      80,
+      90,
+      100,
+      110
+    ],
+    "maxammo": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "damagebonus": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "armor": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "walkspeed": [
+      78,
+      82,
+      86,
+      90,
+      94,
+      98
+    ],
+    "jumpspeed": [
+      180,
+      185,
+      190,
+      195,
+      200,
+      205
+    ],
+    "critchance": [
+      0,
+      125,
+      250,
+      375,
+      500,
+      625
+    ],
+    "critmult": [
+      140,
+      200,
+      260,
+      320,
+      380,
+      440
+    ],
+    "mainslots": [
+      1
+    ],
+    "secslots": [
+      1
+    ],
+    "impslots": [
+      0,
+      1
+    ],
+    "invslots": [
+      8
+    ],
+    "startingitems": [
+      {},
+      {},
+      {}
+    ]
+  },
+  "items": {
+    "48": {
+      "type_": 48,
+      "name_": "Protracted Macron",
+      "build_": 0,
+      "tier_": 1,
+      "itemclass_": 12,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-pmacron",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "pmacron",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 20,
+          "maxdamage_": 30,
+          "lifetime_": 600
+        }
+      ]
+    },
+    "54": {
+      "type_": 54,
+      "name_": "Antiphon",
+      "build_": 0,
+      "tier_": 0,
+      "itemclass_": 14,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-antiphon",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "antiphon",
+          "w_": 40,
+          "h_": 40,
+          "lifetime_": 4500,
+          "speed_": 100,
+          "accel_": 20,
+          "hitpoints_": 60,
+          "soundprefix_": "pc.fabricator.antiphon",
+          "cooldown_": 500
+        },
+        {
+          "vid_": "antiphonb",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 25,
+          "maxdamage_": 35,
+          "lifetime_": 2000,
+          "speed_": 100,
+          "createsound_": "pc.fabricator.antiphonb"
+        }
+      ]
+    },
+    "58": {
+      "type_": 58,
+      "name_": "Deepfire Dancer",
+      "build_": 0,
+      "tier_": 1,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-ddancer",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "obj_": [
+        {
+          "vid_": "ddancer",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "ddancerseed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "ddancerseedx",
+          "w_": 70,
+          "h_": 70,
+          "mindamage_": 7,
+          "maxdamage_": 11,
+          "lifetime_": 1000,
+          "createsound_": "pc.fabricator.ddancerx",
+          "cooldown_": 150
+        }
+      ]
+    },
+    "59": {
+      "type_": 59,
+      "name_": "Defiant Antiphon",
+      "build_": 0,
+      "tier_": 1,
+      "itemclass_": 14,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-dantiphon",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "dantiphon",
+          "w_": 40,
+          "h_": 40,
+          "lifetime_": 5500,
+          "speed_": 100,
+          "accel_": 20,
+          "hitpoints_": 120,
+          "soundprefix_": "pc.fabricator.dantiphon",
+          "cooldown_": 400
+        },
+        {
+          "vid_": "dantiphonb",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 35,
+          "maxdamage_": 45,
+          "lifetime_": 2000,
+          "speed_": 100,
+          "createsound_": "pc.fabricator.dantiphonb"
+        }
+      ]
+    },
+    "66": {
+      "type_": 66,
+      "name_": "Trinity",
+      "build_": 1,
+      "tier_": 2,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-trinity",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "numsubs_": 3,
+      "obj_": [
+        {
+          "vid_": "trinity",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "trinityseed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "trinityseedx",
+          "w_": 40,
+          "h_": 40,
+          "mindamage_": 5,
+          "maxdamage_": 9,
+          "lifetime_": 1000,
+          "radius_": 50,
+          "createsound_": "pc.fabricator.trinityx",
+          "cooldown_": 150,
+          "behavior_": 1
+        }
+      ]
+    },
+    "67": {
+      "type_": 67,
+      "name_": "Whispered Antiphon",
+      "build_": 1,
+      "tier_": 4,
+      "itemclass_": 14,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-wantiphon",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "wantiphon",
+          "w_": 40,
+          "h_": 40,
+          "lifetime_": 5500,
+          "speed_": 100,
+          "accel_": 20,
+          "hitpoints_": 80,
+          "soundprefix_": "pc.fabricator.wantiphon",
+          "cooldown_": 100
+        },
+        {
+          "vid_": "wantiphonb",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 18,
+          "maxdamage_": 28,
+          "lifetime_": 2000,
+          "speed_": 200,
+          "createsound_": "pc.fabricator.wantiphonb"
+        }
+      ]
+    },
+    "113": {
+      "type_": 113,
+      "name_": "Gavotte",
+      "build_": 1,
+      "tier_": 3,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-gavotte",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "numsubs_": 9,
+      "obj_": [
+        {
+          "vid_": "gavotte",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "gavotteseed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "gavotteseedx",
+          "w_": 20,
+          "h_": 20,
+          "mindamage_": 9,
+          "maxdamage_": 13,
+          "lifetime_": 1000,
+          "speed_": 60000,
+          "radius_": 50,
+          "createsound_": "pc.fabricator.gavottex",
+          "cooldown_": 350,
+          "behavior_": 2
+        }
+      ]
+    },
+    "114": {
+      "type_": 114,
+      "name_": "Quickstep",
+      "build_": 1,
+      "tier_": 4,
+      "itemclass_": 13,
+      "itemsubclass_": 1,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-quickstep",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 200,
+      "obj_": [
+        {
+          "vid_": "quickstep",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "quickstepseed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 224,
+          "speed_": 368,
+          "rotate_": true
+        },
+        {
+          "vid_": "quickstepseedx",
+          "w_": 40,
+          "h_": 40,
+          "mindamage_": 6,
+          "maxdamage_": 12,
+          "lifetime_": 500,
+          "speed_": 60000,
+          "radius_": 50,
+          "createsound_": "pc.fabricator.quickstepx",
+          "cooldown_": 150
+        }
+      ]
+    },
+    "175": {
+      "type_": 175,
+      "name_": "Everdawn Dancer",
+      "build_": 0,
+      "tier_": 2,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-dancer2",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "obj_": [
+        {
+          "vid_": "dancer2",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "dancer2seed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256
+        },
+        {
+          "vid_": "dancer2seedx",
+          "w_": 70,
+          "h_": 70,
+          "mindamage_": 10,
+          "maxdamage_": 14,
+          "lifetime_": 1000,
+          "createsound_": "pc.fabricator.ddancerx",
+          "cooldown_": 150
+        }
+      ]
+    },
+    "176": {
+      "type_": 176,
+      "name_": "Fellwhip Dancer",
+      "build_": 0,
+      "tier_": 3,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-dancer3",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "obj_": [
+        {
+          "vid_": "dancer3",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "dancer3seed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "dancer3seedx",
+          "w_": 70,
+          "h_": 70,
+          "mindamage_": 13,
+          "maxdamage_": 17,
+          "lifetime_": 1000,
+          "createsound_": "pc.fabricator.ddancerx",
+          "cooldown_": 150
+        }
+      ]
+    },
+    "177": {
+      "type_": 177,
+      "name_": "Darkstar Dancer",
+      "build_": 0,
+      "tier_": 4,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-dancer4",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "obj_": [
+        {
+          "vid_": "dancer4",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "dancer4seed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "dancer4seedx",
+          "w_": 70,
+          "h_": 70,
+          "mindamage_": 16,
+          "maxdamage_": 20,
+          "lifetime_": 1000,
+          "createsound_": "pc.fabricator.ddancerx",
+          "cooldown_": 150
+        }
+      ]
+    },
+    "178": {
+      "type_": 178,
+      "name_": "Invidious Antiphon",
+      "build_": 0,
+      "tier_": 2,
+      "itemclass_": 14,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-antiphon2",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "antiphon2",
+          "w_": 40,
+          "h_": 40,
+          "lifetime_": 5500,
+          "speed_": 100,
+          "accel_": 20,
+          "hitpoints_": 120,
+          "soundprefix_": "pc.fabricator.dantiphon",
+          "cooldown_": 400
+        },
+        {
+          "vid_": "antiphon2b",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 45,
+          "maxdamage_": 55,
+          "lifetime_": 2000,
+          "speed_": 100,
+          "createsound_": "pc.fabricator.dantiphonb"
+        }
+      ]
+    },
+    "179": {
+      "type_": 179,
+      "name_": "Mocking Antiphon",
+      "build_": 0,
+      "tier_": 3,
+      "itemclass_": 14,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-antiphon3",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "antiphon3",
+          "w_": 40,
+          "h_": 40,
+          "lifetime_": 5500,
+          "speed_": 100,
+          "accel_": 20,
+          "hitpoints_": 120,
+          "soundprefix_": "pc.fabricator.dantiphon",
+          "cooldown_": 400
+        },
+        {
+          "vid_": "antiphon3b",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 55,
+          "maxdamage_": 65,
+          "lifetime_": 2000,
+          "speed_": 100,
+          "createsound_": "pc.fabricator.dantiphonb"
+        }
+      ]
+    },
+    "180": {
+      "type_": 180,
+      "name_": "Profane Antiphon",
+      "build_": 0,
+      "tier_": 4,
+      "itemclass_": 14,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-antiphon4",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "antiphon4",
+          "w_": 40,
+          "h_": 40,
+          "lifetime_": 5500,
+          "speed_": 100,
+          "accel_": 20,
+          "hitpoints_": 120,
+          "soundprefix_": "pc.fabricator.dantiphon",
+          "cooldown_": 400
+        },
+        {
+          "vid_": "antiphon4b",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 65,
+          "maxdamage_": 75,
+          "lifetime_": 2000,
+          "speed_": 100,
+          "createsound_": "pc.fabricator.dantiphonb"
+        }
+      ]
+    },
+    "181": {
+      "type_": 181,
+      "name_": "Recalcitant Macron",
+      "build_": 0,
+      "tier_": 2,
+      "itemclass_": 12,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-macron2",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "macron2",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 25,
+          "maxdamage_": 40,
+          "lifetime_": 600
+        }
+      ]
+    },
+    "182": {
+      "type_": 182,
+      "name_": "Inveterate Macron",
+      "build_": 0,
+      "tier_": 3,
+      "itemclass_": 12,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-macron3",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "macron3",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 30,
+          "maxdamage_": 45,
+          "lifetime_": 600
+        }
+      ]
+    },
+    "183": {
+      "type_": 183,
+      "name_": "Composite Macron",
+      "build_": 0,
+      "tier_": 4,
+      "itemclass_": 12,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-macron4",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "macron4",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 35,
+          "maxdamage_": 50,
+          "lifetime_": 600
+        }
+      ]
+    },
+    "199": {
+      "type_": 199,
+      "build_": 1,
+      "tier_": 1,
+      "price_": 0,
+      "currency_": 0,
+      "itemclass_": 13,
+      "itemsubclass_": 0,
+      "slot_": 256,
+      "lootlifetime_": 0,
+      "anim_": 0,
+      "cooldown_": 1000,
+      "numsubs_": 12,
+      "jitter_": 0,
+      "autoapply_": false,
+      "candrop_": true,
+      "lootisglobalplayerevent_": false,
+      "unhitcancel_": false,
+      "maxheat_": 0,
+      "speed_": 0,
+      "secondarysubs_": 0,
+      "simultaneous_": 1,
+      "bounces_": 0,
+      "name_": "Telson",
+      "lootvid_": "loot-telson",
+      "usableby_": [
+        5
+      ],
+      "obj_": [
+        {
+          "w_": 40,
+          "h_": 30,
+          "mindamage_": 0,
+          "maxdamage_": 0,
+          "lifetime_": 0,
+          "speed_": 0,
+          "speedjitter_": 0,
+          "accel_": 0,
+          "dist_": 0,
+          "movetime_": 0,
+          "radius_": 0,
+          "hitpoints_": 0,
+          "chartype_": 0,
+          "jitter_": 0,
+          "angle_": 0,
+          "cooldown_": 0,
+          "behavior_": 0,
+          "rotate_": false,
+          "vid_": "telson",
+          "name_": ""
+        },
+        {
+          "w_": 10,
+          "h_": 10,
+          "mindamage_": 0,
+          "maxdamage_": 0,
+          "lifetime_": 320,
+          "speed_": 256,
+          "speedjitter_": 0,
+          "accel_": 0,
+          "dist_": 0,
+          "movetime_": 0,
+          "radius_": 0,
+          "hitpoints_": 0,
+          "chartype_": 0,
+          "jitter_": 0,
+          "angle_": 0,
+          "cooldown_": 0,
+          "behavior_": 0,
+          "rotate_": true,
+          "vid_": "telsonseed",
+          "name_": ""
+        },
+        {
+          "w_": 20,
+          "h_": 20,
+          "mindamage_": 2,
+          "maxdamage_": 4,
+          "lifetime_": 1000,
+          "speed_": 60000,
+          "speedjitter_": 0,
+          "accel_": 0,
+          "dist_": 0,
+          "movetime_": 0,
+          "radius_": 50,
+          "hitpoints_": 0,
+          "chartype_": 0,
+          "jitter_": 0,
+          "angle_": 0,
+          "cooldown_": 350,
+          "behavior_": 2,
+          "rotate_": false,
+          "vid_": "telsonseedx",
+          "name_": ""
+        }
+      ]
+    },
+    "229": {
+      "type_": 229,
+      "name_": "Direfall Dancer",
+      "build_": 0,
+      "tier_": 5,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-dancer5",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "obj_": [
+        {
+          "vid_": "dancer5",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "dancer5seed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "dancer5seedx",
+          "w_": 70,
+          "h_": 70,
+          "mindamage_": 19,
+          "maxdamage_": 23,
+          "lifetime_": 1000,
+          "createsound_": "pc.fabricator.ddancerx",
+          "cooldown_": 150
+        }
+      ]
+    },
+    "230": {
+      "type_": 230,
+      "name_": "Volta",
+      "build_": 1,
+      "tier_": 5,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-trinity2",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "numsubs_": 4,
+      "obj_": [
+        {
+          "vid_": "trinity2",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "trinity2seed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "trinity2seedx",
+          "w_": 40,
+          "h_": 40,
+          "mindamage_": 8,
+          "maxdamage_": 13,
+          "lifetime_": 1000,
+          "radius_": 50,
+          "createsound_": "pc.fabricator.trinityx",
+          "cooldown_": 150,
+          "behavior_": 1
+        }
+      ]
+    },
+    "232": {
+      "type_": 232,
+      "name_": "Blasphemous Antiphon",
+      "build_": 0,
+      "tier_": 5,
+      "itemclass_": 14,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-antiphon5",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "antiphon5",
+          "w_": 40,
+          "h_": 40,
+          "lifetime_": 5500,
+          "speed_": 100,
+          "accel_": 20,
+          "hitpoints_": 120,
+          "soundprefix_": "pc.fabricator.dantiphon",
+          "cooldown_": 400
+        },
+        {
+          "vid_": "antiphon5b",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 75,
+          "maxdamage_": 85,
+          "lifetime_": 2000,
+          "speed_": 100,
+          "createsound_": "pc.fabricator.dantiphonb"
+        }
+      ]
+    },
+    "233": {
+      "type_": 233,
+      "name_": "Scorpion",
+      "build_": 1,
+      "tier_": 5,
+      "itemclass_": 14,
+      "itemsubclass_": 1,
+      "slot_": 512,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-mangonel2",
+      "anim_": 71,
+      "emitsound_": "pc.fabricator.launch",
+      "numsubs_": 0,
+      "obj_": [
+        {
+          "vid_": "mangonel2",
+          "w_": 48,
+          "h_": 48,
+          "hitpoints_": 80,
+          "soundprefix_": "pc.fabricator.mangonel",
+          "cooldown_": 1250
+        },
+        {
+          "vid_": "mangonel2b",
+          "w_": 16,
+          "h_": 16,
+          "mindamage_": 115,
+          "maxdamage_": 185,
+          "lifetime_": 2048,
+          "speed_": 225,
+          "createsound_": "pc.fabricator.mangonelb"
+        }
+      ]
+    },
+    "234": {
+      "type_": 234,
+      "name_": "Devoted Macron",
+      "build_": 0,
+      "tier_": 5,
+      "itemclass_": 12,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-macron5",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "macron5",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 40,
+          "maxdamage_": 55,
+          "lifetime_": 600
+        }
+      ]
+    },
+    "235": {
+      "type_": 235,
+      "name_": "Skiff",
+      "build_": 1,
+      "tier_": 4,
+      "itemclass_": 12,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-mmacron2",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "mmacron2",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000,
+          "speed_": 100,
+          "accel_": 6
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 55,
+          "maxdamage_": 80,
+          "lifetime_": 600
+        }
+      ]
+    },
+    "305": {
+      "type_": 305,
+      "name_": "Blink",
+      "build_": 1,
+      "tier_": 5,
+      "itemclass_": 12,
+      "itemsubclass_": 1,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-blink",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "blink",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 40,
+          "maxdamage_": 50,
+          "lifetime_": 600
+        },
+        {
+          "vid_": "pblink",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 750,
+          "speed_": 400,
+          "accel_": 150
+        }
+      ]
+    },
+    "-1": {
+      "type_": -1,
+      "name_": "Dancer",
+      "build_": 0,
+      "tier_": 0,
+      "itemclass_": 13,
+      "slot_": 256,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-dancer",
+      "emitsound_": "pc.fabricator.shoot",
+      "cooldown_": 1000,
+      "obj_": [
+        {
+          "vid_": "dancer",
+          "w_": 40,
+          "h_": 30
+        },
+        {
+          "vid_": "dancerseed",
+          "w_": 10,
+          "h_": 10,
+          "lifetime_": 320,
+          "speed_": 256,
+          "rotate_": true
+        },
+        {
+          "vid_": "dancerseedx",
+          "w_": 70,
+          "h_": 70,
+          "mindamage_": 4,
+          "maxdamage_": 8,
+          "lifetime_": 1000,
+          "createsound_": "pc.fabricator.dancerx",
+          "cooldown_": 150
+        }
+      ]
+    },
+    "-2": {
+      "type_": -2,
+      "name_": "Macron",
+      "build_": 0,
+      "tier_": 0,
+      "itemclass_": 12,
+      "slot_": 768,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-macron",
+      "emitsound_": "pc.fabricator.macron",
+      "obj_": [
+        {
+          "vid_": "macron",
+          "w_": 60,
+          "h_": 20,
+          "lifetime_": 3000
+        },
+        {
+          "vid_": "macronx",
+          "w_": 30,
+          "h_": 30,
+          "mindamage_": 20,
+          "maxdamage_": 30,
+          "lifetime_": 600
+        }
+      ]
+    }
+  },
+  "affixes": {
+    "48": {
+      "name": "Protracted Macron",
+      "family": "macron",
+      "pool": [
+        {
+          "stat": 45,
+          "defaultValue": 1
+        },
+        {
+          "stat": 56,
+          "defaultValue": 0
+        },
+        {
+          "stat": 38,
+          "defaultValue": 1000
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 43,
+          "defaultValue": 100
+        },
+        {
+          "stat": 35,
+          "defaultValue": 0
+        }
+      ]
+    },
+    "54": {
+      "name": "Antiphon",
+      "family": "antiphon",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 38,
+          "defaultValue": 2000
+        }
+      ]
+    },
+    "58": {
+      "name": "Deepfire Dancer",
+      "family": "dancer",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 25,
+          "defaultValue": 200
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        },
+        {
+          "stat": 39,
+          "defaultValue": 0
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "59": {
+      "name": "Defiant Antiphon",
+      "family": "antiphon",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 38,
+          "defaultValue": 2000
+        }
+      ]
+    },
+    "66": {
+      "name": "Trinity",
+      "family": "trinity",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 36,
+          "defaultValue": 1
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        }
+      ]
+    },
+    "67": {
+      "name": "Whispered Antiphon",
+      "family": "whispered-antiphon",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 38,
+          "defaultValue": 2000
+        }
+      ]
+    },
+    "113": {
+      "name": "Gavotte",
+      "family": "telson",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 36,
+          "defaultValue": 2
+        },
+        {
+          "stat": 39,
+          "defaultValue": 0
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "114": {
+      "name": "Quickstep",
+      "family": "quickstep",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 25,
+          "defaultValue": 200
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "175": {
+      "name": "Everdawn Dancer",
+      "family": "dancer",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 25,
+          "defaultValue": 200
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        },
+        {
+          "stat": 39,
+          "defaultValue": 0
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "176": {
+      "name": "Fellwhip Dancer",
+      "family": "dancer",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 25,
+          "defaultValue": 200
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        },
+        {
+          "stat": 39,
+          "defaultValue": 0
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "177": {
+      "name": "Darkstar Dancer",
+      "family": "dancer",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 25,
+          "defaultValue": 200
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        },
+        {
+          "stat": 39,
+          "defaultValue": 0
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "178": {
+      "name": "Invidious Antiphon",
+      "family": "antiphon",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 38,
+          "defaultValue": 2000
+        }
+      ]
+    },
+    "179": {
+      "name": "Mocking Antiphon",
+      "family": "antiphon",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 38,
+          "defaultValue": 2000
+        }
+      ]
+    },
+    "180": {
+      "name": "Profane Antiphon",
+      "family": "antiphon",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 38,
+          "defaultValue": 2000
+        }
+      ]
+    },
+    "181": {
+      "name": "Recalcitant Macron",
+      "family": "macron",
+      "pool": [
+        {
+          "stat": 45,
+          "defaultValue": 1
+        },
+        {
+          "stat": 56,
+          "defaultValue": 0
+        },
+        {
+          "stat": 38,
+          "defaultValue": 1000
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 43,
+          "defaultValue": 100
+        },
+        {
+          "stat": 35,
+          "defaultValue": 0
+        }
+      ]
+    },
+    "182": {
+      "name": "Inveterate Macron",
+      "family": "macron",
+      "pool": [
+        {
+          "stat": 45,
+          "defaultValue": 1
+        },
+        {
+          "stat": 56,
+          "defaultValue": 0
+        },
+        {
+          "stat": 38,
+          "defaultValue": 1000
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 43,
+          "defaultValue": 100
+        },
+        {
+          "stat": 35,
+          "defaultValue": 0
+        }
+      ]
+    },
+    "183": {
+      "name": "Composite Macron",
+      "family": "macron",
+      "pool": [
+        {
+          "stat": 45,
+          "defaultValue": 1
+        },
+        {
+          "stat": 56,
+          "defaultValue": 0
+        },
+        {
+          "stat": 38,
+          "defaultValue": 1000
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 43,
+          "defaultValue": 100
+        },
+        {
+          "stat": 35,
+          "defaultValue": 0
+        }
+      ]
+    },
+    "199": {
+      "name": "Telson",
+      "family": "telson",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 36,
+          "defaultValue": 2
+        },
+        {
+          "stat": 39,
+          "defaultValue": 0
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "229": {
+      "name": "Direfall Dancer",
+      "family": "dancer",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 25,
+          "defaultValue": 200
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        },
+        {
+          "stat": 39,
+          "defaultValue": 0
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        }
+      ]
+    },
+    "230": {
+      "name": "Volta",
+      "family": "trinity",
+      "pool": [
+        {
+          "stat": 57,
+          "defaultValue": -50
+        },
+        {
+          "stat": 36,
+          "defaultValue": 1
+        },
+        {
+          "stat": 13,
+          "defaultValue": 100
+        },
+        {
+          "stat": 24,
+          "defaultValue": 500
+        }
+      ]
+    },
+    "232": {
+      "name": "Blasphemous Antiphon",
+      "family": "antiphon",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 38,
+          "defaultValue": 2000
+        }
+      ]
+    },
+    "233": {
+      "name": "Scorpion",
+      "family": "mangonel",
+      "pool": [
+        {
+          "stat": 54,
+          "defaultValue": 50
+        },
+        {
+          "stat": 32,
+          "defaultValue": 0
+        },
+        {
+          "stat": 55,
+          "defaultValue": 40
+        },
+        {
+          "stat": 57,
+          "defaultValue": -200
+        }
+      ]
+    },
+    "234": {
+      "name": "Devoted Macron",
+      "family": "macron",
+      "pool": [
+        {
+          "stat": 45,
+          "defaultValue": 1
+        },
+        {
+          "stat": 56,
+          "defaultValue": 0
+        },
+        {
+          "stat": 38,
+          "defaultValue": 1000
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 43,
+          "defaultValue": 100
+        },
+        {
+          "stat": 35,
+          "defaultValue": 0
+        }
+      ]
+    },
+    "235": {
+      "name": "Skiff",
+      "family": "mechanized-macron",
+      "pool": [
+        {
+          "stat": 45,
+          "defaultValue": 1
+        },
+        {
+          "stat": 56,
+          "defaultValue": 0
+        },
+        {
+          "stat": 38,
+          "defaultValue": 1000
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 43,
+          "defaultValue": 100
+        },
+        {
+          "stat": 35,
+          "defaultValue": 0
+        }
+      ]
+    },
+    "305": {
+      "name": "Blink",
+      "family": "blink",
+      "pool": [
+        {
+          "stat": 45,
+          "defaultValue": 1
+        },
+        {
+          "stat": 56,
+          "defaultValue": 0
+        },
+        {
+          "stat": 38,
+          "defaultValue": 1000
+        },
+        {
+          "stat": 46,
+          "defaultValue": 5
+        },
+        {
+          "stat": 43,
+          "defaultValue": 100
+        },
+        {
+          "stat": 35,
+          "defaultValue": 0
+        }
+      ]
+    },
+    "-1": {
+      "name": "Dancer",
+      "family": "dancer",
+      "pool": []
+    },
+    "-2": {
+      "name": "Macron",
+      "family": "macron",
+      "pool": []
+    }
+  },
+  "derived_starters": "Dancer and Macron: research/docs/BARSTEAK_HANDOFF.md; basic shapes/clips inherit the recorded family. Not claimed as decoded ItemDescriptions."
+}

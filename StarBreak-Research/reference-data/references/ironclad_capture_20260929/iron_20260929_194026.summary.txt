@@ -1,0 +1,278 @@
+IRONCLAD CAPTURE  iron_20260929_194026.jsonl.gz  (plugin 1.0.0)
+positions mPixel (512 = 1 logical px); boxes in client px from the feet, facing right
+
+frames 2702  actions 34  spawns 10  enemy shots gone near 0  damage events 0  marks 0
+world: zone 'home' music 'home' floor 0 gravity 100 movemult 100
+symbols: resolved: texture manager yes, 1 pose table candidates; pose fallback lists: read (2d[10], pose::lists)
+
+== SHELL Ironclad (vid heavy)
+collision box [15360, 21504] mp = [30.0, 42.0] logical px; CharacterDescription w,h [60, 84] client px
+  maxHitpoints  base 100 bonus 0
+  maxAmmo       base 4 bonus 0
+  damageBonus   base 0 bonus 0
+  armor         base 0 bonus 2
+  walkSpeed     base 66 bonus 0
+  jumpSpeed     base 170 bonus 0
+  critChance    base 0 bonus 0
+  critMult      base 140 bonus 0
+  knockbackResist 0  air jumps 0  air dashes 1
+  accel {"air": 65535, "gravity": 86, "instant_walk_decel": 1, "walk": 65535}
+  per-MK tables {"armor": [0, 6, 12, 18, 24, 30], "critchance": [0, 75, 150, 225, 300, 375], "critmult": [140, 180, 220, 260, 300, 340], "damagebonus": [0, 10, 20, 30, 40, 50], "impslots": [0, 1], "invslots": [8], "jumpspeed": [170, 174, 178, 182, 186, 190], "mainslots": [1], "maxammo": [4, 5, 6, 7, 8, 9], "maxhitpoints": [100, 110, 120, 130, 140, 150], "secslots": [1], "walkspeed": [66, 70, 74, 78, 82, 86]}
+  desc {"airaccel": 65535, "auravid": "auraironclad", "canhome": 1, "climbspeed": 30, "deathsound": "pc.ironclad.death", "h": 84, "hasbodyslot": 1, "hasmobslot": 1, "hasspecialslot": 1, "hb": 973078591, "hitsound": "pc.ironclad.hit", "jumpsound": "pc.ironclad.jump", "lockfacingincrouch": 1, "portraitvid": "ui.portironclad", "startingitems": ["Sledge", "Kyeser", "Mantlet"], "type": 3, "usecharstats": 1, "vid": "heavy", "w": 60, "walkaccel": 65535}
+  Character page: MaxHP 0000, Ammo 0000, Damage 0000, Armor 0000, Speed 0000, Jump 0000, CritChance 0000, CritDamage 0000
+  Character page: MaxHP 100, Ammo 4, Damage 0, Armor 0, Speed 16, Jump 20, CritChance 0, CritDamage 1.4
+  Character page: MaxHP 0000, Ammo 0000, Damage 0000, Armor 0000, Speed 0000, Jump 0000, CritChance 0000, CritDamage 0000
+  Character page: MaxHP 100, Ammo 4, Damage 0, Armor 0, Speed 16, Jump 20, CritChance 0, CritDamage 1.4
+
+== ITEMS
+Main Sledge: Hammer (Sledge, type 6, itemclass HAMMER subclass 0) aaid 'sledge' imagemap 'sledge'
+   cooldown 0 numsubs 0 jitter 0 speed 0 secsubs 0 simul 1 bounces 0 sound 'pc.ironclad.sledge' emit ''
+   obj[0] {"accel": 0, "angle": 0, "behavior": 0, "chartype": 0, "cooldown": 0, "createsound": "", "damagefxvid": "sledgefx", "dist": 0, "h": 0, "hb": 131120, "hitpoints": 0, "jitter": 0, "lifetime": 0, "maxdamage": 50, "mindamage": 30, "movetime": 0, "name": "", "radius": 0, "rotate": 0, "soundprefix": "", "speed": 0, "speedjitter": 0, "vid": "", "w": 0}
+   boosts {} flags [] statboosts []
+Second Kyeser: Rocket (Kyeser, type 7, itemclass ROCKET subclass 0) aaid '' imagemap ''
+   cooldown 500 numsubs 1 jitter 0 speed 0 secsubs 0 simul 1 bounces 0 sound 'pc.ironclad.launch' emit ''
+   obj[0] {"accel": 40, "angle": 0, "behavior": 0, "chartype": 0, "cooldown": 0, "createsound": "", "damagefxvid": "", "dist": 0, "h": 20, "hb": 638, "hitpoints": 0, "jitter": 0, "lifetime": 2000, "maxdamage": 50, "mindamage": 30, "movetime": 0, "name": "", "radius": 0, "rotate": 0, "soundprefix": "", "speed": 0, "speedjitter": 0, "vid": "kyeser", "w": 20}
+   obj[1] {"accel": 0, "angle": 0, "behavior": 0, "chartype": 0, "cooldown": 0, "createsound": "pc.ironclad.kyeserx", "damagefxvid": "", "dist": 0, "h": 50, "hb": 262270, "hitpoints": 0, "jitter": 0, "lifetime": 700, "maxdamage": 80, "mindamage": 40, "movetime": 0, "name": "", "radius": 0, "rotate": 0, "soundprefix": "", "speed": 0, "speedjitter": 0, "vid": "kyeserx", "w": 50}
+   boosts {} flags [] statboosts []
+Special Mantlet: Shield (Mantlet, type 11, itemclass SHIELD subclass 0) aaid '' imagemap ''
+   cooldown 0 numsubs 1 jitter 0 speed 0 secsubs 0 simul 1 bounces 0 sound '' emit ''
+   obj[0] {"accel": 40, "angle": 0, "behavior": 0, "chartype": 0, "cooldown": 0, "createsound": "", "damagefxvid": "", "dist": 0, "h": 0, "hb": 2736, "hitpoints": 0, "jitter": 0, "lifetime": 0, "maxdamage": 50, "mindamage": 30, "movetime": 400, "name": "", "radius": 0, "rotate": 0, "soundprefix": "", "speed": 140, "speedjitter": 0, "vid": "", "w": 0}
+   boosts {} flags [] statboosts []
+
+== RIG heavy (shield boxes: 1)
+index ganim fullpose len | vul hit shield boxes | points
+    0 slot           air           1584 |   0   0   0 | {}
+    1 base           air             66 |   1   0   0 | {'pos': 1, 'aura': 1, 'anchor_back': 1, 'anchor_head': 1}
+    2 base           air            198 |   3   0   0 | {'pos': 3, 'aura': 3, 'anchor_back': 1, 'anchor_head': 3}
+    3 307630280      air            396 |   0   0   0 | {'aura': 6}
+    4 base           fly_vert        66 |   1   0   0 | {'pos': 1, 'aura': 1, 'anchor_back': 1, 'anchor_head': 1}
+    5 base           stand         1584 |   0   0   0 | {'pos': 13, 'aura': 13, 'anchor_back': 13, 'anchor_head': 13}
+    6 base           crouch        1584 |  24   0  24 | {'pos': 24, 'aura': 24, 'anchor_back': 24, 'anchor_head': 1}
+    7 258276175      air           1584 |   3   0   2 | {'pos': 3, 'aura': 3, 'anchor_back': 3, 'anchor_head': 3}
+    8 base           walk           792 |   0   0   0 | {'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+    9 base           crouch         264 |   4   0   1 | {'pos': 4, 'aura': 4, 'anchor_back': 4, 'anchor_head': 4}
+   10 base           crouch-down    264 |   4   0   1 | {'pos': 4, 'aura': 4, 'anchor_back': 4, 'anchor_head': 4}
+   11 base           crouch         264 |   4   0   1 | {'pos': 4, 'aura': 4, 'anchor_back': 4, 'anchor_head': 4}
+   12 base           crouch-down    264 |   4   0   1 | {'pos': 4, 'aura': 4, 'anchor_back': 4, 'anchor_head': 4}
+   13 base           crouch         264 |   4   0   1 | {'pos': 4, 'aura': 4, 'anchor_back': 4, 'anchor_head': 3}
+   14 base           crouch-down    264 |   4   0   1 | {'pos': 4, 'aura': 4, 'anchor_back': 4, 'anchor_head': 3}
+   15 hit            air            594 |   0   0   0 | {'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   16 destroy_hitpoints air            990 |   0   0   0 | {'aura': 5, 'anchor_back': 6, 'anchor_head': 6}
+   17 specialstart   air            726 |   0   7   7 | {'pos': 11, 'aura': 11, 'anchor_back': 11, 'anchor_head': 11}
+   18 special        air            396 |   0   6   6 | {'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   19 special        stand          396 |   0   6   6 | {'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   20 2222464362     air           1980 |   0  26  26 | {'pos': 26, 'aura': 26, 'anchor_head': 26}
+   21 specialhit     air           1980 |   0   0  30 | {'pos': 30, 'aura': 30, 'anchor_back': 30, 'anchor_head': 30}
+   22 specialend     air            462 |   0   0   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   23 2092255249     air            594 |   8   4   0 | {'pos': 8, 'aura': 8, 'anchor_back': 8, 'anchor_head': 8}
+   24 2092255249     air-up         594 |   7   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   25 2092255249     air-down       594 |   9   4   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   26 2092255249     stand          594 |   9   3   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   27 2092255249     stand-up       594 |   0   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   28 2092255249     crouch         462 |   7   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   29 2092255249     crouch-down    594 |   9   4   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   30 2474763531     air            594 |   8   4   0 | {'pos': 8, 'aura': 8, 'anchor_back': 8, 'anchor_head': 8}
+   31 2474763531     air-up         594 |   0   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   32 2474763531     air-down       594 |   9   4   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   33 2474763531     stand          594 |   9   3   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   34 2474763531     stand-up       594 |   0   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   35 2474763531     crouch         462 |   7   5   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   36 2474763531     crouch-down    594 |   9   4   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   37 1795914146     air            264 |   0   3   0 | {'emit': 1}
+   38 1840265570     air            594 |   0   0   0 | {}
+   39 1393164345     air            594 |   8   4   0 | {'emit': 1, 'pos': 8, 'aura': 8, 'anchor_back': 8, 'anchor_head': 8}
+   40 1393164345     air-up         594 |   0   4   0 | {'emit': 1, 'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   41 1393164345     air-down       594 |   9   4   0 | {'emit': 1, 'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   42 1393164345     stand          594 |   9   5   0 | {'emit': 1, 'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   43 1393164345     stand-up       594 |   0   5   0 | {'emit': 1, 'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   44 1393164345     crouch         462 |   7   5   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   45 1393164345     crouch-down    594 |   9   4   0 | {'emit': 1, 'pos': 9, 'aura': 9, 'anchor_back': 8, 'anchor_head': 8}
+   46 2330174414     air            594 |   8   4   0 | {'emit': 1, 'pos': 8, 'aura': 8, 'anchor_back': 8, 'anchor_head': 8}
+   47 2330174414     air-up         594 |   0   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   48 2330174414     air-down       594 |   9   4   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   49 2330174414     stand          594 |   9   3   0 | {'emit': 1, 'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   50 2330174414     stand-up       594 |   0   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   51 2330174414     crouch         462 |   7   4   0 | {'pos': 7, 'aura': 7, 'anchor_back': 7, 'anchor_head': 7}
+   52 2330174414     crouch-down    594 |   9   4   0 | {'pos': 9, 'aura': 9, 'anchor_back': 9, 'anchor_head': 9}
+   53 319502482      air            396 |   6   3   0 | {'emit': 1, 'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   54 319502482      air-up         396 |   6   3   0 | {'emit': 2, 'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   55 319502482      air-down       396 |   6   3   0 | {'emit': 1, 'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   56 319502482      stand          396 |   6   3   0 | {'emit': 1, 'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   57 319502482      stand-up       396 |   0   3   0 | {'emit': 2, 'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   58 319502482      crouch         396 |   6   4   0 | {'emit': 1, 'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+   59 319502482      crouch-down    396 |   6   3   0 | {'emit': 1, 'pos': 6, 'aura': 6, 'anchor_back': 6, 'anchor_head': 6}
+pose -> base animation: {"air": [1, "lists"], "air-down": [1, "lists"], "air-up": [1, "lists"], "crouch": [6, "lists"], "crouch-down": [6, "lists"], "crouch-up": [6, "lists"], "fly_vert": [4, "lists"], "stand": [5, "lists"], "stand-down": [5, "lists"], "stand-up": [5, "lists"], "walk": [8, "lists"]}
+transitions (to <- from = clip): [[1, "air", [[3, "fly_vert", 2]]], [7, "crouch", [[4, "stand", 9], [5, "walk", 11], [7, "crouch", 13]]], [29, "crouch-down", [[4, "stand", 10], [5, "walk", 12], [7, "crouch", 14]]]]
+
+== HAMMER SWINGS (34)
+ground anim 28 (crouch) down: n 8 durs [451, 453, 454, 456, 459, 471] faces [0, 45, 180, 315] moved max 0.00 lpx hits 0 damage []
+    hit box [-105.0, -140.0, 61.0, 59.0]  (clip 28, 198-263 ms)
+    hit box [-95.0, -139.0, 33.0, 35.0]  (clip 28, 136-186 ms)
+    hit box [-92.0, -104.0, 112.0, 51.0]  (clip 28, 198-263 ms)
+    hit box [-65.0, -142.0, 30.0, 25.0]  (clip 28, 136-186 ms)
+    hit box [-51.0, -96.0, 111.0, 56.0]  (clip 28, 198-263 ms)
+    hit box [36.0, -104.0, 130.0, 74.0]  (clip 28, 274-322 ms)
+    hit box [36.0, -98.0, 148.0, 60.0]  (clip 28, 335-390 ms)
+    hit box [37.0, -99.0, 110.0, 101.0]  (clip 28, 198-263 ms)
+ground anim 26 (stand) none: n 2 durs [587, 588] faces [180] moved max 0.00 lpx hits 0 damage []
+    hit box [-56.0, -150.0, 25.0, 16.0]  (clip 26, 208-256 ms)
+    hit box [-48.0, -175.0, 32.0, 25.0]  (clip 26, 208-256 ms)
+    hit box [-47.0, -195.0, 43.0, 55.0]  (clip 26, 270-322 ms)
+    hit box [-42.0, -194.0, 38.0, 34.0]  (clip 26, 208-256 ms)
+    hit box [-26.0, -210.0, 107.0, 56.0]  (clip 26, 270-322 ms)
+    hit box [37.0, -111.0, 173.0, 117.0]  (clip 26, 335-386 ms)
+    hit box [37.0, -84.0, 148.0, 90.0]  (clip 26, 270-322 ms)
+    hit box [61.0, -201.0, 51.0, 53.0]  (clip 26, 270-322 ms)
+    hit box [81.0, -186.0, 59.0, 48.0]  (clip 26, 270-322 ms)
+    hit box [93.0, -159.0, 60.0, 44.0]  (clip 26, 270-322 ms)
+    hit box [115.0, -137.0, 54.0, 54.0]  (clip 26, 270-322 ms)
+air anim 24 (air-up) up: n 2 durs [584, 602] faces [180, 225] moved max 54.82 lpx hits 0 damage []
+    hit box [-161.0, -109.0, 117.0, 49.0]  (clip 24, 268-329 ms)
+    hit box [-158.0, -170.0, 133.0, 123.0]  (clip 24, 206-256 ms)
+    hit box [-153.0, -65.0, 118.0, 56.0]  (clip 24, 268-329 ms)
+    hit box [-151.0, -70.0, 57.0, 53.0]  (clip 24, 206-256 ms)
+    hit box [-148.0, -61.0, 111.0, 52.0]  (clip 24, 341-390 ms)
+    hit box [-142.0, -46.0, 42.0, 53.0]  (clip 24, 206-256 ms)
+    hit box [-141.0, -203.0, 66.0, 46.0]  (clip 24, 206-256 ms)
+    hit box [-141.0, -34.0, 45.0, 43.0]  (clip 24, 341-390 ms)
+    hit box [-140.0, -21.0, 42.0, 42.0]  (clip 24, 268-329 ms)
+    hit box [-135.0, -17.0, 42.0, 42.0]  (clip 24, 341-390 ms)
+    hit box [-121.0, -235.0, 54.0, 49.0]  (clip 24, 206-256 ms)
+    hit box [-93.0, -255.0, 116.0, 140.0]  (clip 24, 206-256 ms)
+    hit box [-12.0, -125.0, 119.0, 61.0]  (clip 24, 133-193 ms)
+    hit box [2.0, -238.0, 51.0, 74.0]  (clip 24, 206-256 ms)
+    hit box [3.0, -158.0, 62.0, 21.0]  (clip 24, 133-193 ms)
+    hit box [15.0, -206.0, 66.0, 91.0]  (clip 24, 206-256 ms)
+    hit box [23.0, -184.0, 73.0, 61.0]  (clip 24, 133-193 ms)
+    hit box [34.0, -208.0, 42.0, 79.0]  (clip 24, 133-193 ms)
+    hit box [43.0, -159.0, 53.0, 54.0]  (clip 24, 206-256 ms)
+air anim 25 (air-down) down+side: n 4 durs [587, 589, 593] faces [0, 45, 135, 180, 225] moved max 61.01 lpx hits 0 damage []
+    hit box [-155.0, -138.0, 105.0, 137.0]  (clip 25, 200-261 ms)
+    hit box [-143.0, -70.0, 43.0, 97.0]  (clip 25, 200-261 ms)
+    hit box [-140.0, -123.0, 83.0, 50.0]  (clip 25, 138-187 ms)
+    hit box [-135.0, -151.0, 93.0, 66.0]  (clip 25, 138-187 ms)
+    hit box [-127.0, -53.0, 43.0, 110.0]  (clip 25, 200-261 ms)
+    hit box [-119.0, -175.0, 86.0, 77.0]  (clip 25, 138-187 ms)
+    hit box [-100.0, -94.0, 60.0, 168.0]  (clip 25, 200-261 ms)
+    hit box [-95.0, -200.0, 67.0, 82.0]  (clip 25, 138-187 ms)
+    hit box [-59.0, -81.0, 92.0, 166.0]  (clip 25, 200-261 ms)
+    hit box [-17.0, -54.0, 87.0, 122.0]  (clip 25, 200-261 ms)
+    hit box [-9.0, -108.0, 160.0, 74.0]  (clip 25, 335-395 ms)
+    hit box [-9.0, -103.0, 158.0, 84.0]  (clip 25, 272-322 ms)
+    hit box [24.0, -57.0, 84.0, 104.0]  (clip 25, 200-261 ms)
+    hit box [45.0, -59.0, 87.0, 79.0]  (clip 25, 200-261 ms)
+    hit box [55.0, -69.0, 75.0, 84.0]  (clip 25, 272-322 ms)
+    hit box [81.0, -70.0, 60.0, 60.0]  (clip 25, 335-395 ms)
+air anim 24 (air-up) up+side: n 10 durs [584, 587, 590, 591, 592, 600, 603, 605] faces [45, 180, 225, 315] moved max 77.73 lpx hits 0 damage []
+    hit box [-158.0, -170.0, 133.0, 123.0]  (clip 24, 203-262 ms)
+    hit box [-151.0, -70.0, 57.0, 53.0]  (clip 24, 203-262 ms)
+    hit box [-142.0, -46.0, 42.0, 53.0]  (clip 24, 203-262 ms)
+    hit box [-141.0, -203.0, 66.0, 46.0]  (clip 24, 203-262 ms)
+    hit box [-121.0, -235.0, 54.0, 49.0]  (clip 24, 203-262 ms)
+    hit box [-93.0, -255.0, 116.0, 140.0]  (clip 24, 203-262 ms)
+    hit box [-12.0, -125.0, 119.0, 61.0]  (clip 24, 135-192 ms)
+    hit box [2.0, -238.0, 51.0, 74.0]  (clip 24, 203-262 ms)
+    hit box [3.0, -158.0, 62.0, 21.0]  (clip 24, 135-192 ms)
+    hit box [15.0, -206.0, 66.0, 91.0]  (clip 24, 203-262 ms)
+    hit box [23.0, -184.0, 73.0, 61.0]  (clip 24, 135-192 ms)
+    hit box [34.0, -208.0, 42.0, 79.0]  (clip 24, 135-192 ms)
+    hit box [43.0, -159.0, 53.0, 54.0]  (clip 24, 203-262 ms)
+    hit box [-157.0, -62.0, 83.0, 49.0]  (clip 27, 275-324 ms)
+    hit box [-151.0, -25.0, 52.0, 56.0]  (clip 27, 275-324 ms)
+    hit box [-148.0, -34.0, 65.0, 49.0]  (clip 27, 336-395 ms)
+    hit box [-148.0, -9.0, 52.0, 56.0]  (clip 27, 336-395 ms)
+    hit box [-140.0, 17.0, 42.0, 42.0]  (clip 27, 275-324 ms)
+    hit box [-136.0, 21.0, 42.0, 42.0]  (clip 27, 336-395 ms)
+ground anim 27 (stand-up) up+side: n 2 durs [598, 599] faces [0, 225, 315] moved max 0.00 lpx hits 0 damage []
+    hit box [-157.0, -62.0, 83.0, 49.0]  (clip 27, 266-327 ms)
+    hit box [-156.0, -146.0, 133.0, 123.0]  (clip 27, 204-254 ms)
+    hit box [-151.0, -25.0, 52.0, 56.0]  (clip 27, 266-327 ms)
+    hit box [-149.0, -46.0, 57.0, 53.0]  (clip 27, 204-254 ms)
+    hit box [-148.0, -34.0, 65.0, 49.0]  (clip 27, 340-389 ms)
+    hit box [-148.0, -9.0, 52.0, 56.0]  (clip 27, 340-389 ms)
+    hit box [-140.0, -22.0, 42.0, 53.0]  (clip 27, 204-254 ms)
+    hit box [-140.0, 17.0, 42.0, 42.0]  (clip 27, 266-327 ms)
+    hit box [-139.0, -179.0, 66.0, 46.0]  (clip 27, 204-254 ms)
+    hit box [-136.0, 21.0, 42.0, 42.0]  (clip 27, 340-389 ms)
+    hit box [-119.0, -211.0, 54.0, 49.0]  (clip 27, 204-254 ms)
+    hit box [-91.0, -231.0, 116.0, 140.0]  (clip 27, 204-254 ms)
+    hit box [-12.0, -101.0, 119.0, 61.0]  (clip 27, 142-192 ms)
+    hit box [3.0, -134.0, 62.0, 21.0]  (clip 27, 142-192 ms)
+    hit box [4.0, -214.0, 51.0, 74.0]  (clip 27, 204-254 ms)
+    hit box [17.0, -182.0, 66.0, 91.0]  (clip 27, 204-254 ms)
+    hit box [28.0, -158.0, 68.0, 61.0]  (clip 27, 142-192 ms)
+    hit box [35.0, -183.0, 40.0, 79.0]  (clip 27, 142-192 ms)
+    hit box [45.0, -135.0, 53.0, 54.0]  (clip 27, 204-254 ms)
+ground anim 29 (crouch-down) down+side: n 3 durs [582, 590] faces [45, 135, 180] moved max 0.00 lpx hits 0 damage []
+    hit box [-155.0, -111.0, 105.0, 137.0]  (clip 29, 210-258 ms)
+    hit box [-144.0, -96.0, 83.0, 50.0]  (clip 29, 136-197 ms)
+    hit box [-143.0, -43.0, 43.0, 97.0]  (clip 29, 210-258 ms)
+    hit box [-139.0, -124.0, 93.0, 66.0]  (clip 29, 136-197 ms)
+    hit box [-127.0, -26.0, 43.0, 110.0]  (clip 29, 210-258 ms)
+    hit box [-123.0, -148.0, 86.0, 77.0]  (clip 29, 136-197 ms)
+    hit box [-100.0, -67.0, 60.0, 168.0]  (clip 29, 210-258 ms)
+    hit box [-99.0, -173.0, 67.0, 82.0]  (clip 29, 136-197 ms)
+    hit box [-59.0, -54.0, 92.0, 166.0]  (clip 29, 210-258 ms)
+    hit box [-17.0, -27.0, 87.0, 122.0]  (clip 29, 210-258 ms)
+    hit box [-10.0, -77.0, 160.0, 89.0]  (clip 29, 333-395 ms)
+    hit box [-7.0, -73.0, 156.0, 92.0]  (clip 29, 270-320 ms)
+    hit box [24.0, -30.0, 84.0, 104.0]  (clip 29, 210-258 ms)
+    hit box [46.0, -32.0, 87.0, 79.0]  (clip 29, 210-258 ms)
+    hit box [47.0, -40.0, 75.0, 94.0]  (clip 29, 270-320 ms)
+    hit box [52.0, -1.0, 39.0, 56.0]  (clip 29, 333-395 ms)
+    hit box [70.0, -17.0, 39.0, 56.0]  (clip 29, 333-395 ms)
+ground anim 27 (stand-up) up: n 2 durs [593, 595] faces [0, 225, 315] moved max 0.00 lpx hits 0 damage []
+    hit box [-157.0, -62.0, 83.0, 49.0]  (clip 27, 271-320 ms)
+    hit box [-156.0, -146.0, 133.0, 123.0]  (clip 27, 209-258 ms)
+    hit box [-151.0, -25.0, 52.0, 56.0]  (clip 27, 271-320 ms)
+    hit box [-149.0, -46.0, 57.0, 53.0]  (clip 27, 209-258 ms)
+    hit box [-148.0, -34.0, 65.0, 49.0]  (clip 27, 333-394 ms)
+    hit box [-148.0, -9.0, 52.0, 56.0]  (clip 27, 333-394 ms)
+    hit box [-140.0, -22.0, 42.0, 53.0]  (clip 27, 209-258 ms)
+    hit box [-140.0, 17.0, 42.0, 42.0]  (clip 27, 271-320 ms)
+    hit box [-139.0, -179.0, 66.0, 46.0]  (clip 27, 209-258 ms)
+    hit box [-136.0, 21.0, 42.0, 42.0]  (clip 27, 333-394 ms)
+    hit box [-119.0, -211.0, 54.0, 49.0]  (clip 27, 209-258 ms)
+    hit box [-91.0, -231.0, 116.0, 140.0]  (clip 27, 209-258 ms)
+    hit box [-12.0, -101.0, 119.0, 61.0]  (clip 27, 138-197 ms)
+    hit box [3.0, -134.0, 62.0, 21.0]  (clip 27, 138-197 ms)
+    hit box [4.0, -214.0, 51.0, 74.0]  (clip 27, 209-258 ms)
+    hit box [17.0, -182.0, 66.0, 91.0]  (clip 27, 209-258 ms)
+    hit box [28.0, -158.0, 68.0, 61.0]  (clip 27, 138-197 ms)
+    hit box [35.0, -183.0, 40.0, 79.0]  (clip 27, 138-197 ms)
+    hit box [45.0, -135.0, 53.0, 54.0]  (clip 27, 209-258 ms)
+ground anim 26 (stand) up: n 1 durs [594] faces [0, 135] moved max 0.00 lpx hits 0 damage []
+    hit box [-56.0, -150.0, 25.0, 16.0]  (clip 26, 202-251 ms)
+    hit box [-48.0, -175.0, 32.0, 25.0]  (clip 26, 202-251 ms)
+    hit box [-47.0, -195.0, 43.0, 55.0]  (clip 26, 264-325 ms)
+    hit box [-42.0, -194.0, 38.0, 34.0]  (clip 26, 202-251 ms)
+    hit box [-26.0, -210.0, 107.0, 56.0]  (clip 26, 264-325 ms)
+    hit box [37.0, -111.0, 173.0, 117.0]  (clip 26, 337-389 ms)
+    hit box [37.0, -84.0, 148.0, 90.0]  (clip 26, 264-325 ms)
+    hit box [61.0, -201.0, 51.0, 53.0]  (clip 26, 264-325 ms)
+    hit box [81.0, -186.0, 59.0, 48.0]  (clip 26, 264-325 ms)
+    hit box [93.0, -159.0, 60.0, 44.0]  (clip 26, 264-325 ms)
+    hit box [115.0, -137.0, 54.0, 54.0]  (clip 26, 264-325 ms)
+
+== KYESER MISSILES (5 seen, ammo spent 0)
+ground none: n 5 aim (deg, facing right, +down) [0.0] from [[-9.92, -77.0], [-9.95, -77.0], [-9.95, -77.0], [-9.95, -77.0]] cpx; accel [[-39, 0]]; life [1986, 1987, 1988]
+  t 36654 none ground face 180 vid kyeser size [20.0, 20.0] first vel/accel [-546, 0, -39, 0] end [-515.738, 0.0] lpx gone [1990, 'removed'] bursts ['Explosion kyeserx']
+  t 37633 none ground face 180 vid kyeser size [20.0, 20.0] first vel/accel [-507, 0, -39, 0] end [-515.756, 0.0] lpx gone [1990, 'removed'] bursts ['Explosion kyeserx']
+  t 38522 none ground face 180 vid kyeser size [20.0, 20.0] first vel/accel [-468, 0, -39, 0] end [-517.668, 0.0] lpx gone [1997, 'removed'] bursts ['Explosion kyeserx']
+  t 39241 none ground face 180 vid kyeser size [20.0, 20.0] first vel/accel [-468, 0, -39, 0] end [-516.525, 0.0] lpx gone [1994, 'removed'] bursts ['Explosion kyeserx']
+  t 39783 none ground face 180 vid kyeser size [20.0, 20.0] first vel/accel [-507, 0, -39, 0] end [-518.076, 0.0] lpx gone [1996, 'removed'] bursts ['Explosion kyeserx']
+
+== SHIELD
+crouch frames 823 by pose {'crouch': 527, 'crouch-down': 296} moving while crouched 0
+  clip 9 fp crouch: 11 frames, shield ['[-23.0, -66.0, 66.0, 67.0] 199-263 ms', '[9.0, -90.0, 66.0, 99.0] 199-263 ms', '[39.0, -130.0, 36.0, 41.0] 199-263 ms']
+  clip 6 fp crouch: 179 frames, shield ['[-23.0, -66.0, 66.0, 67.0] 5-1578 ms', '[9.0, -90.0, 66.0, 99.0] 5-1578 ms', '[39.0, -130.0, 36.0, 41.0] 5-1578 ms']
+  clip 14 fp crouch-down: 17 frames, shield ['[-23.0, -66.0, 66.0, 67.0] 201-262 ms', '[9.0, -90.0, 66.0, 99.0] 201-262 ms', '[39.0, -130.0, 36.0, 41.0] 201-262 ms']
+  clip 6 fp crouch-down: 63 frames, shield ['[-23.0, -66.0, 66.0, 67.0] 0-389 ms', '[9.0, -90.0, 66.0, 99.0] 0-389 ms', '[39.0, -130.0, 36.0, 41.0] 0-389 ms']
+  clip 11 fp crouch: 6 frames, shield ['[-23.0, -66.0, 66.0, 67.0] 201-260 ms', '[9.0, -90.0, 66.0, 99.0] 201-260 ms', '[39.0, -130.0, 36.0, 41.0] 201-260 ms']
+enemy shots gone near: 0, inside a shield box: 0 (of those, hp lost: 0)
+by removetype: {}
+
+== MOVEMENT walk [[128.91, 87]] lpx/s (units [[16896, 87]]); jump launch vy [[-42488, 8], [-42402, 6], [-42316, 3]]
+
+actions {"HammerAction": 34}
+spawned {"Explosion kyeserx": 5, "LaunchedRocket kyeser": 5}

@@ -1,0 +1,221 @@
+{
+  "original_art": true,
+  "atlases": {
+    "sheet-trapfloor-idle-10-v3": {
+      "frames": 10,
+      "duration_ms": 1584,
+      "native_tile": [
+        160,
+        24
+      ],
+      "reference": "lab.trapm 10/1584; original geometry"
+    },
+    "sheet-trapfloor-charge-10-v3": {
+      "frames": 10,
+      "duration_ms": 1100,
+      "native_tile": [
+        160,
+        24
+      ],
+      "reference": "custom charge, existing 1.1 s warning"
+    },
+    "sheet-trapfloor-warning-10-v3": {
+      "frames": 10,
+      "duration_ms": 1100,
+      "native_tile": [
+        160,
+        56
+      ],
+      "reference": "existing damage footprint; projected bottom strip"
+    },
+    "sheet-trapfloor-active-8-v3": {
+      "frames": 8,
+      "duration_ms": 528,
+      "native_tile": [
+        160,
+        56
+      ],
+      "reference": "lab.blaser 8/528; adapted electrical arc"
+    },
+    "sheet-trapdeck-idle-10-v3": {
+      "frames": 10,
+      "duration_ms": 1584,
+      "native_tile": [
+        600,
+        24
+      ],
+      "reference": "lab.trapm 10/1584; original geometry"
+    },
+    "sheet-trapdeck-charge-10-v3": {
+      "frames": 10,
+      "duration_ms": 1100,
+      "native_tile": [
+        600,
+        24
+      ],
+      "reference": "custom charge, existing 1.1 s warning"
+    },
+    "sheet-trapdeck-warning-10-v3": {
+      "frames": 10,
+      "duration_ms": 1100,
+      "native_tile": [
+        600,
+        56
+      ],
+      "reference": "existing damage footprint; projected bottom strip"
+    },
+    "sheet-trapdeck-active-8-v3": {
+      "frames": 8,
+      "duration_ms": 528,
+      "native_tile": [
+        600,
+        56
+      ],
+      "reference": "lab.blaser 8/528; adapted electrical arc"
+    },
+    "sheet-trapimpact-warning-10-v3": {
+      "frames": 10,
+      "duration_ms": 1100,
+      "native_tile": [
+        240,
+        16
+      ],
+      "reference": "existing Custodian 120x8 logical warning"
+    },
+    "sheet-traplaser-idle-8-v3": {
+      "frames": 8,
+      "duration_ms": 528,
+      "native_tile": [
+        48,
+        60
+      ],
+      "reference": "lab.blaser 8/528; 24x30 logical emitter"
+    },
+    "sheet-traplaser-charge-8-v3": {
+      "frames": 8,
+      "duration_ms": 528,
+      "native_tile": [
+        48,
+        60
+      ],
+      "reference": "lab.blaser 8/528; 24x30 logical emitter"
+    },
+    "sheet-trapbeam-active-8-v3": {
+      "frames": 8,
+      "duration_ms": 528,
+      "native_tile": [
+        240,
+        12
+      ],
+      "reference": "lab.blaser 8/528; existing 120x6 logical lane"
+    },
+    "sheet-trapbeam-warning-8-v3": {
+      "frames": 8,
+      "duration_ms": 1100,
+      "native_tile": [
+        240,
+        12
+      ],
+      "reference": "existing 1.1 s warning"
+    },
+    "sheet-trapcrusher-idle-10-v3": {
+      "frames": 10,
+      "duration_ms": 1584,
+      "native_tile": [
+        96,
+        80
+      ],
+      "reference": "lab.trapm 10/1584; custom fixed housing"
+    },
+    "sheet-trapram-idle-10-v3": {
+      "frames": 10,
+      "duration_ms": 1584,
+      "native_tile": [
+        96,
+        96
+      ],
+      "reference": "original separate ram; existing 48x48 logical hazard"
+    },
+    "sheet-trapram-warning-10-v3": {
+      "frames": 10,
+      "duration_ms": 1100,
+      "native_tile": [
+        96,
+        12
+      ],
+      "reference": "existing floor impact footprint"
+    },
+    "sheet-trapgun-idle-10-v3": {
+      "frames": 10,
+      "duration_ms": 1320,
+      "native_tile": [
+        72,
+        72
+      ],
+      "reference": "hulk.bossgunturret 10/1320; 36x36 logical floor mount"
+    },
+    "sheet-trapgun-charge-10-v3": {
+      "frames": 10,
+      "duration_ms": 1320,
+      "native_tile": [
+        72,
+        72
+      ],
+      "reference": "hulk.bossgunturret 10/1320; 36x36 logical floor mount"
+    },
+    "sheet-trapgun-active-10-v3": {
+      "frames": 10,
+      "duration_ms": 1050,
+      "native_tile": [
+        72,
+        72
+      ],
+      "reference": "full 10-pose recoil cycle; existing 1.05 s volley"
+    },
+    "sheet-trapgun-death-13-v3": {
+      "frames": 13,
+      "duration_ms": 462,
+      "native_tile": [
+        72,
+        72
+      ],
+      "reference": "hulk.bossgunturret full 13/924; requested 2x death speed"
+    },
+    "sheet-trapmine-idle-9-v3": {
+      "frames": 9,
+      "duration_ms": 594,
+      "native_tile": [
+        48,
+        48
+      ],
+      "reference": "hulk.dronebomb 9/594; existing 24x24 logical mine"
+    },
+    "sheet-trapmine-armed-9-v3": {
+      "frames": 9,
+      "duration_ms": 594,
+      "native_tile": [
+        48,
+        48
+      ],
+      "reference": "hulk.dronebomb 9/594; existing 24x24 logical mine"
+    },
+    "sheet-trapmine-trigger-9-v3": {
+      "frames": 9,
+      "duration_ms": 594,
+      "native_tile": [
+        48,
+        48
+      ],
+      "reference": "hulk.dronebomb 9/594; existing 24x24 logical mine"
+    },
+    "sheet-trapmine-death-6-v3": {
+      "frames": 6,
+      "duration_ms": 198,
+      "native_tile": [
+        96,
+        96
+      ],
+      "reference": "hulk.dronebomb full 6/396; requested 2x death speed"
+    }
+  }
+}

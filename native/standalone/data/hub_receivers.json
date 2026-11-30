@@ -1,0 +1,30 @@
+{
+	"dummies": [
+		3500001
+	],
+	"rows": [
+		[
+			3500001,
+			{
+				"boundsworld": false,
+				"draw": false,
+				"hitpoints": 500000000,
+				"hmp": 25344,
+				"invulnerable": false,
+				"maxhitpoints": -1,
+				"ownertype": 2,
+				"removetype": 0,
+				"vid": "lobby.tdummy",
+				"wmp": 16384,
+				"xmp": 810752,
+				"ymp": 916736
+			}
+		]
+	],
+	"sprite_ctx": {
+		"attack": false,
+		"hat_z": -1,
+		"old_form": false,
+		"shot_z": -29
+	}
+}

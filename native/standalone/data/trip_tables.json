@@ -1,0 +1,278 @@
+{
+	"missions": [
+		[
+			"derelict_run",
+			"The Derelict"
+		],
+		[
+			"ice_mid",
+			"Elite Frozen Blight Mid"
+		],
+		[
+			"ice_boss",
+			"Elite Frozen Blight"
+		],
+		[
+			"forest_mid",
+			"Elite Fire Forest Mid"
+		],
+		[
+			"forest_boss",
+			"Elite Fire Forest"
+		],
+		[
+			"city_mid",
+			"Elite Vanquished Mid"
+		],
+		[
+			"city_boss",
+			"Elite Vanquished"
+		],
+		[
+			"cave_boss",
+			"Elite Fungus Cave"
+		],
+		[
+			"dumb_mid",
+			"Elite Underground Base Mid"
+		],
+		[
+			"dumb_normal_wave",
+			"Elite Underground Base Wave"
+		],
+		[
+			"dumb_wave",
+			"Elite Underground Base Endless Wave"
+		],
+		[
+			"dumb_boss",
+			"Elite Underground Base"
+		],
+		[
+			"jungle_mid",
+			"Elite Strands Mid"
+		],
+		[
+			"jungle_boss",
+			"Elite Strands"
+		],
+		[
+			"hulk_normal",
+			"Graveyard"
+		],
+		[
+			"hulk_mid",
+			"Elite Graveyard Mid"
+		],
+		[
+			"egy_run",
+			"Elite Graveyard"
+		],
+		[
+			"lab_mid",
+			"Elite Temple of the Lost Mid"
+		],
+		[
+			"lab_hard",
+			"Elite Temple of the Lost"
+		],
+		[
+			"sc_patriarch",
+			"Patriarch"
+		],
+		[
+			"sc_bonesaw",
+			"Bonesaw"
+		],
+		[
+			"sc_boss_elite",
+			"Elite Star Cathedral"
+		],
+		[
+			"eub_run",
+			"Elite Underground Base"
+		],
+		[
+			"etl_run",
+			"Elite Temple of the Lost"
+		],
+		[
+			"est_run",
+			"Elite Strands"
+		],
+		[
+			"efb_run",
+			"Elite Frozen Blight"
+		],
+		[
+			"fb_run",
+			"Frozen Blight"
+		],
+		[
+			"tl_run",
+			"Temple of the Lost"
+		],
+		[
+			"ff_run",
+			"Fire Forest"
+		],
+		[
+			"gy_run",
+			"Graveyard"
+		],
+		[
+			"ub_run",
+			"Underground Base"
+		],
+		[
+			"st_run",
+			"Strands"
+		],
+		[
+			"eff_run",
+			"Elite Fire Forest"
+		],
+		[
+			"fc_run",
+			"Fungus Cave"
+		],
+		[
+			"efc_run",
+			"Elite Fungus Cave"
+		],
+		[
+			"evq_run",
+			"Elite Vanquished"
+		],
+		[
+			"vq_run",
+			"Vanquished"
+		],
+		[
+			"sc_run",
+			"Star Cathedral"
+		],
+		[
+			"esc_run",
+			"Elite Star Cathedral"
+		]
+	],
+	"mission_maps": [
+		"hive",
+		"hive_elite",
+		"sc",
+		"egy"
+	],
+	"runs": [
+		"fb_run",
+		"tl_run",
+		"fc_run",
+		"st_run",
+		"efb_run",
+		"eff_run",
+		"ff_run",
+		"eub_run",
+		"ub_run",
+		"est_run",
+		"egy_run",
+		"etl_run",
+		"efc_run",
+		"sc_run",
+		"esc_run",
+		"evq_run",
+		"vq_run",
+		"derelict_run",
+		"gy_run"
+	],
+	"full_run_entrances": {
+		"ice_boss": "efb_run",
+		"forest_boss": "eff_run",
+		"dumb_boss": "eub_run",
+		"jungle_boss": "est_run",
+		"egy": "egy_run",
+		"lab_hard": "etl_run",
+		"cave_boss": "efc_run",
+		"city_boss": "evq_run",
+		"hulk_normal": "gy_run"
+	},
+	"ready": {
+		"derelict_run": true,
+		"ice_mid": true,
+		"ice_boss": true,
+		"forest_mid": true,
+		"forest_boss": true,
+		"city_mid": true,
+		"city_boss": true,
+		"cave_boss": true,
+		"dumb_mid": true,
+		"dumb_normal_wave": true,
+		"dumb_wave": true,
+		"dumb_boss": true,
+		"jungle_mid": true,
+		"jungle_boss": true,
+		"hulk_normal": true,
+		"hulk_mid": true,
+		"egy_run": true,
+		"lab_mid": true,
+		"lab_hard": true,
+		"sc_patriarch": true,
+		"sc_bonesaw": true,
+		"sc_boss_elite": true,
+		"eub_run": true,
+		"etl_run": true,
+		"est_run": true,
+		"efb_run": true,
+		"fb_run": true,
+		"tl_run": true,
+		"ff_run": true,
+		"gy_run": true,
+		"ub_run": true,
+		"st_run": true,
+		"eff_run": true,
+		"fc_run": true,
+		"efc_run": true,
+		"evq_run": true,
+		"vq_run": true,
+		"sc_run": true,
+		"esc_run": true,
+		"hive": false,
+		"hive_elite": false,
+		"sc": false,
+		"egy": false
+	},
+	"map_mission": {
+		"ice_boss": "efb",
+		"efb_run": "efb",
+		"fb_run": "fb",
+		"forest_boss": "eff",
+		"eff_run": "eff",
+		"ff_run": "ff",
+		"cave_boss": "efc",
+		"efc_run": "efc",
+		"fc_run": "fc",
+		"city_boss": "evq",
+		"evq_run": "evq",
+		"vq_run": "vq",
+		"dumb_boss": "eub",
+		"eub_run": "eub",
+		"dumb_normal_wave": "eub",
+		"dumb_wave": "eub",
+		"ub_run": "ub",
+		"jungle_boss": "est",
+		"est_run": "est",
+		"st_run": "st",
+		"hulk_normal": "hulk_normal",
+		"gy_run": "hulk_normal",
+		"egy": "egy",
+		"egy_run": "egy",
+		"lab_hard": "etl",
+		"etl_run": "etl",
+		"tl_run": "tl",
+		"sc": "sc",
+		"sc_run": "sc",
+		"sc_boss_elite": "sc_elite",
+		"esc_run": "sc_elite",
+		"derelict_run": "derelict"
+	},
+	"derelict_zone": -1
+}

@@ -1,0 +1,140 @@
+DAMAGE NUMBER CAPTURE -- dmgnum_20260924_130804.jsonl.gz
+plugin 1.0.0, 2026-09-24 13:08:04, PyPy v3.6.9 32bit @ Windows-8-6.2.9200-SP0
+GL: {'vendor': 'VMware, Inc.', 'renderer': 'SVGA3D; build: RELEASE;  LLVM;', 'version': '4.3 (Compatibility Profile) Mesa 24.1.0', 'missing': []}
+canvas [2560, 1600], window [2560, 1600]; other plugins: {'plugin_zoom': {'level': '-1', 'fast': 'yes'}, 'plugin_noise': {'hide_effects': 'yes', 'damage_flash_intensity': '0.2', 'replace_shake': 'yes'}, 'plugin_extra_info': {'show_hp': 'no'}, 'plugin_misc': {'centered': '1', 'drawHitBoxes': 'no', 'drawBoxes': 'no'}}
+
+== THE TABLES (read out of the running client) ==============================
+status: {'text_props': 'ok', 'mults': 'ok', 'cmults': 'ok'}   addresses: {'text_props': '0x65b8e0', 'mults': '0x65b8c8', 'cmults': '0x65b8b0'}
+  hit    NT_SELF_ATTACK, your hit                 colour #ffffffff (ARGB)  size 18  dz +0  -> z -30
+  crit   NT_SELF_CRIT, your crit                  colour #ffff0080 (ARGB)  size 24  dz -1  -> z -31
+  armor  NT_SELF_ARMOR, your hit reduced by armour colour #ff98a898 (ARGB)  size 18  dz +0  -> z -30
+  hurt   NT_SELF_HURT, damage you take            colour #ffff0000 (ARGB)  size 18  dz +0  -> z -30
+  mults  (normal grow keys): [0.6600000262260437, 1.5, 1.5, 1.25, 0.800000011920929, 1.0]
+  cmults (CRIT grow keys):   [0.6600000262260437, 2.0, 2.0, 1.5, 0.800000011920929, 1.0]
+
+== THE TEXTURES (XDL_GetNumberDict: digits 0-9 side by side) ================
+  tex 24  HemiHeadBold size 18 colour #ffffffff outline 2 #ff000000  | kinds ['hit'] (table: ['hit'])
+     dmgnum_20260924_130804_tex/dict_24_ffffffff.png  151 x 22 px, read by glGetTexImage, metrics direct
+     spacing 2  height 22  digitWidth [16, 9, 16, 16, 16, 16, 15, 15, 16, 16]
+     digitPos [0, 16, 25, 41, 57, 73, 89, 104, 119, 135]
+     [ok] spacing == size / 8
+     [ok] texture width == sum(digitWidth)
+     [ok] height == texture height
+     [ok] numberDictData_ == derived
+     [ok] GL size == XDL size
+     ink boxes (x y w h in the cell): 0:[1, 5, 14, 16] 1:[0, 5, 9, 16] 2:[1, 5, 14, 16] 3:[1, 5, 14, 16] 4:[1, 5, 14, 16] 5:[1, 5, 14, 16] 6:[1, 5, 14, 16] 7:[1, 5, 13, 16] 8:[1, 5, 14, 16] 9:[1, 5, 14, 16]
+     opaque colours, all digits: [('000000', 730), ('ffffff', 520)]
+  tex 25  HemiHeadBold size 24 colour #ffff0080 outline 2 #ff000000  | kinds ['crit'] (table: ['crit'])
+     dmgnum_20260924_130804_tex/dict_25_ffff0080.png  182 x 30 px, read by glGetTexImage, metrics direct
+     spacing 3  height 30  digitWidth [19, 12, 19, 19, 19, 19, 19, 18, 19, 19]
+     digitPos [0, 19, 31, 50, 69, 88, 107, 126, 144, 163]
+     [ok] spacing == size / 8
+     [ok] texture width == sum(digitWidth)
+     [ok] height == texture height
+     [ok] numberDictData_ == derived
+     [ok] GL size == XDL size
+     ink boxes (x y w h in the cell): 0:[1, 7, 17, 20] 1:[1, 7, 10, 20] 2:[1, 7, 17, 20] 3:[1, 7, 17, 20] 4:[1, 7, 17, 20] 5:[1, 7, 17, 20] 6:[1, 7, 18, 20] 7:[1, 7, 16, 20] 8:[1, 7, 17, 20] 9:[1, 7, 17, 20]
+     opaque colours, all digits: [('000000', 1138), ('ff0080', 910)]
+  tex 26  HemiHeadBold size 18 colour #ff98a898 outline 2 #ff000000  | kinds ['armor'] (table: ['armor'])
+     dmgnum_20260924_130804_tex/dict_26_ff98a898.png  151 x 22 px, read by glGetTexImage, metrics direct
+     spacing 2  height 22  digitWidth [16, 9, 16, 16, 16, 16, 15, 15, 16, 16]
+     digitPos [0, 16, 25, 41, 57, 73, 89, 104, 119, 135]
+     [ok] spacing == size / 8
+     [ok] texture width == sum(digitWidth)
+     [ok] height == texture height
+     [ok] numberDictData_ == derived
+     [ok] GL size == XDL size
+     ink boxes (x y w h in the cell): 0:[1, 5, 14, 16] 1:[0, 5, 9, 16] 2:[1, 5, 14, 16] 3:[1, 5, 14, 16] 4:[1, 5, 14, 16] 5:[1, 5, 14, 16] 6:[1, 5, 14, 16] 7:[1, 5, 13, 16] 8:[1, 5, 14, 16] 9:[1, 5, 14, 16]
+     opaque colours, all digits: [('000000', 730), ('98a898', 520)]
+  tex 27  HemiHeadBold size 18 colour #ffff0000 outline 2 #ff000000  | kinds ['hurt'] (table: ['hurt'])
+     dmgnum_20260924_130804_tex/dict_27_ffff0000.png  151 x 22 px, read by glGetTexImage, metrics direct
+     spacing 2  height 22  digitWidth [16, 9, 16, 16, 16, 16, 15, 15, 16, 16]
+     digitPos [0, 16, 25, 41, 57, 73, 89, 104, 119, 135]
+     [ok] spacing == size / 8
+     [ok] texture width == sum(digitWidth)
+     [ok] height == texture height
+     [ok] numberDictData_ == derived
+     [ok] GL size == XDL size
+     ink boxes (x y w h in the cell): 0:[1, 5, 14, 16] 1:[0, 5, 9, 16] 2:[1, 5, 14, 16] 3:[1, 5, 14, 16] 4:[1, 5, 14, 16] 5:[1, 5, 14, 16] 6:[1, 5, 14, 16] 7:[1, 5, 13, 16] 8:[1, 5, 14, 16] 9:[1, 5, 14, 16]
+     opaque colours, all digits: [('000000', 730), ('ff0000', 520)]
+
+== THE NUMBERS ==============================================================
+counts: {'hit': 137, 'crit': 13}   (ally numbers ignored: 0)
+  hit    137 numbers  values {'n': 137, 'min': 15, 'max': 75, 'mean': 29.0, 'sd': 16.3, 'median': 23}  digits {2: 137}
+         z {'-30': 137} (table says -30)  isSelf {'1': 137}  isCrit {'0': 137}
+         drawn from age {'n': 137, 'min': 12, 'max': 117, 'mean': 18.0, 'sd': 9.0, 'median': 16} to {'n': 137, 'min': 981, 'max': 999, 'mean': 992.0, 'sd': 5.0, 'median': 993} ms; frames drawn {'n': 137, 'min': 37, 'max': 127, 'mean': 100.0, 'sd': 26.0, 'median': 113}; culled frames 4
+         origin vs the target's bottom-centre (client px): {'n': 137, 'dx': {'n': 137, 'min': -32, 'max': 31, 'mean': 1.8, 'sd': 15.0, 'median': 0}, 'dy': {'n': 137, 'min': -96, 'max': -32, 'mean': -75.5, 'sd': 14.0, 'median': -79}, 'dx_of_width': {'n': 137, 'min': -0.5, 'max': 0.484, 'mean': 0.027, 'sd': 0.235, 'median': 0.0}, 'dy_of_height': {'n': 137, 'min': -1.0, 'max': -0.333, 'mean': -0.786, 'sd': 0.146, 'median': -0.823}}
+  crit   13 numbers  values {'n': 13, 'min': 72, 'max': 354, 'mean': 152.1, 'sd': 103.6, 'median': 106}  digits {3: 8, 2: 5}
+         z {'-31': 13} (table says -31)  isSelf {'1': 13}  isCrit {'1': 13}
+         drawn from age {'n': 13, 'min': 15, 'max': 19, 'mean': 16.0, 'sd': 1.0, 'median': 16} to {'n': 13, 'min': 985, 'max': 998, 'mean': 991.0, 'sd': 4.0, 'median': 989} ms; frames drawn {'n': 13, 'min': 56, 'max': 127, 'mean': 104.0, 'sd': 26.0, 'median': 119}; culled frames 0
+         origin vs the target's bottom-centre (client px): {'n': 13, 'dx': {'n': 13, 'min': -17, 'max': 19, 'mean': 2.1, 'sd': 11.5, 'median': 0}, 'dy': {'n': 13, 'min': -91, 'max': -58, 'mean': -77.3, 'sd': 10.5, 'median': -80}, 'dx_of_width': {'n': 13, 'min': -0.266, 'max': 0.297, 'mean': 0.032, 'sd': 0.18, 'median': 0.0}, 'dy_of_height': {'n': 13, 'min': -0.948, 'max': -0.604, 'mean': -0.805, 'sd': 0.109, 'median': -0.833}}
+  armor  none recorded
+  hurt   none recorded
+
+== MOTION: HitNumberGraphic::update against every frame =====================
+  exact_half_even x      7743/15037 (51.5%)
+  exact_half_even y      9186/15037 (61.1%)
+  exact_half_up x        7723/15037 (51.4%)
+  exact_half_up y        9186/15037 (61.1%)
+  exact_trunc x          15037/15037 (100.0%)
+  exact_trunc y          15037/15037 (100.0%)
+  f32_double_sum_half_even x 7740/15037 (51.5%)
+  f32_double_sum_half_even y 9186/15037 (61.1%)
+  f32_double_sum_half_up x 7733/15037 (51.4%)
+  f32_double_sum_half_up y 9186/15037 (61.1%)
+  f32_double_sum_trunc x 15024/15037 (99.9%)
+  f32_double_sum_trunc y 15037/15037 (100.0%)
+  f32_half_even x        7743/15037 (51.5%)
+  f32_half_even y        9186/15037 (61.1%)
+  f32_half_up x          7723/15037 (51.4%)
+  f32_half_up y          9186/15037 (61.1%)
+  f32_trunc x            15037/15037 (100.0%)
+  f32_trunc y            15037/15037 (100.0%)
+  (f32 = f and the x sum kept floats, as the client does; trunc = C's (int) -- MEASURED: f32_trunc is the client)
+  frames drawn older than 999 ms: 0
+  xVel: {'n': 150, 'min': -49.0, 'max': 49.0, 'mean': -2.3, 'sd': 29.76, 'median': -4.0}; integers 150/150 (100.0%); in -50..49 150/150 (100.0%); deciles [-49.0, -41.0, -32.0, -24.0, -17.0, -4.0, 4.0, 16.0, 33.0, 42.0]
+
+== GROW: sizeMultiplier + renderAt against every draw call ==================
+  tables known: True; draws checked 15033; exact (dx dy dw dh): {'trunc': '15033/15033 (100.0%)', 'half_even': '10162/15033 (67.6%)', 'half_up': '10162/15033 (67.6%)'}
+  MEASURED from the draws (hit, 13682 samples): keys [0.6408, 1.4875, 1.4889, 1.2279, 0.7793, 0.9888]
+     first frame (<66 ms): {'n': 727, 'min': 0.6279, 'max': 0.6429, 'mean': 0.6371, 'sd': 0.0056, 'median': 0.64}; per frame [start end n]: {'1': [0.6408, 1.4788, 818], '2': [1.4963, 1.4965, 867], '3': [1.4813, 1.2265, 889], '4': [1.2293, 0.7788, 883], '5': [0.7798, 0.9776, 877]}
+  MEASURED from the draws (crit, 1351 samples): keys [0.6448, 1.9933, 1.9947, 1.485, 0.7846, 0.9912]
+     first frame (<66 ms): {'n': 76, 'min': 0.6316, 'max': 0.6479, 'mean': 0.6411, 'sd': 0.0039, 'median': 0.641}; per frame [start end n]: {'1': [0.6448, 1.9866, 84], '2': [2.0, 2.0, 81], '3': [1.9894, 1.4822, 87], '4': [1.4878, 0.7818, 94], '5': [0.7873, 0.9825, 89]}
+
+== DIGITS: XDL_DrawFromNumberDict against every digit draw ==================
+  calls with digits 1114; exact: {'trunc': '1114/1114 (100.0%)', 'half_even': '712/1114 (63.9%)', 'half_up': '705/1114 (63.3%)'}
+     blend == BLEND: 2248/2248 (100.0%)
+     colorMod == ff000000: 2248/2248 (100.0%)
+     no rotation or flip: 2248/2248 (100.0%)
+     tex == the number's texture: 2248/2248 (100.0%)
+
+== DAMAGE EVENTS (GeneralUpdate damage) =====================================
+  {'events': 880, 'with_target': 880, 'joined': 29, 'origin_exact': 0, 'fx': {'pskein2fx': 184}}
+
+== DRAW ORDER: what the client draws over a number =========================
+  {'t': 5638, 'num': 0, 'draw_index': 828, 'of': 861, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 6, 'over_blends': []}
+  {'t': 6254, 'num': 0, 'draw_index': 825, 'of': 862, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 4, 'over_blends': []}
+  {'t': 6254, 'num': 1, 'draw_index': 827, 'of': 862, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 3, 'over_blends': []}
+  {'t': 6254, 'num': 2, 'draw_index': 829, 'of': 862, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 3, 'over_blends': []}
+  {'t': 6686, 'num': 2, 'draw_index': 826, 'of': 859, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 5, 'over_blends': []}
+  {'t': 8948, 'num': 3, 'draw_index': 827, 'of': 860, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 6, 'over_blends': []}
+  {'t': 9342, 'num': 3, 'draw_index': 826, 'of': 863, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 4, 'over_blends': []}
+  {'t': 9342, 'num': 4, 'draw_index': 828, 'of': 863, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 3, 'over_blends': []}
+  {'t': 9342, 'num': 5, 'draw_index': 830, 'of': 863, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 3, 'over_blends': []}
+  {'t': 9712, 'num': 3, 'draw_index': 833, 'of': 870, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 3, 'over_blends': []}
+  {'t': 9712, 'num': 4, 'draw_index': 835, 'of': 870, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 3, 'over_blends': []}
+  {'t': 9712, 'num': 5, 'draw_index': 837, 'of': 870, 'drawn_over_it': 0, 'over_textures': [], 'under_it': 3, 'over_blends': []}
+
+== PIXELS: the model composited over "before", against "after" =============
+  linear   {'frames': 307, 'max_abs': 2, 'mean_abs': 0.0135, 'frames_within_2': 307}
+  nearest  {'frames': 307, 'max_abs': 183, 'mean_abs': 4.0857, 'frames_within_2': 192}
+    {'id': 0, 'kind': 'hit', 'frames': 37, 'linear_max': 1, 'linear_mean': 0.012, 'nearest_max': 139, 'nearest_mean': 3.418}
+    {'id': 3, 'kind': 'hit', 'frames': 52, 'linear_max': 1, 'linear_mean': 0.013, 'nearest_max': 152, 'nearest_mean': 4.202}
+    {'id': 6, 'kind': 'hit', 'frames': 56, 'linear_max': 1, 'linear_mean': 0.016, 'nearest_max': 139, 'nearest_mean': 4.333}
+    {'id': 9, 'kind': 'hit', 'frames': 57, 'linear_max': 1, 'linear_mean': 0.014, 'nearest_max': 174, 'nearest_mean': 3.952}
+    {'id': 12, 'kind': 'hit', 'frames': 48, 'linear_max': 2, 'linear_mean': 0.015, 'nearest_max': 173, 'nearest_mean': 4.767}
+    {'id': 80, 'kind': 'hit', 'frames': 57, 'linear_max': 1, 'linear_mean': 0.011, 'nearest_max': 183, 'nearest_mean': 3.73}
+  crops: [('hit', 'dmgnum_20260924_130804_px/hit_000_v68.png', 'NOT clean'), ('hit', 'dmgnum_20260924_130804_px/hit_003_v61.png', 'NOT clean'), ('hit', 'dmgnum_20260924_130804_px/hit_006_v60.png', 'NOT clean'), ('hit', 'dmgnum_20260924_130804_px/hit_009_v61.png', 'NOT clean'), ('hit', 'dmgnum_20260924_130804_px/hit_012_v24.png', 'NOT clean'), ('hit', 'dmgnum_20260924_130804_px/hit_080_v47.png', 'NOT clean')]
+
+other callers of XDL_DrawFromNumberDict (plugins, the HUD): 0 calls
+end: left the game world; stats {'numbers': 150, 'gu_damage': 880, 'frames': 1151, 'order_frames': 6}; errors {}; gl {'errors_ours': {}, 'errors_pending_before_us': {}, 'reads': {'glGetTexImage': 4, 'glReadPixels': 614}}; hooks {'XDL_GetNumberDict': {'calls': 152, 'errors': 0, 'trampoline': True}, 'XDL_DrawFromNumberDict': {'calls': 60123, 'errors': 0, 'trampoline': True}, 'XDL_DrawTexture': {'calls': 7409, 'errors': 0, 'trampoline': True}}

@@ -1,0 +1,3667 @@
+{
+	"map_names": {
+		"sc": "sc_run",
+		"esc": "esc_run",
+		"efb": "efb_run",
+		"fb": "fb_run",
+		"ff": "ff_run",
+		"eff": "eff_run",
+		"tl": "tl_run",
+		"temple": "tl_run",
+		"st": "st_run",
+		"strands": "st_run",
+		"eub": "eub_run",
+		"ub": "ub_run",
+		"est": "est_run",
+		"etl": "etl_run",
+		"egy": "egy_run",
+		"efc": "efc_run",
+		"fc": "fc_run",
+		"gy": "gy_run",
+		"graveyard": "gy_run",
+		"ev": "evq_run",
+		"vanquished": "evq_run",
+		"evq": "evq_run",
+		"vq": "vq_run",
+		"hive": "hive",
+		"ehive": "hive_elite",
+		"elite_hive": "hive_elite",
+		"eschaton": "eschaton",
+		"lobby": "eschaton",
+		"home": "home",
+		"derelict": "derelict_run"
+	},
+	"sc_mids": {
+		"patriarch": "mid_patriarch",
+		"bonesaw": "mid_bonesaw",
+		"hive": "mid_hive",
+		"jump": "mid_jump"
+	},
+	"maps_help": [
+		"/map <map> [room]  - no room: its boss. start: its first floor. mid: its mid-boss.",
+		"Elite runs: efb, eff, eub, est, etl, egy, efc, evq  (e.g. /map eub mid, /map efb start)",
+		"Star Cathedral: sc, esc  - mids: patriarch, bonesaw, hive, jump  (/map sc patriarch)",
+		"Normal: fb (Frozen Blight), tl (Temple of the Lost), vq (Vanquished), ff (Fire Forest), st (Strands), gy (Graveyard).  Elite Vanquished: evq (or ev) [mid | floor1..floor7]",
+		"Hives: hive, ehive.  Hubs: eschaton, home",
+		"The Derelict: derelict [room]  - starts in its first room (/map derelict reactor)",
+		"Any room by its name: /map efb sector_2 (a wrong name lists the rooms)"
+	],
+	"missions": [
+		"derelict_run",
+		"ice_mid",
+		"ice_boss",
+		"forest_mid",
+		"forest_boss",
+		"city_mid",
+		"city_boss",
+		"cave_boss",
+		"dumb_mid",
+		"dumb_normal_wave",
+		"dumb_wave",
+		"dumb_boss",
+		"jungle_mid",
+		"jungle_boss",
+		"hulk_normal",
+		"hulk_mid",
+		"egy_run",
+		"lab_mid",
+		"lab_hard",
+		"sc_patriarch",
+		"sc_bonesaw",
+		"sc_boss_elite",
+		"eub_run",
+		"etl_run",
+		"est_run",
+		"efb_run",
+		"fb_run",
+		"tl_run",
+		"ff_run",
+		"gy_run",
+		"ub_run",
+		"st_run",
+		"eff_run",
+		"fc_run",
+		"efc_run",
+		"evq_run",
+		"vq_run",
+		"sc_run",
+		"esc_run"
+	],
+	"hub_only": [
+		"opensc",
+		"fillkeys",
+		"closesc"
+	],
+	"quick_on_text": "Quick mode is on: missions start at the boss.",
+	"quick_off_text": "Quick mode is off: missions now start at the first door.",
+	"scboss_usage": "/scboss [fight|halves|orbit|stage <1-5>|final|next]",
+	"bot_limit": 4,
+	"kill_every_ms": 500,
+	"model": {
+		"shell_names": [
+			"wildfire",
+			"duskwing",
+			"ironclad",
+			"fabricator"
+		],
+		"max_currency": 2147483647,
+		"max_level": 20,
+		"level_xp": [
+			0,
+			50,
+			200,
+			400,
+			800,
+			1400,
+			2200,
+			3500,
+			5500,
+			8000,
+			12000,
+			18000,
+			26000,
+			38000,
+			55000,
+			80000,
+			110000,
+			160000,
+			230000,
+			330000
+		],
+		"help_lines": [
+			"/help  - show all commands (alias: /?)",
+			"/give [shell] <item> [modifiers]",
+			"Example: /give soidal penetrating 2 shots",
+			"Example: /give acrotic warp speed time air warp",
+			"/give implant slot  - unlock the implant equipment slot",
+			"/give santa  - equip the shipped Santa hat",
+			"/skin [name|default]  - your shell skins (EC shop); wear one, or the default look",
+			"/spawn chest [<item> [modifiers]]...  - a chest on the nearest floor",
+			"Example: /spawn chest bombard shots penetrating soidal explosive range",
+			"  also: key <zone>, ec [amount], superstat, implant slot; /spawn chest perf = your shell's preset",
+			"/set name [name]  - change your player name",
+			"/set mk [1-6]  - set your MK (starts at 1)",
+			"/set level <1-20>  - set your player level",
+			"/ec <amount>  - set the blue EC counter (also /set ec <amount>)",
+			"/keys [<zone>|all <0-20>]  - Star Cathedral keys held and the depository",
+			"/opensc  - fill every key pillar and open the Star Cathedral (also /fillkeys)",
+			"/closesc  - shut an open Star Cathedral now, to try the pillars again",
+			"/uc <amount>  - set the gold UC counter (also /set uc <amount>)",
+			"/set turrets <left> <top> <bottom> [right]  - Graveyard (normal or Elite),",
+			"  before the last opening mech dies: 2 3 3 (normal: 1 1 1) up to 9 20 19 9",
+			"  (right: a column by the thrusters, firing right)",
+			"/set seeking <n>  - how many top/bottom turrets fire homing missiles",
+			"/set shotgun <n>  - how many side turrets (left and right) fire the shotgun",
+			"/rapid [on|off]  - any mission room: dying, or its way out to Eschaton, starts",
+			"  that room again (a boss room: its fight from the start). Graveyard: the",
+			"  ship already in; set turrets stay, changes apply from the next round",
+			"/quick [on|off]  - portals you open take you straight to the boss",
+			"/nohit [on|off]  - Graveyard (normal or Elite): one hit kills you (with /rapid on,",
+			"  the round starts again)",
+			"  (in a game, anyone in the mission can use /set turrets, seeking, shotgun,",
+			"  /rapid and /nohit; they change that mission for everyone in it)",
+			"/wildfire items [slot]  - what Wildfire can use (slot: main, second,",
+			"  special, mobility, body, implant)",
+			"/duskwing items [slot]  - what Duskwing can use",
+			"/ironclad items [slot]  - what Ironclad can use",
+			"/fabricator items [slot]  - what Fabricator can use",
+			"/items [slot]  - every shell's list",
+			"/item <item>  - show aliases and allowed modifiers",
+			"/hurt [amount]  - take a hit, knockback and all",
+			"/heal [amount]  - restore HP, never past max (no amount: full)",
+			"/godmode [on|off]  - toggle damage/hitstun immunity",
+			"/numbers [on|off]  - show or hide the health numbers on enemies and bosses",
+			"/reset  - wipe saved gear, inventory, stash and MK to a new player",
+			"/savecode  - copy your whole character as a code (a browser can lose its save)",
+			"/loadcode <code>  - load a character from a /savecode code, on any device",
+			"/clear  - clear visible chat",
+			"/bot [count|on|off|status]  - set the number of trained Ironclad teammates",
+			"/bot add [count]  - add more Ironclad AIs (local Godot project)",
+			"/bot remove [count|all]  - remove all Ironclad AIs, or the specified number",
+			"/version  - running build, map count and project folder",
+			"/maps  - additional maps available in this copy",
+			"/revive  - a Spark whose shell fell in a mission comes back where it is",
+			"Ctrl+Up / Ctrl+Down  - scroll the chat",
+			"Y  - show or hide chat (rebind Toggle Chat in Controls > Hot Keys)",
+			"Aliases: /god = /godmode; /number = /numbers; /build = /version.",
+			"/sbpe [status|live|replay|off]  - local Mac SBPE chat and Eschaton crowd"
+		],
+		"ready_maps": [
+			"The Derelict",
+			"Elite Frozen Blight Mid",
+			"Elite Frozen Blight",
+			"Elite Fire Forest Mid",
+			"Elite Fire Forest",
+			"Elite Vanquished Mid",
+			"Elite Vanquished",
+			"Elite Fungus Cave",
+			"Elite Underground Base Mid",
+			"Elite Underground Base Wave",
+			"Elite Underground Base Endless Wave",
+			"Elite Underground Base",
+			"Elite Strands Mid",
+			"Elite Strands",
+			"Graveyard",
+			"Elite Graveyard Mid",
+			"Elite Graveyard",
+			"Elite Temple of the Lost Mid",
+			"Elite Temple of the Lost",
+			"Patriarch",
+			"Bonesaw",
+			"Elite Star Cathedral",
+			"Elite Underground Base",
+			"Elite Temple of the Lost",
+			"Elite Strands",
+			"Elite Frozen Blight",
+			"Frozen Blight",
+			"Temple of the Lost",
+			"Fire Forest",
+			"Graveyard",
+			"Underground Base",
+			"Strands",
+			"Elite Fire Forest",
+			"Fungus Cave",
+			"Elite Fungus Cave",
+			"Elite Vanquished",
+			"Vanquished",
+			"Star Cathedral",
+			"Elite Star Cathedral"
+		],
+		"turrets_usage": "Usage: /set turrets <left 2-9> <top 3-20> <bottom 3-19> [right 0-9] (normal Graveyard: from 1 1 1)",
+		"seeking_usage": "Usage: /set seeking <0 up to the top and bottom turrets>",
+		"shotgun_usage": "Usage: /set shotgun <0 up to the side turrets, left and right>",
+		"key_drop_max": 20,
+		"perf_keys_each": 5,
+		"perf_super_stats": 6,
+		"ec_pieces": [
+			25,
+			10,
+			5,
+			1
+		],
+		"chest_ec_max": 1000,
+		"max_applied_modifiers": 4,
+		"pickup_kinds": {
+			"EC": 2,
+			"BOOST": 3,
+			"KEY": 5,
+			"SLOT": 6
+		},
+		"super_stat": "super",
+		"preset_loadouts": {
+			"Duskwing": {
+				"equipment": {
+					"body": {
+						"id": "frenzied_berserker",
+						"mods": {
+							"armor": 1.0,
+							"damage_bonus": 1.0
+						}
+					},
+					"implant": {
+						"id": "ultrites"
+					},
+					"main": {
+						"id": "motley",
+						"mods": {
+							"critical_chance": 1.0,
+							"critical_damage": 1.0,
+							"leech": 1.0,
+							"spin_time_ms": 1.0
+						}
+					},
+					"mobility": {
+						"id": "aeonic_empyreals",
+						"mods": {
+							"critical_chance": 1.0,
+							"critical_damage": 1.0,
+							"jump_height": 1.0,
+							"movement_speed": 1.0
+						}
+					},
+					"second": {
+						"id": "kunai",
+						"mods": {
+							"ammo": 1.0,
+							"lifetime": 1.0,
+							"simultaneous": 2.0
+						}
+					},
+					"special": {
+						"id": "mimic",
+						"mods": {
+							"air_warps": 1.0,
+							"lifetime_ms": 1.0,
+							"speed": 1.0
+						}
+					}
+				},
+				"inventory": [
+					{
+						"id": "stonebow",
+						"mods": {
+							"armor_pierce": 2.0,
+							"bounces": 1.0,
+							"penetrating": true,
+							"range": 1.0
+						}
+					},
+					{
+						"id": "balefire_skein",
+						"mods": {
+							"critical_chance": 1.0,
+							"critical_damage": 1.0,
+							"extra_hit": 1.0,
+							"spin_time_ms": 1.0
+						}
+					},
+					null,
+					null,
+					null,
+					null,
+					null,
+					null
+				]
+			},
+			"Fabricator": {
+				"equipment": {
+					"body": {
+						"id": "resilient_woven",
+						"mods": {
+							"critical_chance": 1.0,
+							"critical_damage": 1.0,
+							"movement_speed": 2.0
+						}
+					},
+					"implant": {
+						"id": "ultrites"
+					},
+					"main": {
+						"id": "volta",
+						"mods": {
+							"cooldown": 2.0,
+							"shots": 2.0
+						}
+					},
+					"mobility": {
+						"id": "overloaded_boosters",
+						"mods": {
+							"armor": 1.0,
+							"jump_height": 1.0,
+							"movement_speed": 1.0
+						}
+					},
+					"second": {
+						"id": "scorpion",
+						"mods": {
+							"cooldown": 1.0,
+							"item_armor": 1.0,
+							"penetrating": true,
+							"quick_shot": 1.0
+						}
+					},
+					"special": {
+						"id": "devoted_macron",
+						"mods": {
+							"fabricator_shielded": true,
+							"lifetime_ms": 1.0,
+							"simultaneous": 1.0
+						}
+					}
+				},
+				"inventory": [
+					{
+						"id": "quickstep",
+						"mods": {
+							"cooldown": 2.0,
+							"critical_damage": 1.0,
+							"range": 1.0
+						}
+					},
+					{
+						"id": "whispered_antiphon",
+						"mods": {
+							"item_armor": 1.0,
+							"lifetime_ms": 1.0,
+							"penetrating": true,
+							"quick_shot": 1.0
+						}
+					},
+					null,
+					null,
+					null,
+					null,
+					null,
+					null
+				]
+			},
+			"Ironclad": {
+				"equipment": {
+					"body": {
+						"id": "resilient_plating",
+						"mods": {
+							"damage_bonus": 2.0,
+							"movement_speed": 1.0
+						}
+					},
+					"implant": {
+						"id": "ultrites"
+					},
+					"main": {
+						"id": "quaestor",
+						"mods": {
+							"hammer_speed_bonus": 1.0,
+							"knockback_resistance": 1.0,
+							"plinks": 2.0
+						}
+					},
+					"mobility": {
+						"id": "overloaded_boosters",
+						"mods": {
+							"armor": 1.0,
+							"jump_height": 1.0,
+							"movement_speed": 1.0
+						}
+					},
+					"second": {
+						"id": "locust",
+						"mods": {
+							"armor_pierce": 1.0,
+							"shots": 2.0,
+							"trisected": true
+						}
+					},
+					"special": {
+						"id": "eternal_mantlet",
+						"mods": {
+							"accel": 1.0,
+							"knockback_resistance": 1.0,
+							"reflect": true,
+							"speed": 1.0
+						}
+					}
+				},
+				"inventory": [
+					null,
+					null,
+					null,
+					null,
+					null,
+					null,
+					null,
+					null
+				]
+			},
+			"Wildfire": {
+				"equipment": {
+					"body": {
+						"id": "frenzied_berserker",
+						"mods": {
+							"armor": 1.0,
+							"damage_bonus": 1.0
+						}
+					},
+					"implant": {
+						"id": "ultrites"
+					},
+					"main": {
+						"id": "soidal_repeater",
+						"mods": {
+							"explosive": true,
+							"penetrating": true,
+							"range": 5.0,
+							"shots": 1.0
+						}
+					},
+					"mobility": {
+						"id": "aeonic_empyreals",
+						"mods": {
+							"critical_chance": 1.0,
+							"critical_damage": 1.0,
+							"jump_height": 1.0,
+							"movement_speed": 1.0
+						}
+					},
+					"second": {
+						"id": "proxies",
+						"mods": {
+							"ammo": 2.0,
+							"armor_pierce": 1.0,
+							"incendiary": true,
+							"trisected": true
+						}
+					},
+					"special": {
+						"id": "fireform",
+						"mods": {
+							"air_blasts": 1.0,
+							"armor_pierce": 1.0,
+							"blasts": 1.0,
+							"trisected": true
+						}
+					}
+				},
+				"inventory": [
+					{
+						"id": "bombard",
+						"mods": {
+							"explosive": true,
+							"penetrating": true,
+							"quick_shot": true,
+							"shots": 1.0
+						}
+					},
+					null,
+					null,
+					null,
+					null,
+					null,
+					null,
+					null
+				]
+			}
+		},
+		"perf_extra_gear": {
+			"Duskwing": [
+				{
+					"id": "vitreous_skein",
+					"mods": {
+						"critical_chance": 1.0,
+						"critical_damage": 1.0,
+						"extra_hit": 1.0,
+						"leech": 1.0
+					}
+				},
+				{
+					"id": "polychrome_skein",
+					"mods": {
+						"critical_chance": 1.0,
+						"critical_damage": 1.0,
+						"leech": 1.0,
+						"spin_time_ms": 1.0
+					}
+				}
+			]
+		},
+		"starting_profile": {
+			"shell": "Wildfire",
+			"last_combat_shell": "Wildfire",
+			"shell_storage": [
+				"Ironclad",
+				"Duskwing",
+				"Fabricator",
+				""
+			],
+			"shell_loadouts": {
+				"Duskwing": {
+					"equipment": {
+						"body": {
+							"id": "frenzied_berserker",
+							"mods": {
+								"armor": 1.0,
+								"damage_bonus": 1.0
+							}
+						},
+						"implant": {
+							"id": "ultrites"
+						},
+						"main": {
+							"id": "motley",
+							"mods": {
+								"critical_chance": 1.0,
+								"critical_damage": 1.0,
+								"leech": 1.0,
+								"spin_time_ms": 1.0
+							}
+						},
+						"mobility": {
+							"id": "aeonic_empyreals",
+							"mods": {
+								"critical_chance": 1.0,
+								"critical_damage": 1.0,
+								"jump_height": 1.0,
+								"movement_speed": 1.0
+							}
+						},
+						"second": {
+							"id": "kunai",
+							"mods": {
+								"ammo": 1.0,
+								"lifetime": 1.0,
+								"simultaneous": 2.0
+							}
+						},
+						"special": {
+							"id": "mimic",
+							"mods": {
+								"air_warps": 1.0,
+								"lifetime_ms": 1.0,
+								"speed": 1.0
+							}
+						}
+					},
+					"inventory": [
+						{
+							"id": "stonebow",
+							"mods": {
+								"armor_pierce": 2.0,
+								"bounces": 1.0,
+								"penetrating": true,
+								"range": 1.0
+							}
+						},
+						{
+							"id": "balefire_skein",
+							"mods": {
+								"critical_chance": 1.0,
+								"critical_damage": 1.0,
+								"extra_hit": 1.0,
+								"spin_time_ms": 1.0
+							}
+						},
+						null,
+						null,
+						null,
+						null,
+						null,
+						null
+					]
+				},
+				"Fabricator": {
+					"equipment": {
+						"body": {
+							"id": "resilient_woven",
+							"mods": {
+								"critical_chance": 1.0,
+								"critical_damage": 1.0,
+								"movement_speed": 2.0
+							}
+						},
+						"implant": {
+							"id": "ultrites"
+						},
+						"main": {
+							"id": "volta",
+							"mods": {
+								"cooldown": 2.0,
+								"shots": 2.0
+							}
+						},
+						"mobility": {
+							"id": "overloaded_boosters",
+							"mods": {
+								"armor": 1.0,
+								"jump_height": 1.0,
+								"movement_speed": 1.0
+							}
+						},
+						"second": {
+							"id": "scorpion",
+							"mods": {
+								"cooldown": 1.0,
+								"item_armor": 1.0,
+								"penetrating": true,
+								"quick_shot": 1.0
+							}
+						},
+						"special": {
+							"id": "devoted_macron",
+							"mods": {
+								"fabricator_shielded": true,
+								"lifetime_ms": 1.0,
+								"simultaneous": 1.0
+							}
+						}
+					},
+					"inventory": [
+						{
+							"id": "quickstep",
+							"mods": {
+								"cooldown": 2.0,
+								"critical_damage": 1.0,
+								"range": 1.0
+							}
+						},
+						{
+							"id": "whispered_antiphon",
+							"mods": {
+								"item_armor": 1.0,
+								"lifetime_ms": 1.0,
+								"penetrating": true,
+								"quick_shot": 1.0
+							}
+						},
+						null,
+						null,
+						null,
+						null,
+						null,
+						null
+					]
+				},
+				"Ironclad": {
+					"equipment": {
+						"body": {
+							"id": "resilient_plating",
+							"mods": {
+								"damage_bonus": 2.0,
+								"movement_speed": 1.0
+							}
+						},
+						"implant": {
+							"id": "ultrites"
+						},
+						"main": {
+							"id": "quaestor",
+							"mods": {
+								"hammer_speed_bonus": 1.0,
+								"knockback_resistance": 1.0,
+								"plinks": 2.0
+							}
+						},
+						"mobility": {
+							"id": "overloaded_boosters",
+							"mods": {
+								"armor": 1.0,
+								"jump_height": 1.0,
+								"movement_speed": 1.0
+							}
+						},
+						"second": {
+							"id": "locust",
+							"mods": {
+								"armor_pierce": 1.0,
+								"shots": 2.0,
+								"trisected": true
+							}
+						},
+						"special": {
+							"id": "eternal_mantlet",
+							"mods": {
+								"accel": 1.0,
+								"knockback_resistance": 1.0,
+								"reflect": true,
+								"speed": 1.0
+							}
+						}
+					},
+					"inventory": [
+						null,
+						null,
+						null,
+						null,
+						null,
+						null,
+						null,
+						null
+					]
+				},
+				"Wildfire": {
+					"equipment": {
+						"body": {
+							"id": "frenzied_berserker",
+							"mods": {
+								"armor": 1.0,
+								"damage_bonus": 1.0
+							}
+						},
+						"implant": {
+							"id": "ultrites"
+						},
+						"main": {
+							"id": "soidal_repeater",
+							"mods": {
+								"explosive": true,
+								"penetrating": true,
+								"range": 5.0,
+								"shots": 1.0
+							}
+						},
+						"mobility": {
+							"id": "aeonic_empyreals",
+							"mods": {
+								"critical_chance": 1.0,
+								"critical_damage": 1.0,
+								"jump_height": 1.0,
+								"movement_speed": 1.0
+							}
+						},
+						"second": {
+							"id": "proxies",
+							"mods": {
+								"ammo": 2.0,
+								"armor_pierce": 1.0,
+								"incendiary": true,
+								"trisected": true
+							}
+						},
+						"special": {
+							"id": "fireform",
+							"mods": {
+								"air_blasts": 1.0,
+								"armor_pierce": 1.0,
+								"blasts": 1.0,
+								"trisected": true
+							}
+						}
+					},
+					"inventory": [
+						{
+							"id": "bombard",
+							"mods": {
+								"explosive": true,
+								"penetrating": true,
+								"quick_shot": true,
+								"shots": 1.0
+							}
+						},
+						null,
+						null,
+						null,
+						null,
+						null,
+						null,
+						null
+					]
+				}
+			},
+			"shell_boost_filled": {
+				"Duskwing": {
+					"ammo": 5.0,
+					"armor": 10.0,
+					"crit_chance": 30.0,
+					"crit_damage": 20.0,
+					"damage": 25.0,
+					"hp": 25.0,
+					"jump": 25.0,
+					"speed": 25.0
+				},
+				"Fabricator": {
+					"ammo": 5.0,
+					"armor": 15.0,
+					"crit_chance": 25.0,
+					"crit_damage": 15.0,
+					"damage": 25.0,
+					"hp": 25.0,
+					"jump": 25.0,
+					"speed": 20.0
+				},
+				"Ironclad": {
+					"ammo": 5.0,
+					"armor": 30.0,
+					"crit_chance": 15.0,
+					"crit_damage": 10.0,
+					"damage": 25.0,
+					"hp": 25.0,
+					"jump": 20.0,
+					"speed": 20.0
+				},
+				"Wildfire": {
+					"ammo": 5.0,
+					"armor": 20.0,
+					"crit_chance": 20.0,
+					"crit_damage": 10.0,
+					"damage": 25.0,
+					"hp": 25.0,
+					"jump": 25.0,
+					"speed": 25.0
+				}
+			},
+			"boost_filled": {
+				"ammo": 5.0,
+				"armor": 20.0,
+				"crit_chance": 20.0,
+				"crit_damage": 10.0,
+				"damage": 25.0,
+				"hp": 25.0,
+				"jump": 25.0,
+				"speed": 25.0
+			},
+			"shell_cosmetic": "",
+			"shell_cosmetics": {
+				"Duskwing": "",
+				"Fabricator": "",
+				"Ironclad": "",
+				"Wildfire": ""
+			},
+			"implant_slot_unlocked": true,
+			"stash": {
+				"chest:1040,487": [
+					{
+						"id": "volta",
+						"mods": {
+							"cooldown": 2.0,
+							"range": 1.0,
+							"shots": 1.0
+						}
+					},
+					null,
+					null,
+					null,
+					null,
+					null
+				],
+				"chest:1040,568": [
+					{
+						"id": "frenzied_berserker",
+						"mods": {
+							"armor": 1.0,
+							"damage_bonus": 1.0
+						}
+					},
+					{
+						"id": "frenzied_berserker",
+						"mods": {
+							"armor": 1.0,
+							"damage_bonus": 1.0
+						}
+					},
+					{
+						"id": "frenzied_berserker",
+						"mods": {
+							"armor": 1.0,
+							"damage_bonus": 1.0
+						}
+					},
+					null,
+					null,
+					null
+				],
+				"chest:1120,568": [
+					{
+						"id": "fireform",
+						"mods": {
+							"air_blasts": 1.0,
+							"blasts": 2.0,
+							"trisected": true
+						}
+					},
+					{
+						"id": "quaestor",
+						"mods": {
+							"armor_pierce": 1.0,
+							"hammer_speed_bonus": 1.0,
+							"knockback_resistance": 1.0,
+							"plinks": 1.0
+						}
+					},
+					{
+						"id": "quaestor",
+						"mods": {
+							"armor_pierce": 1.0,
+							"hammer_speed_bonus": 1.0,
+							"plinks": 2.0
+						}
+					},
+					{
+						"id": "swarmer",
+						"mods": {
+							"armor_pierce": 1.0,
+							"shots": 2.0,
+							"trisected": true
+						}
+					},
+					{
+						"id": "locust",
+						"mods": {
+							"ammo": 2.0,
+							"armor_pierce": 1.0,
+							"shots": 1.0,
+							"trisected": true
+						}
+					},
+					null
+				],
+				"chest:1200,487": [
+					{
+						"id": "ultrites"
+					},
+					{
+						"id": "ultrites"
+					},
+					{
+						"id": "ultrites"
+					},
+					{
+						"id": "ultrites"
+					},
+					{
+						"id": "ultrites"
+					},
+					{
+						"id": "ultrites"
+					}
+				],
+				"chest:960,487": [
+					{
+						"id": "vitreous_skein",
+						"mods": {
+							"critical_chance": 1.0,
+							"critical_damage": 1.0,
+							"extra_hit": 1.0,
+							"leech": 1.0
+						}
+					},
+					{
+						"id": "resilient_hyrst",
+						"mods": {
+							"critical_chance": 1.0,
+							"critical_damage": 1.0,
+							"movement_speed": 1.0
+						}
+					},
+					{
+						"id": "abiding_warp",
+						"mods": {
+							"air_warps": 1.0,
+							"critical_damage": 1.0,
+							"lifetime_ms": 1.0,
+							"speed": 1.0
+						}
+					},
+					{
+						"id": "kunai",
+						"mods": {
+							"lifetime": 1.0,
+							"simultaneous": 2.0,
+							"speed": 1.0
+						}
+					},
+					{
+						"id": "kunai",
+						"mods": {
+							"ammo": 1.0,
+							"lifetime": 1.0,
+							"simultaneous": 1.0,
+							"speed": 1.0
+						}
+					},
+					{
+						"id": "kunai",
+						"mods": {
+							"bounces": 3.0
+						}
+					}
+				],
+				"chest:960,568": [
+					{
+						"id": "soidal_repeater",
+						"mods": {
+							"armor_pierce": 2.0,
+							"explosive": true,
+							"penetrating": true,
+							"shots": 1.0
+						}
+					},
+					{
+						"id": "soidal_repeater",
+						"mods": {
+							"armor_pierce": 2.0,
+							"penetrating": true,
+							"range": 5.0,
+							"shots": 1.0
+						}
+					},
+					{
+						"id": "unstable_frag",
+						"mods": {
+							"incendiary": true,
+							"trisected": true
+						}
+					},
+					{
+						"id": "bombard",
+						"mods": {
+							"armor_pierce": 2.0,
+							"explosive": true,
+							"penetrating": true,
+							"shots": 1.0
+						}
+					},
+					{
+						"id": "bombard",
+						"mods": {
+							"explosive": true,
+							"penetrating": true,
+							"quick_shot": true,
+							"shots": 1.0
+						}
+					},
+					{
+						"id": "jansky_repeater",
+						"mods": {
+							"explosive": true,
+							"penetrating": true,
+							"range": 5.0,
+							"shots": 1.0
+						}
+					}
+				]
+			},
+			"ec": 0.0,
+			"uc": 0.0
+		},
+		"starting_profile_keys": [
+			"shell",
+			"last_combat_shell",
+			"shell_storage",
+			"shell_loadouts",
+			"shell_boost_filled",
+			"boost_filled",
+			"shell_cosmetic",
+			"shell_cosmetics",
+			"implant_slot_unlocked",
+			"stash",
+			"ec",
+			"uc"
+		],
+		"starting_profile_revision": "wildfire-20261016-1",
+		"new_player_keys": 5,
+		"default_shell_storage": [
+			"Duskwing",
+			"Ironclad",
+			"Fabricator",
+			""
+		],
+		"room_tables": {
+			"missions": {
+				"derelict_run": [
+					"The Derelict",
+					"An abandoned warship still defended by its security machines. Survive its trapped decks, disable the Custodian's modules, and destroy its exposed reactor.",
+					"Extreme",
+					true,
+					0,
+					"lobby",
+					"lobby.scportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"ice_mid": [
+					"Elite Frozen Blight Mid",
+					"The Elite Frozen Blight's mid-boss room on its own: a Crossbeast walks the ice ledges and throws fire seeds that burst into crosses of flame.",
+					"Hard",
+					true,
+					154539,
+					"base",
+					"eiceportal",
+					"res://scripts/missions/ice_mid.gd"
+				],
+				"ice_boss": [
+					"Elite Frozen Blight",
+					"This once lush world was corrupted by an alien technology of unknown origin. The once peaceful natives were twisted and grew hostile.",
+					"Very Hard",
+					true,
+					154449,
+					"base",
+					"eiceportal",
+					"res://scripts/missions/ice_boss.gd"
+				],
+				"forest_mid": [
+					"Elite Fire Forest Mid",
+					"The Elite Fire Forest's mid-boss room on its own.",
+					"Hard",
+					true,
+					154538,
+					"base",
+					"eforestportal",
+					"res://scripts/missions/forest.gd"
+				],
+				"forest_boss": [
+					"Elite Fire Forest",
+					"The Elite Fire Forest's boss fight.",
+					"Very Hard",
+					true,
+					154426,
+					"base",
+					"eforestportal",
+					"res://scripts/missions/forest.gd"
+				],
+				"city_mid": [
+					"Elite Vanquished Mid",
+					"The Elite Vanquished's mid-boss room on its own.",
+					"Hard",
+					true,
+					154473,
+					"base",
+					"ecityportal",
+					"res://scripts/missions/city.gd"
+				],
+				"city_boss": [
+					"Elite Vanquished",
+					"The Elite Vanquished's boss fight.",
+					"Very Hard",
+					true,
+					154431,
+					"base",
+					"ecityportal",
+					"res://scripts/missions/city.gd"
+				],
+				"cave_boss": [
+					"Elite Fungus Cave",
+					"The Elite Fungus Cave's boss fight.",
+					"Very Hard",
+					true,
+					154433,
+					"base",
+					"ecaveportal",
+					"res://scripts/missions/cave_boss.gd"
+				],
+				"dumb_mid": [
+					"Elite Underground Base Mid",
+					"The Elite Underground Base's mid-boss room on its own.",
+					"Hard",
+					true,
+					154441,
+					"base",
+					"edumbportal",
+					"res://scripts/missions/dumb_mid.gd"
+				],
+				"dumb_normal_wave": [
+					"Elite Underground Base Wave",
+					"The Elite Underground Base's wave room on its own: survive every wave.",
+					"Hard",
+					true,
+					154438,
+					"lobby",
+					"lobby.scportal",
+					"res://scripts/missions/dumb_wave.gd"
+				],
+				"dumb_wave": [
+					"Elite Underground Base Endless Wave",
+					"The Elite Underground Base's wave room, endless: twenty opening patterns, then waves that keep growing.",
+					"Very Hard",
+					true,
+					154453,
+					"lobby",
+					"lobby.scportal",
+					"res://scripts/missions/dumb_wave.gd"
+				],
+				"dumb_boss": [
+					"Elite Underground Base",
+					"The Elite Underground Base's boss fight.",
+					"Very Hard",
+					true,
+					154437,
+					"base",
+					"edumbportal",
+					"res://scripts/missions/dumb_boss.gd"
+				],
+				"jungle_mid": [
+					"Elite Strands Mid",
+					"The Elite Strands' mid-boss room on its own.",
+					"Hard",
+					true,
+					154428,
+					"base",
+					"ejungleportal",
+					"res://scripts/missions/jungle_mid.gd"
+				],
+				"jungle_boss": [
+					"Elite Strands",
+					"The Elite Strands' boss fight.",
+					"Very Hard",
+					true,
+					154451,
+					"base",
+					"ejungleportal",
+					"res://scripts/missions/jungle_boss.gd"
+				],
+				"hulk_normal": [
+					"Graveyard",
+					"The Graveyard's boss fight: the Dropship and its crew, on normal difficulty.",
+					"Normal",
+					false,
+					154436,
+					"base",
+					"hulkportal",
+					""
+				],
+				"hulk_mid": [
+					"Elite Graveyard Mid",
+					"The Elite Graveyard's mid-boss room on its own.",
+					"Hard",
+					true,
+					154434,
+					"base",
+					"ehulkportal",
+					"res://scripts/missions/hulk_mid.gd"
+				],
+				"egy_run": [
+					"Elite Graveyard",
+					"Scavengers fiercely defend the valuable wreckage of a long-forgotten fleet.",
+					"Extreme",
+					true,
+					38,
+					"base",
+					"ehulkportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"lab_mid": [
+					"Elite Temple of the Lost Mid",
+					"The Elite Temple of the Lost's mid-boss room on its own.",
+					"Hard",
+					true,
+					154427,
+					"base",
+					"elabportal",
+					"res://scripts/missions/lab_mid.gd"
+				],
+				"lab_hard": [
+					"Elite Temple of the Lost",
+					"The once great builders of these temples are survived only by twisted versions of their creations.",
+					"Very Hard",
+					true,
+					154454,
+					"base",
+					"elabportal",
+					"res://scripts/missions/lab_hard.gd"
+				],
+				"sc_patriarch": [
+					"Patriarch",
+					"Patriarch is one of Star Cathedral's generator guardians, fought on its own.",
+					"Hard",
+					false,
+					154472,
+					"lobby",
+					"lobby.scportal",
+					"res://scripts/missions/sc_patriarch.gd"
+				],
+				"sc_bonesaw": [
+					"Bonesaw",
+					"Bonesaw is one of Star Cathedral's generator guardians, fought on its own.",
+					"Hard",
+					false,
+					154435,
+					"lobby",
+					"lobby.scportal",
+					"res://scripts/missions/sc_bonesaw.gd"
+				],
+				"sc_boss_elite": [
+					"Elite Star Cathedral",
+					"The Star Cathedral's final boss, made harder: half again the health on every stage, squid and hopper, a quarter more damage, faster and more frequent squids and shots, and a tougher head. Not in the original game; r4's own variant.",
+					"Extreme",
+					true,
+					154447,
+					"lobby",
+					"lobby.scportal",
+					""
+				],
+				"eub_run": [
+					"Elite Underground Base",
+					"Deep underground the Harvesters build the military outposts of their empire. Filled with their constructs, they are truly dangerous places.",
+					"Very Hard",
+					true,
+					154437,
+					"base",
+					"edumbportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"etl_run": [
+					"Elite Temple of the Lost",
+					"The once great builders of these temples are survived only by twisted versions of their creations.",
+					"Very Hard",
+					true,
+					154454,
+					"base",
+					"elabportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"est_run": [
+					"Elite Strands",
+					"The Elite Strands mission.",
+					"Very Hard",
+					true,
+					154451,
+					"base",
+					"ejungleportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"efb_run": [
+					"Elite Frozen Blight",
+					"This once lush world was corrupted by an alien technology of unknown origin. The once peaceful natives were twisted and grew hostile.",
+					"Very Hard",
+					true,
+					154449,
+					"base",
+					"eiceportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"fb_run": [
+					"Frozen Blight",
+					"This once lush world was corrupted by an alien technology of unknown origin. The once peaceful natives were twisted and grew hostile.",
+					"Normal",
+					false,
+					154439,
+					"base",
+					"iceportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"tl_run": [
+					"Temple of the Lost",
+					"The once great builders of these temples are survived only by twisted versions of their creations.",
+					"Normal",
+					false,
+					154442,
+					"base",
+					"labportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"ff_run": [
+					"Fire Forest",
+					"Goblins and their fire-throwing kin hold this burning forest. Fight through its floors, past the Goblin Master, to the Goblin Mother.",
+					"Normal",
+					false,
+					154439,
+					"base",
+					"forestportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"gy_run": [
+					"Graveyard",
+					"Scavengers fiercely defend the valuable wreckage of a long-forgotten fleet.",
+					"Normal",
+					false,
+					154436,
+					"base",
+					"hulkportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"ub_run": [
+					"Underground Base",
+					"Deep underground the Harvesters build the military outposts of their empire. Filled with their constructs, they are truly dangerous places.",
+					"Normal",
+					false,
+					154438,
+					"base",
+					"dumbportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"st_run": [
+					"Strands",
+					"The Strands mission.",
+					"Normal",
+					false,
+					154443,
+					"base",
+					"jungleportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"eff_run": [
+					"Elite Fire Forest",
+					"The Elite Fire Forest mission.",
+					"Very Hard",
+					true,
+					154426,
+					"base",
+					"eforestportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"fc_run": [
+					"Fungus Cave",
+					"The Fungus Cave mission: eight floors down to the boss's maw.",
+					"Normal",
+					false,
+					154445,
+					"base",
+					"caveportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"efc_run": [
+					"Elite Fungus Cave",
+					"The Elite Fungus Cave mission: eight floors down to the boss's maw.",
+					"Very Hard",
+					true,
+					154433,
+					"base",
+					"ecaveportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"evq_run": [
+					"Elite Vanquished",
+					"The Elite Vanquished mission: the occupied city's lava streets, its Overseer, and the Grand Overseer.",
+					"Very Hard",
+					true,
+					154431,
+					"base",
+					"ecityportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"vq_run": [
+					"Vanquished",
+					"The Vanquished mission: the occupied city's lava streets, its Overseer, and the Grand Overseer.",
+					"Normal",
+					false,
+					154360,
+					"base",
+					"cityportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"sc_run": [
+					"Star Cathedral",
+					"Explore the Star Cathedral, defeat its guardians and disable all four generators before facing its final boss.",
+					"Extreme",
+					false,
+					130,
+					"lobby",
+					"lobby.scportal",
+					"res://scripts/missions/full_run.gd"
+				],
+				"esc_run": [
+					"Elite Star Cathedral",
+					"Explore the Elite Star Cathedral, defeat its guardians and disable all four generators before facing its elite final boss.",
+					"Extreme",
+					true,
+					130,
+					"lobby",
+					"lobby.scportal",
+					"res://scripts/missions/full_run.gd"
+				]
+			},
+			"mission_maps": [
+				"hive",
+				"hive_elite",
+				"sc",
+				"egy"
+			],
+			"hub_maps": [
+				"home",
+				"eschaton"
+			],
+			"runs": [
+				"fb_run",
+				"tl_run",
+				"fc_run",
+				"st_run",
+				"efb_run",
+				"eff_run",
+				"ff_run",
+				"eub_run",
+				"ub_run",
+				"est_run",
+				"egy_run",
+				"etl_run",
+				"efc_run",
+				"sc_run",
+				"esc_run",
+				"evq_run",
+				"vq_run",
+				"derelict_run",
+				"gy_run"
+			],
+			"music": {
+				"home": "home",
+				"eschaton": "lobby",
+				"hive": "sc",
+				"hive_elite": "sc",
+				"sc": "sc_boss",
+				"sc_boss_elite": "sc_boss",
+				"egy": "hulk_boss",
+				"hulk_normal": "hulk_boss",
+				"efb_run": "ice",
+				"fb_run": "ice",
+				"eff_run": "forest",
+				"ff_run": "forest",
+				"eub_run": "dumb",
+				"ub_run": "dumb",
+				"est_run": "jungle",
+				"st_run": "jungle",
+				"egy_run": "hulk",
+				"gy_run": "hulk",
+				"etl_run": "lab",
+				"tl_run": "lab",
+				"efc_run": "cave",
+				"fc_run": "cave",
+				"evq_run": "city",
+				"vq_run": "city",
+				"sc_run": "sc",
+				"esc_run": "sc",
+				"ice_mid": "ice",
+				"ice_boss": "ice_boss",
+				"forest_mid": "forest",
+				"forest_boss": "forest_boss",
+				"city_mid": "city",
+				"city_boss": "city_boss",
+				"cave_boss": "cave_boss",
+				"dumb_mid": "dumb",
+				"dumb_normal_wave": "dumb",
+				"dumb_wave": "dumb",
+				"dumb_boss": "dumb_boss",
+				"jungle_mid": "jungle",
+				"jungle_boss": "jungle_boss",
+				"hulk_mid": "hulk",
+				"lab_mid": "lab",
+				"lab_hard": "lab_boss",
+				"sc_hive": "sc",
+				"sc_boss": "sc_boss",
+				"sc_patriarch": "sc",
+				"sc_bonesaw": "sc"
+			},
+			"boss_music": {
+				"efb_run": "ice_boss",
+				"fb_run": "ice_boss",
+				"eff_run": "forest_boss",
+				"ff_run": "forest_boss",
+				"eub_run": "dumb_boss",
+				"ub_run": "dumb_boss",
+				"est_run": "jungle_boss",
+				"st_run": "jungle_boss",
+				"egy_run": "hulk_boss",
+				"gy_run": "hulk_boss",
+				"etl_run": "lab_boss",
+				"tl_run": "lab_boss",
+				"efc_run": "cave_boss",
+				"fc_run": "cave_boss",
+				"evq_run": "city_boss",
+				"vq_run": "city_boss",
+				"sc_run": "sc_boss",
+				"esc_run": "sc_boss"
+			},
+			"art": {
+				"home": "home",
+				"eschaton": "lobby",
+				"hive": "sc",
+				"sc": "scboss",
+				"egy": "hulk"
+			},
+			"teleport_ms": 5000
+		},
+		"save_table": {
+			"prefix": "BS2-",
+			"strings": [
+				"",
+				"id",
+				"mods",
+				"equipment",
+				"inventory",
+				"Wildfire",
+				"Duskwing",
+				"Ironclad",
+				"Fabricator",
+				"Spark",
+				"xmas",
+				"main",
+				"second",
+				"special",
+				"mobility",
+				"body",
+				"implant",
+				"hp",
+				"ammo",
+				"damage",
+				"armor",
+				"speed",
+				"jump",
+				"crit_chance",
+				"crit_damage",
+				"critical_chance",
+				"critical_damage",
+				"armor_pierce",
+				"movement_speed",
+				"range",
+				"damage_bonus",
+				"trisected",
+				"lifetime_ms",
+				"penetrating",
+				"jump_height",
+				"shots",
+				"simultaneous",
+				"incendiary",
+				"seeking",
+				"secondary_subobjects",
+				"accel",
+				"knockback_resistance",
+				"bounces",
+				"extra_hit",
+				"cooldown",
+				"explosive",
+				"quick_shot",
+				"air_blasts",
+				"air_warps",
+				"blasts",
+				"hammer_speed_bonus",
+				"item_armor",
+				"precision",
+				"fabricator_shielded",
+				"spin_time_ms",
+				"leech",
+				"reflect",
+				"blockers",
+				"bombs",
+				"lifetime",
+				"barbed",
+				"gravity",
+				"plinks",
+				"efb",
+				"eff",
+				"efc",
+				"evq",
+				"eub",
+				"est",
+				"hulk_normal",
+				"egy",
+				"etl",
+				"sc",
+				"sc_elite",
+				"chest:960,487",
+				"chest:1040,487",
+				"chest:1120,487",
+				"chest:1200,487",
+				"chest:960,568",
+				"chest:1040,568",
+				"chest:1120,568",
+				"chest:1200,568",
+				"axis",
+				"button",
+				"version",
+				"starting_profile_revision",
+				"player_name",
+				"level",
+				"experience",
+				"mission_completions",
+				"shell",
+				"last_combat_shell",
+				"shell_storage",
+				"shell_cosmetic",
+				"shell_cosmetics",
+				"ec",
+				"uc",
+				"keys",
+				"implant_slot_unlocked",
+				"ironclad_joined",
+				"boost_filled",
+				"shell_boost_filled",
+				"fabricator_joined",
+				"shell_loadouts",
+				"stash",
+				"settings",
+				"depository",
+				"sc_open_until",
+				"wildfire-20261016-1",
+				"bindings",
+				"chat_visible",
+				"cycle_zoom_levels",
+				"equipment_hud_visible",
+				"fullscreen",
+				"health_numbers",
+				"music_muted",
+				"music_volume_db",
+				"native_camera",
+				"player_aura",
+				"player_names_visible",
+				"resolution",
+				"resolution_index",
+				"sbpe_features_enabled",
+				"sbpe_view_bindings_version",
+				"sound_muted",
+				"sound_volume_db",
+				"vsync",
+				"zoom_level",
+				"abiding_warp",
+				"acrotic_warp",
+				"aeon_warp",
+				"aeonic_empyreals",
+				"aerolith_repeater",
+				"aesc",
+				"annealed_mantlet",
+				"antiphon",
+				"arblast",
+				"armites",
+				"augmented_hyrst",
+				"augmented_jerkin",
+				"augmented_plating",
+				"augmented_sabatons",
+				"augmented_talons",
+				"augmented_trackers",
+				"augmented_valenki",
+				"augmented_woven",
+				"baculus",
+				"baetyl",
+				"balefire_skein",
+				"baleful_sledge",
+				"banded_mantlet",
+				"bandolier",
+				"bellites",
+				"beloid_warp",
+				"berserker",
+				"berylblade_skein",
+				"biting_aesc",
+				"blasphemous_antiphon",
+				"blast",
+				"blink",
+				"bolt_thrower",
+				"bombard",
+				"boosters",
+				"brigandine",
+				"burner",
+				"calites",
+				"caustic_kyeser",
+				"cluster",
+				"cobalt_skein",
+				"composite_macron",
+				"compound_repeater",
+				"contrived_frag",
+				"corrupt_sledge",
+				"cruel_sledge",
+				"daedal_warp",
+				"dancer",
+				"darkstar_dancer",
+				"deepfire_dancer",
+				"defiant_antiphon",
+				"delites",
+				"devoted_macron",
+				"diabolical_kyeser",
+				"direfall_dancer",
+				"double_bandolier",
+				"dragoon",
+				"durable_hyrst",
+				"durable_jerkin",
+				"durable_plating",
+				"durable_sabatons",
+				"durable_talons",
+				"durable_trackers",
+				"durable_valenki",
+				"durable_woven",
+				"emites",
+				"empowered_blast",
+				"empyreal",
+				"empyreals",
+				"enlarged_blockers",
+				"enraged_blockers",
+				"equipoise",
+				"eternal_mantlet",
+				"everdawn_dancer",
+				"exites",
+				"falcate_aesc",
+				"fellwhip_dancer",
+				"fireform",
+				"firites",
+				"forceful_blast",
+				"fortified_mantlet",
+				"frag",
+				"frenzied_berserker",
+				"furious_blast",
+				"gavotte",
+				"gnawing_aesc",
+				"hydra",
+				"hyrst",
+				"improved_frag",
+				"inferior_armites",
+				"inferior_bellites",
+				"inferior_calites",
+				"inferior_delites",
+				"inferior_emites",
+				"inferior_firites",
+				"inferior_salites",
+				"inferior_ultrites",
+				"inferior_velites",
+				"insidious_kyeser",
+				"inveterate_macron",
+				"invidious_antiphon",
+				"irascent_kyeser",
+				"jansky_repeater",
+				"jerkin",
+				"kantikoy_repeater",
+				"keen_aesc",
+				"kunai",
+				"kyeser",
+				"lightfoot",
+				"locust",
+				"macron",
+				"mantlet",
+				"mimic",
+				"mirrored_warp",
+				"mocking_antiphon",
+				"motley",
+				"nacre_skein",
+				"needlebow",
+				"nefarious_kyeser",
+				"overloaded_boosters",
+				"plating",
+				"preceptor",
+				"profane_antiphon",
+				"protracted_macron",
+				"proxies",
+				"quaestor",
+				"quickstep",
+				"radiant_aesc",
+				"recalcitant_macron",
+				"redshift_repeater",
+				"reforged_frag",
+				"reinforced_hyrst",
+				"reinforced_jerkin",
+				"reinforced_plating",
+				"reinforced_sabatons",
+				"reinforced_talons",
+				"reinforced_trackers",
+				"reinforced_valenki",
+				"reinforced_woven",
+				"relentless_mantlet",
+				"repeater",
+				"resilient_hyrst",
+				"resilient_jerkin",
+				"resilient_plating",
+				"resilient_sabatons",
+				"resilient_talons",
+				"resilient_trackers",
+				"resilient_valenki",
+				"resilient_woven",
+				"sabatons",
+				"salites",
+				"sapphire_skein",
+				"scattered_blast",
+				"scorpion",
+				"shotgun",
+				"sinful_sledge",
+				"skein",
+				"skiff",
+				"sledge",
+				"soidal_repeater",
+				"spiked_stompers",
+				"stonebow",
+				"swarm_cluster",
+				"swarmer",
+				"synthetic_frag",
+				"tacent_warp",
+				"talons",
+				"tektite_repeater",
+				"telson",
+				"trackers",
+				"trinity",
+				"tripwires",
+				"ultrites",
+				"unstable_frag",
+				"valenki",
+				"velites",
+				"vengeful_sledge",
+				"violet_aesc",
+				"vitreous_skein",
+				"volatile_gliders",
+				"volta",
+				"voracious_blast",
+				"warp",
+				"whispered_antiphon",
+				"withering_blast",
+				"woven",
+				"zealous_blast",
+				"aim_up",
+				"blast_modifier",
+				"crouch",
+				"cycle_view_resolution",
+				"emote_0",
+				"emote_1",
+				"emote_2",
+				"emote_3",
+				"emote_4",
+				"emote_5",
+				"emote_6",
+				"emote_7",
+				"emote_8",
+				"emote_9",
+				"game_menu",
+				"interact",
+				"inventory_slot_1",
+				"inventory_slot_2",
+				"inventory_slot_3",
+				"inventory_slot_4",
+				"inventory_slot_5",
+				"inventory_slot_6",
+				"inventory_slot_7",
+				"inventory_slot_8",
+				"main_attack",
+				"move_left",
+				"move_right",
+				"open_chat",
+				"return_home",
+				"secondary_attack",
+				"show_map",
+				"special_down",
+				"special_left",
+				"special_right",
+				"special_up",
+				"toggle_camera_centering",
+				"toggle_character",
+				"toggle_chat",
+				"toggle_fullscreen",
+				"toggle_inventory",
+				"toggle_music_mute",
+				"toggle_player_names",
+				"toggle_sound_mute",
+				"zoom_close",
+				"zoom_far",
+				"zoom_near",
+				"zoom_overview",
+				"zoom_peek"
+			],
+			"shapes": [
+				[
+					"id",
+					"mods"
+				],
+				[
+					"equipment",
+					"inventory"
+				],
+				[
+					"main",
+					"second",
+					"special",
+					"mobility",
+					"body",
+					"implant"
+				],
+				[
+					"hp",
+					"ammo",
+					"damage",
+					"armor",
+					"speed",
+					"jump",
+					"crit_chance",
+					"crit_damage"
+				],
+				[
+					"Wildfire",
+					"Duskwing",
+					"Ironclad",
+					"Fabricator"
+				],
+				[
+					"chest:960,487",
+					"chest:1040,487",
+					"chest:1120,487",
+					"chest:1200,487",
+					"chest:960,568",
+					"chest:1040,568",
+					"chest:1120,568",
+					"chest:1200,568"
+				],
+				[
+					"efb",
+					"eff",
+					"efc",
+					"evq",
+					"eub",
+					"est",
+					"hulk_normal",
+					"egy",
+					"etl",
+					"sc",
+					"sc_elite"
+				],
+				[
+					"bindings",
+					"chat_visible",
+					"cycle_zoom_levels",
+					"equipment_hud_visible",
+					"fullscreen",
+					"health_numbers",
+					"music_muted",
+					"music_volume_db",
+					"native_camera",
+					"player_aura",
+					"player_names_visible",
+					"resolution",
+					"resolution_index",
+					"sbpe_features_enabled",
+					"sbpe_view_bindings_version",
+					"sound_muted",
+					"sound_volume_db",
+					"vsync",
+					"zoom_level"
+				],
+				[
+					"aim_up",
+					"blast_modifier",
+					"crouch",
+					"cycle_view_resolution",
+					"emote_0",
+					"emote_1",
+					"emote_2",
+					"emote_3",
+					"emote_4",
+					"emote_5",
+					"emote_6",
+					"emote_7",
+					"emote_8",
+					"emote_9",
+					"game_menu",
+					"interact",
+					"inventory_slot_1",
+					"inventory_slot_2",
+					"inventory_slot_3",
+					"inventory_slot_4",
+					"inventory_slot_5",
+					"inventory_slot_6",
+					"inventory_slot_7",
+					"inventory_slot_8",
+					"jump",
+					"main_attack",
+					"move_left",
+					"move_right",
+					"open_chat",
+					"return_home",
+					"secondary_attack",
+					"show_map",
+					"special_down",
+					"special_left",
+					"special_right",
+					"special_up",
+					"toggle_camera_centering",
+					"toggle_character",
+					"toggle_chat",
+					"toggle_fullscreen",
+					"toggle_inventory",
+					"toggle_music_mute",
+					"toggle_player_names",
+					"toggle_sound_mute",
+					"zoom_close",
+					"zoom_far",
+					"zoom_near",
+					"zoom_overview",
+					"zoom_peek"
+				],
+				[
+					"version",
+					"starting_profile_revision",
+					"player_name",
+					"level",
+					"experience",
+					"mission_completions",
+					"shell",
+					"last_combat_shell",
+					"shell_storage",
+					"shell_cosmetic",
+					"shell_cosmetics",
+					"ec",
+					"uc",
+					"keys",
+					"implant_slot_unlocked",
+					"ironclad_joined",
+					"boost_filled",
+					"shell_boost_filled",
+					"fabricator_joined",
+					"shell_loadouts",
+					"equipment",
+					"inventory",
+					"stash",
+					"settings",
+					"depository",
+					"sc_open_until"
+				]
+			],
+			"format": 1
+		},
+		"items": {
+			"slot_keys": [
+				"main",
+				"second",
+				"special",
+				"mobility",
+				"body",
+				"implant"
+			],
+			"listed_shells": [
+				"Wildfire",
+				"Duskwing",
+				"Ironclad"
+			],
+			"shell_lines": {
+				"Wildfire|": [
+					"Wildfire items",
+					"Main: Aerolith Repeater, Arblast, Bolt Thrower, Bombard, Compound Repeater, Dragoon, Jansky Repeater, Kantikoy Repeater, Needlebow, Redshift Repeater, Repeater, Shotgun, Soidal Repeater, Stonebow, Tektite Repeater",
+					"Second: Cluster, Contrived Frag, Frag, Hydra, Improved Frag, Proxies, Reforged Frag, Swarm Cluster, Synthetic Frag, Tripwires, Unstable Frag",
+					"Special: Blast, Empowered Blast, Fireform, Forceful Blast, Furious Blast, Scattered Blast, Voracious Blast, Withering Blast, Zealous Blast",
+					"Mobility: Aeonic Empyreals, Augmented Talons, Durable Talons, Durable Trackers, Empyreal, Empyreals, Equipoise, Reinforced Talons, Resilient Talons, Talons, Trackers",
+					"Body: Augmented Jerkin, Bandolier, Berserker, Brigandine, Double Bandolier, Durable Hyrst, Durable Jerkin, Frenzied Berserker, Hyrst, Jerkin, Reinforced Jerkin, Resilient Jerkin",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				],
+				"Wildfire|main": [
+					"Wildfire items",
+					"Main: Aerolith Repeater, Arblast, Bolt Thrower, Bombard, Compound Repeater, Dragoon, Jansky Repeater, Kantikoy Repeater, Needlebow, Redshift Repeater, Repeater, Shotgun, Soidal Repeater, Stonebow, Tektite Repeater"
+				],
+				"Wildfire|second": [
+					"Wildfire items",
+					"Second: Cluster, Contrived Frag, Frag, Hydra, Improved Frag, Proxies, Reforged Frag, Swarm Cluster, Synthetic Frag, Tripwires, Unstable Frag"
+				],
+				"Wildfire|special": [
+					"Wildfire items",
+					"Special: Blast, Empowered Blast, Fireform, Forceful Blast, Furious Blast, Scattered Blast, Voracious Blast, Withering Blast, Zealous Blast"
+				],
+				"Wildfire|mobility": [
+					"Wildfire items",
+					"Mobility: Aeonic Empyreals, Augmented Talons, Durable Talons, Durable Trackers, Empyreal, Empyreals, Equipoise, Reinforced Talons, Resilient Talons, Talons, Trackers"
+				],
+				"Wildfire|body": [
+					"Wildfire items",
+					"Body: Augmented Jerkin, Bandolier, Berserker, Brigandine, Double Bandolier, Durable Hyrst, Durable Jerkin, Frenzied Berserker, Hyrst, Jerkin, Reinforced Jerkin, Resilient Jerkin"
+				],
+				"Wildfire|implant": [
+					"Wildfire items",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				],
+				"Duskwing|": [
+					"Duskwing items",
+					"Main: Baetyl, Balefire Skein, Berylblade Skein, Cobalt Skein, Motley, Nacre Skein, Needlebow, Polychrome Skein, Sapphire Skein, Skein, Skyfire Skein, Stonebow, Vitreous Skein",
+					"Second: Aesc, Biting Aesc, Falcate Aesc, Gnawing Aesc, Haunting Aesc, Keen Aesc, Kulbeda, Kunai, Radiant Aesc, Violet Aesc",
+					"Special: Abiding Warp, Acrotic Warp, Aeon Warp, Beloid Warp, Daedal Warp, Mimic, Mirrored Warp, Residual Warp, Tacent Warp, Warp",
+					"Mobility: Aeonic Empyreals, Augmented Trackers, Empyreals, Reinforced Trackers, Resilient Trackers",
+					"Body: Augmented Hyrst, Bandolier, Berserker, Double Bandolier, Frenzied Berserker, Reinforced Hyrst, Resilient Hyrst",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				],
+				"Duskwing|main": [
+					"Duskwing items",
+					"Main: Baetyl, Balefire Skein, Berylblade Skein, Cobalt Skein, Motley, Nacre Skein, Needlebow, Polychrome Skein, Sapphire Skein, Skein, Skyfire Skein, Stonebow, Vitreous Skein"
+				],
+				"Duskwing|second": [
+					"Duskwing items",
+					"Second: Aesc, Biting Aesc, Falcate Aesc, Gnawing Aesc, Haunting Aesc, Keen Aesc, Kulbeda, Kunai, Radiant Aesc, Violet Aesc"
+				],
+				"Duskwing|special": [
+					"Duskwing items",
+					"Special: Abiding Warp, Acrotic Warp, Aeon Warp, Beloid Warp, Daedal Warp, Mimic, Mirrored Warp, Residual Warp, Tacent Warp, Warp"
+				],
+				"Duskwing|mobility": [
+					"Duskwing items",
+					"Mobility: Aeonic Empyreals, Augmented Trackers, Empyreals, Reinforced Trackers, Resilient Trackers"
+				],
+				"Duskwing|body": [
+					"Duskwing items",
+					"Body: Augmented Hyrst, Bandolier, Berserker, Double Bandolier, Frenzied Berserker, Reinforced Hyrst, Resilient Hyrst"
+				],
+				"Duskwing|implant": [
+					"Duskwing items",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				],
+				"Ironclad|": [
+					"Ironclad items",
+					"Main: Adjudicator, Baculus, Baleful Sledge, Corrupt Sledge, Cruel Sledge, Lancet, Preceptor, Quaestor, Sinful Sledge, Sledge, Vengeful Sledge",
+					"Second: Burner, Caustic Kyeser, Diabolical Kyeser, Hotfoot, Insidious Kyeser, Irascent Kyeser, Kyeser, Locust, Nefarious Kyeser, Swarmer, Triad",
+					"Special: Annealed Mantlet, Banded Mantlet, Eternal Mantlet, Fortified Mantlet, Mantlet, Relentless Mantlet",
+					"Mobility: Augmented Sabatons, Boosters, Durable Sabatons, Gliders, Overloaded Boosters, Reinforced Sabatons, Resilient Sabatons, Sabatons, Spiked Stompers, Stompers, Volatile Gliders",
+					"Body: Augmented Plating, Bandolier, Double Bandolier, Durable Plating, Frenzied Berserker, Plating, Reinforced Plating, Resilient Plating",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				],
+				"Ironclad|main": [
+					"Ironclad items",
+					"Main: Adjudicator, Baculus, Baleful Sledge, Corrupt Sledge, Cruel Sledge, Lancet, Preceptor, Quaestor, Sinful Sledge, Sledge, Vengeful Sledge"
+				],
+				"Ironclad|second": [
+					"Ironclad items",
+					"Second: Burner, Caustic Kyeser, Diabolical Kyeser, Hotfoot, Insidious Kyeser, Irascent Kyeser, Kyeser, Locust, Nefarious Kyeser, Swarmer, Triad"
+				],
+				"Ironclad|special": [
+					"Ironclad items",
+					"Special: Annealed Mantlet, Banded Mantlet, Eternal Mantlet, Fortified Mantlet, Mantlet, Relentless Mantlet"
+				],
+				"Ironclad|mobility": [
+					"Ironclad items",
+					"Mobility: Augmented Sabatons, Boosters, Durable Sabatons, Gliders, Overloaded Boosters, Reinforced Sabatons, Resilient Sabatons, Sabatons, Spiked Stompers, Stompers, Volatile Gliders"
+				],
+				"Ironclad|body": [
+					"Ironclad items",
+					"Body: Augmented Plating, Bandolier, Double Bandolier, Durable Plating, Frenzied Berserker, Plating, Reinforced Plating, Resilient Plating"
+				],
+				"Ironclad|implant": [
+					"Ironclad items",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				],
+				"Fabricator|": [
+					"Fabricator items",
+					"Main: Dancer, Darkstar Dancer, Deepfire Dancer, Direfall Dancer, Everdawn Dancer, Fellwhip Dancer, Gavotte, Quickstep, Telson, Trinity, Volta",
+					"Second: Antiphon, Blasphemous Antiphon, Defiant Antiphon, Invidious Antiphon, Mangonel, Mocking Antiphon, Profane Antiphon, Scorpion, Silent Antiphon, Whispered Antiphon",
+					"Special: Blink, Composite Macron, Devoted Macron, Inveterate Macron, Macron, Mechanized Macron, Protracted Macron, Recalcitant Macron, Skiff",
+					"Mobility: Augmented Valenki, Boosters, Durable Valenki, Gliders, Lightfoot, Overloaded Boosters, Reinforced Valenki, Resilient Valenki, Valenki, Volatile Gliders",
+					"Body: Augmented Woven, Bandolier, Blockers, Double Bandolier, Durable Woven, Enlarged Blockers, Enraged Blockers, Reinforced Woven, Resilient Woven, Woven",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				],
+				"Fabricator|main": [
+					"Fabricator items",
+					"Main: Dancer, Darkstar Dancer, Deepfire Dancer, Direfall Dancer, Everdawn Dancer, Fellwhip Dancer, Gavotte, Quickstep, Telson, Trinity, Volta"
+				],
+				"Fabricator|second": [
+					"Fabricator items",
+					"Second: Antiphon, Blasphemous Antiphon, Defiant Antiphon, Invidious Antiphon, Mangonel, Mocking Antiphon, Profane Antiphon, Scorpion, Silent Antiphon, Whispered Antiphon"
+				],
+				"Fabricator|special": [
+					"Fabricator items",
+					"Special: Blink, Composite Macron, Devoted Macron, Inveterate Macron, Macron, Mechanized Macron, Protracted Macron, Recalcitant Macron, Skiff"
+				],
+				"Fabricator|mobility": [
+					"Fabricator items",
+					"Mobility: Augmented Valenki, Boosters, Durable Valenki, Gliders, Lightfoot, Overloaded Boosters, Reinforced Valenki, Resilient Valenki, Valenki, Volatile Gliders"
+				],
+				"Fabricator|body": [
+					"Fabricator items",
+					"Body: Augmented Woven, Bandolier, Blockers, Double Bandolier, Durable Woven, Enlarged Blockers, Enraged Blockers, Reinforced Woven, Resilient Woven, Woven"
+				],
+				"Fabricator|implant": [
+					"Fabricator items",
+					"Implant: Armites, Bellites, Calites, Delites, Emites, Exites, Firites, Inferior Armites, Inferior Bellites, Inferior Calites, Inferior Delites, Inferior Emites, Inferior Firites, Inferior Salites, Inferior Ultrites, Inferior Velites, Salites, Superior Armites, Superior Bellites, Superior Calites, Superior Delites, Superior Emites, Superior Exites, Superior Firites, Superior Salites, Superior Ultrites, Superior Velites, Ultrites, Velites"
+				]
+			},
+			"aliases": {
+				"shotgun": "shotgun",
+				"protracted_macron": "protracted_macron",
+				"antiphon": "antiphon",
+				"deepfire_dancer": "deepfire_dancer",
+				"defiant_antiphon": "defiant_antiphon",
+				"trinity": "trinity",
+				"whispered_antiphon": "whispered_antiphon",
+				"gavotte": "gavotte",
+				"quickstep": "quickstep",
+				"everdawn_dancer": "everdawn_dancer",
+				"fellwhip_dancer": "fellwhip_dancer",
+				"darkstar_dancer": "darkstar_dancer",
+				"invidious_antiphon": "invidious_antiphon",
+				"mocking_antiphon": "mocking_antiphon",
+				"profane_antiphon": "profane_antiphon",
+				"recalcitant_macron": "recalcitant_macron",
+				"inveterate_macron": "inveterate_macron",
+				"composite_macron": "composite_macron",
+				"telson": "telson",
+				"direfall_dancer": "direfall_dancer",
+				"volta": "volta",
+				"blasphemous_antiphon": "blasphemous_antiphon",
+				"scorpion": "scorpion",
+				"devoted_macron": "devoted_macron",
+				"skiff": "skiff",
+				"blink": "blink",
+				"dancer": "dancer",
+				"macron": "macron",
+				"mangonel": "mangonel",
+				"silent_antiphon": "silent_antiphon",
+				"mechanized_macron": "mechanized_macron",
+				"woven": "woven",
+				"durable_woven": "durable_woven",
+				"enraged_blockers": "enraged_blockers",
+				"augmented_woven": "augmented_woven",
+				"reinforced_woven": "reinforced_woven",
+				"resilient_woven": "resilient_woven",
+				"enlarged_blockers": "enlarged_blockers",
+				"blockers": "blockers",
+				"soidal_repeater": "soidal_repeater",
+				"soidal": "soidal_repeater",
+				"s_repeater": "soidal_repeater",
+				"srepeater": "soidal_repeater",
+				"jansky_repeater": "jansky_repeater",
+				"jansky": "jansky_repeater",
+				"j_repeater": "jansky_repeater",
+				"jrepeater": "jansky_repeater",
+				"blast": "blast",
+				"frag": "frag",
+				"inferior_armites": "inferior_armites",
+				"inferior_bellites": "inferior_bellites",
+				"inferior_calites": "inferior_calites",
+				"inferior_delites": "inferior_delites",
+				"inferior_emites": "inferior_emites",
+				"inferior_firites": "inferior_firites",
+				"inferior_salites": "inferior_salites",
+				"inferior_velites": "inferior_velites",
+				"inferior_ultrites": "inferior_ultrites",
+				"armites": "armites",
+				"bellites": "bellites",
+				"calites": "calites",
+				"delites": "delites",
+				"emites": "emites",
+				"exites": "exites",
+				"firites": "firites",
+				"salites": "salites",
+				"velites": "velites",
+				"ultrites": "ultrites",
+				"superior_armites": "superior_armites",
+				"superior_bellites": "superior_bellites",
+				"superior_calites": "superior_calites",
+				"superior_delites": "superior_delites",
+				"superior_emites": "superior_emites",
+				"superior_exites": "superior_exites",
+				"superior_firites": "superior_firites",
+				"superior_salites": "superior_salites",
+				"superior_velites": "superior_velites",
+				"superior_ultrites": "superior_ultrites",
+				"repeater": "repeater",
+				"starter_repeater": "repeater",
+				"kantikoy_repeater": "kantikoy_repeater",
+				"kantikoy": "kantikoy_repeater",
+				"k_repeater": "kantikoy_repeater",
+				"krepeater": "kantikoy_repeater",
+				"compound_repeater": "compound_repeater",
+				"compound": "compound_repeater",
+				"redshift_repeater": "redshift_repeater",
+				"redshift": "redshift_repeater",
+				"tektite_repeater": "tektite_repeater",
+				"tektite": "tektite_repeater",
+				"aerolith_repeater": "aerolith_repeater",
+				"aerolith": "aerolith_repeater",
+				"bolt_thrower": "bolt_thrower",
+				"bolt": "bolt_thrower",
+				"bthrower": "bolt_thrower",
+				"needlebow": "needlebow",
+				"needle_bow": "needlebow",
+				"nbow": "needlebow",
+				"stonebow": "stonebow",
+				"stone_bow": "stonebow",
+				"arblast": "arblast",
+				"ar_blast": "arblast",
+				"arblast1": "arblast",
+				"dragoon": "dragoon",
+				"arblast2": "dragoon",
+				"bombard": "bombard",
+				"bomb": "bombard",
+				"arblast3": "bombard",
+				"improved_frag": "improved_frag",
+				"improved": "improved_frag",
+				"ifrag": "improved_frag",
+				"contrived_frag": "contrived_frag",
+				"contrived": "contrived_frag",
+				"synthetic_frag": "synthetic_frag",
+				"synthetic": "synthetic_frag",
+				"reforged_frag": "reforged_frag",
+				"reforged": "reforged_frag",
+				"unstable_frag": "unstable_frag",
+				"unstable": "unstable_frag",
+				"cluster": "cluster",
+				"cluster_bomb": "cluster",
+				"swarm_cluster": "swarm_cluster",
+				"swarm": "swarm_cluster",
+				"scluster": "swarm_cluster",
+				"proxies": "proxies",
+				"proxy": "proxies",
+				"proximity_mine": "proxies",
+				"proximity_mines": "proxies",
+				"tripwires": "tripwires",
+				"tripwire": "tripwires",
+				"trip_wires": "tripwires",
+				"twire": "tripwires",
+				"hydra": "hydra",
+				"empowered_blast": "empowered_blast",
+				"empowered": "empowered_blast",
+				"eblast": "empowered_blast",
+				"withering_blast": "withering_blast",
+				"withering": "withering_blast",
+				"voracious_blast": "voracious_blast",
+				"voracious": "voracious_blast",
+				"zealous_blast": "zealous_blast",
+				"zealous": "zealous_blast",
+				"furious_blast": "furious_blast",
+				"furious": "furious_blast",
+				"forceful_blast": "forceful_blast",
+				"forceful": "forceful_blast",
+				"fblast": "forceful_blast",
+				"scattered_blast": "scattered_blast",
+				"scattered": "scattered_blast",
+				"sblast": "scattered_blast",
+				"fireform": "fireform",
+				"fire_form": "fireform",
+				"ffblast": "fireform",
+				"equipoise": "equipoise",
+				"empyreal": "empyreal",
+				"legacy_empyreal": "empyreal",
+				"talons": "talons",
+				"durable_talons": "durable_talons",
+				"augmented_talons": "augmented_talons",
+				"reinforced_talons": "reinforced_talons",
+				"resilient_talons": "resilient_talons",
+				"trackers": "trackers",
+				"durable_trackers": "durable_trackers",
+				"empyreals": "empyreals",
+				"empyreal_boots": "empyreals",
+				"aeonic_empyreals": "aeonic_empyreals",
+				"aeonic": "aeonic_empyreals",
+				"aeonic_empyreal": "aeonic_empyreals",
+				"jerkin": "jerkin",
+				"durable_jerkin": "durable_jerkin",
+				"augmented_jerkin": "augmented_jerkin",
+				"reinforced_jerkin": "reinforced_jerkin",
+				"resilient_jerkin": "resilient_jerkin",
+				"hyrst": "hyrst",
+				"durable_hyrst": "durable_hyrst",
+				"wyhyrst": "durable_hyrst",
+				"brigandine": "brigandine",
+				"brig": "brigandine",
+				"bandolier": "bandolier",
+				"double_bandolier": "double_bandolier",
+				"double_band": "double_bandolier",
+				"berserker": "berserker",
+				"frenzied_berserker": "frenzied_berserker",
+				"frenzied": "frenzied_berserker",
+				"warp": "warp",
+				"acrotic_warp": "acrotic_warp",
+				"acrotic": "acrotic_warp",
+				"mirrored_warp": "mirrored_warp",
+				"mirror": "mirrored_warp",
+				"mimic": "mimic",
+				"abiding_warp": "abiding_warp",
+				"abiding": "abiding_warp",
+				"residual_warp": "residual_warp",
+				"residual": "residual_warp",
+				"rwarp": "residual_warp",
+				"beloid_warp": "beloid_warp",
+				"beloid": "beloid_warp",
+				"daedal_warp": "daedal_warp",
+				"daedal": "daedal_warp",
+				"aeon_warp": "aeon_warp",
+				"aeon": "aeon_warp",
+				"tacent_warp": "tacent_warp",
+				"tacent": "tacent_warp",
+				"skein": "skein",
+				"nacre_skein": "nacre_skein",
+				"nacre": "nacre_skein",
+				"cobalt_skein": "cobalt_skein",
+				"cobalt": "cobalt_skein",
+				"sapphire_skein": "sapphire_skein",
+				"sapphire": "sapphire_skein",
+				"berylblade_skein": "berylblade_skein",
+				"berylblade": "berylblade_skein",
+				"vitreous_skein": "vitreous_skein",
+				"vitreous": "vitreous_skein",
+				"motley": "motley",
+				"polychrome_skein": "polychrome_skein",
+				"polychrome": "polychrome_skein",
+				"pskein": "polychrome_skein",
+				"balefire_skein": "balefire_skein",
+				"balefire": "balefire_skein",
+				"bskein": "balefire_skein",
+				"skyfire_skein": "skyfire_skein",
+				"skyfire": "skyfire_skein",
+				"kunai": "kunai",
+				"kulbeda": "kulbeda",
+				"sledge": "sledge",
+				"quaestor": "quaestor",
+				"adjudicator": "adjudicator",
+				"kyeser": "kyeser",
+				"locust": "locust",
+				"swarmer": "swarmer",
+				"triad": "triad",
+				"overloaded_boosters": "overloaded_boosters",
+				"overloaded": "overloaded_boosters",
+				"overloaded_booster": "overloaded_boosters",
+				"boosters": "boosters",
+				"booster": "boosters",
+				"mantlet": "mantlet",
+				"relentless_mantlet": "relentless_mantlet",
+				"relentless": "relentless_mantlet",
+				"fortified_mantlet": "fortified_mantlet",
+				"fortified": "fortified_mantlet",
+				"banded_mantlet": "banded_mantlet",
+				"banded": "banded_mantlet",
+				"annealed_mantlet": "annealed_mantlet",
+				"annealed": "annealed_mantlet",
+				"eternal_mantlet": "eternal_mantlet",
+				"eternal": "eternal_mantlet",
+				"aesc": "aesc",
+				"durable_plating": "durable_plating",
+				"volatile_gliders": "volatile_gliders",
+				"burner": "burner",
+				"baetyl": "baetyl",
+				"preceptor": "preceptor",
+				"baculus": "baculus",
+				"lightfoot": "lightfoot",
+				"falcate_aesc": "falcate_aesc",
+				"keen_aesc": "keen_aesc",
+				"violet_aesc": "violet_aesc",
+				"vengeful_sledge": "vengeful_sledge",
+				"sinful_sledge": "sinful_sledge",
+				"baleful_sledge": "baleful_sledge",
+				"caustic_kyeser": "caustic_kyeser",
+				"insidious_kyeser": "insidious_kyeser",
+				"nefarious_kyeser": "nefarious_kyeser",
+				"augmented_trackers": "augmented_trackers",
+				"augmented_sabatons": "augmented_sabatons",
+				"augmented_valenki": "augmented_valenki",
+				"radiant_aesc": "radiant_aesc",
+				"corrupt_sledge": "corrupt_sledge",
+				"diabolical_kyeser": "diabolical_kyeser",
+				"augmented_plating": "augmented_plating",
+				"resilient_plating": "resilient_plating",
+				"augmented_hyrst": "augmented_hyrst",
+				"reinforced_hyrst": "reinforced_hyrst",
+				"resilient_hyrst": "resilient_hyrst",
+				"reinforced_trackers": "reinforced_trackers",
+				"resilient_trackers": "resilient_trackers",
+				"durable_sabatons": "durable_sabatons",
+				"reinforced_sabatons": "reinforced_sabatons",
+				"resilient_sabatons": "resilient_sabatons",
+				"spiked_stompers": "spiked_stompers",
+				"durable_valenki": "durable_valenki",
+				"reinforced_valenki": "reinforced_valenki",
+				"resilient_valenki": "resilient_valenki",
+				"plating": "plating",
+				"cruel_sledge": "cruel_sledge",
+				"biting_aesc": "biting_aesc",
+				"sabatons": "sabatons",
+				"irascent_kyeser": "irascent_kyeser",
+				"valenki": "valenki",
+				"gnawing_aesc": "gnawing_aesc",
+				"reinforced_plating": "reinforced_plating",
+				"haunting_aesc": "haunting_aesc",
+				"lancet": "lancet",
+				"hotfoot": "hotfoot",
+				"gliders": "gliders",
+				"stompers": "stompers"
+			},
+			"item_lines": {
+				"abiding_warp": [
+					"Abiding Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 30 - 40, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"acrotic_warp": [
+					"Acrotic Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 30 - 40, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"adjudicator": [
+					"Adjudicator (Main, implemented)",
+					"Base: Slot: Main, Damage: 45 - 85, Plinks: 3",
+					"Modifiers: Armor Piercing, Extra Hit, Knockback Resist, Plinks, Speed"
+				],
+				"aeon_warp": [
+					"Aeon Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 50 - 70, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"aeonic_empyreals": [
+					"Aeonic Empyreals (Mobility, implemented)",
+					"Base: Slot: Mobility, Air Jumps: 2",
+					"Modifiers: Armor, Base Crit Chance, Base Crit Damage, Jump Height, Movement Speed"
+				],
+				"aerolith_repeater": [
+					"Aerolith Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 14 - 16, Speed: 300, Lifetime: 256, Range: 375",
+					"Modifiers: Armor Piercing, Bounce, Damage, Explosive, Penetrating, Precision, Range, Shots"
+				],
+				"aesc": [
+					"Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 15 - 25, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"annealed_mantlet": [
+					"Annealed Mantlet (Special, implemented)",
+					"Base: Slot: Special, Damage: 80 - 95, Speed: 140, Acceleration: 40, Armor: 16",
+					"Modifiers: Acceleration, Knockback Resist, Reflect, Speed"
+				],
+				"antiphon": [
+					"Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 25 - 35, Lifetime: 4500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"arblast": [
+					"Arblast (Main, implemented)",
+					"Base: Slot: Main, Damage: 8 - 18, Speed: 160, Lifetime: 360, Range: 225, Shots: 6",
+					"Modifiers: Armor Piercing, Bounce, Explosive Ammo, Penetrating, Quick Shot, Range, Shots"
+				],
+				"armites": [
+					"Armites (Implant, implemented)",
+					"Base: Slot: Implant, Armor: +20",
+					"Modifiers: none documented"
+				],
+				"augmented_hyrst": [
+					"Augmented Hyrst (Body, implemented)",
+					"Base: Slot: Body, Armor: 6, Movement Speed: 5",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"augmented_jerkin": [
+					"Augmented Jerkin (Body, implemented)",
+					"Base: Slot: Body, Armor: 15, Movement Speed: -2",
+					"Modifiers: Base Crit Chance, Damage, Movement Speed"
+				],
+				"augmented_plating": [
+					"Augmented Plating (Body, implemented)",
+					"Base: Slot: Body, Armor: 24, Movement Speed: -4",
+					"Modifiers: Damage, Movement Speed"
+				],
+				"augmented_sabatons": [
+					"Augmented Sabatons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 12",
+					"Modifiers: Damage, Jump Height, Movement Speed"
+				],
+				"augmented_talons": [
+					"Augmented Talons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 9",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Jump Height, Movement Speed"
+				],
+				"augmented_trackers": [
+					"Augmented Trackers (Mobility, implemented)",
+					"Base: Slot: Mobility, Movement Speed: 9, Base Crit Chance: +1.5%",
+					"Modifiers: Base Crit Damage, Damage, Jump Height"
+				],
+				"augmented_valenki": [
+					"Augmented Valenki (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 6, Movement Speed: 10",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"augmented_woven": [
+					"Augmented Woven (Body, implemented)",
+					"Base: Slot: Body, Armor: 9, Movement Speed: 5",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"baculus": [
+					"Baculus (Main, implemented)",
+					"Base: Slot: Main, Damage: 50 - 70, Speed: 240",
+					"Modifiers: Armor Piercing, Knockback Resist, Simultaneous, Speed"
+				],
+				"baetyl": [
+					"Baetyl (Main, implemented)",
+					"Base: Slot: Main, Damage: 70 - 100, Lifetime: 800, Range: 120",
+					"Modifiers: Crit Chance, Crit Damage, Range, Simultaneous"
+				],
+				"balefire_skein": [
+					"Balefire Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 15 - 25, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Extra Hit, Spin Time"
+				],
+				"baleful_sledge": [
+					"Baleful Sledge (Main, implemented)",
+					"Base: Slot: Main, Damage: 110 - 210",
+					"Modifiers: Armor Piercing, Crit Chance, Crit Damage, Extra Hit, Knockback Resist, Speed"
+				],
+				"banded_mantlet": [
+					"Banded Mantlet (Special, implemented)",
+					"Base: Slot: Special, Damage: 65 - 85, Speed: 140, Acceleration: 40, Armor: 12",
+					"Modifiers: Acceleration, Knockback Resist, Reflect, Speed"
+				],
+				"bandolier": [
+					"Bandolier (Body, implemented)",
+					"Base: Slot: Body, Ammo Multiplier: +1x",
+					"Modifiers: Max Ammo"
+				],
+				"bellites": [
+					"Bellites (Implant, implemented)",
+					"Base: Slot: Implant, Damage Bonus: +40%",
+					"Modifiers: none documented"
+				],
+				"beloid_warp": [
+					"Beloid Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 35 - 50, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"berserker": [
+					"Berserker (Body, implemented)",
+					"Base: Slot: Body, Damage: +40%, Armor: -20",
+					"Modifiers: Armor, Damage"
+				],
+				"berylblade_skein": [
+					"Berylblade Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 55 - 70, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Extra Hit, Leech, Spin Time"
+				],
+				"biting_aesc": [
+					"Biting Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 30 - 40, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"blasphemous_antiphon": [
+					"Blasphemous Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 75 - 85, Lifetime: 5500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"blast": [
+					"Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 10 - 20, Lifetime: 500, Blasts: 2",
+					"Modifiers: none documented"
+				],
+				"blink": [
+					"Blink (Special, implemented)",
+					"Base: Slot: Special, Damage: 40 - 50, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"blockers": [
+					"Blockers (Body, implemented)",
+					"Base: Slot: Body, Blockers: 2",
+					"Modifiers: Blockers"
+				],
+				"bolt_thrower": [
+					"Bolt Thrower (Main, implemented)",
+					"Base: Slot: Main, Damage: 60 - 80, Speed: 140, Lifetime: 640, Range: 375",
+					"Modifiers: Armor Piercing, Bounce, Damage, Explosive, Penetrating, Range"
+				],
+				"bombard": [
+					"Bombard (Main, implemented)",
+					"Base: Slot: Main, Damage: 16 - 26, Speed: 160, Lifetime: 360, Range: 225, Shots: 8",
+					"Modifiers: Armor Piercing, Bounce, Explosive Ammo, Penetrating, Quick Shot, Range, Shots"
+				],
+				"boosters": [
+					"Boosters (Mobility, implemented)",
+					"Base: Slot: Mobility",
+					"Modifiers: Armor, Jump Height, Movement Speed"
+				],
+				"brigandine": [
+					"Brigandine (Body, implemented)",
+					"Base: Slot: Body",
+					"Modifiers: none documented"
+				],
+				"burner": [
+					"Burner (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 10 - 30, Explosion Damage: 6 - 14, Acceleration: 40",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Missiles, Seeking, Trisected"
+				],
+				"calites": [
+					"Calites (Implant, implemented)",
+					"Base: Slot: Implant, Max Ammo: +4",
+					"Modifiers: none documented"
+				],
+				"caustic_kyeser": [
+					"Caustic Kyeser (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 50 - 75, Explosion Damage: 80 - 120, Acceleration: 40",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Seeking, Trisected"
+				],
+				"cluster": [
+					"Cluster (Second, implemented)",
+					"Base: Slot: Second, Damage: 50 - 75, Bombs: 3",
+					"Modifiers: Armor Piercing, Barbed, Bombs, Incendiary, Max Ammo, Trisected"
+				],
+				"cobalt_skein": [
+					"Cobalt Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 35 - 50, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Extra Hit, Leech, Spin Time"
+				],
+				"composite_macron": [
+					"Composite Macron (Special, implemented)",
+					"Base: Slot: Special, Damage: 35 - 50, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"compound_repeater": [
+					"Compound Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 8 - 10, Speed: 300, Lifetime: 256, Range: 375",
+					"Modifiers: Armor Piercing, Bounce, Damage, Explosive, Penetrating, Precision, Range, Shots"
+				],
+				"contrived_frag": [
+					"Contrived Frag (Second, implemented)",
+					"Base: Slot: Second, Damage: 80 - 120",
+					"Modifiers: Ammo, Armor, Damage, Incendiary, Trisected"
+				],
+				"corrupt_sledge": [
+					"Corrupt Sledge (Main, implemented)",
+					"Base: Slot: Main, Damage: 130 - 250",
+					"Modifiers: Armor Piercing, Crit Chance, Crit Damage, Extra Hit, Knockback Resist, Speed"
+				],
+				"cruel_sledge": [
+					"Cruel Sledge (Main, implemented)",
+					"Base: Slot: Main, Damage: 50 - 90",
+					"Modifiers: Armor Piercing, Crit Chance, Crit Damage, Extra Hit, Knockback Resist, Speed"
+				],
+				"daedal_warp": [
+					"Daedal Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 45 - 60, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"dancer": [
+					"Dancer (Main, implemented)",
+					"Base: Slot: Main, Damage: 4 - 8, Lifetime: 1000, Cycle Time: 150",
+					"Modifiers: none documented"
+				],
+				"darkstar_dancer": [
+					"Darkstar Dancer (Main, implemented)",
+					"Base: Slot: Main, Damage: 16 - 20, Lifetime: 1000, Cycle Time: 150",
+					"Modifiers: Crit Chance, Crit Damage, Cycle Time, Range, Seeking"
+				],
+				"deepfire_dancer": [
+					"Deepfire Dancer (Main, implemented)",
+					"Base: Slot: Main, Damage: 7 - 11, Lifetime: 1000, Cycle Time: 150",
+					"Modifiers: Crit Chance, Crit Damage, Cycle Time, Range, Seeking"
+				],
+				"defiant_antiphon": [
+					"Defiant Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 35 - 45, Lifetime: 5500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"delites": [
+					"Delites (Implant, implemented)",
+					"Base: Slot: Implant, Crit Chance: +12%",
+					"Modifiers: none documented"
+				],
+				"devoted_macron": [
+					"Devoted Macron (Special, implemented)",
+					"Base: Slot: Special, Damage: 40 - 55, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"diabolical_kyeser": [
+					"Diabolical Kyeser (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 85 - 110, Explosion Damage: 140 - 180, Acceleration: 40",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Seeking, Trisected"
+				],
+				"direfall_dancer": [
+					"Direfall Dancer (Main, implemented)",
+					"Base: Slot: Main, Damage: 19 - 23, Lifetime: 1000, Cycle Time: 150",
+					"Modifiers: Crit Chance, Crit Damage, Cycle Time, Range, Seeking"
+				],
+				"double_bandolier": [
+					"Double Bandolier (Body, implemented)",
+					"Base: Slot: Body, Ammo Multiplier: +2x",
+					"Modifiers: Max Ammo"
+				],
+				"dragoon": [
+					"Dragoon (Main, implemented)",
+					"Base: Slot: Main, Damage: 12 - 22, Speed: 160, Lifetime: 360, Range: 225, Shots: 7",
+					"Modifiers: Armor Piercing, Bounce, Explosive Ammo, Penetrating, Quick Shot, Range, Shots"
+				],
+				"durable_hyrst": [
+					"Durable Hyrst (Body, implemented)",
+					"Base: Slot: Body, Armor: 4, Movement Speed: 4",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"durable_jerkin": [
+					"Durable Jerkin (Body, implemented)",
+					"Base: Slot: Body, Armor: 10, Movement Speed: -2",
+					"Modifiers: Base Crit Chance, Damage, Movement Speed"
+				],
+				"durable_plating": [
+					"Durable Plating (Body, implemented)",
+					"Base: Slot: Body, Armor: 16, Movement Speed: -4",
+					"Modifiers: Damage, Movement Speed"
+				],
+				"durable_sabatons": [
+					"Durable Sabatons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 8",
+					"Modifiers: Damage, Jump Height, Movement Speed"
+				],
+				"durable_talons": [
+					"Durable Talons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 6",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Jump Height, Movement Speed"
+				],
+				"durable_trackers": [
+					"Durable Trackers (Mobility, implemented)",
+					"Base: Slot: Mobility, Movement Speed: 6, Base Crit Chance: +1%",
+					"Modifiers: Base Crit Damage, Damage, Jump Height"
+				],
+				"durable_valenki": [
+					"Durable Valenki (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 4, Movement Speed: 7",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"durable_woven": [
+					"Durable Woven (Body, implemented)",
+					"Base: Slot: Body, Armor: 6, Movement Speed: 4",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"emites": [
+					"Emites (Implant, implemented)",
+					"Base: Slot: Implant, Jump Height: +20",
+					"Modifiers: none documented"
+				],
+				"empowered_blast": [
+					"Empowered Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 10 - 20, Lifetime: 500, Blasts: 3",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				],
+				"empyreal": [
+					"Empyreal (Mobility, implemented)",
+					"Base: Slot: Mobility",
+					"Modifiers: none documented"
+				],
+				"empyreals": [
+					"Empyreals (Mobility, implemented)",
+					"Base: Slot: Mobility, Air Jumps: 1",
+					"Modifiers: Armor, Jump Height, Movement Speed"
+				],
+				"enlarged_blockers": [
+					"Enlarged Blockers (Body, implemented)",
+					"Base: Slot: Body, Blockers: 2",
+					"Modifiers: Blockers"
+				],
+				"enraged_blockers": [
+					"Enraged Blockers (Body, implemented)",
+					"Base: Slot: Body, Damage: 20 - 40, Blockers: 2",
+					"Modifiers: Blockers"
+				],
+				"equipoise": [
+					"Equipoise (Mobility, implemented)",
+					"Base: Slot: Mobility",
+					"Modifiers: none documented"
+				],
+				"eternal_mantlet": [
+					"Eternal Mantlet (Special, implemented)",
+					"Base: Slot: Special, Damage: 90 - 110, Speed: 140, Acceleration: 40, Armor: 20",
+					"Modifiers: Acceleration, Knockback Resist, Reflect, Speed"
+				],
+				"everdawn_dancer": [
+					"Everdawn Dancer (Main, implemented)",
+					"Base: Slot: Main, Damage: 10 - 14, Lifetime: 1000, Cycle Time: 150",
+					"Modifiers: Crit Chance, Crit Damage, Cycle Time, Range, Seeking"
+				],
+				"exites": [
+					"Exites (Implant, implemented)",
+					"Base: Slot: Implant, Air Jump: +1",
+					"Modifiers: none documented"
+				],
+				"falcate_aesc": [
+					"Falcate Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 40 - 60, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"fellwhip_dancer": [
+					"Fellwhip Dancer (Main, implemented)",
+					"Base: Slot: Main, Damage: 13 - 17, Lifetime: 1000, Cycle Time: 150",
+					"Modifiers: Crit Chance, Crit Damage, Cycle Time, Range, Seeking"
+				],
+				"fireform": [
+					"Fireform (Special, implemented)",
+					"Base: Slot: Special, Damage: 30 - 40, Speed: 50, Lifetime: 500, Blasts: 3",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				],
+				"firites": [
+					"Firites (Implant, implemented)",
+					"Base: Slot: Implant, Knockback Resist: +50%",
+					"Modifiers: none documented"
+				],
+				"forceful_blast": [
+					"Forceful Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 20 - 30, Speed: 50, Lifetime: 500, Blasts: 3",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				],
+				"fortified_mantlet": [
+					"Fortified Mantlet (Special, implemented)",
+					"Base: Slot: Special, Damage: 55 - 70, Speed: 140, Acceleration: 40, Armor: 8",
+					"Modifiers: Acceleration, Knockback Resist, Reflect, Speed"
+				],
+				"frag": [
+					"Frag (Second, implemented)",
+					"Base: Slot: Second, Damage: 40 - 80",
+					"Modifiers: Ammo, Armor, Damage, Incendiary, Trisected"
+				],
+				"frenzied_berserker": [
+					"Frenzied Berserker (Body, implemented)",
+					"Base: Slot: Body, Damage: +60%, Armor: -30, Base Crit Chance: +3%, Base Crit Damage: +1.0x",
+					"Modifiers: Armor, Damage"
+				],
+				"furious_blast": [
+					"Furious Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 30 - 40, Lifetime: 500, Blasts: 3",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				],
+				"gavotte": [
+					"Gavotte (Main, implemented)",
+					"Base: Slot: Main, Damage: 9 - 13, Lifetime: 1000, Cycle Time: 350, Shots: 9",
+					"Modifiers: Cycle Time, Range, Seeking, Shots"
+				],
+				"gliders": [
+					"Gliders (Mobility, implemented)",
+					"Base: Slot: Mobility",
+					"Modifiers: Armor, Jump Height, Movement Speed"
+				],
+				"gnawing_aesc": [
+					"Gnawing Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 25 - 35, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"haunting_aesc": [
+					"Haunting Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 10 - 20, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"hotfoot": [
+					"Hotfoot (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 5 - 25, Explosion Damage: 3 - 7, Acceleration: 40",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Missiles, Seeking, Trisected"
+				],
+				"hydra": [
+					"Hydra (Second, implemented)",
+					"Base: Slot: Second, Damage: 22 - 28, Bombs: 12",
+					"Modifiers: Armor Piercing, Barbed, Bombs, Incendiary, Max Ammo, Trisected"
+				],
+				"hyrst": [
+					"Hyrst (Body, implemented)",
+					"Base: Slot: Body, Armor: 2, Movement Speed: 3",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"improved_frag": [
+					"Improved Frag (Second, implemented)",
+					"Base: Slot: Second, Damage: 60 - 100",
+					"Modifiers: Ammo, Armor, Damage, Incendiary, Trisected"
+				],
+				"inferior_armites": [
+					"Inferior Armites (Implant, implemented)",
+					"Base: Slot: Implant, Armor: +10",
+					"Modifiers: none documented"
+				],
+				"inferior_bellites": [
+					"Inferior Bellites (Implant, implemented)",
+					"Base: Slot: Implant, Damage Bonus: +20%",
+					"Modifiers: none documented"
+				],
+				"inferior_calites": [
+					"Inferior Calites (Implant, implemented)",
+					"Base: Slot: Implant, Max Ammo: +2",
+					"Modifiers: none documented"
+				],
+				"inferior_delites": [
+					"Inferior Delites (Implant, implemented)",
+					"Base: Slot: Implant, Crit Chance: +6%",
+					"Modifiers: none documented"
+				],
+				"inferior_emites": [
+					"Inferior Emites (Implant, implemented)",
+					"Base: Slot: Implant, Jump Height: +10",
+					"Modifiers: none documented"
+				],
+				"inferior_firites": [
+					"Inferior Firites (Implant, implemented)",
+					"Base: Slot: Implant, Knockback Resist: +25%",
+					"Modifiers: none documented"
+				],
+				"inferior_salites": [
+					"Inferior Salites (Implant, implemented)",
+					"Base: Slot: Implant, Max HP: +20",
+					"Modifiers: none documented"
+				],
+				"inferior_ultrites": [
+					"Inferior Ultrites (Implant, implemented)",
+					"Base: Slot: Implant, Damage: +10%, Max HP: +10, Base Crit Chance: +3%, Base Crit Damage:+0.5%, Max Ammo: +1, Armor: +5, Jump Height: +5, Movement speed: +5",
+					"Modifiers: none documented"
+				],
+				"inferior_velites": [
+					"Inferior Velites (Implant, implemented)",
+					"Base: Slot: Implant, Movement Speed: +10",
+					"Modifiers: none documented"
+				],
+				"insidious_kyeser": [
+					"Insidious Kyeser (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 60 - 90, Explosion Damage: 100 - 140, Acceleration: 40",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Seeking, Trisected"
+				],
+				"inveterate_macron": [
+					"Inveterate Macron (Special, implemented)",
+					"Base: Slot: Special, Damage: 30 - 45, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"invidious_antiphon": [
+					"Invidious Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 45 - 55, Lifetime: 5500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"irascent_kyeser": [
+					"Irascent Kyeser (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 40 - 60, Explosion Damage: 60 - 100, Acceleration: 40",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Seeking, Trisected"
+				],
+				"jansky_repeater": [
+					"Jansky Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 6 - 12, Speed: 200, Lifetime: 480, Range: 375",
+					"Modifiers: Armor Piercing, Explosive Ammo, Penetrating, Precise, Range, Shots"
+				],
+				"jerkin": [
+					"Jerkin (Body, implemented)",
+					"Base: Slot: Body, Armor: 5, Movement Speed: -2",
+					"Modifiers: Base Crit Chance, Damage, Movement Speed"
+				],
+				"kantikoy_repeater": [
+					"Kantikoy Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 6 - 8, Speed: 300, Lifetime: 256, Range: 375",
+					"Modifiers: Armor Piercing, Bounce, Damage, Explosive, Penetrating, Precision, Range, Shots"
+				],
+				"keen_aesc": [
+					"Keen Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 55 - 75, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"kulbeda": [
+					"Kulbeda (Second, implemented)",
+					"Base: Slot: Second, Damage: 50 - 70, Speed: 260, Lifetime: 800, Bounce: 3",
+					"Modifiers: Bounce, Crit Chance, Lifetime, Max Ammo, Simultaneous, Speed"
+				],
+				"kunai": [
+					"Kunai (Second, implemented)",
+					"Base: Slot: Second, Damage: 100 - 140, Speed: 260, Lifetime: 1000, Bounce: 4",
+					"Modifiers: Bounce, Crit Chance, Lifetime, Max Ammo, Simultaneous, Speed"
+				],
+				"kyeser": [
+					"Kyeser (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 30 - 50, Explosion Damage: 40 - 80, Acceleration: 40",
+					"Modifiers: none documented"
+				],
+				"lancet": [
+					"Lancet (Main, implemented)",
+					"Base: Slot: Main, Damage: 50 - 70, Speed: 240",
+					"Modifiers: Armor Piercing, Knockback Resist, Simultaneous, Speed"
+				],
+				"lightfoot": [
+					"Lightfoot (Mobility, implemented)",
+					"Base: Slot: Mobility, Gravity: -30%",
+					"Modifiers: Armor, Gravity"
+				],
+				"locust": [
+					"Locust (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 15 - 45, Explosion Damage: 50 - 100, Acceleration: 40, Missiles: 7",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Missiles, Seeking, Trisected"
+				],
+				"macron": [
+					"Macron (Special, implemented)",
+					"Base: Slot: Special, Damage: 20 - 30, Lifetime: 3000",
+					"Modifiers: none documented"
+				],
+				"mangonel": [
+					"Mangonel (Second, implemented)",
+					"Base: Slot: Second, Damage: 75 - 125, Cycle Time: 1250",
+					"Modifiers: Construct Armor, Cycle Time, Penetrating, Quick Shot"
+				],
+				"mantlet": [
+					"Mantlet (Special, implemented)",
+					"Base: Slot: Special, Damage: 30 - 50, Speed: 140, Acceleration: 40, Armor: 2",
+					"Modifiers: none documented"
+				],
+				"mechanized_macron": [
+					"Mechanized Macron (Special, implemented)",
+					"Base: Slot: Special, Damage: 40 - 50, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"mimic": [
+					"Mimic (Special, implemented)",
+					"Base: Slot: Special, Damage: 55 - 70, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"mirrored_warp": [
+					"Mirrored Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 40 - 50, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"mocking_antiphon": [
+					"Mocking Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 55 - 65, Lifetime: 5500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"motley": [
+					"Motley (Main, implemented)",
+					"Base: Slot: Main, Damage: 35 - 55, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Leech, Spin Time"
+				],
+				"nacre_skein": [
+					"Nacre Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 25 - 40, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Extra Hit, Leech, Spin Time"
+				],
+				"needlebow": [
+					"Needlebow (Main, implemented)",
+					"Base: Slot: Main, Damage: 105 - 225, Speed: 450, Lifetime: 256, Range: 450",
+					"Modifiers: Armor Piercing, Bounce, Penetrating, Range"
+				],
+				"nefarious_kyeser": [
+					"Nefarious Kyeser (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 75 - 100, Explosion Damage: 120 - 160, Acceleration: 40",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Seeking, Trisected"
+				],
+				"overloaded_boosters": [
+					"Overloaded Boosters (Mobility, implemented)",
+					"Base: Slot: Mobility",
+					"Modifiers: Armor, Jump Height, Movement Speed"
+				],
+				"plating": [
+					"Plating (Body, implemented)",
+					"Base: Slot: Body, Armor: 8, Movement Speed: -4",
+					"Modifiers: Damage, Movement Speed"
+				],
+				"polychrome_skein": [
+					"Polychrome Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 15 - 35, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Leech, Spin Time"
+				],
+				"preceptor": [
+					"Preceptor (Main, implemented)",
+					"Base: Slot: Main, Damage: 60 - 80, Speed: 160, Lifetime: 400, Shots: 2",
+					"Modifiers: Armor Piercing, Knockback Resist, Lifetime, Speed, Subobjects"
+				],
+				"profane_antiphon": [
+					"Profane Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 65 - 75, Lifetime: 5500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"protracted_macron": [
+					"Protracted Macron (Special, implemented)",
+					"Base: Slot: Special, Damage: 20 - 30, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"proxies": [
+					"Proxies (Second, implemented)",
+					"Base: Slot: Second, Damage: 200 - 275",
+					"Modifiers: Armor Piercing, Barbed, Incendiary, Max Ammo, Trisected"
+				],
+				"quaestor": [
+					"Quaestor (Main, implemented)",
+					"Base: Slot: Main, Damage: 80 - 140, Plinks: 4",
+					"Modifiers: Armor Piercing, Extra Hit, Knockback Resist, Plinks, Speed"
+				],
+				"quickstep": [
+					"Quickstep (Main, implemented)",
+					"Base: Slot: Main, Damage: 6 - 12, Lifetime: 500, Cycle Time: 150",
+					"Modifiers: Crit Chance, Crit Damage, Cycle Time, Range"
+				],
+				"radiant_aesc": [
+					"Radiant Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 85 - 105, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"recalcitant_macron": [
+					"Recalcitant Macron (Special, implemented)",
+					"Base: Slot: Special, Damage: 25 - 40, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"redshift_repeater": [
+					"Redshift Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 10 - 12, Speed: 300, Lifetime: 256, Range: 375",
+					"Modifiers: Armor Piercing, Bounce, Damage, Explosive, Penetrating, Precision, Range, Shots"
+				],
+				"reforged_frag": [
+					"Reforged Frag (Second, implemented)",
+					"Base: Slot: Second, Damage: 120 - 160",
+					"Modifiers: Ammo, Armor, Damage, Incendiary, Trisected"
+				],
+				"reinforced_hyrst": [
+					"Reinforced Hyrst (Body, implemented)",
+					"Base: Slot: Body, Armor: 8, Movement Speed: 6",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"reinforced_jerkin": [
+					"Reinforced Jerkin (Body, implemented)",
+					"Base: Slot: Body, Armor: 20, Movement Speed: -2",
+					"Modifiers: Base Crit Chance, Damage, Movement Speed"
+				],
+				"reinforced_plating": [
+					"Reinforced Plating (Body, implemented)",
+					"Base: Slot: Body, Armor: 32, Movement Speed: -4",
+					"Modifiers: Damage, Movement Speed"
+				],
+				"reinforced_sabatons": [
+					"Reinforced Sabatons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 16",
+					"Modifiers: Damage, Jump Height, Movement Speed"
+				],
+				"reinforced_talons": [
+					"Reinforced Talons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 12",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Jump Height, Movement Speed"
+				],
+				"reinforced_trackers": [
+					"Reinforced Trackers (Mobility, implemented)",
+					"Base: Slot: Mobility, Movement Speed: 12, Base Crit Chance: +2%",
+					"Modifiers: Base Crit Damage, Damage, Jump Height"
+				],
+				"reinforced_valenki": [
+					"Reinforced Valenki (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 8, Movement Speed: 13",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"reinforced_woven": [
+					"Reinforced Woven (Body, implemented)",
+					"Base: Slot: Body, Armor: 12, Movement Speed: 6",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"relentless_mantlet": [
+					"Relentless Mantlet (Special, implemented)",
+					"Base: Slot: Special, Damage: 40 - 60, Speed: 140, Acceleration: 40, Armor: 4",
+					"Modifiers: Acceleration, Knockback Resist, Reflect, Speed"
+				],
+				"repeater": [
+					"Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 3 - 5, Speed: 300, Lifetime: 480, Range: 300",
+					"Modifiers: Armor Piercing, Bounce, Damage, Explosive, Penetrating, Precision, Range, Shots"
+				],
+				"residual_warp": [
+					"Residual Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 20 - 30, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"resilient_hyrst": [
+					"Resilient Hyrst (Body, implemented)",
+					"Base: Slot: Body, Armor: 10, Movement Speed: 7",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"resilient_jerkin": [
+					"Resilient Jerkin (Body, implemented)",
+					"Base: Slot: Body, Armor: 25, Movement Speed: -2",
+					"Modifiers: Base Crit Chance, Damage, Movement Speed"
+				],
+				"resilient_plating": [
+					"Resilient Plating (Body, implemented)",
+					"Base: Slot: Body, Armor: 40, Movement Speed: -4",
+					"Modifiers: Damage, Movement Speed"
+				],
+				"resilient_sabatons": [
+					"Resilient Sabatons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 20",
+					"Modifiers: Damage, Jump Height, Movement Speed"
+				],
+				"resilient_talons": [
+					"Resilient Talons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 15",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Jump Height, Movement Speed"
+				],
+				"resilient_trackers": [
+					"Resilient Trackers (Mobility, implemented)",
+					"Base: Slot: Mobility, Movement Speed: 15, Base Crit Chance: +2.5%",
+					"Modifiers: Base Crit Damage, Damage, Jump Height"
+				],
+				"resilient_valenki": [
+					"Resilient Valenki (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 10, Movement Speed: 16",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"resilient_woven": [
+					"Resilient Woven (Body, implemented)",
+					"Base: Slot: Body, Armor: 15, Movement Speed: 7",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"sabatons": [
+					"Sabatons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 4",
+					"Modifiers: Damage, Jump Height, Movement Speed"
+				],
+				"salites": [
+					"Salites (Implant, implemented)",
+					"Base: Slot: Implant, Max HP: +40",
+					"Modifiers: none documented"
+				],
+				"sapphire_skein": [
+					"Sapphire Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 45 - 60, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Extra Hit, Leech, Spin Time"
+				],
+				"scattered_blast": [
+					"Scattered Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 5 - 15, Speed: 30, Lifetime: 800, Blasts: 10",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				],
+				"scorpion": [
+					"Scorpion (Second, implemented)",
+					"Base: Slot: Second, Damage: 115 - 185, Cycle Time: 1250",
+					"Modifiers: Construct Armor, Cycle Time, Penetrating, Quick Shot"
+				],
+				"shotgun": [
+					"Shotgun (Main, implemented)",
+					"Base: Slot: Main, Damage: 6 - 12, Speed: 160, Lifetime: 360, Range: 225, Shots: 5",
+					"Modifiers: none documented"
+				],
+				"silent_antiphon": [
+					"Silent Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 8 - 18, Lifetime: 5500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"sinful_sledge": [
+					"Sinful Sledge (Main, implemented)",
+					"Base: Slot: Main, Damage: 90 - 170",
+					"Modifiers: Armor Piercing, Crit Chance, Crit Damage, Extra Hit, Knockback Resist, Speed"
+				],
+				"skein": [
+					"Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 15 - 30, Spin Time: 600",
+					"Modifiers: none documented"
+				],
+				"skiff": [
+					"Skiff (Special, implemented)",
+					"Base: Slot: Special, Damage: 55 - 80, Lifetime: 3000",
+					"Modifiers: Armor Piercing, Incendiary, Lifetime, Secondary Subobjects, Shielded, Simultaneous"
+				],
+				"skyfire_skein": [
+					"Skyfire Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 8 - 18, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Extra Hit, Spin Time"
+				],
+				"sledge": [
+					"Sledge (Main, implemented)",
+					"Base: Slot: Main, Damage: 30 - 50",
+					"Modifiers: none documented"
+				],
+				"soidal_repeater": [
+					"Soidal Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 11 - 17, Speed: 200, Lifetime: 480, Range: 375",
+					"Modifiers: Armor Piercing, Explosive Ammo, Penetrating, Precise, Range, Shots"
+				],
+				"spiked_stompers": [
+					"Spiked Stompers (Mobility, implemented)",
+					"Base: Slot: Mobility, Damage: +30%, Armor: 4, Base Crit Chance: +1%, Base Crit Damage: +0.2x",
+					"Modifiers: Armor, Damage"
+				],
+				"stompers": [
+					"Stompers (Mobility, implemented)",
+					"Base: Slot: Mobility, Damage: +20%",
+					"Modifiers: Armor, Damage"
+				],
+				"stonebow": [
+					"Stonebow (Main, implemented)",
+					"Base: Slot: Main, Damage: 160 - 240, Speed: 450, Lifetime: 256, Range: 450",
+					"Modifiers: Armor Piercing, Bounce, Penetrating, Range"
+				],
+				"superior_armites": [
+					"Superior Armites (Implant, implemented)",
+					"Base: Slot: Implant, Armor: +30",
+					"Modifiers: none documented"
+				],
+				"superior_bellites": [
+					"Superior Bellites (Implant, implemented)",
+					"Base: Slot: Implant, Damage Bonus: +60%",
+					"Modifiers: none documented"
+				],
+				"superior_calites": [
+					"Superior Calites (Implant, implemented)",
+					"Base: Slot: Implant, Max Ammo: +6",
+					"Modifiers: none documented"
+				],
+				"superior_delites": [
+					"Superior Delites (Implant, implemented)",
+					"Base: Slot: Implant, Crit Chance: +18%",
+					"Modifiers: none documented"
+				],
+				"superior_emites": [
+					"Superior Emites (Implant, implemented)",
+					"Base: Slot: Implant, Jump Height: +30",
+					"Modifiers: none documented"
+				],
+				"superior_exites": [
+					"Superior Exites (Implant, implemented)",
+					"Base: Slot: Implant, Air Jumps: +2",
+					"Modifiers: none documented"
+				],
+				"superior_firites": [
+					"Superior Firites (Implant, implemented)",
+					"Base: Slot: Implant, Knockback Resist: +75%",
+					"Modifiers: none documented"
+				],
+				"superior_salites": [
+					"Superior Salites (Implant, implemented)",
+					"Base: Slot: Implant, Max HP: +60",
+					"Modifiers: none documented"
+				],
+				"superior_ultrites": [
+					"Superior Ultrites (Implant, implemented)",
+					"Base: Slot: Implant, Damage Bonus: +30%, Max HP: +30, Crit Chance: +9%, Base Crit Damage: +1.5x, Max Ammo: +3, Armor: +15, Jump Height: +15, Movement Speed: +15",
+					"Modifiers: none documented"
+				],
+				"superior_velites": [
+					"Superior Velites (Implant, implemented)",
+					"Base: Slot: Implant, Movement Speed: +30",
+					"Modifiers: none documented"
+				],
+				"swarm_cluster": [
+					"Swarm Cluster (Second, implemented)",
+					"Base: Slot: Second, Damage: 18 - 24, Bombs: 10",
+					"Modifiers: Armor Piercing, Barbed, Bombs, Incendiary, Max Ammo, Trisected"
+				],
+				"swarmer": [
+					"Swarmer (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 10 - 30, Explosion Damage: 40 - 80, Acceleration: 40, Missiles: 5",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Missiles, Seeking, Trisected"
+				],
+				"synthetic_frag": [
+					"Synthetic Frag (Second, implemented)",
+					"Base: Slot: Second, Damage: 100 - 140",
+					"Modifiers: Ammo, Armor, Damage, Incendiary, Trisected"
+				],
+				"tacent_warp": [
+					"Tacent Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 60 - 80, Speed: 240, Lifetime: 400",
+					"Modifiers: Air Warp, Crit Chance, Crit Damage, Speed, Time"
+				],
+				"talons": [
+					"Talons (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 3",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Jump Height, Movement Speed"
+				],
+				"tektite_repeater": [
+					"Tektite Repeater (Main, implemented)",
+					"Base: Slot: Main, Damage: 12 - 14, Speed: 300, Lifetime: 256, Range: 375",
+					"Modifiers: Armor Piercing, Bounce, Damage, Explosive, Penetrating, Precision, Range, Shots"
+				],
+				"telson": [
+					"Telson (Main, implemented)",
+					"Base: Slot: Main, Damage: 2 - 4, Lifetime: 1000, Cycle Time: 350, Shots: 12",
+					"Modifiers: Cycle Time, Range, Seeking, Shots"
+				],
+				"trackers": [
+					"Trackers (Mobility, implemented)",
+					"Base: Slot: Mobility, Movement Speed: 3, Base Crit Chance: +0.5%",
+					"Modifiers: Base Crit Damage, Damage, Jump Height"
+				],
+				"triad": [
+					"Triad (Second, implemented)",
+					"Base: Slot: Second, Hit Damage: 8 - 25, Explosion Damage: 30 - 70, Acceleration: 40, Missiles: 3",
+					"Modifiers: Acceleration, Armor Piercing, Max Ammo, Missiles, Seeking, Trisected"
+				],
+				"trinity": [
+					"Trinity (Main, implemented)",
+					"Base: Slot: Main, Damage: 5 - 9, Lifetime: 1000, Cycle Time: 150, Shots: 3",
+					"Modifiers: Crit Chance, Cycle Time, Range, Shots"
+				],
+				"tripwires": [
+					"Tripwires (Second, implemented)",
+					"Base: Slot: Second, Damage: 200 - 275",
+					"Modifiers: none documented"
+				],
+				"ultrites": [
+					"Ultrites (Implant, implemented)",
+					"Base: Slot: Implant, Damage: +20%, Max HP: +20, Base Crit Chance: +6%, Base Crit Damage: +1%, Max Ammo: +2, Armor: +10, Jump Height: +10, Movement speed: +10",
+					"Modifiers: none documented"
+				],
+				"unstable_frag": [
+					"Unstable Frag (Second, implemented)",
+					"Base: Slot: Second, Damage: 140 - 180",
+					"Modifiers: Ammo, Armor, Damage, Incendiary, Trisected"
+				],
+				"valenki": [
+					"Valenki (Mobility, implemented)",
+					"Base: Slot: Mobility, Armor: 2, Movement Speed: 4",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"velites": [
+					"Velites (Implant, implemented)",
+					"Base: Slot: Implant, Movement Speed: +20",
+					"Modifiers: none documented"
+				],
+				"vengeful_sledge": [
+					"Vengeful Sledge (Main, implemented)",
+					"Base: Slot: Main, Damage: 70 - 130",
+					"Modifiers: Armor Piercing, Crit Chance, Crit Damage, Extra Hit, Knockback Resist, Speed"
+				],
+				"violet_aesc": [
+					"Violet Aesc (Second, implemented)",
+					"Base: Slot: Second, Damage: 70 - 90, Speed: 260, Lifetime: 2000, Range: 260",
+					"Modifiers: Crit Chance, Max Ammo, Range, Simultaneous, Speed"
+				],
+				"vitreous_skein": [
+					"Vitreous Skein (Main, implemented)",
+					"Base: Slot: Main, Damage: 65 - 80, Spin Time: 600",
+					"Modifiers: Crit Chance, Crit Damage, Extra Hit, Leech, Spin Time"
+				],
+				"volatile_gliders": [
+					"Volatile Gliders (Mobility, implemented)",
+					"Base: Slot: Mobility",
+					"Modifiers: Armor, Jump Height, Movement Speed"
+				],
+				"volta": [
+					"Volta (Main, implemented)",
+					"Base: Slot: Main, Damage: 8 - 13, Lifetime: 1000, Cycle Time: 150, Shots: 4",
+					"Modifiers: Crit Chance, Cycle Time, Range, Shots"
+				],
+				"voracious_blast": [
+					"Voracious Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 20 - 30, Lifetime: 500, Blasts: 3",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				],
+				"warp": [
+					"Warp (Special, implemented)",
+					"Base: Slot: Special, Damage: 20 - 30, Speed: 220, Lifetime: 380",
+					"Modifiers: none documented"
+				],
+				"whispered_antiphon": [
+					"Whispered Antiphon (Second, implemented)",
+					"Base: Slot: Second, Damage: 18 - 28, Lifetime: 5500",
+					"Modifiers: Blockers, Construct Armor, Lifetime, Penetrating, Quick Shot"
+				],
+				"withering_blast": [
+					"Withering Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 15 - 25, Lifetime: 500, Blasts: 3",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				],
+				"woven": [
+					"Woven (Body, implemented)",
+					"Base: Slot: Body, Armor: 3, Movement Speed: 3",
+					"Modifiers: Base Crit Chance, Base Crit Damage, Movement Speed"
+				],
+				"zealous_blast": [
+					"Zealous Blast (Special, implemented)",
+					"Base: Slot: Special, Damage: 25 - 35, Lifetime: 500, Blasts: 3",
+					"Modifiers: Air Blast, Armor Piercing, Blasts, Trisected"
+				]
+			}
+		}
+	},
+	"build_label": "sc-fullrun-20261103-3",
+	"protocol_version": 22
+}

@@ -1,0 +1,195 @@
+{
+ "_source": "research/docs/references/sc_boss_measured.json room.decor_recipe (retail client decoration record, captured verbatim); field names converted to DecorationDescription",
+ "decoration": {
+  "name": "scboss",
+  "backgroundcolor": 4285292686,
+  "uniform": [
+   {
+    "z": 190,
+    "mingq": 1,
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": 0,
+    "yps": 0,
+    "layer": [
+     {
+      "vid": "scboss.skybottom",
+      "depthend": -1,
+      "tilewidth": 300,
+      "tileheight": 750,
+      "blendmode": 1,
+      "allowfliph": false,
+      "allowflipv": false
+     },
+     {
+      "vid": "scboss.skymid",
+      "depthend": 0,
+      "tilewidth": 300,
+      "tileheight": 200,
+      "blendmode": 1,
+      "allowfliph": false,
+      "allowflipv": false
+     },
+     {
+      "vid": "scboss.skytop",
+      "depthend": 65535,
+      "tilewidth": 250,
+      "tileheight": 500,
+      "blendmode": 1,
+      "allowfliph": false,
+      "allowflipv": false
+     }
+    ]
+   },
+   {
+    "z": 180,
+    "mingq": 0,
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": 0,
+    "yps": 0,
+    "layer": [
+     {
+      "vid": "scboss.bglow",
+      "depthend": 65535,
+      "tilewidth": 900,
+      "tileheight": 900,
+      "blendmode": 1,
+      "allowfliph": false,
+      "allowflipv": false
+     }
+    ]
+   },
+   {
+    "z": 180,
+    "mingq": 1,
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": 0,
+    "yps": 0,
+    "layer": [
+     {
+      "vid": "scboss.bglow",
+      "depthend": 65535,
+      "tilewidth": 900,
+      "tileheight": 900,
+      "blendmode": 1,
+      "allowfliph": false,
+      "allowflipv": false
+     }
+    ]
+   },
+   {
+    "z": 140,
+    "mingq": 1,
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": 0,
+    "yps": 0,
+    "layer": [
+     {
+      "vid": "scboss.block2b",
+      "depthend": 65535,
+      "tilewidth": 200,
+      "tileheight": 200,
+      "blendmode": 1,
+      "allowfliph": false,
+      "allowflipv": false
+     }
+    ]
+   }
+  ],
+  "scatter": [
+   {
+    "vid": "scboss.thunder",
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": -26,
+    "xpsjitter": 10,
+    "yps": 25,
+    "ypsjitter": 8,
+    "z": 155,
+    "zjitter": 35,
+    "frequency": 100,
+    "spacingwidth": 120,
+    "spacingheight": 120,
+    "blendmode": 2,
+    "allowfliph": true,
+    "widthoverride": 0,
+    "heightoverride": 0
+   },
+   {
+    "vid": "scboss.backrock",
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": 6,
+    "xpsjitter": 5,
+    "yps": -6,
+    "ypsjitter": 5,
+    "z": 150,
+    "zjitter": 20,
+    "frequency": 220,
+    "spacingwidth": 10,
+    "spacingheight": 7,
+    "blendmode": 1,
+    "allowfliph": true,
+    "widthoverride": 0,
+    "heightoverride": 0
+   },
+   {
+    "vid": "scboss.backrock",
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": 6,
+    "xpsjitter": 5,
+    "yps": -6,
+    "ypsjitter": 5,
+    "z": 140,
+    "zjitter": 20,
+    "frequency": 100,
+    "spacingwidth": 10,
+    "spacingheight": 7,
+    "blendmode": 1,
+    "allowfliph": true,
+    "widthoverride": 0,
+    "heightoverride": 0
+   },
+   {
+    "vid": "scboss.tentacle",
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": 6,
+    "xpsjitter": 5,
+    "yps": -6,
+    "ypsjitter": 5,
+    "z": 170,
+    "zjitter": 20,
+    "frequency": 10,
+    "spacingwidth": 100,
+    "spacingheight": 100,
+    "blendmode": 1,
+    "allowfliph": true,
+    "widthoverride": 0,
+    "heightoverride": 0
+   },
+   {
+    "vid": "scboss.cloud",
+    "maxgq": 4,
+    "gdv": 4294967295,
+    "xps": -6,
+    "xpsjitter": 5,
+    "yps": 6,
+    "ypsjitter": 5,
+    "z": 161,
+    "zjitter": 20,
+    "frequency": 20,
+    "spacingwidth": 10,
+    "spacingheight": 7,
+    "blendmode": 1,
+    "allowfliph": true,
+    "widthoverride": 0,
+    "heightoverride": 0
+   }
+  ]
+ }
+}

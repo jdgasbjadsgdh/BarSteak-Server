@@ -1,0 +1,78 @@
+{
+  "units": "1 logical pixel = 2 native client pixels = 512 mp",
+  "BPB": {
+    "hulk.bossgunturret": [
+      {
+        "state": 0,
+        "frames": 10,
+        "duration_ms": 1320,
+        "param": 0
+      },
+      {
+        "state": 1,
+        "frames": 13,
+        "duration_ms": 924,
+        "param": 60
+      }
+    ],
+    "hulk.dronebomb": [
+      {
+        "state": 0,
+        "frames": 9,
+        "duration_ms": 594,
+        "param": 0
+      },
+      {
+        "state": 1,
+        "frames": 6,
+        "duration_ms": 396,
+        "param": 60
+      }
+    ],
+    "hulk.bombroverx": [
+      {
+        "state": 0,
+        "frames": 16,
+        "duration_ms": 1056,
+        "param": 0
+      }
+    ],
+    "lab.blaser": [
+      {
+        "state": 0,
+        "frames": 8,
+        "duration_ms": 528,
+        "param": 0
+      },
+      {
+        "state": 1,
+        "frames": 16,
+        "duration_ms": 1000,
+        "param": 60
+      }
+    ],
+    "lab.trap": [
+      {
+        "state": 0,
+        "frames": 1,
+        "duration_ms": 1000,
+        "param": 0
+      },
+      {
+        "state": 1,
+        "frames": 15,
+        "duration_ms": 1980,
+        "param": 22
+      }
+    ],
+    "lab.trapm": [
+      {
+        "state": 0,
+        "frames": 10,
+        "duration_ms": 1584,
+        "param": 0
+      }
+    ]
+  },
+  "map_captures": "research/artifacts/derelict/reference-study/; builds/derelict-graybox/starbreak-client-reference-study.png"
+}

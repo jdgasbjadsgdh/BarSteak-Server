@@ -1,0 +1,35 @@
+{
+ "key": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\StarBreak\\mvmmoclient.exe|119704450|1788296619",
+ "found": {
+  "cmults": 6666416,
+  "mults": 6666440,
+  "text_props": 6666464,
+  "number_dict_data": 6909840
+ },
+ "candidates": {
+  "cmults": [
+   [
+    "cmults",
+    6666416
+   ]
+  ],
+  "mults": [
+   [
+    "mults",
+    6666440
+   ]
+  ],
+  "text_props": [
+   [
+    "HitNumberGraphic::textProps_",
+    6666464
+   ]
+  ],
+  "number_dict_data": [
+   [
+    "numberDictData_",
+    6909840
+   ]
+  ]
+ }
+}

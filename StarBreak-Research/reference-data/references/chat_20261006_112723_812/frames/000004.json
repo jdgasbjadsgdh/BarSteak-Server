@@ -1,0 +1,73 @@
+{
+  "index": 4,
+  "state": {
+    "client_address": 748971352,
+    "stage_time_ms": 8047,
+    "canvas": [
+      2560,
+      1425
+    ],
+    "window": [
+      2560,
+      1425
+    ],
+    "chat": {
+      "rect": [
+        0,
+        1425,
+        340,
+        0
+      ],
+      "show": true,
+      "offset": -1,
+      "start": 0,
+      "end": 0,
+      "background": null,
+      "lines": [],
+      "line_count": 0
+    },
+    "input": {
+      "rect": [
+        0,
+        1401,
+        340,
+        24
+      ],
+      "attached": false,
+      "local_rect": [
+        0,
+        1401,
+        340,
+        24
+      ],
+      "show": true,
+      "focused": false,
+      "text": "",
+      "cursor": 0,
+      "max_size": 160,
+      "disabled": false,
+      "text_offset_width": 0,
+      "before_cursor_width": 0,
+      "draw_clock_ms": 0,
+      "caret_visible": false,
+      "texture": {
+        "handle": 0,
+        "font": "TenbyFive",
+        "text": "",
+        "size": 14,
+        "argb": 4294967295,
+        "color_mod": 4278190080,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "line_spacing": 17,
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "draws": [],
+  "draw_count_total": 2,
+  "draws_dropped": 0,
+  "textures": [],
+  "crop": null
+}

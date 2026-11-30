@@ -1,0 +1,37 @@
+// Version information for BarSteak's Windows binaries (build.sh passes the
+// names). Fixed numbers on purpose: an unchanged source then builds to the
+// same file (with -Wl,--no-insert-timestamp), so the updater does not
+// replace the launcher, and the same file keeps whatever reputation antivirus
+// services give it. The release version is in VERSION beside it.
+#include <winver.h>
+#ifdef BS_MANIFEST
+1 24 BS_MANIFEST
+#endif
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS VOS_NT_WINDOWS32
+FILETYPE BS_FILETYPE
+FILESUBTYPE 0x0L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904b0"
+    BEGIN
+      VALUE "CompanyName", "BarSteak"
+      VALUE "FileDescription", BS_DESCRIPTION
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "InternalName", BS_NAME
+      VALUE "OriginalFilename", BS_NAME
+      VALUE "ProductName", "BarSteak for StarBreak"
+      VALUE "ProductVersion", "1.0.0.0"
+      VALUE "Comments", "Adds SINGLEPLAYER and MULTIPLAYER (the BarSteak server) to the StarBreak game client."
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

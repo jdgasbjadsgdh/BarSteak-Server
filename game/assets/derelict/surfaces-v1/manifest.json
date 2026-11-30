@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "scale": 2,
+  "geometry": "game/data/world/derelict_run/geometry-pieces.json",
+  "pieces": [
+    {
+      "id": "crumpled-entry",
+      "file": "crumpled-entry-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "low-passage",
+      "file": "low-passage-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "split-deck",
+      "file": "split-deck-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "storage-bank",
+      "file": "storage-bank-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "crane-bay",
+      "file": "crane-bay-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "cooling-trench",
+      "file": "cooling-trench-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "core-tower",
+      "file": "core-tower-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "broken-span",
+      "file": "broken-span-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "robot-racks",
+      "file": "robot-racks-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "press-line",
+      "file": "press-line-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "fractured-ribs",
+      "file": "fractured-ribs-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "engine-nozzle",
+      "file": "engine-nozzle-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "bulkhead-chicane",
+      "file": "bulkhead-chicane-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "control-gallery",
+      "file": "control-gallery-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "open-control",
+      "file": "open-control-v1.png",
+      "size": [
+        4608,
+        1408
+      ]
+    },
+    {
+      "id": "crew-cabins",
+      "file": "crew-cabins-v1.png",
+      "size": [
+        1280,
+        1408
+      ]
+    },
+    {
+      "id": "arrival-cap",
+      "file": "arrival-cap-v1.png",
+      "size": [
+        512,
+        1408
+      ]
+    }
+  ]
+}

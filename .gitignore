@@ -1,0 +1,61 @@
+# Editor / machine-local
+.claude/settings.local.json
+
+# Server account stores contain private player credentials.
+accounts.json
+accounts.json.tmp
+accounts.jsonl
+accounts.jsonl.tmp
+accounts.json.relogin.tmp
+
+# macOS
+.DS_Store
+
+# A 167 MB disk image that GitHub will not accept (100 MB hard limit).
+# It stays on disk; it does not belong in the history.
+game/*.dmg
+
+# Python bytecode caches (the analysis scripts)
+__pycache__/
+
+# Generated exports kept outside the runtime project.
+/builds/*
+# Keep the neural learner's portable state, recordings and benchmark reports.
+!/builds/training/
+/builds/training/venv/
+/builds/training/logs/
+/builds/training/co-op/
+/builds/training/network-bot/
+/builds/training/**/*.log
+/builds/training/**/*.pid
+/builds/training/**/STOP
+/builds/training/**/active*.json
+/builds/training/**/live-run.json
+/builds/training/**/training-status.json
+/builds/training/**/*.tmp.zip
+/SB3-*/
+/torchinductor_*/
+
+# Leftover export temp files (a 103 MB bs2.tmp would be refused by GitHub).
+game/*.tmp
+
+# Generated test output: only the PNG renders are kept in the history.
+game/artifacts/*
+!game/artifacts/*.png
+
+# Local training rollback copies, rolling checkpoints and process metadata.
+# Keep the portable latest/best models, successful demos and evaluation reports.
+/builds/training/before-*/
+/builds/training/**/checkpoint_*_steps.zip
+/builds/training/**/launcher.json
+/builds/training/**/recorder.json
+/builds/training/**/viewer-latest.json
+/builds/training/**/demo-progress.json
+/builds/training/**/*.npz.tmp
+
+# codex port workspace
+/builds/
+*.o
+*.os
+.sconsign*.dblite
+/.codex-logs/

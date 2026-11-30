@@ -1,0 +1,615 @@
+{
+  "index": 56,
+  "state": {
+    "client_address": 748971352,
+    "stage_time_ms": 22294,
+    "canvas": [
+      2560,
+      1425
+    ],
+    "window": [
+      2560,
+      1425
+    ],
+    "chat": {
+      "rect": [
+        0,
+        1355,
+        340,
+        46
+      ],
+      "show": true,
+      "offset": -1,
+      "start": 0,
+      "end": 2,
+      "background": {
+        "handle": 3,
+        "src": [
+          8,
+          72,
+          340,
+          17
+        ],
+        "repeat_height": 17,
+        "vid": "ui.chatbg"
+      },
+      "lines": [
+        {
+          "entry_index": 0,
+          "rect": [
+            2,
+            1359,
+            340,
+            17
+          ],
+          "labels": [
+            {
+              "rect": [
+                2,
+                1359,
+                130,
+                15
+              ],
+              "text": "1 friend online: Venum",
+              "font": "TenbyFive",
+              "size": 14,
+              "argb": 4278255360,
+              "outline_size": 2,
+              "outline_argb": 4278190080,
+              "opacity": 255,
+              "max_width": 334,
+              "background_argb": 0,
+              "v_spacing": 17,
+              "textures": [
+                {
+                  "handle": 268,
+                  "font": "TenbyFive",
+                  "text": "1 friend online: Venum",
+                  "size": 14,
+                  "argb": 4278255360,
+                  "color_mod": 4278190080,
+                  "outline_size": 2,
+                  "outline_argb": 4278190080,
+                  "line_spacing": 17,
+                  "width": 130,
+                  "height": 15
+                }
+              ],
+              "texture_count": 1,
+              "truncated": false
+            }
+          ],
+          "child_count": 1
+        },
+        {
+          "entry_index": 1,
+          "rect": [
+            2,
+            1380,
+            340,
+            17
+          ],
+          "labels": [
+            {
+              "rect": [
+                2,
+                1380,
+                39,
+                18
+              ],
+              "text": "neegy",
+              "font": "TenbyFive",
+              "size": 14,
+              "argb": 4278255360,
+              "outline_size": 2,
+              "outline_argb": 4278190080,
+              "opacity": 255,
+              "max_width": 0,
+              "background_argb": 0,
+              "v_spacing": 17,
+              "textures": [
+                {
+                  "handle": 269,
+                  "font": "TenbyFive",
+                  "text": "neegy",
+                  "size": 14,
+                  "argb": 4278255360,
+                  "color_mod": 4278190080,
+                  "outline_size": 2,
+                  "outline_argb": 4278190080,
+                  "line_spacing": 17,
+                  "width": 39,
+                  "height": 18
+                }
+              ],
+              "texture_count": 1,
+              "truncated": false
+            },
+            {
+              "rect": [
+                38,
+                1380,
+                7,
+                15
+              ],
+              "text": ":",
+              "font": "TenbyFive",
+              "size": 14,
+              "argb": 4294967295,
+              "outline_size": 2,
+              "outline_argb": 4278190080,
+              "opacity": 255,
+              "max_width": 0,
+              "background_argb": 0,
+              "v_spacing": 17,
+              "textures": [
+                {
+                  "handle": 270,
+                  "font": "TenbyFive",
+                  "text": ":",
+                  "size": 14,
+                  "argb": 4294967295,
+                  "color_mod": 4278190080,
+                  "outline_size": 2,
+                  "outline_argb": 4278190080,
+                  "line_spacing": 17,
+                  "width": 7,
+                  "height": 15
+                }
+              ],
+              "texture_count": 1,
+              "truncated": false
+            },
+            {
+              "rect": [
+                48,
+                1380,
+                32,
+                15
+              ],
+              "text": "hrllo",
+              "font": "TenbyFive",
+              "size": 14,
+              "argb": 4294967295,
+              "outline_size": 2,
+              "outline_argb": 4278190080,
+              "opacity": 255,
+              "max_width": 288,
+              "background_argb": 0,
+              "v_spacing": 17,
+              "textures": [
+                {
+                  "handle": 271,
+                  "font": "TenbyFive",
+                  "text": "hrllo",
+                  "size": 14,
+                  "argb": 4294967295,
+                  "color_mod": 4278190080,
+                  "outline_size": 2,
+                  "outline_argb": 4278190080,
+                  "line_spacing": 17,
+                  "width": 32,
+                  "height": 15
+                }
+              ],
+              "texture_count": 1,
+              "truncated": false
+            }
+          ],
+          "child_count": 3
+        }
+      ],
+      "line_count": 2
+    },
+    "input": {
+      "rect": [
+        0,
+        1401,
+        340,
+        24
+      ],
+      "attached": true,
+      "local_rect": [
+        0,
+        1401,
+        340,
+        24
+      ],
+      "show": true,
+      "focused": true,
+      "text": "my name ",
+      "cursor": 8,
+      "max_size": 160,
+      "disabled": false,
+      "text_offset_width": 0,
+      "before_cursor_width": 60,
+      "draw_clock_ms": 33,
+      "caret_visible": true,
+      "texture": {
+        "handle": 272,
+        "font": "TenbyFive",
+        "text": "my name ",
+        "size": 14,
+        "argb": 4294967295,
+        "color_mod": 4278190080,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "line_spacing": 17,
+        "width": 60,
+        "height": 18
+      }
+    }
+  },
+  "draws": [
+    {
+      "order": 1785,
+      "kind": "texture",
+      "args": [
+        3,
+        8,
+        77,
+        340,
+        12,
+        0,
+        1355,
+        340,
+        12,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1786,
+      "kind": "texture",
+      "args": [
+        3,
+        8,
+        72,
+        340,
+        17,
+        0,
+        1367,
+        340,
+        17,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1787,
+      "kind": "texture",
+      "args": [
+        3,
+        8,
+        72,
+        340,
+        17,
+        0,
+        1384,
+        340,
+        17,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1788,
+      "kind": "texture",
+      "args": [
+        268,
+        0,
+        0,
+        130,
+        15,
+        2,
+        1359,
+        130,
+        15,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1789,
+      "kind": "texture",
+      "args": [
+        269,
+        0,
+        0,
+        39,
+        18,
+        2,
+        1380,
+        39,
+        18,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1790,
+      "kind": "texture",
+      "args": [
+        270,
+        0,
+        0,
+        7,
+        15,
+        38,
+        1380,
+        7,
+        15,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1791,
+      "kind": "texture",
+      "args": [
+        271,
+        0,
+        0,
+        32,
+        15,
+        48,
+        1380,
+        32,
+        15,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1792,
+      "kind": "fill",
+      "args": [
+        0,
+        1401,
+        340,
+        24,
+        2818572288,
+        1
+      ]
+    },
+    {
+      "order": 1793,
+      "kind": "texture",
+      "args": [
+        272,
+        0,
+        0,
+        60,
+        18,
+        4,
+        1405,
+        60,
+        18,
+        0,
+        0,
+        0,
+        0,
+        4278190080,
+        1
+      ]
+    },
+    {
+      "order": 1794,
+      "kind": "fill",
+      "args": [
+        64,
+        1405,
+        2,
+        16,
+        4294967295,
+        1
+      ]
+    },
+    {
+      "order": 1795,
+      "kind": "border",
+      "args": [
+        0,
+        1401,
+        340,
+        24,
+        4294967295,
+        1
+      ]
+    },
+    {
+      "order": 1796,
+      "kind": "border",
+      "args": [
+        1,
+        1402,
+        338,
+        22,
+        4294967295,
+        1
+      ]
+    }
+  ],
+  "draw_count_total": 1797,
+  "draws_dropped": 0,
+  "textures": [
+    {
+      "handle": 3,
+      "metadata": {
+        "handle": 3,
+        "width": 0,
+        "height": 0,
+        "background": {
+          "handle": 3,
+          "src": [
+            8,
+            72,
+            340,
+            17
+          ],
+          "repeat_height": 17,
+          "vid": "ui.chatbg"
+        }
+      },
+      "method": "glGetTexImage",
+      "png": "textures/c0b878f2538834ce0b82de14159c2965a3f968784841e25e29137968ac856352.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "handle": 268,
+      "metadata": {
+        "handle": 268,
+        "font": "TenbyFive",
+        "text": "1 friend online: Venum",
+        "size": 14,
+        "argb": 4278255360,
+        "color_mod": 4278190080,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "line_spacing": 17,
+        "width": 130,
+        "height": 15
+      },
+      "method": "glGetTexImage",
+      "png": "textures/7c1b87e0671e1953c1f67b6a112fffe17a6efd5ac974c12f08389dfc9964a61e.png",
+      "size": [
+        130,
+        15
+      ]
+    },
+    {
+      "handle": 269,
+      "metadata": {
+        "handle": 269,
+        "font": "TenbyFive",
+        "text": "neegy",
+        "size": 14,
+        "argb": 4278255360,
+        "color_mod": 4278190080,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "line_spacing": 17,
+        "width": 39,
+        "height": 18
+      },
+      "method": "glGetTexImage",
+      "png": "textures/0e2aae08c4ba8481b50ba6332f53cc95c325641942217b6a260d29efb4d761a3.png",
+      "size": [
+        39,
+        18
+      ]
+    },
+    {
+      "handle": 270,
+      "metadata": {
+        "handle": 270,
+        "font": "TenbyFive",
+        "text": ":",
+        "size": 14,
+        "argb": 4294967295,
+        "color_mod": 4278190080,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "line_spacing": 17,
+        "width": 7,
+        "height": 15
+      },
+      "method": "glGetTexImage",
+      "png": "textures/8118e0c5d97d9c902a5228e202a66b30dfbf22658a7b989fcd08cebf3b2a6adb.png",
+      "size": [
+        7,
+        15
+      ]
+    },
+    {
+      "handle": 271,
+      "metadata": {
+        "handle": 271,
+        "font": "TenbyFive",
+        "text": "hrllo",
+        "size": 14,
+        "argb": 4294967295,
+        "color_mod": 4278190080,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "line_spacing": 17,
+        "width": 32,
+        "height": 15
+      },
+      "method": "glGetTexImage",
+      "png": "textures/b195d0355bc099d99b1f368042bb8a5db4569488f5096ced283258e147ff767b.png",
+      "size": [
+        32,
+        15
+      ]
+    },
+    {
+      "handle": 272,
+      "metadata": {
+        "handle": 272,
+        "font": "TenbyFive",
+        "text": "my name ",
+        "size": 14,
+        "argb": 4294967295,
+        "color_mod": 4278190080,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "line_spacing": 17,
+        "width": 60,
+        "height": 18
+      },
+      "method": "glGetTexImage",
+      "png": "textures/23b6ff00e07c3919fdcc6001368e906493fa730ef69a762d00bb2eca5b589563.png",
+      "size": [
+        60,
+        18
+      ]
+    }
+  ],
+  "crop": {
+    "png": "frames/95a12a2cdc53a298eeba91d88ec1e2cf41f9368a963aceef5c237bce25bcbee2.png",
+    "gl_rect": [
+      0,
+      0,
+      342,
+      72
+    ],
+    "viewport": [
+      0,
+      0,
+      2560,
+      1425
+    ]
+  }
+}

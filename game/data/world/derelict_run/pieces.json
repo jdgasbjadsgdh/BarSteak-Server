@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "units": "logical_pixels",
+  "height": 640,
+  "socket": {
+    "floor": 576,
+    "clear_width": 96,
+    "clear_height": 160
+  },
+  "rooms": [
+    {
+      "role": "entry",
+      "title": "Hull Breach",
+      "deck": "lower",
+      "count": [
+        2,
+        3
+      ],
+      "families": [
+        "breach",
+        "cargo"
+      ],
+      "purpose": "Board through the torn cargo airlock; learn isolated machinery tells."
+    },
+    {
+      "role": "cargo",
+      "title": "Freight Hold",
+      "deck": "lower",
+      "count": [
+        3,
+        5
+      ],
+      "families": [
+        "cargo"
+      ],
+      "purpose": "Cross crate stacks and crane lanes using the deck or raised loading shelves."
+    },
+    {
+      "role": "reactor",
+      "title": "Reactor Cooling Gallery",
+      "deck": "engineering",
+      "count": [
+        3,
+        4
+      ],
+      "families": [
+        "reactor"
+      ],
+      "purpose": "Move between cooling islands while exhaust and discharge circuits alternate."
+    },
+    {
+      "role": "catwalks",
+      "title": "Freight Overlook",
+      "deck": "middle",
+      "count": [
+        3,
+        5
+      ],
+      "families": [
+        "catwalk"
+      ],
+      "purpose": "Cross the powered upper freight deck; falls lead to recoverable service troughs."
+    },
+    {
+      "role": "assembly",
+      "title": "Security Assembly",
+      "deck": "middle",
+      "count": [
+        3,
+        4
+      ],
+      "families": [
+        "assembly"
+      ],
+      "purpose": "Cross press beds and inspection lanes; reserve upper sockets for future robot production."
+    },
+    {
+      "role": "hull",
+      "title": "Fractured Hull",
+      "deck": "exterior",
+      "count": [
+        3,
+        4
+      ],
+      "families": [
+        "hull"
+      ],
+      "purpose": "Leap between hull ribs above a recovery shelf; time engine exhaust and exposed emitters."
+    },
+    {
+      "role": "approach",
+      "title": "Command Lockdown",
+      "deck": "upper",
+      "count": [
+        3,
+        4
+      ],
+      "families": [
+        "command"
+      ],
+      "purpose": "Combine targeted sentries with alternating floor and vertical hazards."
+    },
+    {
+      "role": "boss",
+      "title": "Custodian Bridge \u2014 Arena Study",
+      "deck": "bridge",
+      "count": [
+        3,
+        3
+      ],
+      "families": [
+        "bridge"
+      ],
+      "purpose": "Reserve the command cradle, two arm landing zones and an overhead core rail. Boss logic comes later."
+    },
+    {
+      "role": "salvage",
+      "title": "Crew Service Annex",
+      "deck": "middle",
+      "count": [
+        2,
+        3
+      ],
+      "families": [
+        "crew"
+      ],
+      "purpose": "Optional loop off the freight overlook, with a quiet supply alcove reserved for later rewards."
+    }
+  ],
+  "branch_probability": 70,
+  "modules": [
+    {"id":"breach-ribs","family":"breach","width":640,"solids":[[192,544,80,32],[304,512,80,64]],"ledges":[[400,480,128,12]],"traps":[{"kind":"vent","box":[448,524,96,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"breach-lock","family":"breach","width":640,"solids":[[240,512,96,64]],"ledges":[[128,480,80,12],[368,480,112,12]],"traps":[{"kind":"beam","box":[496,352,24,224]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"breach-service","family":"breach","width":640,"solids":[[352,512,112,64]],"ledges":[[128,512,112,12],[256,448,128,12]],"traps":[{"kind":"turret","box":[480,416,32,32]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"cargo-low-stacks","family":"cargo","width":640,"solids":[[176,512,96,64],[368,512,96,64]],"ledges":[[272,448,96,12]],"traps":[{"kind":"crusher","box":[288,400,64,176]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"cargo-crane-gap","family":"cargo","width":640,"solids":[[224,544,80,32],[400,512,80,64]],"ledges":[[128,448,144,12],[320,448,160,12]],"traps":[{"kind":"sweep","box":[256,548,192,20]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"cargo-overhang","family":"cargo","width":640,"solids":[[224,448,192,24],[224,472,32,104]],"ledges":[[128,512,80,12],[432,512,80,12]],"traps":[{"kind":"vent","box":[432,524,96,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"cargo-crossfire","family":"cargo","width":640,"solids":[[288,512,64,64]],"ledges":[[144,448,112,12],[384,448,112,12]],"traps":[{"kind":"turret","box":[448,384,32,32]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"cargo-forklift-bay","family":"cargo","width":640,"solids":[[192,544,64,32],[256,512,128,64],[384,544,64,32]],"ledges":[[192,448,128,12],[368,448,128,12]],"traps":[{"kind":"beam","box":[496,352,24,224]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"reactor-cooling-islands","family":"reactor","width":640,"solids":[[160,512,80,64],[288,512,80,64],[416,512,80,64]],"ledges":[[240,448,48,12],[368,448,48,12]],"traps":[{"kind":"vent","box":[248,524,32,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"reactor-central-core","family":"reactor","width":640,"solids":[[192,512,64,64],[256,448,128,128],[384,512,64,64]],"ledges":[[128,448,48,12],[464,448,48,12]],"traps":[{"kind":"sweep","box":[240,420,160,20]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"reactor-discharge-gap","family":"reactor","width":640,"solids":[[192,544,96,32],[352,544,96,32]],"ledges":[[160,480,128,12],[352,480,128,12]],"traps":[{"kind":"beam","box":[308,320,24,256]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"reactor-service-ring","family":"reactor","width":640,"solids":[[320,512,96,64]],"ledges":[[128,512,96,12],[224,448,96,12],[320,384,96,12],[432,448,80,12]],"traps":[{"kind":"vent","box":[432,524,96,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"catwalk-broken-span","family":"catwalk","width":640,"floor_y":624,"solids":[[304,512,32,112]],"ledges":[[0,576,160,12],[208,512,144,12],[400,512,80,12],[528,576,112,12]],"traps":[{"kind":"sweep","box":[224,484,112,20]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"catwalk-two-levels","family":"catwalk","width":640,"floor_y":624,"solids":[[288,576,64,48],[304,512,32,112]],"ledges":[[0,576,192,12],[192,512,96,12],[288,448,96,12],[384,512,96,12],[480,576,160,12]],"traps":[{"kind":"turret","box":[416,352,32,32]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"catwalk-inspection","family":"catwalk","width":640,"floor_y":624,"solids":[[304,512,32,112]],"ledges":[[0,576,160,12],[160,512,144,12],[352,512,144,12],[496,576,144,12]],"traps":[{"kind":"beam","box":[308,320,24,304]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"catwalk-cable-walk","family":"catwalk","width":640,"floor_y":624,"solids":[[224,592,80,32],[400,592,80,32],[304,512,32,112]],"ledges":[[0,576,128,12],[160,512,112,12],[304,448,96,12],[432,512,80,12],[544,576,96,12]],"traps":[{"kind":"vent","box":[304,396,96,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"catwalk-lift-bypass","family":"catwalk","width":640,"floor_y":624,"solids":[[288,576,64,48],[304,512,32,112]],"ledges":[[0,576,160,12],[176,512,112,12],[352,512,112,12],[480,576,160,12]],"traps":[{"kind":"crusher","box":[288,400,64,176]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"assembly-press-bed","family":"assembly","width":640,"solids":[[192,544,256,32]],"ledges":[[128,480,128,12],[384,480,128,12]],"traps":[{"kind":"crusher","box":[288,368,64,176]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"assembly-conveyor","family":"assembly","width":640,"solids":[[208,512,64,64],[368,512,64,64]],"ledges":[[144,448,128,12],[368,448,128,12]],"traps":[{"kind":"sweep","box":[272,548,96,20]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"assembly-inspector","family":"assembly","width":640,"solids":[[304,512,96,64]],"ledges":[[128,512,96,12],[224,448,96,12],[416,448,96,12]],"traps":[{"kind":"turret","box":[432,352,32,32]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"assembly-weld-gantry","family":"assembly","width":640,"solids":[[224,448,192,24]],"ledges":[[128,512,80,12],[432,512,80,12]],"traps":[{"kind":"beam","box":[480,336,24,240]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"hull-rib-step","family":"hull","width":640,"floor_y":624,"solids":[[208,576,64,48],[368,544,64,80],[304,512,32,112]],"ledges":[[0,576,144,12],[144,512,96,12],[304,480,96,12],[432,512,80,12],[512,576,128,12]],"traps":[{"kind":"vent","box":[304,428,64,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"hull-engine-mouth","family":"hull","width":640,"floor_y":624,"solids":[[304,512,32,112]],"ledges":[[0,576,160,12],[192,512,112,12],[336,512,112,12],[480,576,160,12]],"traps":[{"kind":"beam","box":[308,352,24,272]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"hull-defense-pylon","family":"hull","width":640,"floor_y":624,"solids":[[288,560,64,64],[304,512,32,112]],"ledges":[[0,576,160,12],[176,512,112,12],[352,512,112,12],[496,576,144,12]],"traps":[{"kind":"turret","box":[448,352,32,32]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"hull-torn-gantry","family":"hull","width":640,"floor_y":624,"solids":[[304,512,32,112]],"ledges":[[0,576,128,12],[160,512,96,12],[288,448,96,12],[416,512,96,12],[544,576,96,12]],"traps":[{"kind":"sweep","box":[288,420,96,20]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"command-chicane","family":"command","width":640,"solids":[[192,512,64,64],[320,448,64,128],[384,512,64,64]],"ledges":[[240,448,64,12]],"traps":[{"kind":"turret","box":[464,352,32,32]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"command-floor-grid","family":"command","width":640,"solids":[[272,512,96,64]],"ledges":[[144,448,96,12],[400,448,96,12]],"traps":[{"kind":"vent","box":[432,524,96,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"command-bulkhead","family":"command","width":640,"solids":[[224,448,192,24]],"ledges":[[128,512,80,12],[432,512,80,12]],"traps":[{"kind":"crusher","box":[288,472,64,104]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"command-split-scan","family":"command","width":640,"solids":[[176,544,96,32],[368,544,96,32]],"ledges":[[192,480,96,12],[352,480,96,12]],"traps":[{"kind":"beam","box":[308,320,24,256]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"crew-bunks","family":"crew","width":640,"solids":[[192,512,96,64],[368,512,96,64]],"ledges":[[192,448,96,12],[368,448,96,12]],"traps":[{"kind":"vent","box":[304,524,48,52]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"crew-observation","family":"crew","width":640,"solids":[[288,544,64,32]],"ledges":[[128,480,144,12],[368,480,144,12]],"traps":[{"kind":"turret","box":[464,352,32,32]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"crew-maintenance","family":"crew","width":640,"solids":[[224,448,192,24]],"ledges":[[128,512,80,12],[432,512,80,12]],"traps":[{"kind":"beam","box":[480,352,24,224]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"crew-mess","family":"crew","width":640,"solids":[[208,544,80,32],[352,544,80,32]],"ledges":[[224,480,192,12]],"traps":[{"kind":"sweep","box":[288,548,64,20]}],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"bridge-console-bank","family":"bridge","width":640,"solids":[[176,544,96,32],[368,544,96,32]],"ledges":[[128,480,144,12],[368,480,144,12]],"traps":[],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"bridge-tiered-gallery","family":"bridge","width":640,"solids":[[192,512,64,64],[256,448,128,128],[384,512,64,64]],"ledges":[[128,384,128,12],[384,384,128,12]],"traps":[],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"bridge-damaged-balcony","family":"bridge","width":640,"solids":[[288,544,64,32]],"ledges":[[128,512,96,12],[224,448,96,12],[320,384,96,12],[416,448,96,12]],"traps":[],"type":"mid","mirror":true,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]}]},
+    {"id":"bridge-command-cradle","family":"cradle","width":896,"solids":[[288,544,320,32]],"ledges":[[128,512,112,12],[208,448,112,12],[288,384,112,12],[496,384,112,12],[576,448,112,12],[656,512,112,12],[320,320,256,12]],"traps":[],"type":"mid","mirror":false,"unique":true,"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[896,576]}]},
+    {"id":"cargo-service-junction","family":"cargo","type":"branch","mirror":true,"unique":true,"width":640,"solids":[],"ledges":[[128,512,112,12],[192,448,112,12],[256,384,112,12],[320,320,112,12]],"traps":[{"kind":"sweep","box":[304,548,128,20]}],"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]},{"side":"up","size":128,"at":[320,320]}],"child_slot":{"box":[128,64,384,256],"side":"down","size":128}},
+    {"id":"reactor-service-junction","family":"reactor","type":"branch","mirror":true,"unique":true,"width":640,"solids":[],"ledges":[[128,512,112,12],[192,448,112,12],[256,384,112,12],[320,320,112,12]],"traps":[{"kind":"sweep","box":[304,548,128,20]}],"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]},{"side":"up","size":128,"at":[320,320]}],"child_slot":{"box":[128,64,384,256],"side":"down","size":128}},
+    {"id":"catwalk-service-junction","family":"catwalk","type":"branch","mirror":true,"unique":true,"width":640,"solids":[],"ledges":[[128,512,112,12],[192,448,112,12],[256,384,112,12],[320,320,112,12]],"traps":[{"kind":"sweep","box":[304,548,128,20]}],"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]},{"side":"up","size":128,"at":[320,320]}],"child_slot":{"box":[128,64,384,256],"side":"down","size":128}},
+    {"id":"assembly-service-junction","family":"assembly","type":"branch","mirror":true,"unique":true,"width":640,"solids":[],"ledges":[[128,512,112,12],[192,448,112,12],[256,384,112,12],[320,320,112,12]],"traps":[{"kind":"sweep","box":[304,548,128,20]}],"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]},{"side":"up","size":128,"at":[320,320]}],"child_slot":{"box":[128,64,384,256],"side":"down","size":128}},
+    {"id":"hull-service-junction","family":"hull","type":"branch","mirror":true,"unique":true,"width":640,"solids":[],"ledges":[[128,512,112,12],[192,448,112,12],[256,384,112,12],[320,320,112,12]],"traps":[{"kind":"sweep","box":[304,548,128,20]}],"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]},{"side":"up","size":128,"at":[320,320]}],"child_slot":{"box":[128,64,384,256],"side":"down","size":128}},
+    {"id":"command-service-junction","family":"command","type":"branch","mirror":true,"unique":true,"width":640,"solids":[],"ledges":[[128,512,112,12],[192,448,112,12],[256,384,112,12],[320,320,112,12]],"traps":[{"kind":"sweep","box":[304,548,128,20]}],"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]},{"side":"up","size":128,"at":[320,320]}],"child_slot":{"box":[128,64,384,256],"side":"down","size":128}},
+    {"id":"crew-service-junction","family":"crew","type":"branch","mirror":true,"unique":true,"width":640,"solids":[],"ledges":[[128,512,112,12],[192,448,112,12],[256,384,112,12],[320,320,112,12]],"traps":[{"kind":"sweep","box":[304,548,128,20]}],"transitions":[{"side":"left","size":160,"at":[0,576]},{"side":"right","size":160,"at":[640,576]},{"side":"up","size":128,"at":[320,320]}],"child_slot":{"box":[128,64,384,256],"side":"down","size":128}}
+  ],
+  "branch_ends": [
+    {"id":"service-vent-store","family":"service","type":"branch_end","width":384,"height":256,"solids":[[0,0,384,16],[0,16,16,240],[368,16,16,240],[0,240,128,16],[256,240,128,16]],"ledges":[[128,192,128,12]],"transitions":[{"side":"down","size":128,"at":[192,256]}],"traps":[{"kind":"vent","box":[32,188,80,52]}]},
+    {"id":"service-sentry-nook","family":"service","type":"branch_end","width":384,"height":256,"solids":[[0,0,384,16],[0,16,16,240],[368,16,16,240],[0,240,128,16],[256,240,128,16]],"ledges":[[128,192,128,12],[160,128,96,12]],"transitions":[{"side":"down","size":128,"at":[192,256]}],"traps":[{"kind":"turret","box":[288,96,32,32]}]},
+    {"id":"service-discharge-locker","family":"service","type":"branch_end","width":384,"height":256,"solids":[[0,0,384,16],[0,16,16,240],[368,16,16,240],[0,240,128,16],[256,240,128,16]],"ledges":[[128,192,128,12]],"transitions":[{"side":"down","size":128,"at":[192,256]}],"traps":[{"kind":"beam","box":[280,80,24,160]}]}
+  ],
+  "caps": [{"id":"ship-entrance","type":"entrance","mirror":false,"width":256,"transitions":[{"side":"right","size":160,"at":[256,576]}]},{"id":"ship-exit","type":"exit","mirror":false,"width":256,"transitions":[{"side":"left","size":160,"at":[0,576]}]}]
+}

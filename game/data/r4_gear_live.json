@@ -1,0 +1,265 @@
+{
+ "note": "Live items the r4 reference (r4_gear_reference.json) lacks; research/docs/NEW_ITEMS_2026-11-11.md. items: MEASURED, the live catalogue rows (game/runtime/sc_reference.zip data/catalogue/item_descriptions.jsonl). affixes: INFERRED, the pool of the item the live affix guide (data/mechanics/item-affix-guide.json) files under this item's family name (`from`); the guide has no entry of its own for any of these types.",
+ "items": {
+  "195": {
+   "type_": 195,
+   "name_": "Haunting Aesc",
+   "build_": 1,
+   "tier_": 1,
+   "itemclass_": 4,
+   "itemsubclass_": 1,
+   "slot_": 512,
+   "usableby_": [
+    2
+   ],
+   "lootvid_": "loot-haesc",
+   "sound_": "pc.duskwing.throw",
+   "obj_": [
+    {
+     "vid_": "haesc",
+     "w_": 25,
+     "h_": 25,
+     "mindamage_": 10,
+     "maxdamage_": 20,
+     "lifetime_": 2000,
+     "speed_": 260,
+     "dist_": 260
+    }
+   ]
+  },
+  "197": {
+   "type_": 197,
+   "name_": "Lancet",
+   "build_": 1,
+   "tier_": 1,
+   "itemclass_": 6,
+   "itemsubclass_": 2,
+   "slot_": 256,
+   "usableby_": [
+    3
+   ],
+   "lootvid_": "loot-lancet",
+   "aaid_": "baculus",
+   "imagemap_": "lancet",
+   "sound_": "pc.ironclad.lancet",
+   "simultaneous_": 1,
+   "obj_": [
+    {
+     "mindamage_": 50,
+     "maxdamage_": 70,
+     "damagefxvid_": "lancetfx"
+    },
+    {
+     "vid_": "lancet",
+     "w_": 60,
+     "h_": 60,
+     "speed_": 240,
+     "accel_": 120
+    }
+   ]
+  },
+  "198": {
+   "type_": 198,
+   "name_": "Hotfoot",
+   "build_": 1,
+   "tier_": 2,
+   "itemclass_": 7,
+   "slot_": 512,
+   "usableby_": [
+    3
+   ],
+   "lootvid_": "loot-hfoot",
+   "sound_": "pc.ironclad.launch",
+   "cooldown_": 500,
+   "secondarysubs_": 20,
+   "obj_": [
+    {
+     "vid_": "hotfoot",
+     "w_": 20,
+     "h_": 20,
+     "mindamage_": 5,
+     "maxdamage_": 25,
+     "lifetime_": 2000,
+     "accel_": 40
+    },
+    {
+     "vid_": "hotfootb",
+     "w_": 10,
+     "h_": 10,
+     "mindamage_": 3,
+     "maxdamage_": 7,
+     "lifetime_": 2000,
+     "speed_": 26000,
+     "createsound_": "pc.ironclad.hotfootb",
+     "cooldown_": 500,
+     "behavior_": 1
+    }
+   ]
+  },
+  "105": {
+   "type_": 105,
+   "name_": "Gliders",
+   "build_": 1,
+   "tier_": 2,
+   "itemclass_": 21,
+   "slot_": 1280,
+   "usableby_": [
+    3,
+    5
+   ],
+   "lootvid_": "loot-boosters",
+   "aaid_": "booster",
+   "obj_": [
+    {
+     "lifetime_": 1200,
+     "speed_": -10,
+     "accel_": -110
+    }
+   ]
+  },
+  "187": {
+   "type_": 187,
+   "name_": "Stompers",
+   "build_": 1,
+   "tier_": 3,
+   "slot_": 1280,
+   "usableby_": [
+    3
+   ],
+   "lootvid_": "loot-stompers",
+   "statboosts_": [
+    {
+     "stat_": 18,
+     "val_": 20
+    }
+   ]
+  }
+ },
+ "affixes": {
+  "195": {
+   "name": "Haunting Aesc",
+   "family": "haunting-aesc",
+   "pool": [
+    {
+     "stat": 37,
+     "defaultValue": 80
+    },
+    {
+     "stat": 45,
+     "defaultValue": 1
+    },
+    {
+     "stat": 4,
+     "defaultValue": 2
+    },
+    {
+     "stat": 24,
+     "defaultValue": 500
+    },
+    {
+     "stat": 13,
+     "defaultValue": 100
+    }
+   ],
+   "inferred": true,
+   "from": 72,
+   "from_name": "Gnawing Aesc"
+  },
+  "197": {
+   "name": "Lancet",
+   "family": "lancet",
+   "pool": [
+    {
+     "stat": 37,
+     "defaultValue": 20
+    },
+    {
+     "stat": 43,
+     "defaultValue": 100
+    },
+    {
+     "stat": 45,
+     "defaultValue": 1
+    },
+    {
+     "stat": 22,
+     "defaultValue": 50
+    }
+   ],
+   "inferred": true,
+   "from": 119,
+   "from_name": "Baculus"
+  },
+  "198": {
+   "name": "Hotfoot",
+   "family": "hotfoot",
+   "pool": [
+    {
+     "stat": 36,
+     "defaultValue": 2
+    },
+    {
+     "stat": 48,
+     "defaultValue": 0
+    },
+    {
+     "stat": 43,
+     "defaultValue": 100
+    },
+    {
+     "stat": 42,
+     "defaultValue": 40
+    },
+    {
+     "stat": 39,
+     "defaultValue": 0
+    },
+    {
+     "stat": 4,
+     "defaultValue": 2
+    }
+   ],
+   "inferred": true,
+   "from": 115,
+   "from_name": "Burner"
+  },
+  "105": {
+   "name": "Gliders",
+   "family": "gliders",
+   "pool": [
+    {
+     "stat": 12,
+     "defaultValue": 5
+    },
+    {
+     "stat": 11,
+     "defaultValue": 5
+    },
+    {
+     "stat": 10,
+     "defaultValue": 3
+    }
+   ],
+   "inferred": true,
+   "from": 106,
+   "from_name": "Volatile Gliders"
+  },
+  "187": {
+   "name": "Stompers",
+   "family": "stompers",
+   "pool": [
+    {
+     "stat": 10,
+     "defaultValue": 4
+    },
+    {
+     "stat": 18,
+     "defaultValue": 20
+    }
+   ],
+   "inferred": true,
+   "from": 270,
+   "from_name": "Spiked Stompers"
+  }
+ }
+}

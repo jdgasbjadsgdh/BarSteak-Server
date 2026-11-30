@@ -1,0 +1,49 @@
+BALEFIRE capture
+balefire_20260925_140438.jsonl.gz
+1 item rolls, 36 attacks/throws, 0 tracked spawns
+Raw coordinates are mPixel (512 = one Godot logical pixel); t is client ms.
+Directions below are input guesses; use full_pose, facing, and rig data in JSONL.
+ITEM Balefire Skein type=116 slot=256 ammo? speed=0 bounces=0 simultaneous=1
+  boosts={"accelBoost": 0, "animSpeedBoost": 0, "armorPierceBoost": 0, "bounceBoost": 0, "cooldownBoost": 0, "critChanceBoost": 500, "critMultBoost": 200, "damageBoost": 0, "extraHitBoost": 0, "itemArmor": 0, "leechBoost": 0, "lifetimeBoost": 0, "moveTimeBoost": 0, "numSubsBoost": 0, "precisionBoost": 0, "radiusBoost": 0, "rangeBoost": 0, "secSubsBoost": 0, "simulBoost": 0, "speedBoost": 0}
+  flags={"barbed": false, "explosive": false, "incendiary": false, "penetrating": false, "reflect": false, "seeking": false, "shielded": false, "trisected": false}
+  obj[0]={"accel": 0, "angle": 0, "behavior": 0, "chartype": 0, "cooldown": 0, "createsound": "", "damagefxvid": "bskeinfx", "dist": 0, "h": 0, "hitpoints": 0, "jitter": 0, "lifetime": 0, "maxdamage": 25, "mindamage": 15, "movetime": 600, "name": "", "radius": 0, "rotate": 0, "soundprefix": "", "speed": 0, "speedjitter": 0, "vid": "", "w": 0}
+  obj[1]={"accel": 0, "angle": 0, "behavior": 0, "chartype": 0, "cooldown": 550, "createsound": "", "damagefxvid": "", "dist": 0, "h": 24, "hitpoints": 0, "jitter": 0, "lifetime": 4000, "maxdamage": 10, "mindamage": 4, "movetime": 0, "name": "", "radius": 0, "rotate": 0, "soundprefix": "", "speed": 0, "speedjitter": 0, "vid": "balefire", "w": 24}
+ATTACK t=4886 #1 action {'input_guess': 'forward', 'full_pose': 3, 'facing': 0, 'grounded': False} item=cbab0f7bf8 ammo=4
+ATTACK t=5099 #2 action {'input_guess': 'forward', 'full_pose': 3, 'facing': 0, 'grounded': False} item=cbab0f7bf8 ammo=4
+ATTACK t=5372 #3 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 0, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=5787 #4 action {'input_guess': 'forward', 'full_pose': 3, 'facing': 0, 'grounded': False} item=cbab0f7bf8 ammo=4
+ATTACK t=5980 #5 action {'input_guess': 'forward', 'full_pose': 3, 'facing': 0, 'grounded': False} item=cbab0f7bf8 ammo=4
+ATTACK t=6713 #6 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 0, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=6963 #7 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 0, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=7238 #8 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 0, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=7513 #9 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 0, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=7782 #10 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 0, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=8057 #11 action {'input_guess': 'down', 'full_pose': 29, 'facing': 45, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=8333 #12 action {'input_guess': 'down', 'full_pose': 29, 'facing': 45, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=8610 #13 action {'input_guess': 'down', 'full_pose': 29, 'facing': 45, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=8881 #14 action {'input_guess': 'down', 'full_pose': 29, 'facing': 45, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=9147 #15 action {'input_guess': 'down', 'full_pose': 29, 'facing': 45, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=9696 #16 action {'input_guess': 'down', 'full_pose': 29, 'facing': 135, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=9965 #17 action {'input_guess': 'down', 'full_pose': 29, 'facing': 135, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=10513 #18 action {'input_guess': 'down', 'full_pose': 29, 'facing': 135, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=10778 #19 action {'input_guess': 'down', 'full_pose': 29, 'facing': 135, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=11051 #20 action {'input_guess': 'down', 'full_pose': 29, 'facing': 135, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=11325 #21 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 180, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=11590 #22 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 180, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=11857 #23 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 180, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=12122 #24 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 180, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=12397 #25 action {'input_guess': 'forward', 'full_pose': 4, 'facing': 180, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=12663 #26 action {'input_guess': 'up', 'full_pose': 15, 'facing': 225, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=12934 #27 action {'input_guess': 'up', 'full_pose': 15, 'facing': 225, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=13211 #28 action {'input_guess': 'up', 'full_pose': 15, 'facing': 225, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=13480 #29 action {'input_guess': 'up', 'full_pose': 15, 'facing': 225, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=13745 #30 action {'input_guess': 'up', 'full_pose': 15, 'facing': 315, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=14021 #31 action {'input_guess': 'up', 'full_pose': 15, 'facing': 315, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=14292 #32 action {'input_guess': 'up', 'full_pose': 15, 'facing': 315, 'grounded': True} item=cbab0f7bf8 ammo=4
+ATTACK t=14439 #33 action {'input_guess': 'forward', 'full_pose': 3, 'facing': 0, 'grounded': False} item=cbab0f7bf8 ammo=4
+ATTACK t=14645 #34 action {'input_guess': 'forward', 'full_pose': 3, 'facing': 0, 'grounded': False} item=cbab0f7bf8 ammo=4
+ATTACK t=15033 #35 action {'input_guess': 'down', 'full_pose': 23, 'facing': 135, 'grounded': False} item=cbab0f7bf8 ammo=4
+ATTACK t=15836 #36 action {'input_guess': 'forward', 'full_pose': 1, 'facing': 180, 'grounded': False} item=cbab0f7bf8 ammo=4
+SPAWN CLASSES {}
+PEAK ALIVE {}
+PLAYER HIT BOX ANIMS {"10": 6, "29": 408, "30": 284, "31": 360, "33": 642}

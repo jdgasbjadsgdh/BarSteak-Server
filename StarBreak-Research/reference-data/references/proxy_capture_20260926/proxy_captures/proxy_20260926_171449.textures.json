@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "bytes": 3688635,
+      "name": "base.0.qL0rBMlFn6ac60uUrvSc0w.png",
+      "sha256": "a22f9617cfb3864778621b44611c790e5fd8d0dc91493aa03b530a8723c61336"
+    },
+    {
+      "bytes": 4145763,
+      "name": "base.1.j_z_6z4bG7QN93eXF12ccw.png",
+      "sha256": "47863ead59eef949ad8eeef310678b15d4fe743b453044ec7d83ef9340499cab"
+    },
+    {
+      "bytes": 1478121,
+      "name": "base.d.krtr_qDcGGKK6e7e1Hjk2w.bpb",
+      "sha256": "338ba767ceb0185307fbf6ce785d2af2990ad41b8d260f742d60720ac20623cf"
+    },
+    {
+      "bytes": 1517199,
+      "name": "base.m.bpb",
+      "sha256": "50dcadd0eee5535d23d461819ffb4ff904b9f183dc35952fac08ce156fcb1f45"
+    },
+    {
+      "bytes": 2690271,
+      "name": "base.m0.0.png",
+      "sha256": "dc1e3d27ac5013a6d75024655df99b3d9799145c08cfdc2d726f5b14e921cc39"
+    },
+    {
+      "bytes": 2995750,
+      "name": "base.m0.1.png",
+      "sha256": "fc7c2f8fea7a415523f6e9f114a1c13642c0f28e216dfbdaef59dca599735347"
+    },
+    {
+      "bytes": 1728935,
+      "name": "base.m0.2.png",
+      "sha256": "feb5105c5857d4da5f2466deaf2a817c3bdb95f650551cd8c8c7f011e3149d3e"
+    }
+  ],
+  "packs": [
+    "base"
+  ],
+  "source": "c:\\Program Files (x86)\\Steam\\SteamApps\\common\\StarBreak\\data\\texture"
+}

@@ -1,0 +1,586 @@
+{
+ "boost_kind": 3,
+ "boss_telepads": [
+  [
+   62,
+   58
+  ],
+  [
+   65,
+   67
+  ],
+  [
+   59,
+   61
+  ],
+  [
+   68,
+   64
+  ]
+ ],
+ "gate_beacon_id": 1999997,
+ "gate_hp": 1,
+ "hit_sounds": {
+  "sc.monkb": "sc.monk",
+  "sc.saw": "sc.tank",
+  "sc.spiritspawner": "sc.spirithive",
+  "sc.wplatform": "sc.golem",
+  "scboss.hopper": "sc.vermin",
+  "scboss.summons": "sc.wraith"
+ },
+ "hp_budget": 57344,
+ "invultime": {
+  "derelict_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "efb_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "efc_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "eff_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "egy_run": {
+   "boss": 6000,
+   "default": 5000,
+   "mid": 10000
+  },
+  "esc_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "est_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "etl_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "eub_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 4000
+  },
+  "evq_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "fb_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "fc_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "ff_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "gy_run": {
+   "boss": 6000,
+   "default": 5000,
+   "mid": 10000
+  },
+  "sc_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "st_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "tl_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  },
+  "ub_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 4000
+  },
+  "vq_run": {
+   "boss": 5000,
+   "default": 5000,
+   "mid": 5000
+  }
+ },
+ "pvid": {
+  "derelict_run": "dumb",
+  "efb_run": "ice",
+  "efc_run": "cave",
+  "eff_run": "forest",
+  "egy_run": "hulk",
+  "esc_run": "sc",
+  "est_run": "jungle",
+  "etl_run": "lab",
+  "eub_run": "dumb",
+  "evq_run": "city",
+  "fb_run": "ice",
+  "fc_run": "cave",
+  "ff_run": "forest",
+  "gy_run": "hulk",
+  "sc_run": "sc",
+  "st_run": "jungle",
+  "tl_run": "lab",
+  "ub_run": "dumb",
+  "vq_run": "city"
+ },
+ "roll_tables": {
+  "ec": {
+   "ec1": 1,
+   "ec10": 10,
+   "ec25": 25,
+   "ec5": 5
+  },
+  "families": {
+   "cave": "efc",
+   "city": "evq",
+   "derelict_run": "derelict",
+   "dumb": "eub",
+   "efb_run": "efb",
+   "efc_run": "efc",
+   "eff_run": "eff",
+   "egy": "egy",
+   "egy_run": "egy",
+   "esc_run": "sc",
+   "est_run": "est",
+   "etl_run": "etl",
+   "eub_run": "eub",
+   "evq_run": "evq",
+   "fb_run": "fb",
+   "fc_boss": "efc",
+   "fc_run": "efc",
+   "ff_run": "eff",
+   "forest": "eff",
+   "gy_run": "egy",
+   "hive": "sc",
+   "hulk": "egy",
+   "ice": "efb",
+   "jungle": "est",
+   "lab": "etl",
+   "sc": "sc",
+   "sc_run": "sc",
+   "st_run": "est",
+   "tl_run": "etl",
+   "ub_run": "eub",
+   "vq_run": "evq"
+  },
+  "kinds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "map_profiles": {
+   "fc_run": {
+    "chance": 0.18,
+    "mix": {
+     "ammo": 20,
+     "boost:crit_chance": 10,
+     "boost:hp": 15,
+     "boost:jump": 7,
+     "boost:speed": 11,
+     "ec1": 8,
+     "ec10": 1,
+     "ec5": 2,
+     "health": 20
+    },
+    "species": {
+     "cave.drillbat": 0.0632
+    },
+    "tier": 2
+   }
+  },
+  "profiles": {
+   "derelict": {
+    "chance": 0.25,
+    "mix": {
+     "ammo": 30,
+     "boost:ammo": 2.625,
+     "boost:armor": 2.625,
+     "boost:crit_chance": 2.625,
+     "boost:crit_damage": 2.625,
+     "boost:damage": 2.625,
+     "boost:hp": 2.625,
+     "boost:jump": 2.625,
+     "boost:speed": 2.625,
+     "ec1": 3,
+     "ec10": 5,
+     "ec25": 5,
+     "ec5": 12,
+     "health": 30
+    },
+    "tier": 4
+   },
+   "efb": {
+    "chance": 0.523,
+    "mix": {
+     "ammo": 119,
+     "boost:ammo": 19,
+     "boost:armor": 65,
+     "boost:crit_chance": 51,
+     "boost:crit_damage": 65,
+     "boost:damage": 62,
+     "boost:hp": 60,
+     "boost:jump": 58,
+     "boost:speed": 50,
+     "ec1": 96,
+     "ec10": 10,
+     "ec5": 32,
+     "health": 124
+    },
+    "tier": 1
+   },
+   "efc": {
+    "chance": 0.22,
+    "mix": {
+     "ammo": 204,
+     "boost:crit_chance": 122,
+     "boost:hp": 100,
+     "boost:jump": 121,
+     "boost:speed": 135,
+     "ec1": 133,
+     "ec10": 27,
+     "ec5": 52,
+     "health": 197
+    },
+    "tier": 2
+   },
+   "eff": {
+    "chance": 0.46,
+    "mix": {
+     "ammo": 91,
+     "boost:ammo": 9,
+     "boost:armor": 28,
+     "boost:crit_chance": 39,
+     "boost:crit_damage": 27,
+     "boost:damage": 41,
+     "boost:hp": 32,
+     "boost:jump": 37,
+     "boost:speed": 37,
+     "ec1": 71,
+     "ec10": 10,
+     "ec5": 15,
+     "health": 78
+    },
+    "tier": 1
+   },
+   "egy": {
+    "chance": 0.25,
+    "mix": {
+     "ammo": 30,
+     "boost:ammo": 5.25,
+     "boost:armor": 5.25,
+     "boost:damage": 5.25,
+     "boost:jump": 5.25,
+     "ec1": 3,
+     "ec10": 5,
+     "ec25": 5,
+     "ec5": 12,
+     "health": 30
+    },
+    "tier": 4
+   },
+   "est": {
+    "chance": 0.25,
+    "mix": {
+     "ammo": 30,
+     "boost:ammo": 4,
+     "boost:crit_damage": 4,
+     "boost:hp": 4,
+     "boost:speed": 4,
+     "ec1": 15,
+     "ec10": 3,
+     "ec25": 1,
+     "ec5": 6,
+     "health": 30
+    },
+    "tier": 3
+   },
+   "etl": {
+    "chance": 0.049,
+    "mix": {
+     "ammo": 85,
+     "boost:crit_chance": 15,
+     "boost:crit_damage": 8,
+     "boost:hp": 19,
+     "boost:speed": 13,
+     "ec1": 22,
+     "ec10": 18,
+     "ec25": 6,
+     "ec5": 35,
+     "health": 88
+    },
+    "tier": 4
+   },
+   "eub": {
+    "chance": 0.216,
+    "mix": {
+     "ammo": 66,
+     "boost:armor": 9,
+     "boost:crit_chance": 14,
+     "boost:damage": 9,
+     "boost:jump": 6,
+     "ec1": 22,
+     "ec10": 10,
+     "ec25": 3,
+     "ec5": 18,
+     "health": 66
+    },
+    "tier": 3
+   },
+   "evq": {
+    "chance": 0.3,
+    "mix": {
+     "ammo": 38,
+     "boost:ammo": 4,
+     "boost:armor": 13,
+     "boost:crit_damage": 17,
+     "boost:damage": 13,
+     "ec1": 17,
+     "ec10": 4,
+     "ec5": 8,
+     "health": 24
+    },
+    "tier": 2
+   },
+   "fb": {
+    "chance": 0.427,
+    "mix": {
+     "ammo": 21,
+     "boost:ammo": 1,
+     "boost:armor": 2,
+     "boost:crit_chance": 11,
+     "boost:crit_damage": 3,
+     "boost:damage": 11,
+     "boost:hp": 4,
+     "boost:jump": 9,
+     "boost:speed": 5,
+     "ec1": 17,
+     "ec10": 3,
+     "ec5": 3,
+     "health": 27
+    },
+    "tier": 1
+   },
+   "sc": {
+    "chance": 0.25,
+    "mix": {
+     "ammo": 30,
+     "boost:ammo": 1,
+     "boost:armor": 2,
+     "boost:crit_chance": 2,
+     "boost:crit_damage": 2,
+     "boost:damage": 2,
+     "boost:hp": 2,
+     "boost:jump": 2,
+     "boost:speed": 2,
+     "ec1": 15,
+     "ec10": 3,
+     "ec25": 1,
+     "ec5": 6,
+     "health": 30
+    },
+    "tier": 5,
+    "uc": 0.02
+   }
+  },
+  "species_chance": {
+   "dumb.heavy": 0.028,
+   "dumb.light": 0.063,
+   "dumb.minibetty": 0.087,
+   "dumb.robosweeper": 0.2,
+   "dumb.rocketeer": 0.051,
+   "dumb.smallbetty": 0.094,
+   "dumb.teleportspawner": 0.543,
+   "dumb.towersegment": 0.182,
+   "dumb.trooper": 0.059,
+   "ice.bug": 0.506,
+   "ice.dwall": 0.07,
+   "ice.iturret": 0.436,
+   "ice.maxethrower": 0.428,
+   "ice.mcharger": 0.495,
+   "ice.miteball": 0.029,
+   "ice.mrangthrower": 0.545,
+   "ice.msworder": 0.514,
+   "ice.spiner": 0.49,
+   "ice.tunneler": 0.567,
+   "lab.armsegment": 0.0,
+   "lab.brambleshield": 0.191,
+   "lab.pogozombie": 0.032,
+   "lab.rovingturretbase": 0.333,
+   "lab.seeker": 0.132,
+   "lab.swoopingmold": 0.183,
+   "lab.tumble": 0.214,
+   "lab.turreth": 0.01,
+   "lab.turretv": 0.062
+  },
+  "species_family": {
+   "dumb": "eub",
+   "ice": "efb",
+   "lab": "etl"
+  },
+  "uc_mix": {
+   "1": 3,
+   "5": 1
+  }
+ },
+ "runs": {
+  "cathedral": [
+   "sc_run",
+   "esc_run"
+  ],
+  "forest": [
+   "eff_run",
+   "ff_run"
+  ],
+  "generated": [
+   "fb_run",
+   "tl_run",
+   "st_run",
+   "efb_run",
+   "eff_run",
+   "ff_run",
+   "eub_run",
+   "ub_run",
+   "est_run",
+   "egy_run",
+   "etl_run",
+   "sc_run",
+   "esc_run",
+   "evq_run",
+   "vq_run",
+   "derelict_run",
+   "gy_run"
+  ],
+  "godot": [
+   "efc_run",
+   "fc_run"
+  ],
+  "graveyard": [
+   "egy_run",
+   "gy_run"
+  ],
+  "maps": [
+   "fb_run",
+   "tl_run",
+   "fc_run",
+   "st_run",
+   "efb_run",
+   "eff_run",
+   "ff_run",
+   "eub_run",
+   "ub_run",
+   "est_run",
+   "egy_run",
+   "etl_run",
+   "efc_run",
+   "sc_run",
+   "esc_run",
+   "evq_run",
+   "vq_run",
+   "derelict_run",
+   "gy_run"
+  ]
+ },
+ "silent_sound_prefixes": [
+  "scboss.summons",
+  "scboss.hopper"
+ ],
+ "tile_vids": [
+  "cave.external",
+  "cave.ledge",
+  "cave.midground",
+  "cave.transition",
+  "cave.wall",
+  "city.lava",
+  "city.ledge",
+  "city.sledge",
+  "city.stilts",
+  "city.track",
+  "dumb.external",
+  "dumb.internal",
+  "dumb.internal1b",
+  "dumb.internal2",
+  "dumb.internal2b",
+  "dumb.internal3",
+  "dumb.internal3b",
+  "dumb.internal4",
+  "dumb.internal4b",
+  "dumb.internal5",
+  "dumb.internal5b",
+  "dumb.internal6",
+  "dumb.internal6b",
+  "dumb.ledge",
+  "dumb.transition",
+  "dumb.wall",
+  "forest.external",
+  "forest.ground",
+  "forest.imid",
+  "forest.ledge",
+  "forest.midgroundbot",
+  "forest.midgroundmid",
+  "forest.midgroundtop",
+  "forest.rockspawner",
+  "forest.transition",
+  "forest.underground",
+  "home.external",
+  "home.ledge",
+  "home.wall",
+  "hulk.external",
+  "hulk.external2",
+  "hulk.internal",
+  "hulk.ledge",
+  "hulk.wall",
+  "hulk.wallcp",
+  "ice.cnest",
+  "ice.ledge",
+  "ice.wall",
+  "jungle.ledge",
+  "jungle.ltree",
+  "jungle.mtree",
+  "jungle.stree",
+  "lab.bledge",
+  "lab.external",
+  "lab.ledge",
+  "lab.midground",
+  "lab.transition",
+  "lab.wall",
+  "lobby.back",
+  "lobby.external",
+  "lobby.floor",
+  "lobby.ledge",
+  "lobby.spire",
+  "lobby.transition",
+  "sc.external",
+  "sc.ledge",
+  "sc.libbg",
+  "sc.tledge",
+  "sc.twall",
+  "sc.wall"
+ ],
+ "upper_roll_4": 0.26
+}

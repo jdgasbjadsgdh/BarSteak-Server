@@ -1,0 +1,597 @@
+SC BOSS -- 9 FIGHTS TOGETHER
+
+   scboss_20260917_201946.jsonl       full  halves=halves bar=bar r1=arrow b=stair l=arrow t=nova r2=nova sides=sides bar2=bar line=line
+   scboss_20260917_203610.jsonl       full  halves=halves bar=bar r1=arrow b=cloud l=arrow t=bars r2=arrow sides=sides bar2=bar r3=nova line=line
+   scboss_20260917_233849.jsonl       full  halves=halves bar=bar r1=arrow b=stair l=nova t=stair r2=nova sides=sides bar2=bar line=line
+   scboss_20260918_215714.jsonl       full  halves=halves bar=bar r1=arrow b=stair l=arrow t=bars r2=nova sides=sides bar2=bar line=line
+   scboss_20260918_223209.jsonl       part  halves=halves bar=bar
+   scboss_20260919_015958.jsonl       full  halves=halves bar=bar r1=arrow b=cloud l=stair t=nova r2=arrow sides=sides bar2=bar line=line
+   scboss_20260919_021507.jsonl       full  halves=halves bar=bar r1=arrow b=cloud l=arrow t=bars r2=arrow sides=sides bar2=bar r3=nova line=line
+   scboss_20260919_125952.jsonl       full  halves=halves bar=bar r1=stair b=cloud l=stair t=stair r2=nova sides=sides bar2=bar line=line
+   scboss_20260920_012920.jsonl       full  halves=halves bar=bar r1=stair b=cloud l=nova t=bars r2=nova sides=sides bar2=bar r3=arrow line=line
+
+-- WHAT EACH STOP CHOSE (95% interval) ---------------------------------------
+   b      n   8   cloud 5 (62%, [0.306, 0.863])   stair 3 (38%, [0.137, 0.694])
+   bar    n   9   bar 9 (100%, [0.701, 1.0])
+   bar2   n   8   bar 8 (100%, [0.676, 1.0])
+   halves n   9   halves 9 (100%, [0.701, 1.0])
+   l      n   8   arrow 4 (50%, [0.215, 0.785])   nova 2 (25%, [0.071, 0.591])   stair 2 (25%, [0.071, 0.591])
+   line   n   8   line 8 (100%, [0.676, 1.0])
+   r1     n   8   arrow 6 (75%, [0.409, 0.929])   stair 2 (25%, [0.071, 0.591])
+   r2     n   8   nova 5 (62%, [0.306, 0.863])   arrow 3 (38%, [0.137, 0.694])
+   r3     n   3   nova 2 (67%, [0.208, 0.939])   arrow 1 (33%, [0.061, 0.792])
+   sides  n   8   sides 8 (100%, [0.676, 1.0])
+   t      n   8   bars 4 (50%, [0.215, 0.785])   nova 2 (25%, [0.071, 0.591])   stair 2 (25%, [0.071, 0.591])
+
+-- NOVAS: circles (radius, period ms, pieces) --------------------------------
+   scboss_20260917_201946.jsonl         239.20 P3  [(80.0, 5000, 37), (160.0, 10000, 38)]
+   scboss_20260917_201946.jsonl         281.74 P4  [(48.0, 4285, 37), (96.0, 8571, 38)]
+   scboss_20260917_203610.jsonl         358.02 P4  [(144.0, 8571, 106)]
+   scboss_20260917_233849.jsonl         206.46 P3  [(40.0, 5000, 25), (80.0, 10000, 25), (26.5, 3333, 25)]
+   scboss_20260917_233849.jsonl         286.90 P4  [(128.0, 8571, 38), (64.0, 4285, 37)]
+   scboss_20260918_215714.jsonl         275.66 P4  [(48.0, 2857, 26), (72.0, 4285, 26), (144.0, 8571, 26)]
+   scboss_20260919_015958.jsonl         247.71 P3  [(32.0, 3333, 25), (48.0, 5000, 25), (96.0, 10000, 25)]
+   scboss_20260919_021507.jsonl         337.76 P4  [(80.0, 8571, 54), (40.0, 4285, 53)]
+   scboss_20260919_125952.jsonl         308.25 P4  [(96.0, 8571, 77)]
+   scboss_20260920_012920.jsonl         208.93 P3  [(160.0, 10000, 39), (80.0, 5000, 38)]
+   scboss_20260920_012920.jsonl         280.09 P4  [(128.0, 8571, 39), (64.0, 4285, 38)]
+
+-- EXTRA SUMMONS (gaps under 4.6 s) ------------------------------------------
+   intro  7 of 45 = 0.156  [0.077, 0.288]
+   P1  14 of 107 = 0.131  [0.08, 0.208]
+   P2  39 of 125 = 0.312  [0.237, 0.398]
+   P3  126 of 185 = 0.681  [0.611, 0.744]
+   P4  152 of 214 = 0.71  [0.646, 0.767]
+   P5  74 of 82 = 0.902  [0.819, 0.95]
+
+-- EVERY GENERATOR, ALL FIGHTS POOLED ----------------------------------------
+   scboss.dshot
+      end.age_ms 58 .. 17608, median 12600 (n=678)
+      spawn.x uniform over 692.133 .. 716.266 (n=678)
+      spawn.y 846.91 .. 857.0, median 852.414 (n=678)
+      spawn.dx_from_bosshead normal, mean 112.511 sd 0.376 (n=678)
+      spawn.dy_from_bosshead normal, mean 164.692 sd 0.541 (n=678)
+      ctx.phase one of 1 x303, 3 x131, 4 x244
+      m0.vx uniform over -9993 .. 9920 (n=678)
+      m0.vy uniform over -20112 .. -10045 (n=678)
+      m0.ay one of -10 x143, -9 x144, -8 x147, -7 x120, -6 x124 (evenly)
+      m1.after_ms normal, mean 1528.896 sd 18.596 (n=653)
+      m1.vx uniform over -9993 .. 9920 (n=653)
+      m1.vy -29994 .. -19005, median -27230 (n=653)
+      m1.ay one of 6 x130, 7 x138, 8 x141, 9 x124, 10 x120 (evenly)
+      cmd0.server_ms_after_create 0 .. 1562, median 1527 (n=668)
+      near.player_lpx normal, mean 267.566 sd 52.459 (n=678)
+      aim.deg_off_player normal, mean -18.748 sd 55.689 (n=678)
+      aim.deg_off_led normal, mean -16.114 sd 70.739 (n=678)
+      cmd1.server_ms_after_create 1490 .. 1554, median 1525 (n=60)
+      always: spawn.w=16.0, spawn.h=16.0, spawn.lifetime=-1, spawn.damage=20, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=4, spawn.terraintype=0, spawn.z=7, spawn.facing=0, spawn.removetype=3, spawn.armor=0, m0.ax=0, m0.minx=-50000, m0.maxx=50000, m0.miny=-30000, m0.maxy=50000, m1.ax=0, m1.minx=-50000, m1.maxx=50000, m1.miny=-50000, m1.maxy=30000
+      ended: {'server: blocked': 412, 'vanished, no event': 248, 'alive at the end': 18}
+   scboss.rshot
+      end.age_ms 1008 .. 23384, median 4140 (n=338)
+      spawn.x 695.0 .. 717.5, median 707.5 (n=338)
+      spawn.y 854.0 .. 861.5, median 858.0 (n=338)
+      spawn.dx_from_bosshead 114.361 .. 114.699, median 114.5 (n=338)
+      spawn.dy_from_bosshead 169.842 .. 170.139, median 170.0 (n=338)
+      ctx.phase one of 2 x156, 3 x135, 4 x47
+      m0.dx -1.096 .. 1.113, median 0.375 (n=338)
+      m0.dy -0.736 .. 0.844, median -0.092 (n=338)
+      m0.dt 36 .. 67, median 52 (n=338)
+      stream.speed_med normal, mean 149.935 sd 15.74 (n=338)
+      stream.speed_p90 140.1 .. 449.0, median 180.1 (n=338)
+      stream.speed_max normal, mean 244.328 sd 94.598 (n=338)
+      stream.v0x -62.9 .. 73.7, median 27.8 (n=338)
+      stream.v0y uniform over -43.7 .. 42.5 (n=338)
+      stream.acc_x -102.0 .. 131.9, median 28.4 (n=338)
+      stream.acc_y normal, mean -2.64 sd 57.204 (n=338)
+      stream.turn_dps normal, mean 19.968 sd 9.417 (n=338)
+      near.player_lpx 122.878 .. 456.611, median 194.854 (n=338)
+      aim.deg_off_player normal, mean 3.478 sd 45.319 (n=338)
+      aim.deg_off_led -170.044 .. 175.703, median 6.084 (n=338)
+      cmd0.server_ms_after_create normal, mean 10907.258 sd 2739.975 (n=151)
+      always: spawn.w=16.0, spawn.h=16.0, spawn.lifetime=-1, spawn.damage=20, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=0, spawn.terraintype=0, spawn.z=7, spawn.facing=0, spawn.removetype=3, spawn.armor=0
+      ended: {'vanished, no event': 251, 'server: lifetime': 87}
+   scboss.plinkos
+      end.age_ms 786 .. 12511, median 12495 (n=84)
+      spawn.x 690.008 .. 713.836, median 699.943 (n=84)
+      spawn.y 851.016 .. 858.734, median 854.658 (n=84)
+      spawn.dx_from_bosshead normal, mean 110.006 sd 0.709 (n=84)
+      spawn.dy_from_bosshead normal, mean 167.116 sd 0.078 (n=84)
+      m0.dx uniform over -7.617 .. 7.699 (n=84)
+      m0.dy 0.281 .. 1.289, median 0.734 (n=84)
+      m0.dt 36 .. 69, median 52 (n=84)
+      stream.speed_med 165.5 .. 346.0, median 236.1 (n=84)
+      stream.speed_p90 normal, mean 341.521 sd 22.203 (n=84)
+      stream.speed_max 344.9 .. 643.9, median 404.3 (n=84)
+      stream.v0x normal, mean -6.601 sd 91.762 (n=84)
+      stream.v0y 49.8 .. 128.5, median 83.7 (n=84)
+      stream.acc_x -105.6 .. 44.5, median -0.3 (n=84)
+      stream.acc_y -238.1 .. 448.8, median 29.6 (n=84)
+      stream.turn_dps 18.4 .. 256.6, median 159.9 (n=84)
+      near.player_lpx 82.713 .. 220.145, median 136.083 (n=84)
+      aim.deg_off_player -176.914 .. 167.393, median -55.482 (n=84)
+      aim.deg_off_led normal, mean 4.3 sd 100.596 (n=84)
+      cmd0.server_ms_after_create 1958 .. 9586, median 2851 (n=64)
+      cmd1.server_ms_after_create 3625 .. 11378, median 5499 (n=55)
+      cmd2.server_ms_after_create 5605 .. 11615, median 8796 (n=40)
+      cmd3.server_ms_after_create 7675 .. 12400, median 10369 (n=21)
+      always: spawn.w=24.0, spawn.h=24.0, spawn.lifetime=12500, spawn.damage=20, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=1, spawn.terraintype=0, spawn.z=7, spawn.facing=0, spawn.removetype=3, spawn.armor=0, ctx.phase=2
+      ended: {'server: lifetime': 63, 'vanished, no event': 21}
+   scboss.gshot
+      end.age_ms normal, mean 1311.192 sd 220.645 (n=9970)
+      spawn.x 135.0 .. 1329.0, median 791.0 (n=9970)
+      spawn.y normal, mean 719.606 sd 221.964 (n=9970)
+      spawn.lifetime one of -1 x163, 1250 x9807
+      spawn.damage one of 0 x80, 20 x9890
+      spawn.dx_from_bosshead 102.039 .. 106.961, median 104.814 (n=83)
+      spawn.dy_from_bosshead 155.211 .. 159.34, median 156.611 (n=83)
+      ctx.phase one of 3 x5472, 4 x679, 5 x259
+      m0.dx -492.809 .. 576.982, median 70.795 (n=83)
+      m0.dy normal, mean -126.362 sd 224.42 (n=83)
+      m0.dt normal, mean 2598.361 sd 621.248 (n=83)
+      near.player_lpx normal, mean 135.304 sd 83.09 (n=9970)
+      target.x 199.0 .. 1265.0, median 776.5 (n=83)
+      target.y normal, mean 718.235 sd 225.779 (n=83)
+      target.nearest_player_lpx 4.062 .. 378.04, median 111.83 (n=83)
+      aim.miss_now_lpx normal, mean 267.775 sd 139.241 (n=83)
+      aim.miss_led_lpx 70.142 .. 1721.075, median 430.079 (n=83)
+      always: spawn.w=32.0, spawn.h=32.0, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=0, spawn.terraintype=0, spawn.z=7, spawn.facing=0, spawn.removetype=1, spawn.armor=0
+      ended: {'server: lifetime': 15488, 'server: internal': 237, 'vanished, no event': 5}
+   scboss.scream
+      end.age_ms 9988 .. 10015, median 10001 (n=34)
+      spawn.x 624.395 .. 733.152, median 646.32 (n=34)
+      spawn.y 589.0 .. 597.0, median 593.0 (n=34)
+      spawn.facing one of 0 x17, 180 x17 (evenly)
+      spawn.dx_from_bosshead 42.549 .. 130.523, median 46.0 (n=34)
+      spawn.dy_from_bosshead one of -95.139 x1, -95.102 x1, -95.082 x1, -95.0 x13, -94.928 x1, -94.639 x1, -94.602 x1, -94.582 x1, -94.5 x13, -94.428 x1
+      ctx.phase one of 1 x18, 4 x16 (evenly)
+      m0.dx -11.293 .. 11.178, median -4.977 (n=34)
+      m0.dt one of 36 x2, 43 x2, 50 x12, 52 x2, 54 x8, 56 x2, 57 x2, 62 x2, 70 x2
+      stream.speed_med one of 189.5 x17, 191.4 x17 (evenly)
+      stream.speed_p90 189.5 .. 256.9, median 204.3 (n=34)
+      stream.speed_max 208.4 .. 366.9, median 310.5 (n=34)
+      stream.v0x -271.2 .. 268.4, median -174.0 (n=34)
+      stream.acc_x normal, mean -0.141 sd 39.073 (n=34)
+      always: spawn.w=64.0, spawn.h=480.0, spawn.lifetime=10000, spawn.damage=0, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=0, spawn.terraintype=0, spawn.z=0, spawn.removetype=1, spawn.armor=0, m0.dy=0.0, stream.v0y=0.0, stream.acc_y=0.0, stream.turn_dps=0.0
+      ended: {'server: lifetime': 34}
+   scboss.summonsb
+      end.age_ms 1341 .. 2013, median 1976 (n=1534)
+      spawn.x 400.0 .. 1008.0, median 442.98 (n=1534)
+      spawn.y 965.002 .. 1184.0, median 972.186 (n=1534)
+      ctx.phase one of 0 x108, 1 x214, 2 x250, 3 x370, 4 x428, 5 x164
+      spawn.dx_from_bossbody 43.328 .. 541.449, median 530.51 (n=1516)
+      spawn.dy_from_bossbody 387.002 .. 400.168, median 393.691 (n=1516)
+      m0.dx uniform over -816.332 .. 905.617 (n=1516)
+      m0.dy normal, mean -253.977 sd 154.291 (n=1516)
+      near.player_lpx 3.387 .. 851.338, median 180.422 (n=1516)
+      target.x normal, mean 744.733 sd 265.253 (n=1516)
+      target.y normal, mean 717.883 sd 155.481 (n=1516)
+      target.nearest_player_lpx normal, mean 144.49 sd 99.049 (n=1516)
+      always: spawn.w=48.0, spawn.h=48.0, spawn.lifetime=-1, spawn.damage=0, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=2, spawn.terraintype=0, spawn.z=4, spawn.facing=0, spawn.removetype=0, spawn.armor=0, m0.dt=2000, stream.commands=35, stream.n=37, stream.speed_med=76.3, stream.speed_p90=88.5, stream.speed_max=109.3, stream.v0x=0.0, stream.v0y=-78.5, stream.acc_x=0.0, stream.acc_y=4.7, stream.turn_dps=0.0, aim.deg_off_player=126.661, aim.deg_off_led=65.054
+      ended: {'became scboss.summons': 1534}
+   scboss.summons
+      end.age_ms 1153 .. 53591, median 2102 (n=1534)
+      spawn.x normal, mean 743.731 sd 263.287 (n=1534)
+      spawn.y normal, mean 725.103 sd 161.498 (n=1534)
+      spawn.hitpoints normal, mean 1498.313 sd 21.52 (n=1254)
+      ctx.phase one of 0 x104, 1 x212, 2 x254, 3 x368, 4 x418, 5 x178
+      m0.dy normal, mean -0.002 sd 0.141 (n=715)
+      m0.dt 35 .. 70, median 52 (n=715)
+      stream.speed_med 2.3 .. 85.7, median 59.0 (n=707)
+      stream.speed_p90 2.3 .. 115.0, median 80.1 (n=707)
+      stream.speed_max normal, mean 96.765 sd 42.01 (n=707)
+      stream.v0y normal, mean -0.078 sd 4.205 (n=707)
+      stream.acc_x -24.5 .. 23.5, median 0.0 (n=704)
+      stream.acc_y normal, mean -0.358 sd 27.383 (n=704)
+      stream.turn_dps 0.0 .. 21.1, median 0.0 (n=695)
+      stream.chase_cos normal, mean 0.129 sd 0.398 (n=703)
+      always: spawn.w=48.0, spawn.h=48.0, spawn.lifetime=-1, spawn.damage=20, spawn.hitboxdamage=0, spawn.blocktype=2, spawn.terraintype=0, spawn.z=4, spawn.facing=0, spawn.removetype=0, spawn.armor=0, m0.dx=0.0, stream.v0x=0.0
+      ended: {'server: internal': 1485, 'alive at the end': 25, 'vanished, no event': 24}
+   scboss.sshot
+      end.age_ms 16 .. 8080, median 6349 (n=4592)
+      spawn.x 65.406 .. 1367.258, median 726.0 (n=4592)
+      spawn.y 32.484 .. 1609.355, median 837.0 (n=4592)
+      spawn.z one of 3 x1507, 7 x3085
+      ctx.phase one of 0 x330, 1 x692, 2 x836, 3 x937, 4 x1182, 5 x615
+      m0.dx -10.338 .. 10.227, median 1.482 (n=4592)
+      m0.dy normal, mean -1.166 sd 4.305 (n=4592)
+      m0.dt 35 .. 70, median 51 (n=4592)
+      stream.speed_med normal, mean 152.921 sd 1.687 (n=4592)
+      stream.speed_p90 normal, mean 172.921 sd 15.753 (n=4592)
+      stream.speed_max 148.1 .. 301.6, median 189.7 (n=4592)
+      stream.v0x -257.8 .. 288.2, median 34.5 (n=4592)
+      stream.v0y normal, mean -26.14 sd 96.99 (n=4592)
+      stream.acc_x normal, mean 1.599 sd 29.863 (n=4590)
+      stream.acc_y normal, mean -2.88 sd 23.98 (n=4590)
+      near.player_lpx normal, mean 203.52 sd 87.68 (n=4592)
+      aim.deg_off_player -180.0 .. 179.699, median 0.583 (n=4592)
+      aim.deg_off_led normal, mean -3.805 sd 66.77 (n=4592)
+      target.x 69.391 .. 1361.445, median 723.648 (n=4592)
+      target.y 24.867 .. 1603.871, median 836.328 (n=4592)
+      target.nearest_player_lpx normal, mean 203.269 sd 98.071 (n=4592)
+      aim.miss_now_lpx normal, mean 203.391 sd 98.061 (n=4592)
+      aim.miss_led_lpx normal, mean 203.412 sd 98.166 (n=4592)
+      spawn.dx_from_summons 15.062 .. 23.207, median 19.15 (n=1507)
+      spawn.dy_from_summons normal, mean 17.461 sd 0.79 (n=1507)
+      always: spawn.w=10.0, spawn.h=10.0, spawn.lifetime=8000, spawn.damage=20, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=4, spawn.terraintype=0, spawn.facing=0, spawn.removetype=3, spawn.armor=0, stream.turn_dps=0.0
+      ended: {'server: blocked': 2126, 'vanished, no event': 1535, 'server: lifetime': 888, 'alive at the end': 43}
+   scboss.vortex
+      end.age_ms 5033 .. 22859, median 5054 (n=273)
+      spawn.x normal, mean 686.218 sd 359.769 (n=273)
+      spawn.y -66.5 .. 1700.0, median 552.5 (n=273)
+      spawn.lifetime one of -1 x48, 5000 x225
+      ctx.phase one of 2 x63, 3 x57, 4 x105, 5 x48
+      always: spawn.w=48.0, spawn.h=48.0, spawn.damage=0, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=0, spawn.terraintype=0, spawn.z=7, spawn.facing=0, spawn.removetype=1, spawn.armor=0
+      ended: {'server: lifetime': 225, 'server: internal': 48}
+   scboss.hopper
+      end.age_ms 248 .. 130020, median 1325 (n=208)
+      spawn.x normal, mean 698.945 sd 388.03 (n=208)
+      spawn.y -22.5 .. 1708.0, median 549.5 (n=208)
+      spawn.hitpoints one of 484 x1, 500 x207
+      ctx.phase one of 2 x58, 3 x39, 4 x104, 5 x7
+      m0.dx one of 0.0 x197, 2.666 x1, 2.818 x1, 3.154 x1, 3.275 x1, 3.352 x2, 3.58 x2, 3.656 x1, 3.732 x1, 4.951 x1
+      m0.dy normal, mean 0.685 sd 0.281 (n=208)
+      m0.dt 35 .. 70, median 51 (n=208)
+      stream.speed_med 3.5 .. 322.1, median 84.0 (n=207)
+      stream.speed_p90 3.5 .. 378.4, median 202.8 (n=207)
+      stream.speed_max 3.5 .. 626.3, median 265.7 (n=207)
+      stream.v0x 0.0 .. 167.6, median 0.0 (n=207)
+      stream.v0y 0.0 .. 75.0, median 48.8 (n=207)
+      stream.acc_x normal, mean 29.431 sd 66.043 (n=206)
+      stream.acc_y normal, mean 86.652 sd 241.244 (n=206)
+      stream.turn_dps 0.0 .. 295.9, median 144.5 (n=205)
+      stream.chase_cos normal, mean -0.073 sd 0.445 (n=206)
+      always: spawn.w=16.0, spawn.h=32.0, spawn.lifetime=-1, spawn.damage=15, spawn.hitboxdamage=0, spawn.blocktype=1, spawn.terraintype=0, spawn.z=6, spawn.facing=0, spawn.removetype=0, spawn.armor=0
+      ended: {'server: hitpoints': 162, 'server: lifetime': 44, 'alive at the end': 2}
+   scboss.bomb
+      end.age_ms 30 .. 5736, median 2647 (n=78)
+      spawn.x one of 488.0 x15, 568.0 x14, 648.0 x14, 728.0 x10, 808.0 x12, 888.0 x13 (evenly)
+      m0.end_dx 7.648 .. 9.6, median 8.398 (n=48)
+      m1.after_ms 2009 .. 5152, median 3054 (n=42)
+      m1.dy 0.27 .. 1.289, median 0.738 (n=42)
+      m1.dt 36 .. 68, median 54 (n=42)
+      cmd0.server_ms_after_create 1500 .. 4629, median 2533 (n=48)
+      cmd1.server_ms_after_create 2005 .. 5147, median 3062 (n=42)
+      stream.speed_med normal, mean 211.479 sd 22.186 (n=42)
+      stream.speed_p90 178.9 .. 579.1, median 321.7 (n=42)
+      stream.speed_max 178.9 .. 579.1, median 330.5 (n=42)
+      stream.v0y 39.1 .. 81.1, median 50.8 (n=42)
+      stream.acc_y 359.3 .. 732.8, median 564.0 (n=42)
+      always: spawn.y=988.0, spawn.w=32.0, spawn.h=32.0, spawn.lifetime=-1, spawn.damage=25, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=3, spawn.terraintype=0, spawn.z=6, spawn.facing=0, spawn.removetype=3, spawn.armor=0, ctx.phase=5, m0.legs=2, m0.dt_total=100, m0.end_dy=0.0, m1.dx=0.0, stream.v0x=0.0, stream.acc_x=0.0, stream.turn_dps=0.0
+      ended: {'server: blocked': 39, 'vanished, no event': 35, 'server: internal': 4}
+   scboss.bits
+      end.age_ms normal, mean 1554.291 sd 10.298 (n=406)
+      spawn.x 497.5 .. 902.0, median 586.0 (n=406)
+      spawn.y 992.0 .. 1110.0, median 1098.0 (n=406)
+      m0.dx normal, mean -0.003 sd 4.761 (n=406)
+      m0.dy -3.996 .. -1.758, median -2.988 (n=406)
+      m0.dt 35 .. 68, median 53 (n=406)
+      stream.speed_med 32.3 .. 251.2, median 85.2 (n=406)
+      stream.speed_p90 66.5 .. 339.1, median 125.0 (n=406)
+      stream.speed_max 66.5 .. 432.7, median 128.3 (n=406)
+      stream.v0x normal, mean -2.059 sd 98.991 (n=406)
+      stream.v0y normal, mean -46.07 sd 6.53 (n=406)
+      stream.acc_x -175.5 .. 195.0, median 0.0 (n=406)
+      stream.acc_y 56.6 .. 376.3, median 283.7 (n=406)
+      stream.turn_dps normal, mean 233.007 sd 106.779 (n=406)
+      always: spawn.w=8.0, spawn.h=8.0, spawn.lifetime=1500, spawn.damage=15, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=1, spawn.terraintype=0, spawn.z=7, spawn.facing=0, spawn.removetype=1, spawn.armor=0, ctx.phase=5
+      ended: {'server: lifetime': 406}
+   scboss.particle
+      end.age_ms normal, mean 10053.135 sd 9.517 (n=9254)
+      spawn.x 265.0 .. 1199.0, median 721.0 (n=9254)
+      spawn.y 824.5 .. 1424.0, median 938.0 (n=9254)
+      ctx.phase one of 1 x4738, 4 x3980 (evenly)
+      m0.vx uniform over -4997 .. 5000 (n=9254)
+      m0.vy uniform over -24964 .. -4598 (n=9254)
+      m0.ay one of 6 x1844, 7 x1896, 8 x1855, 9 x1882, 10 x1777 (evenly)
+      cmd0.server_ms_after_create 36 .. 69, median 51 (n=9254)
+      always: spawn.w=4.0, spawn.h=4.0, spawn.lifetime=10000, spawn.damage=0, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=0, spawn.terraintype=0, spawn.z=0, spawn.facing=0, spawn.removetype=1, spawn.armor=0, m0.ax=0, m0.minx=-50000, m0.maxx=50000, m0.miny=-25000, m0.maxy=25000
+      ended: {'server: lifetime': 9254}
+   scboss.hxfx
+      end.age_ms 640 .. 688, median 653 (n=44)
+      spawn.x -280.0 .. 1768.0, median 790.0 (n=44)
+      ctx.phase one of 2 x24, 3 x15, 4 x3, 5 x2
+      always: end.y=1936.0, spawn.y=1936.0, spawn.w=64.0, spawn.h=64.0, spawn.lifetime=600, spawn.damage=30, spawn.hitboxdamage=0, spawn.hitpoints=-1, spawn.blocktype=0, spawn.terraintype=0, spawn.z=0, spawn.facing=0, spawn.removetype=1, spawn.armor=0
+      ended: {'server: lifetime': 44}
+
+-- STAGE TRANSITIONS, ALL FIGHTS ---------------------------------------------
+   arrow_l    ramp [0.283, 0.46, 0.64, 0.82, 1.0]  order x -0.107 median, -0.152..-0.005, sd 0.07 (n=4)  actual/any 0.98 median, 0.955..1.004, sd 0.02 (n=4)  nearest/any 0.881 median, 0.838..0.9, sd 0.026 (n=4)
+   arrow_r    ramp [0.277, 0.46, 0.64, 0.82, 1.0]  order x -0.028 median, -0.16..0.231, sd 0.115 (n=10)  actual/any 1.005 median, 0.948..1.03, sd 0.023 (n=10)  nearest/any 0.832 median, 0.774..0.943, sd 0.047 (n=10)
+   bar        ramp [0.284, 0.46, 0.64, 0.82, 1.0]  order x 0.026 median, -0.094..0.133, sd 0.067 (n=17)  actual/any 1.001 median, 0.943..1.034, sd 0.025 (n=17)  nearest/any 0.745 median, 0.716..0.815, sd 0.027 (n=17)
+   bars_t     ramp [0.282, 0.459, 0.639, 0.82, 1.0]  order x -0.012 median, -0.218..0.035, sd 0.115 (n=4)  actual/any 1.031 median, 0.975..1.071, sd 0.044 (n=4)  nearest/any 0.721 median, 0.448..0.743, sd 0.142 (n=4)
+   cloud_b    ramp [0.277, 0.46, 0.64, 0.82, 1.0]  order x 0.005 median, -0.029..0.171, sd 0.083 (n=5)  actual/any 1.008 median, 0.969..1.013, sd 0.018 (n=5)  nearest/any 0.812 median, 0.746..0.884, sd 0.056 (n=5)
+   halves     ramp [0.283, 0.459, 0.64, 0.82, 0.997]  order x -  actual/any -  nearest/any -
+   line       ramp None  order x 0.011 median, -0.143..0.127, sd 0.096 (n=8)  actual/any 1.001 median, 0.995..1.01, sd 0.005 (n=8)  nearest/any 0.947 median, 0.872..1.0, sd 0.04 (n=8)
+   prering    ramp [0.281, 0.459, 0.64, 0.82, 1.0]  order x -0.064 median, -0.175..0.212, sd 0.115 (n=11)  actual/any 1.009 median, 0.975..1.209, sd 0.065 (n=11)  nearest/any 0.769 median, 0.61..0.965, sd 0.098 (n=11)
+   retract_b  ramp [0.28, 0.46, 0.64, 0.82, 1.0]  order x -0.028 median, -0.182..0.331, sd 0.263 (n=3)  actual/any 1.008 median, 0.968..1.041, sd 0.036 (n=3)  nearest/any 0.842 median, 0.834..0.845, sd 0.006 (n=3)
+   retract_l  ramp [0.279, 0.46, 0.639, 0.82, 1.0]  order x 0.035 median, 0.026..0.044, sd 0.013 (n=2)  actual/any 1.003 median, 1.002..1.004, sd 0.001 (n=2)  nearest/any 0.764 median, 0.75..0.778, sd 0.02 (n=2)
+   retract_r  ramp [0.28, 0.46, 0.64, 0.82, 1.0]  order x 0.037 median, -0.014..0.089, sd 0.073 (n=2)  actual/any 0.982 median, 0.92..1.043, sd 0.087 (n=2)  nearest/any 0.773 median, 0.771..0.775, sd 0.004 (n=2)
+   retract_t  ramp [0.28, 0.46, 0.64, 0.82, 1.0]  order x -0.253 median, -0.292..-0.213, sd 0.056 (n=2)  actual/any 1.034 median, 1.028..1.04, sd 0.008 (n=2)  nearest/any 0.846 median, 0.839..0.854, sd 0.011 (n=2)
+   route      ramp [0.279, 0.46, 0.64, 0.82, 1.0]  order x 0.011 median, -0.212..0.362, sd 0.108 (n=54)  actual/any 0.999 median, 0.984..1.029, sd 0.007 (n=54)  nearest/any 0.97 median, 0.899..0.998, sd 0.03 (n=54)
+   sides      ramp [0.281, 0.459, 0.639, 0.819, 1.0]  order x 0.729 median, 0.525..0.749, sd 0.074 (n=8)  actual/any 0.861 median, 0.754..0.908, sd 0.046 (n=8)  nearest/any 0.865 median, 0.747..0.92, sd 0.051 (n=8)
+   stair_b    ramp [0.278, 0.46, 0.64, 0.82, 1.0]  order x -0.003 median, -0.018..0.012, sd 0.015 (n=3)  actual/any 1.002 median, 1.001..1.008, sd 0.004 (n=3)  nearest/any 0.849 median, 0.845..0.882, sd 0.02 (n=3)
+   stair_l    ramp [0.281, 0.46, 0.64, 0.82, 1.0]  order x 0.001 median, -0.016..0.017, sd 0.023 (n=2)  actual/any 1.001 median, 0.992..1.011, sd 0.014 (n=2)  nearest/any 0.807 median, 0.789..0.826, sd 0.026 (n=2)
+   stair_r    ramp [0.279, 0.46, 0.64, 0.82, 1.0]  order x 0.087 median, -0.051..0.225, sd 0.195 (n=2)  actual/any 1.011 median, 0.997..1.025, sd 0.02 (n=2)  nearest/any 0.736 median, 0.703..0.77, sd 0.047 (n=2)
+   stair_t    ramp [0.279, 0.46, 0.64, 0.82, 1.0]  order x 0.002 median, -0.052..0.056, sd 0.076 (n=2)  actual/any 1.008 (n=2)  nearest/any 0.802 median, 0.778..0.825, sd 0.033 (n=2)
+
+-- FORMATIONS: how each shape is built, across its instances -----------------
+   slot overlap ~0 = no two instances share slots: the shape is generated
+   afresh each time, and the lines below are what its generator keeps fixed
+   arrow_l    4 instances, slot overlap 0.0 (n=6)
+      n 74 .. 78, median 78 (n=4)
+      rows 66 .. 70, median 68 (n=4)
+      cols 14 .. 15, median 15 (n=4)
+      row_step 2 .. 6, median 4 (n=4)
+      row_step_share 0.13 .. 0.227, median 0.2 (n=4)
+      col_step = 16 (all 4)
+      x_on_16_lattice = 1.0 (all 4)
+      y_on_16_lattice 0.064 .. 0.081, median 0.08 (n=4)
+      x0 181.0 .. 223.5, median 222.5 (n=4)
+      x1 501.0 .. 543.5, median 542.5 (n=4)
+      y0 642.0 .. 662.5, median 645.5 (n=4)
+      y1 1135.5 .. 1150.5, median 1149.5 (n=4)
+   arrow_r    10 instances, slot overlap 0.0 median, 0.0..0.039, sd 0.007 (n=45)
+      n 74 .. 106, median 75 (n=10)
+      rows 64 .. 93, median 67 (n=10)
+      cols 12 .. 15, median 14 (n=10)
+      row_step one of 1 x1, 2 x7, 4 x2
+      row_step_share 0.141 .. 0.239, median 0.167 (n=10)
+      col_step = 16 (all 10)
+      x_on_16_lattice 0.959 .. 0.987, median 0.972 (n=10)
+      y_on_16_lattice 0.057 .. 0.095, median 0.08 (n=10)
+      x0 880.5 .. 923.0, median 896.5 (n=10)
+      x1 1200.5 .. 1243.0, median 1216.5 (n=10)
+      y0 642.0 .. 689.0, median 656.5 (n=10)
+      y1 1129.5 .. 1148.5, median 1146.0 (n=10)
+   bar        17 instances, slot overlap 0.0 median, 0.0..0.028, sd 0.005 (n=136)
+      n 74 .. 111, median 78 (n=17)
+      rows 41 .. 56, median 49 (n=17)
+      cols 67 .. 101, median 77 (n=17)
+      row_step = 1 (all 17)
+      row_step_share 0.429 .. 0.654, median 0.571 (n=17)
+      col_step one of 1 x1, 2 x11, 3 x1, 4 x3, 6 x1
+      x_on_16_lattice 0.056 .. 0.108, median 0.073 (n=17)
+      y_on_16_lattice 0.054 .. 0.122, median 0.077 (n=17)
+      x0 328.0 .. 354.5, median 334.5 (n=17)
+      x1 1008.5 .. 1032.0, median 1026.0 (n=17)
+      y0 543.0 .. 556.5, median 548.5 (n=17)
+      y1 621.0 .. 640.0, median 632.5 (n=17)
+   bars_t     4 instances, slot overlap 0.0 median, 0.0..0.013, sd 0.005 (n=6)
+      n 74 .. 78, median 78 (n=4)
+      rows 52 .. 56, median 55 (n=4)
+      cols 64 .. 74, median 69 (n=4)
+      row_step 1 .. 2, median 2 (n=4)
+      row_step_share 0.392 .. 0.463, median 0.444 (n=4)
+      col_step 1 .. 6, median 2 (n=4)
+      x_on_16_lattice 0.054 .. 0.078, median 0.077 (n=4)
+      y_on_16_lattice 0.064 .. 0.104, median 0.081 (n=4)
+      x0 360.5 .. 405.0, median 399.5 (n=4)
+      x1 861.0 .. 944.5, median 925.0 (n=4)
+      y0 528.0 .. 539.0, median 531.0 (n=4)
+      y1 654.5 .. 659.0, median 658.0 (n=4)
+   cloud_b    5 instances, slot overlap 0.0 (n=10)
+      n 74 .. 78, median 77 (n=5)
+      rows 24 .. 27, median 27 (n=5)
+      cols 72 .. 73, median 72 (n=5)
+      row_step = 16 (all 5)
+      row_step_share 0.692 .. 0.696, median 0.692 (n=5)
+      col_step 1 .. 8, median 4 (n=5)
+      x_on_16_lattice 0.135 .. 0.267, median 0.221 (n=5)
+      y_on_16_lattice = 1.0 (all 5)
+      x0 273.5 .. 316.5, median 279.5 (n=5)
+      x1 1229.5 .. 1487.5, median 1290.5 (n=5)
+      y0 1184.0 .. 1191.5, median 1187.0 (n=5)
+      y1 1664.0 .. 1735.5, median 1731.0 (n=5)
+   halves     9 instances, slot overlap 0.0 (n=36)
+      n = 2 (all 9)
+      rows = 2 (all 9)
+      cols = 2 (all 9)
+      row_step 3 .. 82, median 24 (n=9)
+      row_step_share = 1.0 (all 9)
+      col_step 718 .. 883, median 817 (n=9)
+      x_on_16_lattice = 0.5 (all 9)
+      y_on_16_lattice one of 0.5 x8, 1.0 x1
+      x0 97.0 .. 174.5, median 142.5 (n=9)
+      x1 886.0 .. 999.0, median 930.5 (n=9)
+      y0 835.5 .. 958.5, median 861.5 (n=9)
+      y1 880.0 .. 961.0, median 916.5 (n=9)
+   line       8 instances, slot overlap 0.335 median, 0.182..0.535, sd 0.111 (n=28)
+      n 104 .. 111, median 107 (n=8)
+      rows = 1 (all 8)
+      cols 83 .. 111, median 99 (n=8)
+      col_step 1 .. 4, median 2 (n=8)
+      x_on_16_lattice 0.178 .. 0.33, median 0.206 (n=8)
+      y_on_16_lattice = 1.0 (all 8)
+      x0 = 464.0 (all 8)
+      x1 974.5 .. 976.0, median 976.0 (n=8)
+      y0 = 1120.0 (all 8)
+      y1 = 1120.0 (all 8)
+   prering    11 instances, slot overlap 0.0 median, 0.0..0.013, sd 0.002 (n=55)
+      n 75 .. 107, median 77 (n=11)
+      rows 35 .. 76, median 51 (n=11)
+      cols 45 .. 72, median 54 (n=11)
+      row_step 1 .. 8, median 4 (n=11)
+      row_step_share 0.118 .. 0.338, median 0.216 (n=11)
+      col_step 2 .. 8, median 2 (n=11)
+      x_on_16_lattice 0.065 .. 0.104, median 0.091 (n=11)
+      y_on_16_lattice 0.067 .. 0.107, median 0.08 (n=11)
+      x0 142.5 .. 976.0, median 883.0 (n=11)
+      x1 470.0 .. 1234.5, median 1176.0 (n=11)
+      y0 243.0 .. 867.5, median 634.5 (n=11)
+      y1 561.5 .. 1203.5, median 961.0 (n=11)
+   retract_b  3 instances, slot overlap 0.0 (n=3)
+      n 75 .. 78, median 75 (n=3)
+      rows 52 .. 55, median 55 (n=3)
+      cols 65 .. 71, median 68 (n=3)
+      row_step 1 .. 2, median 1 (n=3)
+      row_step_share 0.352 .. 0.431, median 0.407 (n=3)
+      col_step = 2 (all 3)
+      x_on_16_lattice 0.067 .. 0.107, median 0.09 (n=3)
+      y_on_16_lattice 0.077 .. 0.093, median 0.08 (n=3)
+      x0 528.0 .. 537.0, median 530.5 (n=3)
+      x1 891.5 .. 897.5, median 895.5 (n=3)
+      y0 1140.5 .. 1144.0, median 1140.5 (n=3)
+      y1 1263.0 .. 1267.5, median 1267.0 (n=3)
+   retract_l  2 instances, slot overlap 0.0 (n=1)
+      n 75 .. 77, median 75 (n=2)
+      rows 69 .. 71, median 69 (n=2)
+      cols 50 .. 54, median 50 (n=2)
+      row_step 2 .. 4, median 2 (n=2)
+      row_step_share 0.147 .. 0.2, median 0.147 (n=2)
+      col_step = 2 (all 2)
+      x_on_16_lattice 0.065 .. 0.067, median 0.065 (n=2)
+      y_on_16_lattice 0.078 .. 0.107, median 0.078 (n=2)
+      x0 430.5 .. 435.5, median 430.5 (n=2)
+      x1 558.5 .. 561.0, median 558.5 (n=2)
+      y0 624.5 .. 628.0, median 624.5 (n=2)
+      y1 1166.0 .. 1166.5, median 1166.0 (n=2)
+   retract_r  2 instances, slot overlap 0.0 (n=1)
+      n = 77 (all 2)
+      rows 71 .. 72, median 71 (n=2)
+      cols 51 .. 56, median 51 (n=2)
+      row_step 2 .. 4, median 2 (n=2)
+      row_step_share 0.157 .. 0.183, median 0.157 (n=2)
+      col_step 1 .. 2, median 1 (n=2)
+      x_on_16_lattice 0.078 .. 0.091, median 0.078 (n=2)
+      y_on_16_lattice 0.065 .. 0.091, median 0.065 (n=2)
+      x0 871.5 .. 874.0, median 871.5 (n=2)
+      x1 996.0 .. 1000.0, median 996.0 (n=2)
+      y0 623.0 .. 626.5, median 623.0 (n=2)
+      y1 1159.0 .. 1165.5, median 1159.0 (n=2)
+   retract_t  2 instances, slot overlap 0.0 (n=1)
+      n 75 .. 77, median 75 (n=2)
+      rows 52 .. 56, median 52 (n=2)
+      cols 65 .. 71, median 65 (n=2)
+      row_step 1 .. 2, median 1 (n=2)
+      row_step_share 0.4 .. 0.451, median 0.4 (n=2)
+      col_step 2 .. 4, median 2 (n=2)
+      x_on_16_lattice 0.065 .. 0.067, median 0.065 (n=2)
+      y_on_16_lattice 0.053 .. 0.091, median 0.053 (n=2)
+      x0 527.5 .. 532.0, median 527.5 (n=2)
+      x1 887.0 .. 897.0, median 887.0 (n=2)
+      y0 533.5 .. 535.5, median 533.5 (n=2)
+      y1 649.5 .. 656.0, median 649.5 (n=2)
+   sides      8 instances, slot overlap 0.0 median, 0.0..0.039, sd 0.009 (n=28)
+      n 74 .. 78, median 77 (n=8)
+      rows 48 .. 63, median 56 (n=8)
+      cols 54 .. 64, median 61 (n=8)
+      row_step one of 1 x5, 2 x3 (evenly)
+      row_step_share 0.36 .. 0.483, median 0.407 (n=8)
+      col_step one of 1 x3, 2 x5 (evenly)
+      x_on_16_lattice 0.064 .. 0.093, median 0.08 (n=8)
+      y_on_16_lattice 0.053 .. 0.107, median 0.081 (n=8)
+      x0 384.0 .. 426.0, median 398.0 (n=8)
+      x1 964.0 .. 988.5, median 975.0 (n=8)
+      y0 831.0 .. 841.5, median 836.0 (n=8)
+      y1 953.5 .. 965.5, median 959.0 (n=8)
+   stair_b    3 instances, slot overlap 0.0 (n=3)
+      n 75 .. 78, median 75 (n=3)
+      rows 63 .. 69, median 65 (n=3)
+      cols 75 .. 78, median 75 (n=3)
+      row_step 4 .. 8, median 8 (n=3)
+      row_step_share 0.297 .. 0.324, median 0.323 (n=3)
+      col_step 4 .. 16, median 12 (n=3)
+      x_on_16_lattice 0.154 .. 0.187, median 0.16 (n=3)
+      y_on_16_lattice 0.293 .. 0.346, median 0.333 (n=3)
+      x0 -94.0 .. -73.5, median -78.0 (n=3)
+      x1 1332.5 .. 1443.0, median 1422.5 (n=3)
+      y0 1151.5 .. 1155.0, median 1152.0 (n=3)
+      y1 1775.0 .. 1836.0, median 1819.5 (n=3)
+   stair_l    2 instances, slot overlap 0.0 (n=1)
+      n 75 .. 77, median 75 (n=2)
+      rows 75 .. 77, median 75 (n=2)
+      cols 65 .. 67, median 65 (n=2)
+      row_step 12 .. 16, median 12 (n=2)
+      row_step_share 0.171 .. 0.189, median 0.171 (n=2)
+      col_step = 4 (all 2)
+      x_on_16_lattice 0.299 .. 0.347, median 0.299 (n=2)
+      y_on_16_lattice 0.156 .. 0.16, median 0.156 (n=2)
+      x0 -81.0 .. -73.5, median -81.0 (n=2)
+      x1 531.0 .. 538.5, median 531.0 (n=2)
+      y0 153.0 .. 184.5, median 153.0 (n=2)
+      y1 1564.0 .. 1587.5, median 1564.0 (n=2)
+   stair_r    2 instances, slot overlap 0.0 (n=1)
+      n = 77 (all 2)
+      rows = 77 (all 2)
+      cols 65 .. 68, median 65 (n=2)
+      row_step 4 .. 32, median 4 (n=2)
+      row_step_share = 0.171 (all 2)
+      col_step = 8 (all 2)
+      x_on_16_lattice 0.325 .. 0.351, median 0.325 (n=2)
+      y_on_16_lattice 0.156 .. 0.169, median 0.156 (n=2)
+      x0 881.5 .. 882.0, median 881.5 (n=2)
+      x1 1602.0 .. 1649.5, median 1602.0 (n=2)
+      y0 113.0 .. 172.5, median 113.0 (n=2)
+      y1 1597.0 .. 1672.5, median 1597.0 (n=2)
+   stair_t    2 instances, slot overlap 0.0 (n=1)
+      n 75 .. 77, median 75 (n=2)
+      rows 63 .. 69, median 63 (n=2)
+      cols 75 .. 77, median 75 (n=2)
+      row_step = 4 (all 2)
+      row_step_share 0.294 .. 0.339, median 0.294 (n=2)
+      col_step 12 .. 28, median 12 (n=2)
+      x_on_16_lattice 0.173 .. 0.182, median 0.173 (n=2)
+      y_on_16_lattice 0.273 .. 0.28, median 0.273 (n=2)
+      x0 -112.5 .. -6.5, median -112.5 (n=2)
+      x1 1431.0 .. 1559.5, median 1431.0 (n=2)
+      y0 -54.5 .. 22.0, median -54.5 (n=2)
+      y1 629.5 .. 642.0, median 629.5 (n=2)
+
+-- HOW THE HALVES ARE CUT, ALL FIGHTS ----------------------------------------
+   row totals (lpx): {352: 15, 368: 41, 384: 16}
+   first piece of a row: {32: 37, 48: 35}
+   piece after a piece: {32: {48: 143, 32: 160, 16: 9}, 48: {32: 143, 48: 139, 16: 17}}
+   all widths: {32: 340, 48: 317, 16: 26}
+
+-- scboss.summons: HEADING AND SPEED BY DISTANCE, ALL FIGHTS ------------
+   0-100     steps  16143  heading  0.161  speed 66.0
+   100-200   steps  31035  heading  0.166  speed 60.9
+   200-300   steps  27253  heading  0.139  speed 58.8
+   300-400   steps  18095  heading  0.172  speed 57.4
+   400-500   steps  10389  heading  0.118  speed 54.9
+   500-600   steps   4166  heading  0.141  speed 53.0
+   600-700   steps   1528  heading  0.226  speed 54.2
+   700-800   steps    420  heading  0.142  speed 53.8
+   800-900   steps    134  heading -0.322  speed 55.1
+
+-- scboss.hopper: HEADING AND SPEED BY DISTANCE, ALL FIGHTS ------------
+   0-100     steps   2096  heading  0.038  speed 125.1
+   100-200   steps   1491  heading -0.067  speed 148.3
+   200-300   steps    667  heading -0.197  speed 173.1
+   300-400   steps    699  heading  -0.36  speed 186.6
+   400-500   steps    689  heading -0.494  speed 204.1
+   500-600   steps    825  heading -0.458  speed 184.2
+   600-700   steps    843  heading -0.383  speed 179.6
+   700-800   steps    602  heading -0.475  speed 195.3
+   800-900   steps    723  heading -0.446  speed 179.2
+   900-      steps   6514  heading -0.864  speed 276.5
+
+   squid markers crossing to the other side: 1186 of 1516
+
+-- PHASE LENGTHS -------------------------------------------------------------
+   P1       74.98 median, 74.96..75.01, sd 0.02 (n=8)
+   P2       80.0 (n=8)
+   P3       85.0 (n=8)
+   P4       90.19 median, 90.1..93.0, sd 0.99 (n=8)
+   P5       25.04 median, 25.01..25.05, sd 0.01 (n=8)
+
+-- DAMAGE PER PHASE ----------------------------------------------------------
+   P1       673502.0 median, 302393..1251011, sd 312704.0 (n=8)
+   P2       988242.0 median, 740172..1787608, sd 432957.0 (n=8)
+   P3       782997.0 median, 344313..1351756, sd 417627.0 (n=8)
+   P4       534568.0 median, 386632..1345720, sd 387770.0 (n=8)
+   P5       449900.0 median, 256068..813985, sd 196675.0 (n=8)
+
+-- PLATFORM CRUISE -----------------------------------------------------------
+   P1       76.3 median, 76.1..76.4, sd 0.07 (n=34)
+   P2       95.5 median, 95.2..95.6, sd 0.1 (n=27)
+   P3       114.6 median, 114.4..114.9, sd 0.14 (n=36)
+   P4       133.7 median, 133.5..134.1, sd 0.16 (n=43)
+   P5       152.4 median, 151.6..152.7, sd 0.33 (n=8)
+
+-- PIECES MADE PER BREAK-UP --------------------------------------------------
+   resplit  154.5 median, 145..173, sd 9.2 (n=8)
+   shatter  75 median, 74..78, sd 1.6 (n=9)
+   split    2 (n=9)
+
+
+wrote /private/tmp/claude-501/-Users-user-Downloads-starbreak-movement-blast-inventory-ground-lift-parser-fix-godot-4-7/6d4c57f5-63f5-4688-8db8-8a71e993c07b/scratchpad/runs/sc_boss_aggregate.txt and .json

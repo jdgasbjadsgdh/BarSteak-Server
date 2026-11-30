@@ -1,0 +1,220 @@
+# native/src files compiled unchanged into the standalone server (one per line).
+# Add a module here once it builds against compat/include and its parity
+# check passes standalone. See README.md, "Moving a module".
+fullrun_py.cpp          # Python-semantics helpers, JSON (python), reference archive
+fullrun_pb.cpp          # protobuf layout codec (encode/decode, key order, overrides)
+starbreak_protocol.cpp  # retail transport: frames, RC4, Hello/Connect codec, world compression
+fullrun_py_random.cpp   # Python random (Mersenne Twister) and sha256, used by fullrun_py
+world_json.cpp          # WorldData.load's JSON (Godot semantics), shared with the Godot build
+loot_press.cpp          # module 17: kit diffs, nearest loot spot, spot list
+publish_fixups.cpp      # module 18: SC arena / EUB telepad publication rows
+room_host_split.cpp     # module 19: Cathedral room-host parts (SortArray)
+mission_rewards.cpp     # modules 20, 27: callout pick, damage tally, death XP, charstats; score bookkeeping
+mission_score_native.cpp # MissionScore's rules (module 27 uses them)
+uc_exchange.cpp         # UC exchange and level-up UC (module 27 uses level_reward)
+shield_sweep.cpp        # module 22: Ironclad shield slab test
+faction_book.cpp        # module 23: faction membership commands
+social_chat.cpp         # module 24: tells, faction chat, rosters
+run_rules.cpp           # modules 25-26: run link rules, door boundary rects
+hat_shop.cpp            # module 16 (with skin_shop): shop stands, Santa hat
+skin_shop.cpp
+shell_station_native.cpp # module 15: Home bays, stock shells
+kill_drops.cpp          # drop rolls (KillDrops), on the compat RandomNumberGenerator
+extra_shells.cpp        # extra shells, chest lines (KillDrops uses them)
+retail_item_codec.cpp   # item modifier codec (its StarBreakServer-bound three are Godot-only)
+# Full-run kernel family (FullRunKernel: room generation and encounters), linked for kernel_replay
+fullrun_actors.cpp
+fullrun_derelict.cpp
+fullrun_dumb.cpp
+fullrun_dumb_boss.cpp
+fullrun_dumb_mid.cpp
+fullrun_efb.cpp
+fullrun_efb_gen.cpp
+fullrun_efb_live.cpp
+fullrun_efb_pieces.cpp
+fullrun_eff.cpp
+fullrun_eff_gen.cpp
+fullrun_eff_live.cpp
+fullrun_eff_parts.cpp
+fullrun_egy.cpp
+fullrun_egy_gen.cpp
+fullrun_egy_live.cpp
+fullrun_est.cpp
+fullrun_est_gen.cpp
+fullrun_est_live.cpp
+fullrun_etl.cpp
+fullrun_etl_gen.cpp
+fullrun_etl_live.cpp
+fullrun_eub.cpp
+fullrun_eub_gen.cpp
+fullrun_eub_live.cpp
+fullrun_eub_procgen.cpp
+fullrun_evq.cpp
+fullrun_ff.cpp
+fullrun_forest.cpp
+fullrun_gen.cpp
+fullrun_gy.cpp
+fullrun_ice.cpp
+fullrun_jungle_boss.cpp
+fullrun_jungle_mid.cpp
+fullrun_kernel.cpp
+fullrun_lab_hard.cpp
+fullrun_lab_mid.cpp
+fullrun_pylit.cpp
+fullrun_run.cpp
+fullrun_sc.cpp
+fullrun_sc_bonesaw.cpp
+fullrun_sc_boss.cpp
+fullrun_sc_boss_course.cpp
+fullrun_sc_enemies.cpp
+fullrun_sc_gen.cpp
+fullrun_sc_hive.cpp
+fullrun_sc_mech.cpp
+fullrun_sc_patriarch.cpp
+fullrun_st.cpp
+fullrun_tl.cpp
+fullrun_trap_triggers.cpp
+fullrun_ub.cpp
+fullrun_vq.cpp
+fullrun_wire.cpp
+fullrun_snapshot.cpp    # world snapshots and native motion (the kernels use them)
+names.cpp               # name lists (the kernels use them)
+world_room_data.cpp     # room object rows and partition (the kernels use them)
+compact_save.cpp        # compact profile saves (read_profile / write_profile)
+run_rewards.cpp         # module 45: full-run chest timing and placement
+group_arrival.cpp       # group arrival (SpotsBeside uses ground_under)
+spots_beside.cpp        # module 47: free spots beside a player
+spawn_point.cpp         # room spawn points (the hub login spawn)
+gate_rotation.cpp       # Eschaton gate rotation (the hub drops its captured gates)
+eschaton_walkers.cpp    # the hub's floor walkers and drone (retail_game.gd _publish_walkers)
+elite_key.cpp           # elite keys (KeyMaster's)
+key_master.cpp          # the key master (the hub bench, KeyMaster.enable_record)
+derelict_portal.cpp     # the hub's Derelict portal (its gate card and art)
+player_save_shape.cpp   # player stats P1: save shape and value coercions
+player_save_data.cpp    # player stats P3/P4: save data (the new player's)
+retail_shell_stats.cpp  # shell stat encoding (RetailCharacterNative's boosts)
+retail_character_native.cpp # player stats P6/P7: the new player's character (the hub's starter)
+retail_shop_record.cpp  # helper C7: the hub's shop rows (RetailShop.enable_retail)
+item_catalogue.cpp          # items/player lane: the login catalogue without Godot (LoginCatalogue, IP14)
+key_depository_rules.cpp    # items/player lane: the login catalogue without Godot (LoginCatalogue, IP14)
+retail_catalogue_native.cpp # items/player lane: the login catalogue without Godot (LoginCatalogue, IP14)
+login_catalogue.cpp         # items/player lane: the login catalogue without Godot (LoginCatalogue, IP14)
+item_data_rules.cpp         # items/player lane: an item's rules (ItemCatalogue's keys)
+# lane W (port-rooms-world): the run room's object store and what
+# server/run_room.cpp reads (tools/run_room_build.sh, run_room_check.py)
+run_objects.cpp         # W13-W16: a run room's live objects from kernel replies
+mb_run_driver.cpp       # MB12 RunDriver: the step command and a reply's ops (run_room.cpp applies them)
+world_decor_state.cpp   # W4: a room's world/player bounds (the beacon's corner)
+hp_object_cap.cpp       # the CreateWorld/publication hit-point byte budget (retail_game.gd _cap_hp_objects)
+telepad_fx.cpp          # helper A3: the EUB telepads' presentation (run_room.cpp publishes it)
+egy_physics.cpp         # G1: the Graveyard mobs' 2D physics (GodotPhysics2D body motion, rays, shape queries; CharacterBody2D)
+egy_mobs.cpp            # G2: the Graveyard's EgyEnemy machines (egymob::Mob; data/egy_tables.json)
+egy_shots.cpp           # G3: the Graveyard's shots and explosions (egymob::Shot, EgyProjectile)
+egy_drones.cpp          # G3: the Graveyard's sdrones and bdrones (egymob::Drone, EgyDrone)
+egy_room.cpp            # G4: a Graveyard room's fight (egymob::Room, full_run_egy.gd; server/run_room.cpp hosts it)
+shot_rows.cpp           # lane R R13 ShotRows: the Graveyard fight's shot and touch boxes (run_room.cpp egy_rows, lane W G5)
+mb_cave_fsm.cpp         # lane MB13: the Fungus Cave runs' enemy machines (cavefsm::Room)
+mb_cave_fsm_store.cpp   # lane MB13: those machines on a RunObjects store (CaveFsmStore)
+mb_dumb_room.cpp        # lane MB14: DumbRoom's robots, shots and lifts (dumbroom::Room)
+efc_floor.cpp           # W3 (lane W's): the Elite Fungus Cave floors (the Godot run room builds them)
+secret_rooms.cpp        # the Elite Fungus Cave's secret door floor (the Godot run room reads it)
+mb_dumb_wave.cpp        # lane MB9: the Underground Base wave rooms' controller (the Godot run room's missions)
+mb_dumb_mid.cpp         # lane MB11: the Underground Base mid's controller
+mb_dumb_boss.cpp        # lane MB10: the Underground Base boss's controller (MB11 uses its motion_position)
+mb_dumb_missions.cpp    # lane MB round 4: the Underground Base missions' own rules (dumbmission::Wave, Mid)
+# items/player lane: a run room's chests (server/run_chests.cpp,
+# tools/run_chests_build.sh, run_chests_check.py)
+chest_rolls.cpp             # IP17: the chest rolls (ChestRolls), plain gear
+chest_items.cpp             # IP18: a chest's ItemProperties (ChestItems)
+chest_loot.cpp              # helper A2: a chest's UC and throw spots (ChestLoot)
+new_player_tables.cpp       # IP9/IP10: catalogue names and roll steps
+retail_character_write.cpp  # IP11: an item's record from its fields (plain_item)
+capture_rows.cpp        # R1 CaptureRows: the hub scene's captured rows from its capture table (session.cpp prepare_scene)
+play_rules.cpp          # lane R R27: the play loop's rules (state replies, credits, presses: server/retail_play wraps them)
+credit_hit.cpp          # lane R R24-R25: a credit on a data object, unseen kills, gate hits, resyncs (PlayRules uses them)
+credit_rules.cpp        # lane R R18: gate reports, hidden-HP begin, no-extra list (PlayRules uses gate_report)
+coop_book.cpp           # lane R R16/R19/R25: the co-op ledger's books (PlayRules: the client's view)
+press_rules.cpp         # lane R R2/R22: input plan, press scores, best target, press action (PlayRules' presses)
+held_presses.cpp        # lane R R5: presses held for a pickup (uses loot_press.cpp)
+portal_rules.cpp        # lane R R28: portal capacity and timer (PlayRules.travel)
+portal_book.cpp         # lane R R28: portals open, entered, expired; keys (PlayRules.travel)
+# items/player lane: the hub's shops and stations (server/hub_shops.cpp,
+# tools/hub_shops_build.sh, hub_shops_check.py)
+fx_rows.cpp                 # lane R module R15: a key pillar's firework (FxRows)
+mb_cave_boss.cpp        # lane MB5: the Fungus Cave boss's controller (the Godot run room's boss rooms)
+cave_boss_kernel.cpp    # the cave boss's flies (CaveBossKernel; MB5 drives them)
+mb_cave_mission.cpp     # lane MB round 5: the Fungus Cave boss fight's own rules (cavemission::Boss)
+trip_facts.cpp          # lane R R29: a hub trip's mission, zone and entrance (RetailPlay::trip_ctx)
+player_pose.cpp         # lane R R10: the stand-in's pose (PlayRules.state_extras)
+shell_fate.cpp          # the level check (PlayRules.state_extras)
+social_route.cpp        # lane R R9: chat routing and lookups (SocialPlay)
+owner_passphrase.cpp    # items/player IP26: the /owner claim (server/hub_rights.cpp)
+text_route.cpp          # lane R R8: a typed line's route (SocialPlay)
+command_rules.cpp       # /who lines and the command rules (SocialPlay)
+friend_book.cpp         # lane R R21: friends and the social tick (SocialPlay)
+social_play.cpp         # lane R R31: a player's chat and the social tick
+run_route.cpp           # run addresses (WorldRules)
+world_rules.cpp         # midboss, final boss, elite (BossWin)
+room_travel.cpp         # map predicates (BossWin)
+room_calls.cpp          # zone-complete sends (BossWin)
+key_reward.cpp          # boss keys' winners (BossWin)
+callout_book.cpp        # lane R R17: the callout (BossWin)
+boss_win.cpp            # lane R R33: a boss win
+mb_ice_mid.cpp          # lane MB1: the Elite Frozen Blight mid's controller (the Godot run room's ice missions)
+mb_ice_boss.cpp         # lane MB4: the Elite Frozen Blight boss's controller
+mb_ice_missions.cpp     # lane MB round 5: the Elite Frozen Blight missions' own rules (mbmission::IceMid, IceBoss)
+mb_sc_bonesaw.cpp       # lane MB2: the Bonesaw's controller (the Godot run room's sc_bonesaw)
+mb_sc_patriarch.cpp     # lane MB3: the Patriarch's controller
+mb_sc_missions.cpp      # lane MB round 5: the Star Cathedral guardians' own rules (mbmission::ScBonesaw, ScPatriarch)
+mission_kernel.cpp      # MissionKernel (lab_bullet_hit: LabMidTerrain's walls)
+mb_lab_mid.cpp          # lane MB8: the Elite Temple of the Lost mid's terrain and controller
+mb_lab_missions.cpp     # lane MB round 5: the Elite Temple of the Lost mid's own rules (mbmission::LabMid)
+# lane MA: its missions' rooms in the standalone (server/ma_run_room.cpp: MaRunRoom)
+ma_city_controller.cpp
+ma_forest_controller.cpp
+ma_forest_pack.cpp
+ma_hulk_controller.cpp
+ma_hulk_pack.cpp
+ma_hulk_room.cpp
+ma_jungle_controllers.cpp
+ma_jungle_pack.cpp
+ma_jungle_room.cpp
+ma_mission.cpp
+ma_mission_extras.cpp
+mission_grid.cpp
+travel_doc.cpp          # lane R R20: a trip's CreateWorld (HomeRoom)
+run_rows.cpp            # lane R R19/R26: room rows, press target boxes (HomeRoom)
+mb_lab_hard_motion.cpp  # lane MB6: the Elite Temple of the Lost boss's arena motion and target lock
+mb_lab_hard_control.cpp # lane MB7: the Elite Temple of the Lost boss's controller (phases, schedules, clocks)
+mb_lab_hard_mission.cpp # lane MB round 6: the Elite Temple of the Lost boss's own rules (mbmission::LabHard)
+fate_rules.cpp          # lane R R6: falls, walk-ins, going Home (PlayRules homing)
+shield_play.cpp         # lane R R36: the players' shields against kernel shots
+death_play.cpp          # lane R R38: a player's death, downed and revive, the wipe
+mb_egy_minis.cpp        # lane MB round 7: the Graveyard runs' mini-Seekers (egymini::Minis, for lane W's Graveyard rooms)
+mb_egy_barrel.cpp       # lane MB round 7: the Graveyard arena's barrels (egybarrel::Barrel, for lane MA's BossFight)
+ma_egy_ship.cpp         # lane MA G6: the Graveyard boss's Dropship (maegy::Ship; server/egy_boss_room.cpp hosts it)
+ma_egy_fight.cpp        # lane MA G6: the Graveyard boss fight (maegy::BossFight: EgyFight's boss stage)
+
+# Hive arena fight simulation (codex)
+hive_fight.cpp
+
+# AdminModel and its catalogue, character and Cathedral dependencies.
+admin_play.cpp
+admin_model.cpp
+retail_model.cpp
+player_boost_stats.cpp
+retail_character_read.cpp
+player_save_items.cpp
+retail_command_rules.cpp
+zombie_interest.cpp    # per-client Lab mid crowd and motion laws
+
+# The legacy Star Cathedral arenas, sc and sc_boss_elite (Codex's codex-hive bfcd00ab,
+# taken by the legacy arenas lane 2026-11-28; server/sc_fight_room.cpp hosts them)
+sc_arena_phase.cpp       # SCFight's phase gate (intro, five timed damage gates, Elite scaling)
+sc_arena_platforms.cpp   # SCPlatforms' moving ledges, formations and particles
+sc_arena_actors.cpp      # SC arena squid and hopper state
+sc_arena_formations.cpp  # SCFormationGen and the existing reference pattern bank
+sc_arena_shots.cpp       # SCShot and the captured motion commands
+sc_arena_fight.cpp       # SCFight orchestration
+sc_shot_kernel.cpp       # shared SC shot collision and plinko math
+client_anim_rules.cpp    # BPB pose lookup for the SC arena shots

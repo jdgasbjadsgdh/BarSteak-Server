@@ -1,0 +1,2768 @@
+{
+  "metadata": {
+    "title": "BarSteak handoff and reference data",
+    "generated_utc": "2026-07-14",
+    "purpose": "Transfer the full state of the Godot reconstruction and all researched StarBreak data into a new AI conversation without losing implementation details.",
+    "scope_warning": "This is comprehensive for the supplied reconstruction work and the public sources reviewed, but it is not the original StarBreak source code or a guaranteed complete dump of every live-game value.",
+    "provenance_labels": {
+      "IMPLEMENTED": "Present in the supplied Godot project source.",
+      "MEASURED": "Estimated from user-supplied screenshots/video at known scale and frame rate.",
+      "USER_RULE": "Behavior explicitly stated or corrected by the user.",
+      "PUBLIC": "Reported by an official page or community source.",
+      "INFERENCE": "Reasoned from measurements/behavior rather than directly observed as a source constant.",
+      "CONFLICT": "Public sources or versions disagree; do not implement blindly.",
+      "TODO": "Not implemented or not verified yet."
+    },
+    "copyright_note": "The room/player/blast are texture-free. UI crops come from artwork the user stated they drew. Font binaries were used only to bake glyph PNGs and are deliberately not redistributed."
+  },
+  "input_evidence": {
+    "logical_canvas": [
+      1280,
+      720
+    ],
+    "screen_to_logical_scale": {
+      "2048x1152_screenshots": 1.6,
+      "2560x1440_videos": 2.0
+    },
+    "files": [
+      {
+        "file": "5279d391-528b-4dbf-9e92-c15ef9c247bd.JPG",
+        "kind": "standing hitbox screenshot",
+        "resolution": [
+          2048,
+          1152
+        ],
+        "sha256": "b0824ee825bd89987904c4e083942e922807234410c8cd3646d1f24b1b8d05d2"
+      },
+      {
+        "file": "8952b97b-2bec-4f72-b0bc-b627a6f7c3b8.JPG",
+        "kind": "crouching hitbox screenshot",
+        "resolution": [
+          2048,
+          1152
+        ],
+        "sha256": "3fec431dac760e04301a1701d331f04ca1434b14005a9ae459848c2fe44fb722"
+      },
+      {
+        "file": "wfmovement.mp4",
+        "kind": "movement reference",
+        "resolution": [
+          2560,
+          1440
+        ],
+        "frames": 424,
+        "duration_seconds": 7.06421,
+        "sha256": "c6e70bd3025c1143b2ba171255886e2d0d9bf346ade012814a14ec5e87ed3dfc"
+      },
+      {
+        "file": "wfjumping.mp4",
+        "kind": "jump reference",
+        "resolution": [
+          2560,
+          1440
+        ],
+        "frames": 905,
+        "duration_seconds": 82.217,
+        "sha256": "23e2eeb8c7ef679b25a949d2e1789ae765ae023b7cee2b68f5725749bfeab7b9"
+      },
+      {
+        "file": "clip_1,783,965,197,775.mp4",
+        "kind": "horizontal Blast reference",
+        "resolution": [
+          2560,
+          1440
+        ],
+        "frames": 305,
+        "duration_seconds": 5.082909,
+        "sha256": "0801cd24416eb87810227f8838f1f2ff1240b6c19f6627c8e007a81a5c28e578"
+      },
+      {
+        "file": "clip_1,783,965,218,158.mp4",
+        "kind": "duplicate of first horizontal Blast reference",
+        "sha256": "0801cd24416eb87810227f8838f1f2ff1240b6c19f6627c8e007a81a5c28e578"
+      },
+      {
+        "file": "clip_1,783,965,253,056.mp4",
+        "kind": "vertical Blast reference",
+        "resolution": [
+          2560,
+          1440
+        ],
+        "frames": 422,
+        "duration_seconds": 7.025,
+        "sha256": "f659102414227f559aea716ac387b84328a4b73ded771d84c78741418e2adf26"
+      },
+      {
+        "file": "clip_1,783,965,300,111.mp4",
+        "kind": "vertical Blast reference",
+        "resolution": [
+          2560,
+          1440
+        ],
+        "frames": 381,
+        "duration_seconds": 6.35987,
+        "sha256": "d69d4d305d1415ef6641aa0030aafcc969604efd29e790dd55d730d179f34169"
+      },
+      {
+        "file": "clip_1,783,997,358,870.mp4",
+        "kind": "inventory reference",
+        "resolution": [
+          2560,
+          1440
+        ],
+        "frames": 550,
+        "duration_seconds": 9.314,
+        "sha256": "0c3bf9eb198409e072889045dd46b3767dc574ef4cb6fea33e16bb65fd94b5ff"
+      },
+      {
+        "file": "clip_1,783,998,097,906.mp4",
+        "kind": "ground-running horizontal Blast lift reference",
+        "resolution": [
+          2560,
+          1440
+        ],
+        "frames": 433,
+        "duration_seconds": 7.211232,
+        "approx_fps": 60.045,
+        "sha256": "7f039117162696d40476ed317e5f680f336ddfc251a3be579e4486d92c17da2e"
+      }
+    ]
+  },
+  "godot_project": {
+    "engine_target": "Godot 4.7",
+    "project_name": "Starbreak Movement, Blast, and Inventory Study",
+    "main_scene": "res://main.tscn",
+    "renderer": "gl_compatibility",
+    "logical_viewport": [
+      1280,
+      720
+    ],
+    "physics_ticks_per_second": 60,
+    "stretch_mode": "canvas_items",
+    "stretch_aspect": "keep",
+    "autoloads": {
+      "PlayerStats": "res://scripts/player_stats.gd"
+    },
+    "scene_nodes": [
+      {
+        "name": "StarbreakMovementBlastAndInventoryStudy",
+        "type": "Node2D",
+        "script": "scripts/main.gd"
+      },
+      {
+        "name": "Room",
+        "type": "Node2D",
+        "script": "scripts/room.gd"
+      },
+      {
+        "name": "Player",
+        "type": "CharacterBody2D",
+        "position": [
+          423,
+          568
+        ],
+        "script": "scripts/player.gd"
+      },
+      {
+        "name": "Interface",
+        "type": "CanvasLayer",
+        "layer": 100
+      },
+      {
+        "name": "InventoryUI",
+        "type": "Control",
+        "script": "scripts/inventory_ui.gd"
+      }
+    ],
+    "physics_layers": {
+      "1": "Solid Walls",
+      "2": "One-way Floors",
+      "3": "Player",
+      "4": "Player Blasts",
+      "5": "Enemy Hurtboxes"
+    },
+    "files": {
+      "scripts/player.gd": "Movement, hitbox changes, one-way drop, Blast input/recoil/lift, inventory lock.",
+      "scripts/blast.gd": "Two stationary Area2D damage components and lifetime/damage handling.",
+      "scripts/room.gd": "Flat-color geometry and collision.",
+      "scripts/player_stats.gd": "Global initial stats, inventory/equipment containers, effective stat summation.",
+      "scripts/item_data.gd": "Data-only future item Resource schema.",
+      "scripts/inventory_ui.gd": "HUD/equipment strip/inventory panels and navigation.",
+      "scripts/bitmap_text.gd": "Baked bitmap-glyph rendering.",
+      "scripts/main.gd": "Input action registration.",
+      "docs/MEASUREMENTS.md": "Measured mechanics and room coordinates.",
+      "docs/INVENTORY_UI.md": "Measured UI coordinates.",
+      "docs/BARSTEAK_HANDOFF.md": "Human-readable handoff.",
+      "docs/starbreak_reference_data.json": "Machine-readable handoff."
+    },
+    "known_validation_limit": "GDScript static tools can be run in the build environment, but no Godot editor/runtime executable was available for an end-to-end launch test."
+  },
+  "implemented_controls": {
+    "move_left": [
+      "Left Arrow"
+    ],
+    "move_right": [
+      "Right Arrow"
+    ],
+    "aim_up": [
+      "Up Arrow"
+    ],
+    "crouch_or_aim_down": [
+      "Down Arrow"
+    ],
+    "jump": [
+      "Space",
+      "F"
+    ],
+    "blast_modifier": [
+      "Left Shift",
+      "Right Shift via KEY_SHIFT mapping"
+    ],
+    "reset_room": [
+      "R"
+    ],
+    "toggle_inventory": [
+      "Tab"
+    ]
+  },
+  "room": {
+    "colors_rgba8": {
+      "outside": [
+        215,
+        220,
+        249,
+        255
+      ],
+      "solid_wall": [
+        176,
+        179,
+        194,
+        255
+      ],
+      "solid_wall_edge": [
+        142,
+        146,
+        161,
+        255
+      ],
+      "room_teal": [
+        19,
+        157,
+        155,
+        255
+      ],
+      "room_dark_teal": [
+        14,
+        139,
+        143,
+        255
+      ],
+      "visual_only_texture_box": [
+        56,
+        239,
+        217,
+        255
+      ],
+      "visual_only_texture_edge": [
+        20,
+        147,
+        151,
+        255
+      ],
+      "one_way_floor": [
+        201,
+        215,
+        123,
+        255
+      ],
+      "one_way_floor_edge": [
+        151,
+        175,
+        107,
+        255
+      ]
+    },
+    "solid_rects_xywh": [
+      [
+        175,
+        136,
+        481,
+        16
+      ],
+      [
+        175,
+        136,
+        16,
+        128
+      ],
+      [
+        175,
+        472,
+        16,
+        112
+      ],
+      [
+        175,
+        568,
+        481,
+        16
+      ],
+      [
+        640,
+        136,
+        16,
+        144
+      ],
+      [
+        640,
+        472,
+        16,
+        112
+      ],
+      [
+        0,
+        248,
+        175,
+        16
+      ],
+      [
+        0,
+        472,
+        175,
+        16
+      ],
+      [
+        656,
+        264,
+        175,
+        16
+      ],
+      [
+        656,
+        472,
+        175,
+        16
+      ],
+      [
+        831,
+        184,
+        449,
+        16
+      ],
+      [
+        831,
+        184,
+        16,
+        400
+      ],
+      [
+        831,
+        568,
+        449,
+        16
+      ],
+      [
+        1264,
+        184,
+        16,
+        400
+      ]
+    ],
+    "one_way_rects_xywh": [
+      [
+        191,
+        313,
+        449,
+        15
+      ],
+      [
+        17,
+        333,
+        118,
+        15
+      ],
+      [
+        526,
+        391,
+        66,
+        15
+      ],
+      [
+        911,
+        296,
+        353,
+        14
+      ],
+      [
+        911,
+        407,
+        353,
+        13
+      ],
+      [
+        911,
+        487,
+        353,
+        13
+      ]
+    ],
+    "room_fill_rects_xywh": [
+      [
+        0,
+        264,
+        191,
+        208
+      ],
+      [
+        191,
+        152,
+        449,
+        161
+      ],
+      [
+        191,
+        328,
+        449,
+        240
+      ],
+      [
+        656,
+        280,
+        175,
+        192
+      ],
+      [
+        847,
+        200,
+        417,
+        368
+      ]
+    ],
+    "visual_only_rects_xywh": [
+      [
+        224,
+        377,
+        64,
+        191
+      ],
+      [
+        288,
+        377,
+        205,
+        191
+      ],
+      [
+        493,
+        377,
+        147,
+        191
+      ],
+      [
+        535,
+        280,
+        46,
+        191
+      ],
+      [
+        928,
+        200,
+        65,
+        96
+      ],
+      [
+        1007,
+        200,
+        65,
+        96
+      ],
+      [
+        1087,
+        200,
+        65,
+        96
+      ],
+      [
+        1167,
+        200,
+        65,
+        96
+      ],
+      [
+        928,
+        328,
+        65,
+        79
+      ],
+      [
+        1007,
+        328,
+        65,
+        79
+      ],
+      [
+        1087,
+        328,
+        65,
+        79
+      ],
+      [
+        1167,
+        328,
+        65,
+        79
+      ],
+      [
+        928,
+        440,
+        65,
+        47
+      ],
+      [
+        1007,
+        440,
+        65,
+        47
+      ],
+      [
+        1087,
+        440,
+        65,
+        47
+      ],
+      [
+        1167,
+        440,
+        65,
+        47
+      ],
+      [
+        928,
+        520,
+        65,
+        48
+      ],
+      [
+        1007,
+        520,
+        65,
+        48
+      ],
+      [
+        1087,
+        520,
+        65,
+        48
+      ],
+      [
+        1167,
+        520,
+        65,
+        48
+      ]
+    ],
+    "one_way_collision": {
+      "direction": [
+        0,
+        1
+      ],
+      "margin": 3.0,
+      "drop_mask_disable_seconds": 0.24
+    }
+  },
+  "player_visual_and_hitbox": {
+    "origin": "feet",
+    "spawn_position": [
+      423,
+      568
+    ],
+    "standing_size": [
+      16,
+      36
+    ],
+    "crouching_size": [
+      16,
+      24
+    ],
+    "fill_rgba8": [
+      98,
+      243,
+      118,
+      255
+    ],
+    "inner_rgba8": [
+      142,
+      255,
+      118,
+      255
+    ],
+    "edge_rgba8": [
+      26,
+      112,
+      48,
+      255
+    ]
+  },
+  "movement": {
+    "base_stats": {
+      "movement_speed": 22.0,
+      "jump_height": 22.0
+    },
+    "mapping": {
+      "pixels_per_speed_point": 6.36,
+      "launch_speed_per_jump_point": 15.18
+    },
+    "derived": {
+      "maximum_ground_speed_px_per_s": 139.92,
+      "jump_launch_speed_px_per_s": 333.96
+    },
+    "tuning": {
+      "gravity": 660.0,
+      "ground_acceleration": 1120.0,
+      "ground_deceleration": 1400.0,
+      "air_acceleration": 1120.0,
+      "air_deceleration": 420.0,
+      "jump_release_multiplier": 0.35,
+      "terminal_velocity": 760.0,
+      "coyote_time_s": 0.08,
+      "jump_buffer_s": 0.1,
+      "floor_snap_length": 3.0,
+      "safe_margin": 0.05
+    },
+    "measured_reference": {
+      "full_run_speed_px_per_s": 140.0,
+      "full_jump_apex_px": 87.3,
+      "full_jump_level_ground_flight_s": 1.03
+    },
+    "variable_jump_rule": "Releasing Jump while ascending multiplies remaining upward velocity by 0.35; holding preserves full arc."
+  },
+  "crouch_and_one_way_drop": {
+    "rules": [
+      "Crouch can begin only while grounded.",
+      "Holding Down in the air leaves the standing hitbox active and applies crouch on the exact landing physics tick.",
+      "A crouched player who becomes airborne returns to standing as soon as solid-layer head clearance allows.",
+      "Standing clearance ignores one-way layer 2 so platforms do not trap the player from below.",
+      "Down plus Jump while standing on a one-way platform temporarily disables collision mask layer 2, applies a small downward motion, and restores the mask after 0.24 s.",
+      "Shift+Down is a downward Blast only when Down begins while Shift is already held; Down held before Shift remains crouch/drop input."
+    ],
+    "crouch_speed_multiplier": 0.0
+  },
+  "blast": {
+    "visual": {
+      "component_size": [
+        20,
+        20
+      ],
+      "component_center_separation": 32,
+      "clear_gap": 12,
+      "fill_rgba8": [
+        98,
+        243,
+        118,
+        190
+      ],
+      "inner_rgba8": [
+        142,
+        255,
+        118,
+        125
+      ],
+      "edge_rgba8": [
+        26,
+        112,
+        48,
+        255
+      ]
+    },
+    "spawn": {
+      "anchor_from_feet": [
+        0,
+        -32
+      ],
+      "forward_offset": 32,
+      "side_offset": 16,
+      "component_centers_relative_to_feet": {
+        "right": [
+          [
+            32,
+            -48
+          ],
+          [
+            32,
+            -16
+          ]
+        ],
+        "left": [
+          [
+            -32,
+            -16
+          ],
+          [
+            -32,
+            -48
+          ]
+        ],
+        "up": [
+          [
+            -16,
+            -64
+          ],
+          [
+            16,
+            -64
+          ]
+        ],
+        "down": [
+          [
+            16,
+            0
+          ],
+          [
+            -16,
+            0
+          ]
+        ]
+      }
+    },
+    "damage": {
+      "min_per_component": 10.0,
+      "max_per_component": 20.0,
+      "roll": "independent random float per component",
+      "per_target_limit": "once per component during lifetime",
+      "enemy_layer": 5,
+      "receiver_methods": [
+        "take_damage",
+        "apply_damage",
+        "receive_damage"
+      ]
+    },
+    "lifetime_ms": 500.0,
+    "wall_behavior": "Stationary in world space, scans only enemy layer 5, and therefore overlaps/penetrates solid walls and one-way floors.",
+    "input_state_machine": [
+      "Shift is an arming modifier, not a fire button.",
+      "Pressing Shift while an arrow is already held produces no Blast and no recoil.",
+      "A new arrow press while Shift is held fires; simultaneous Shift+arrow on the same physics tick also fires.",
+      "Arrow movement remains active while Shift is held.",
+      "When Left and Right are both held, the most recently pressed horizontal key controls movement.",
+      "A held valid chord may repeat when cooldown expires; an invalid Shift-after-arrow chord never enters repeat mode.",
+      "Down press order distinguishes crouch from downward Blast."
+    ],
+    "recoil_tuning": {
+      "horizontal_px_per_s": 175.0,
+      "horizontal_recoil_note": "MEASURED: 64.26 +/- 0.37 logical px of travel per cast over exactly 22 physics ticks (366.9 ms), constant velocity, ending on the landing frame, on all six casts in clip_1,786,499,352,798.mp4. Was 300.0, a fitted estimate carried for the whole 462 ms lock, which travelled 138.6 px. The carry is ended by the landing tick clearing the control lock, not by a timer; landing vs a ~367 ms timer is not distinguishable from this clip.",
+      "vertical_recoil_status": "UNVERIFIED fitted estimate: no reference clip contains a downward cast.",
+      "vertical_px_per_s": 285.0,
+      "control_lock_s": 0.16,
+      "cooldown_s": 0.6,
+      "max_air_blasts": 1,
+      "air_blast_refresh": "landing"
+    },
+    "grounded_horizontal_lift": {
+      "user_rule": "A horizontal Blast on the ground must thrust the player upward.",
+      "activation": "horizontal direction and grounded at start of tick. NO run requirement: all six casts in clip_1,786,499,352,798.mp4 are fired from a standstill and every one hops. A gate on the pre-input horizontal speed was removed on 2026-08-12; it also suppressed the hop on the tick after an arrow is released, while crouching, and while the grounded gun action pins velocity.x to zero.",
+      "assigned_upward_speed_px_per_s": 115.0,
+      "why_not_120_5": "Gravity is SKIPPED on the firing tick -- the gravity branch is guarded by `not is_on_floor()`, which still reports the previous move -- so the first step uses the whole assigned speed. 126 overshoots to a 13.10 px apex; 115 gives exactly 11.00.",
+      "measured_arcs": 6,
+      "measured_arcs_all_from_standstill": true,
+      "standstill_evidence": "The green HUD readout pinned above the character has a bit-for-bit constant x for the 8 to 25 frames preceding each of the six casts.",
+      "horizontal_travel_per_cast_logical_px": 64.26,
+      "horizontal_travel_note": "MEASURED and now implemented: 175.0 px/s carried for the 22 airborne ticks gives 64.17 px, against a measured 64.26 +/- 0.37.",
+      "caster_stationary_between_casts": "MEASURED: the readout's x is bit-for-bit constant and the sprite holds one static standing frame with no run cycle. The six casts are paced by the 600 ms cooldown, so no held arrow contributes to the travel and none continues it after landing.",
+      "screen_rise_px_range": [
+        22.05,
+        22.29
+      ],
+      "logical_rise_px_range": [
+        11.03,
+        11.15
+      ],
+      "flight_time_s_range": [
+        0.369,
+        0.377
+      ],
+      "continuous_fit_upward_speed_px_per_s_range": [
+        117,
+        121
+      ],
+      "continuous_fit_gravity_px_per_s2_range": [
+        622,
+        655
+      ],
+      "discrete_result": {
+        "apex_px": 11.0,
+        "flight_ticks": 22,
+        "flight_time_s": 0.3666666667
+      },
+      "does_not_consume_air_blast": true,
+      "standstill_behavior": "Hops exactly like any other grounded horizontal cast. MEASURED: every reference cast is fired from a standstill."
+    },
+    "frag": {
+      "slot": "Second",
+      "damage": [40, 80],
+      "tooltip_rows": ["Slot: Second", "Damage: 40 - 80", "Usable by: Wildfire"],
+      "charges": 4,
+      "charge_readout": "the existing energy stat, the '4/4' under the health number; pool = charges + the ammo boost. Not a separate counter.",
+      "home_hub_spends_no_charges": true,
+      "fuse_ms": 2000,
+      "grenade_hitbox_logical": [6, 6],
+      "explosion_box_logical": [21, 21],
+      "explosion_damage_window_ms": 300,
+      "throw_speed_px_per_s": 305,
+      "throw_angles_deg": {"up_arrow": 75, "no_arrow": 45, "down_arrow": 0},
+      "measured_launch": {
+        "up": {"vx": 78.08, "vy0": -294.03, "travel_px": 156.0},
+        "neutral": {"vx": 214.65, "vy0": -219.07, "travel_px": 425.0},
+        "down": {"vx": 304.52, "vy0": -1.29, "travel_px": 609.0}
+      },
+      "release_from_feet_logical": {"up_and_neutral": [23.25, -10.5], "down": [18.25, -19.5]},
+      "bounce": {"vertical_restitution": 0.5, "horizontal": "unchanged, MEASURED"},
+      "velocity_inheritance": "NONE. MEASURED: airborne with no horizontal speed gives vx 216.2, running gives 211.2, standing gives 214.65.",
+      "grounded_throw_roots_the_thrower": true,
+      "airborne_throw_keeps_air_control": true,
+      "art": {
+        "flight": "frag state 0, 264ms 4f, index-pinned (flags=1)",
+        "explosion": "fragx state 0, 528ms 8f additive, index-pinned (flags=1)",
+        "action": "soldier states 12-18, the unnamed param-32 family (wildfire/fire/generic/*): 264ms, release at 132ms. MEASURED: the throw pose runs frames 87-103 of the capture and the grenade leaves on frame 95. NOT bthrower (62-68), which is the Bomb Thrower WEAPON and carries that weapon's baked magenta projectile streak."
+      },
+      "unverified": {
+        "cooldown_ms": "UPPER BOUND 1250: the shortest gap either capture contains",
+        "charge_recharge": "no capture shows one; not implemented",
+        "wall_bounce": "reuses the floor restitution; no throw strikes a wall squarely"
+      },
+      "sources": ["clip_1,786,577,861,607.mp4 (hitbox debug capture)", "clip_1,786,577,994,101.mp4", "SELECTED tooltip capture"]
+    },
+    "confidence_notes": {
+      "geometry_lifetime_damage_components": "high: video plus community starter data",
+      "recoil_speeds_control_lock_cooldown": "horizontal recoil now high (six measured casts); vertical recoil, control lock and cooldown remain medium/low fitted estimates",
+      "ground_lift": "high for both the visible arc and the activation rule: six arcs, all from a standstill, all 11.00 logical px"
+    }
+  },
+  "inventory_ui": {
+    "toggle": "Tab",
+    "behavior": [
+      "Equipment strip always visible.",
+      "Opening displays NAME, STATUS, inventory grid, selector, and [Tab] Exit prompt.",
+      "World physics continues while player controls are captured.",
+      "Arrow keys and mouse move the selector; empty slots intentionally do nothing.",
+      "Selector resets to first inventory slot on open.",
+      "No items or equipped gear exist in this revision."
+    ],
+    "equipment_slot_centers": {
+      "main": [
+        993,
+        32
+      ],
+      "second": [
+        1040,
+        32
+      ],
+      "special": [
+        1087,
+        32
+      ],
+      "mobility": [
+        1134,
+        32
+      ],
+      "body": [
+        1181,
+        32
+      ],
+      "home": [
+        1233,
+        32
+      ]
+    },
+    "inventory_slot_centers_row_major": [
+      [
+        1147,
+        84
+      ],
+      [
+        1190,
+        84
+      ],
+      [
+        1235,
+        84
+      ],
+      [
+        1147,
+        121
+      ],
+      [
+        1190,
+        121
+      ],
+      [
+        1235,
+        121
+      ],
+      [
+        1147,
+        158
+      ],
+      [
+        1190,
+        158
+      ],
+      [
+        1235,
+        158
+      ]
+    ],
+    "panel_rects_xywh": {
+      "name": [
+        13,
+        96,
+        106,
+        47
+      ],
+      "status": [
+        13,
+        146,
+        106,
+        149
+      ],
+      "inventory": [
+        1122,
+        57,
+        144,
+        132
+      ],
+      "exit": [
+        1229,
+        198,
+        67,
+        31
+      ]
+    },
+    "ui_colors_rgba8": {
+      "white": [
+        236,
+        240,
+        237,
+        255
+      ],
+      "cyan": [
+        0,
+        245,
+        198,
+        255
+      ],
+      "green": [
+        126,
+        255,
+        135,
+        255
+      ],
+      "dark": [
+        2,
+        6,
+        5,
+        246
+      ],
+      "line": [
+        16,
+        24,
+        21,
+        170
+      ],
+      "outline": [
+        165,
+        175,
+        169,
+        255
+      ],
+      "inner_outline": [
+        45,
+        57,
+        54,
+        255
+      ]
+    },
+    "slot_counts": {
+      "equipment_implemented": 5,
+      "inventory_items": 8,
+      "ninth_grid_cell": "search utility",
+      "home": "permanent UI action"
+    },
+    "font_handling": "Tenby Five and Hemi Head Bold were used to bake required glyphs into PNG atlases. TTF binaries are not included in the project.",
+    "source_art": "Selected crops from user-authored UI sheets; not claimed to be original game textures."
+  },
+  "player_stats_and_item_model": {
+    "initial": {
+      "player_name": "",
+      "level": 1,
+      "max_level": 20,
+      "shell": "Wildfire",
+      "mark": "I",
+      "health": 80,
+      "max_health": 80,
+      "energy": 4,
+      "max_energy": 4,
+      "experience": 0,
+      "experience_to_next_level": 100,
+      "ec": 0,
+      "uc": 0,
+      "armor": 0,
+      "movement_speed": 22.0,
+      "jump_height": 22.0,
+      "damage_bonus_fraction": 0.0,
+      "critical_chance_fraction": 0.0,
+      "critical_damage_multiplier": 1.4,
+      "air_jumps": 0,
+      "knockback_resistance_fraction": 0.0,
+      "blast_damage": [
+        10.0,
+        20.0
+      ],
+      "blast_lifetime_ms": 500.0
+    },
+    "equipment_slots_implemented": [
+      "main",
+      "second",
+      "special",
+      "mobility",
+      "body",
+      "implant"
+    ],
+    "implant_slot_starts_locked": true,
+    "implant_slot_unlock_command": "/give implant slot",
+    "inventory_capacity": 8,
+    "item_data_fields": [
+      "display_name",
+      "slot_type",
+      "icon",
+      "description",
+      "tooltip_stat_lines",
+      "max_health",
+      "damage_min",
+      "damage_max",
+      "damage_bonus",
+      "critical_chance",
+      "critical_damage",
+      "armor",
+      "knockback_resistance",
+      "ammo",
+      "movement_speed",
+      "jump_height",
+      "air_jumps",
+      "lifetime_ms",
+      "blasts"
+    ],
+    "effective_stats_already_summed_from_equipment": [
+      "armor",
+      "movement_speed",
+      "jump_height",
+      "damage_bonus",
+      "critical_chance",
+      "critical_damage",
+      "air_jumps",
+      "knockback_resistance",
+      "max_health",
+      "max_ammo",
+      "blast damage min/max",
+      "blast lifetime"
+    ]
+  },
+  "public_starbreak": {
+    "overview": {
+      "description": "Official pages describe StarBreak as a skill-based action-platformer MMO in which players explore sci-fi worlds with dozens of players, fight aliens, and defeat bosses.",
+      "release_date": "2016-05-10",
+      "developer": "Crunchy Games",
+      "publisher": "Crunchy Games",
+      "steam_app_id": 420790,
+      "pricing": "Free to Play",
+      "genre_notes": [
+        "2D side-scrolling action platformer",
+        "MMO/co-op",
+        "roguelike/permadeath structure",
+        "procedurally generated mission content is described by historical press/community material"
+      ],
+      "sources": [
+        "official_site",
+        "steam_store"
+      ]
+    },
+    "original_default_keyboard_controls": {
+      "directions": "Arrow keys",
+      "jump": [
+        "Space",
+        "F"
+      ],
+      "main_attack": "D",
+      "secondary_attack": "S",
+      "interact": "A",
+      "home": "H",
+      "modifier": [
+        "Left Shift",
+        "Right Shift"
+      ],
+      "inventory": [
+        "Tab",
+        "I"
+      ],
+      "character": "C",
+      "text_chat": "Enter",
+      "fullscreen": "O",
+      "performance_stats": "P",
+      "quality_down": "[",
+      "quality_up": "]",
+      "music": "M",
+      "sfx": "N",
+      "chat_up": "Page Up",
+      "chat_down": "Page Down",
+      "menu": [
+        "Escape",
+        "U"
+      ],
+      "emotes": {
+        "1": "Help",
+        "2": "HP",
+        "3": "Treasure",
+        "4": "RIP",
+        "5": "Happy",
+        "6": "Sad",
+        "7": "Follow",
+        "8": "Good Job",
+        "9": "Thanks",
+        "0": "Heart"
+      },
+      "source": "eschaton_controls"
+    },
+    "progression": {
+      "account_level_persists_across_shell_death": true,
+      "shell_unlocks": {
+        "Wildfire": 1,
+        "Duskwing": 3,
+        "Ironclad": 5,
+        "Fabricator": 7
+      },
+      "max_level_public_rule": "Community sources say Max Level starts at 2, rises by one for each mission first completion including tutorial, and caps at 20.",
+      "experience_application": "Community sources say zone/boss progress contributes experience but account-level increase is applied/calculated on shell death, up to current Max Level.",
+      "historical_version_1_10_xp_to_next_level": {
+        "1": 50,
+        "2": 200,
+        "3": 300,
+        "4": 400,
+        "5": 500,
+        "6": 1000,
+        "7": 1300,
+        "8": 2000,
+        "9": 2500,
+        "10": 4000,
+        "11": 6000,
+        "12": 8000,
+        "13": 12000,
+        "14": 17000,
+        "15": 25000,
+        "16": 30000,
+        "17": 50000,
+        "18": 70000,
+        "19": 100000,
+        "20": null
+      },
+      "sources": [
+        "fandom_levels",
+        "eschaton_stats",
+        "jp_level_wiki"
+      ]
+    },
+    "stat_definitions": {
+      "hp": "Current/max shell health.",
+      "ammo": "Number of secondary uses; project calls current display value energy.",
+      "damage": "Percent increase applied to damaging actions.",
+      "armor": "Damage reduction, capped at 60% by the community formula.",
+      "movement_speed": "Horizontal speed outside Specials.",
+      "jump_height": "Vertical distance potential under current gravity factor.",
+      "crit_chance": "Probability of critical hit.",
+      "crit_damage": "Critical damage multiplier.",
+      "level": "Account level and shell access gate.",
+      "max_level": "Current account level cap.",
+      "shell": "Current body/class.",
+      "mk": "Current shell power mark raised by filling boost columns.",
+      "air_jumps": "Extra jumps, usually gear-granted.",
+      "knockback_resist": "Reduces non-environmental knockback/control-lock effect.",
+      "gravity_factor": "Fraction of gravity experienced; normally 100%, can be reduced by Lightfoot.",
+      "sources": [
+        "eschaton_stats"
+      ]
+    },
+    "general_mechanics": {
+      "critical_hits": "Community reference states critical hits ignore enemy armor.",
+      "post_hit_control_lock_ms": {
+        "Wildfire": 800,
+        "Duskwing": 650,
+        "Ironclad": 600,
+        "Fabricator": 400
+      },
+      "damage_invulnerability_after_hit_s": 1.5,
+      "knockback_vertical_return_time_ms": 500,
+      "homing": {
+        "normal_duration_s": 10,
+        "hit_cancels": true,
+        "pressing_home_again_resets_countdown": true,
+        "crouch_or_shield_state_persists": true,
+        "temporary_instant_home_after_zone_entry": true
+      },
+      "jumping": {
+        "variable_height_by_release": true,
+        "home_inventory_character_while_ascending_forces_full_jump": true
+      },
+      "portal_entry_invulnerability_s": 5,
+      "armor_damage_formula": "max(0.4 * raw_damage, raw_damage - floor((armor + 3) / 4))",
+      "sources": [
+        "fandom_mechanics"
+      ]
+    },
+    "shells": {
+      "Wildfire": {
+        "unlock_level": 1,
+        "role_note": "Starting shell; ranged firearms, Frags, and Blast mobility.",
+        "mk_stats": {
+          "mk": [
+            "I",
+            "II",
+            "III",
+            "IV",
+            "V",
+            "VI"
+          ],
+          "max_hp": [
+            80,
+            90,
+            100,
+            110,
+            120,
+            130
+          ],
+          "max_ammo": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "armor": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20
+          ],
+          "movement_speed": [
+            22,
+            27,
+            32,
+            37,
+            42,
+            47
+          ],
+          "jump_height": [
+            22,
+            27,
+            32,
+            37,
+            42,
+            47
+          ],
+          "damage_bonus_percent": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "crit_chance_percent": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "crit_damage_multiplier": [
+            1.4,
+            1.8,
+            2.2,
+            2.6,
+            3.0,
+            3.4
+          ]
+        },
+        "starting_gear": {
+          "main": {
+            "name": "Shotgun",
+            "damage": [
+              6,
+              12
+            ],
+            "speed": 160,
+            "lifetime": 360,
+            "range": 225,
+            "shots": 5
+          },
+          "second": {
+            "name": "Frag",
+            "damage": [
+              40,
+              80
+            ]
+          },
+          "special": {
+            "name": "Blast",
+            "damage": [
+              10,
+              20
+            ],
+            "lifetime_ms": 500,
+            "components": 2
+          }
+        },
+        "mk_vi_base": {
+          "max_hp": 130,
+          "max_ammo": 9,
+          "armor": 20,
+          "movement_speed": 47,
+          "jump_height": 47,
+          "damage_bonus_percent": 50,
+          "crit_chance_percent": 5,
+          "crit_damage_multiplier": 3.4
+        },
+        "maximum_achievable_community": {
+          "max_hp": 170,
+          "max_ammo": 48,
+          "armor": 80,
+          "movement_speed": 86,
+          "jump_height": 77,
+          "damage_bonus_percent": 193,
+          "crit_chance_percent": 24,
+          "crit_damage_multiplier": 5.9,
+          "knockback_resist_percent": 50
+        },
+        "mechanics": [
+          "Main guns generally suspend grounded movement briefly or while firing, but aerial firing permits movement.",
+          "Frags are arrow-aimed and normally bounce; standard Frags damage on explosion.",
+          "Blast is arrow-aimed, pushes the player opposite the aim, and can arrest a fall.",
+          "The original Blast has two components; many variants are described as having three.",
+          "Forceful Blast and Fireform produce stronger displacement than standard Blast."
+        ],
+        "sources": [
+          "fandom_wildfire",
+          "fandom_shells"
+        ]
+      },
+      "Duskwing": {
+        "unlock_level": 3,
+        "role_note": "Fast melee/spin shell with aerial invulnerability and directional Warp.",
+        "mk_stats": {
+          "mk": [
+            "I",
+            "II",
+            "III",
+            "IV",
+            "V",
+            "VI"
+          ],
+          "max_hp": [
+            50,
+            60,
+            70,
+            80,
+            90,
+            100
+          ],
+          "max_ammo": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "armor": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "movement_speed": [
+            30,
+            35,
+            40,
+            45,
+            50,
+            55
+          ],
+          "jump_height": [
+            40,
+            45,
+            50,
+            55,
+            60,
+            65
+          ],
+          "damage_bonus_percent": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "crit_chance_percent": [
+            0,
+            1.5,
+            3,
+            4.5,
+            6,
+            7.5
+          ],
+          "crit_damage_multiplier": [
+            1.4,
+            2.2,
+            3.0,
+            3.8,
+            4.6,
+            5.4
+          ]
+        },
+        "starting_gear": {
+          "main": {
+            "name": "Skein",
+            "damage": [
+              15,
+              30
+            ],
+            "spin_time_ms": 600
+          },
+          "second": {
+            "name": "Aesc",
+            "damage": [
+              15,
+              25
+            ],
+            "speed": 260,
+            "lifetime": 2000
+          },
+          "special": {
+            "name": "Warp",
+            "damage": [
+              20,
+              30
+            ],
+            "speed": 220,
+            "lifetime": 380
+          }
+        },
+        "mk_vi_base": {
+          "max_hp": 100,
+          "max_ammo": 8,
+          "armor": 10,
+          "movement_speed": 55,
+          "jump_height": 65,
+          "damage_bonus_percent": 50,
+          "crit_chance_percent": 7.5,
+          "crit_damage_multiplier": 5.4
+        },
+        "maximum_achievable_community": {
+          "max_hp": 140,
+          "max_ammo": 45,
+          "armor": 44,
+          "movement_speed": 102,
+          "jump_height": 95,
+          "damage_bonus_percent": 193,
+          "crit_chance_percent": 31.5,
+          "crit_damage_multiplier": 9.9,
+          "knockback_resist_percent": 50
+        },
+        "mechanics": [
+          "Grounded Skein attack can be cancelled immediately by jump or Warp.",
+          "Aerial Skein attack has brief startup, then invulnerability; listed spin time is 600 or 800 ms, hits every 100 ms, and each hit is one-third listed damage.",
+          "Side Warps are invincible; downward Warps are not.",
+          "Normally one Warp is available until landing; modifiers or a downward hit can restore/add Warps.",
+          "A downward Warp that hits an enemy restores all Warps and air jumps.",
+          "Warp passes through enemies except wall-like enemies; colliding with a wall ends it."
+        ],
+        "sources": [
+          "fandom_duskwing",
+          "fandom_shells"
+        ]
+      },
+      "Ironclad": {
+        "unlock_level": 5,
+        "role_note": "Durable melee/shield shell with accelerating special dash and exceptional KBR.",
+        "mk_stats": {
+          "mk": [
+            "I",
+            "II",
+            "III",
+            "IV",
+            "V",
+            "VI"
+          ],
+          "max_hp": [
+            100,
+            110,
+            120,
+            130,
+            140,
+            150
+          ],
+          "max_ammo": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "armor": [
+            0,
+            6,
+            12,
+            18,
+            24,
+            30
+          ],
+          "movement_speed": [
+            16,
+            20,
+            24,
+            28,
+            32,
+            36
+          ],
+          "jump_height": [
+            20,
+            24,
+            28,
+            32,
+            36,
+            40
+          ],
+          "damage_bonus_percent": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "crit_chance_percent": [
+            0,
+            0.75,
+            1.5,
+            2.25,
+            3.0,
+            3.75
+          ],
+          "crit_damage_multiplier": [
+            1.4,
+            1.8,
+            2.2,
+            2.6,
+            3.0,
+            3.4
+          ]
+        },
+        "starting_gear": {
+          "main": {
+            "name": "Sledge",
+            "damage": [
+              30,
+              50
+            ]
+          },
+          "second": {
+            "name": "Kyeser",
+            "hit_damage": [
+              30,
+              50
+            ],
+            "explosion_damage": [
+              40,
+              80
+            ],
+            "acceleration": 40
+          },
+          "special": {
+            "name": "Mantlet",
+            "damage": [
+              30,
+              50
+            ],
+            "speed": 140,
+            "acceleration": 40,
+            "armor_bonus": 2
+          }
+        },
+        "mk_vi_base": {
+          "max_hp": 150,
+          "max_ammo": 9,
+          "armor": 30,
+          "movement_speed": 36,
+          "jump_height": 40,
+          "damage_bonus_percent": 50,
+          "crit_chance_percent": 3.75,
+          "crit_damage_multiplier": 3.4
+        },
+        "maximum_achievable_community": {
+          "max_hp": 190,
+          "max_ammo": 48,
+          "armor": 130,
+          "movement_speed": 62,
+          "jump_height": 65,
+          "damage_bonus_percent": 240,
+          "crit_chance_percent": 24.75,
+          "crit_damage_multiplier": 7.65,
+          "knockback_resist_percent": 150
+        },
+        "mechanics": [
+          "Crouching lowers a shield that blocks projectiles and can reflect them with an appropriate modifier.",
+          "The special is a dash that accelerates toward a modifier-determined speed and can also block/reflect.",
+          "Ironclad can reach 100% or more KBR; community maximum-achievable table lists 150%.",
+          "Directional Sledge attacks depend on crouch/up/forward state."
+        ],
+        "sources": [
+          "fandom_ironclad",
+          "fandom_shells"
+        ]
+      },
+      "Fabricator": {
+        "unlock_level": 7,
+        "role_note": "Precision/timing shell with constructs, high mobility potential, and strong critical scaling.",
+        "mk_stats": {
+          "mk": [
+            "I",
+            "II",
+            "III",
+            "IV",
+            "V",
+            "VI"
+          ],
+          "max_hp": [
+            60,
+            70,
+            80,
+            90,
+            100,
+            110
+          ],
+          "max_ammo": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "armor": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15
+          ],
+          "movement_speed": [
+            28,
+            32,
+            36,
+            40,
+            44,
+            48
+          ],
+          "jump_height": [
+            30,
+            35,
+            40,
+            45,
+            50,
+            55
+          ],
+          "damage_bonus_percent": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "crit_chance_percent": [
+            0,
+            1.25,
+            2.5,
+            3.75,
+            5.0,
+            6.25
+          ],
+          "crit_damage_multiplier": [
+            1.4,
+            2.0,
+            2.6,
+            3.2,
+            3.8,
+            4.4
+          ]
+        },
+        "starting_gear": {
+          "main": {
+            "name": "Dancer",
+            "damage": [
+              4,
+              8
+            ],
+            "range": 300,
+            "duration_ms": 1000,
+            "cycle_ms": 150
+          },
+          "second": {
+            "name": "Antiphon",
+            "damage": [
+              25,
+              35
+            ],
+            "speed": 100,
+            "acceleration": 20,
+            "lifetime": 4500,
+            "hp": 60,
+            "range": 781,
+            "cooldown_ms": 500
+          },
+          "special": {
+            "name": "Macron",
+            "duration_ms": 3000,
+            "damage": [
+              20,
+              30
+            ]
+          }
+        },
+        "mk_vi_base": {
+          "max_hp": 110,
+          "max_ammo": 7,
+          "armor": 15,
+          "movement_speed": 48,
+          "jump_height": 55,
+          "damage_bonus_percent": 50,
+          "crit_chance_percent": 6.25,
+          "crit_damage_multiplier": 4.4
+        },
+        "maximum_achievable_community": {
+          "max_hp": 150,
+          "max_ammo": 11,
+          "armor": 60,
+          "movement_speed": 105,
+          "jump_height": 80,
+          "damage_bonus_percent": 90,
+          "crit_chance_percent": 27.25,
+          "crit_damage_multiplier": 8.15,
+          "knockback_resist_percent": 50
+        },
+        "mechanics": [
+          "Class equipment includes Dancer-style mains, Antiphon constructs, Macrons, and Blink/Skiff variants.",
+          "Community descriptions emphasize precision/timing and very high gear-assisted mobility/crit potential.",
+          "Lightfoot can reduce Gravity Factor, a stat not shown in the ordinary status window."
+        ],
+        "sources": [
+          "fandom_fabricator",
+          "fandom_shells",
+          "eschaton_stats"
+        ]
+      },
+      "Ancient": {
+        "unlock_level": null,
+        "role_note": "Tutorial-only shell automatically obtained in the tutorial.",
+        "mk_stats": {
+          "mk": [
+            "I"
+          ],
+          "max_hp": [
+            1000
+          ],
+          "max_ammo": [
+            10
+          ],
+          "armor": [
+            0
+          ],
+          "movement_speed": [
+            28
+          ],
+          "jump_height": [
+            24
+          ],
+          "damage_bonus_percent": [
+            0
+          ],
+          "crit_chance_percent": [
+            0
+          ],
+          "crit_damage_multiplier": [
+            1.0
+          ]
+        },
+        "starting_gear": {
+          "main": {
+            "name": "Ancient Gun",
+            "damage": [
+              300,
+              500
+            ],
+            "speed": 300,
+            "lifetime": 256,
+            "range": 300
+          },
+          "second": {
+            "name": "Ancient Grenade",
+            "damage": [
+              4000,
+              8000
+            ]
+          },
+          "special": null
+        },
+        "mechanics": [
+          "Cannot collect normal loot to raise stats and cannot MK up.",
+          "Non-Watcher tutorial damage is described as reducing HP no lower than 1.",
+          "Only Main and Second equipment slots are used."
+        ],
+        "sources": [
+          "fandom_ancient"
+        ]
+      }
+    },
+    "boosts": {
+      "description": "Dropped by monsters, boss chests, or shops and permanently improve the current shell.",
+      "marks": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "highest_boost_mark": 5,
+      "highest_shell_mark": 6,
+      "mk_up_damage_claim": "new mark level * 1000 damage in a large area",
+      "slot_fill_rule": "A boost fills the lowest unfilled slot of the same stat at a mark no greater than the boost; it cannot fill a higher mark than itself.",
+      "effects": {
+        "hp": 2,
+        "ammo": 1,
+        "damage_bonus_percent": 2,
+        "armor": 1,
+        "crit_chance_percent": 0.25,
+        "crit_damage_multiplier": 0.2,
+        "movement_speed": "shell/mark table dependent",
+        "jump_height": "shell/mark table dependent"
+      },
+      "zone_distribution": {
+        "Mark I": {
+          "Fire Forest": [
+            "all eight"
+          ],
+          "Frozen Blight": [
+            "all eight"
+          ]
+        },
+        "Mark II": {
+          "Fungus Cave": [
+            "HP",
+            "movement",
+            "jump",
+            "crit chance"
+          ],
+          "Vanquished": [
+            "ammo",
+            "damage",
+            "armor",
+            "crit damage"
+          ]
+        },
+        "Mark III": {
+          "Strands": [
+            "HP",
+            "ammo",
+            "movement",
+            "crit damage"
+          ],
+          "Underground Base": [
+            "damage",
+            "armor",
+            "jump",
+            "crit chance"
+          ]
+        },
+        "Mark IV": {
+          "Temple of the Lost": [
+            "HP",
+            "movement",
+            "crit chance",
+            "crit damage"
+          ],
+          "Graveyard": [
+            "ammo",
+            "damage",
+            "armor",
+            "jump"
+          ]
+        },
+        "Mark V": {
+          "Star Cathedral": [
+            "all eight"
+          ]
+        }
+      },
+      "source": "eschaton_boosts"
+    },
+    "score_and_rank": {
+      "calculation_time": "shell death",
+      "purpose": "final performance score and account experience",
+      "mission_score": {
+        "Fire Forest": {
+          "points": 10,
+          "cap": 4
+        },
+        "Frozen Blight": {
+          "points": 10,
+          "cap": 4
+        },
+        "Elite Fire Forest": {
+          "points": 20,
+          "cap": 6
+        },
+        "Elite Frozen Blight": {
+          "points": 20,
+          "cap": 6
+        },
+        "Fungus Cave": {
+          "points": 20,
+          "cap": 8
+        },
+        "Vanquished": {
+          "points": 20,
+          "cap": 8
+        },
+        "Elite Fungus Cave": {
+          "points": 40,
+          "cap": 12
+        },
+        "Elite Vanquished": {
+          "points": 40,
+          "cap": 12
+        },
+        "Underground Base": {
+          "points": 40,
+          "cap": 16
+        },
+        "Strands": {
+          "points": 40,
+          "cap": 16
+        },
+        "Elite Underground Base": {
+          "points": 80,
+          "cap": 24
+        },
+        "Elite Strands": {
+          "points": 80,
+          "cap": 24
+        },
+        "Graveyard": {
+          "points": 80,
+          "cap": null
+        },
+        "Temple of the Lost": {
+          "points": 80,
+          "cap": null
+        },
+        "Elite Graveyard": {
+          "points": 160,
+          "cap": null
+        },
+        "Elite Temple of the Lost": {
+          "points": 160,
+          "cap": null
+        },
+        "Star Cathedral": {
+          "points": 160,
+          "cap": null
+        }
+      },
+      "other_scored_events": {
+        "kills": "1 experience per 5 kills, max 100 experience/500 kills",
+        "ally_mk_up": 1,
+        "ally_new_missions": 5,
+        "callouts": 10,
+        "secrets": 5
+      },
+      "bonus_order": {
+        "Mark": "+25/+50/+100/+200/+400 for MK II-VI",
+        "Gear": "gear-table value, bounded by base score and boss conditions",
+        "Full Sets": "512 × sets",
+        "Elite Sets": "1024 × sets",
+        "No Heals": "+25%",
+        "No Reloads": "+5%",
+        "Ascetic": "+25%",
+        "Stock": "+25%",
+        "Irregular": "+10%",
+        "One-Handed": "+5%",
+        "Restrained": "+10%",
+        "Never Say Die": "+25%",
+        "Naked": "+15%",
+        "Barefoot": "+15%"
+      },
+      "percentage_stack": "sequential multiplicative application; all percentage bonuses together are about 4.3x",
+      "gear_score_table": {
+        "starter": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "tier1": [
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "tier2": [
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "tier3": [
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "tier4": [
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "tier5": [
+          32,
+          64,
+          128,
+          256,
+          512
+        ],
+        "exotic_t4_tier6": [
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "exotic_t5_tier7": [
+          128,
+          256,
+          512,
+          1024,
+          2048
+        ],
+        "columns": [
+          "Stock",
+          "Modified",
+          "Custom",
+          "Experimental",
+          "Prototype"
+        ],
+        "parenthetical_caps_for_experimental_prototype": "Eschaton lists reduced values until boss conditions are met."
+      },
+      "implant_score": {
+        "lesser": 96,
+        "standard": 384
+      },
+      "rank_thresholds": {
+        "C": 500,
+        "B": 1000,
+        "A": 4000,
+        "S": 9000
+      },
+      "sources": [
+        "eschaton_score",
+        "jp_level_wiki"
+      ]
+    },
+    "gear_system": {
+      "types": {
+        "standard": "drops from ordinary gear-dropping enemies; five tiers tied to zone tier",
+        "exotic": "boss-only and mechanically distinct"
+      },
+      "original_slot_categories": [
+        "main",
+        "second",
+        "special",
+        "mobility",
+        "body",
+        "implant"
+      ],
+      "compatibility": "Items may drop regardless of current shell, but shell-specific equipment is usable only by compatible shells.",
+      "modifiers": "Random stat/mechanic improvements; public modifier-rank labels are inconsistent across source versions.",
+      "rank_label_conflict": {
+        "simple_fandom_or_score_table": [
+          "Stock",
+          "Modified",
+          "Custom",
+          "Experimental",
+          "Prototype"
+        ],
+        "eschaton_items_has_additional_labels": [
+          "Modified",
+          "Augmented",
+          "Elevated",
+          "Advanced",
+          "Custom",
+          "Experimental",
+          "Prototype"
+        ]
+      },
+      "source": [
+        "fandom_gear",
+        "eschaton_items",
+        "eschaton_score"
+      ]
+    },
+    "known_gear_names_from_historical_quick_reference": {
+      "Wildfire": {
+        "main": [
+          "Shotgun",
+          "Arblast",
+          "Dragoon",
+          "Bombard",
+          "Jansky Repeater",
+          "Soidal Repeater",
+          "Bolt Thrower"
+        ],
+        "second": [
+          "Frag",
+          "Tripwires",
+          "Proxies",
+          "Cluster",
+          "Swarm Cluster",
+          "Hydra"
+        ],
+        "special": [
+          "Blast",
+          "Forceful Blast",
+          "Fireform",
+          "Scattered Blast"
+        ]
+      },
+      "Duskwing": {
+        "main": [
+          "Skein",
+          "Polychrome Skein",
+          "Motley",
+          "Skyfire Skein",
+          "Balefire Skein",
+          "Baetyl",
+          "Needlebow",
+          "Stonebow"
+        ],
+        "second": [
+          "Aesc",
+          "Haunting Aesc",
+          "Gnawing Aesc",
+          "Kulbeda",
+          "Kunai",
+          "Triad"
+        ],
+        "special": [
+          "Warp",
+          "Mirrored Warp",
+          "Mimic",
+          "Residual Warp",
+          "Abiding Warp"
+        ]
+      },
+      "Ironclad": {
+        "main": [
+          "Sledge",
+          "Lancet",
+          "Baculus",
+          "Adjudicator",
+          "Quaestor",
+          "Preceptor"
+        ],
+        "second": [
+          "Kyeser",
+          "Swarmers",
+          "Locust",
+          "Hotfoot",
+          "Burners"
+        ],
+        "special": [
+          "Mantlet"
+        ]
+      },
+      "Fabricator": {
+        "main": [
+          "Dancer",
+          "Telson",
+          "Gavotte",
+          "Trinity",
+          "Volta",
+          "Quickstep"
+        ],
+        "second": [
+          "Antiphon",
+          "Silent Antiphon",
+          "Whispered Antiphon",
+          "Mangonel",
+          "Scorpion"
+        ],
+        "special": [
+          "Macron",
+          "Mechanized Macron",
+          "Skiff",
+          "Blink"
+        ]
+      },
+      "shared_mobility": [
+        "Empyreals",
+        "Aeonic Empyreals",
+        "Stompers",
+        "Spiked Stompers",
+        "Lightfoot",
+        "Gliders",
+        "Volatile Gliders",
+        "Boosters",
+        "Overloaded Boosters"
+      ],
+      "shared_body": [
+        "Berserker",
+        "Frenzied Berserker",
+        "Bandolier",
+        "Double Bandolier",
+        "Blockers",
+        "Enraged Blockers",
+        "Enlarged Blockers"
+      ],
+      "warning": "Names/drop mappings were gathered from historical community guides and are not guaranteed exhaustive or spelling-stable. Verify each item against a current source or footage before coding."
+    },
+    "selected_historical_item_data": {
+      "wildfire_blast_progression": {
+        "Blast": {
+          "tier": "starter",
+          "damage": [
+            10,
+            20
+          ],
+          "lifetime_ms": 500,
+          "components": "2 in Fandom/video; some guide tables conflict"
+        },
+        "Empowered Blast": {
+          "tier": 1,
+          "damage": [
+            10,
+            20
+          ]
+        },
+        "Withering Blast": {
+          "tier": 2,
+          "damage": [
+            15,
+            25
+          ]
+        },
+        "Voracious Blast": {
+          "tier": 3,
+          "damage": [
+            20,
+            30
+          ]
+        },
+        "Zealous Blast": {
+          "tier": 4,
+          "damage": [
+            25,
+            35
+          ]
+        },
+        "Furious Blast": {
+          "tier": 5,
+          "damage": [
+            30,
+            40
+          ]
+        },
+        "Forceful Blast": {
+          "tier": 3,
+          "damage": [
+            20,
+            30
+          ],
+          "speed": 50,
+          "lifetime_ms": 500
+        },
+        "Fireform": {
+          "tier": 5,
+          "damage": [
+            30,
+            40
+          ],
+          "speed": 50,
+          "lifetime_ms": 500
+        },
+        "Scattered Blast": {
+          "tier": 4,
+          "damage": [
+            5,
+            15
+          ],
+          "speed": 30,
+          "lifetime_ms": 500,
+          "components": 10
+        }
+      },
+      "wildfire_frag_progression": {
+        "Frag": {
+          "tier": "starter",
+          "damage": [
+            40,
+            80
+          ]
+        },
+        "Improved Frag": {
+          "tier": 1,
+          "damage": [
+            60,
+            100
+          ]
+        },
+        "Contrived Frag": {
+          "tier": 2,
+          "damage": [
+            80,
+            120
+          ]
+        },
+        "Synthetic Frag": {
+          "tier": 3,
+          "damage": [
+            100,
+            140
+          ]
+        },
+        "Reforged Frag": {
+          "tier": 4,
+          "damage": [
+            120,
+            160
+          ]
+        },
+        "Unstable Frag": {
+          "tier": 5,
+          "damage": [
+            140,
+            180
+          ]
+        }
+      },
+      "body_examples": {
+        "Jerkin T1": {
+          "armor": 5,
+          "movement": -2,
+          "source_conflict": "Eschaton current item page may list a different base value; verify version."
+        },
+        "Durable body T2": {
+          "armor": 10
+        },
+        "Augmented body T3": {
+          "armor": 15
+        },
+        "Reinforced body T4": {
+          "armor": 20
+        },
+        "Resilient body T5": {
+          "armor": 25
+        },
+        "Hyrst T1": {
+          "armor": 2,
+          "movement": 3
+        },
+        "Bandolier T2": {
+          "ammo_multiplier_add": 1
+        },
+        "Double Bandolier T4": {
+          "ammo_multiplier_add": 2
+        },
+        "Berserker T3": {
+          "armor": -20,
+          "damage_bonus_percent": 40
+        },
+        "Frenzied Berserker T5": {
+          "armor": -30,
+          "damage_bonus_percent": 60,
+          "base_crit_chance_percent": 3,
+          "crit_damage_multiplier_add": 1.0
+        }
+      },
+      "sources": [
+        "steam_wildfire_guide",
+        "eschaton_items"
+      ]
+    },
+    "implants": {
+      "slot_unlock": "Community source says Implant Slot can be obtained from any boss.",
+      "tier_notes": "Inferior is tier 1; unprefixed is tier 2. Superior tier 3 is said to exist in data but not naturally drop as of the cited page.",
+      "effects": {
+        "Inferior Armites": {
+          "armor": 10
+        },
+        "Armites": {
+          "armor": 20
+        },
+        "Inferior Bellites": {
+          "damage_bonus_percent": 20
+        },
+        "Bellites": {
+          "damage_bonus_percent": 40
+        },
+        "Inferior Calites": {
+          "max_ammo": 2
+        },
+        "Calites": {
+          "max_ammo": 4
+        },
+        "Inferior Delites": {
+          "crit_chance_percent": 6
+        },
+        "Delites": {
+          "crit_chance_percent": 12
+        },
+        "Inferior Emites": {
+          "jump_height": 10
+        },
+        "Emites": {
+          "jump_height": 20
+        },
+        "Inferior Firites": {
+          "knockback_resist_percent": 25
+        },
+        "Firites": {
+          "knockback_resist_percent": 50
+        },
+        "Inferior Salites": {
+          "max_hp": 20
+        },
+        "Salites": {
+          "max_hp": 40
+        },
+        "Inferior Velites": {
+          "movement_speed": 10
+        },
+        "Velites": {
+          "movement_speed": 20
+        },
+        "Exites": {
+          "air_jumps": 1
+        },
+        "Inferior Ultrites": {
+          "damage_bonus_percent": 10,
+          "max_hp": 10,
+          "crit_chance_percent": 3,
+          "crit_damage_source_text": "+0.5% (likely formatting/unit anomaly)",
+          "max_ammo": 1,
+          "armor": 5,
+          "jump_height": 5,
+          "movement_speed": 5
+        },
+        "Ultrites": {
+          "damage_bonus_percent": 20,
+          "max_hp": 20,
+          "crit_chance_percent": 6,
+          "crit_damage_source_text": "+1% (likely formatting/unit anomaly)",
+          "max_ammo": 2,
+          "armor": 10,
+          "jump_height": 10,
+          "movement_speed": 10
+        }
+      },
+      "drop_notes": "Eschaton lists Securon, Polaris, Dropship, Thornmaster, and the Star Cathedral boss among rare implant sources; tier 1 from T3/T4 bosses and T5 midbosses, tier 2 from T5 bosses, plus some secrets.",
+      "conflict": "Older guides report Inferior/standard Delites as +5%/+10%, while the later Eschaton page reports +6%/+12%. Use the later values only provisionally.",
+      "source": "eschaton_implants"
+    },
+    "zones": {
+      "tiers": {
+        "1": [
+          "Fire Forest",
+          "Frozen Blight",
+          "Elite Fire Forest",
+          "Elite Frozen Blight"
+        ],
+        "2": [
+          "Fungus Cave",
+          "Vanquished",
+          "Elite Fungus Cave",
+          "Elite Vanquished"
+        ],
+        "3": [
+          "Strands",
+          "Underground Base",
+          "Elite Strands",
+          "Elite Underground Base"
+        ],
+        "4": [
+          "Graveyard",
+          "Temple of the Lost",
+          "Elite Graveyard",
+          "Elite Temple of the Lost"
+        ],
+        "5": [
+          "Star Cathedral"
+        ]
+      },
+      "key_rule": "Fandom says all zones beyond tier 1 are opened with keys.",
+      "known_boss_or_guardian_names": {
+        "Fire Forest": [
+          "Leaping Lobster"
+        ],
+        "Fungus Cave": [
+          "Sarlacc/Wurm/Earthworm naming varies by source"
+        ],
+        "Underground Base": [
+          "Securon",
+          "community references also mention a miniboss nicknamed Lego Cloud"
+        ],
+        "other_names_mentioned_by_implant_sources": [
+          "Polaris",
+          "Dropship",
+          "Thornmaster"
+        ],
+        "Star Cathedral": [
+          "Pat",
+          "Bones",
+          "Hive",
+          "Jump",
+          "Watcher"
+        ]
+      },
+      "known_secrets_from_historical_quick_guide": {
+        "Fire Forest": [
+          "Interact/Z-switch secret",
+          "Miner rare enemy"
+        ],
+        "Fungus Cave": [
+          "wall secret",
+          "HP recovery pool"
+        ],
+        "Vanquished": [
+          "interact/door secret"
+        ],
+        "Underground Base": [
+          "wall/light secret",
+          "Z-switch secret shop"
+        ],
+        "Strands": [
+          "hole secret",
+          "Z-switch secret shop"
+        ],
+        "Graveyard": [
+          "green-door secret",
+          "purple-door shop",
+          "arcade"
+        ],
+        "Temple of the Lost": [
+          "time-sensitive pressure-plate secret",
+          "pressure-plate plus Z-switch shop",
+          "arcade"
+        ]
+      },
+      "star_cathedral_timing_conflict": {
+        "current_fandom_claim": "25-minute firing sequence; each generator adds 1 minute.",
+        "older_or_other_research_claim": "24-minute start; first three generators add 2 minutes and final generator stops timer.",
+        "implementation_instruction": "Do not implement exact timing until verified against a target game version/video."
+      },
+      "portal_timing_conflict": {
+        "mechanics_page": "4 minutes if fewer than 10 entrants, then approximately 30 seconds after the tenth.",
+        "zones_page": "normal and elite portals last 5 minutes and a new portal appears 10-17 seconds after another disappears.",
+        "implementation_instruction": "Treat as version-dependent until measured."
+      },
+      "sources": [
+        "fandom_zones",
+        "fandom_mechanics",
+        "fandom_star_cathedral",
+        "steam_rebuild_guide"
+      ]
+    }
+  },
+  "known_conflicts_and_uncertainties": [
+    "Public StarBreak wikis are community maintained and often describe different historical versions (notably 1.10/2017/2018 material).",
+    "Starter Blast is strongly supported as two components by the supplied video and Fandom; some historical guide tables use three or blur starter/variant behavior.",
+    "Portal lifetime/spawn claims conflict between Fandom pages.",
+    "Star Cathedral timer/generator increments conflict between source versions.",
+    "Modifier rank labels differ between score tables and item pages.",
+    "Delites and Ultrites values/units differ or appear malformed across sources.",
+    "Project recoil speed, control lock, and cooldown are fitted estimates, not extracted original constants.",
+    "Movement mapping converts user-visible stats to logical pixels based on video; it is not proof of the original engine's internal formula.",
+    "The project starts at level 1 and displays Max Level 20 by user request, even though public descriptions say a new account's Max Level starts at 2.",
+    "No original source code, server code, enemy data, drop tables, procedural-generation code, networking protocol, or complete combat database has been obtained."
+  ],
+  "recommended_next_steps": [
+    "Runtime-test the updated project in Godot 4.7 and record a 60 fps debug-hitbox capture for frame comparison.",
+    "Verify the new ground-running Blast hop in four cases: running with aim, running against aim, firing from rest, and firing airborne.",
+    "Add an automated movement test scene that samples apex, flight ticks, recoil displacement, and hitbox state.",
+    "Verify original tier-3/Superior implant data before exposing the shipped loot-s* clips; do not infer unobtainable stats.",
+    "Decide whether inventory opening should force a full jump exactly like the public original mechanic; the current project captures input but does not intentionally force the jump.",
+    "Add starter Wildfire Main/Second/Special only after obtaining item-specific video and deciding whether to model every modifier.",
+    "Build enemy hurtboxes on physics layer 5 and add deterministic seeded damage tests.",
+    "Preserve provenance labels for every future constant: measured, user rule, public source, inferred, or unverified."
+  ],
+  "sources": {
+    "official_site": {
+      "title": "StarBreak official site",
+      "url": "https://www.starbreak.com/",
+      "type": "official",
+      "use": "Official one-sentence game description and trademark attribution."
+    },
+    "steam_store": {
+      "title": "StarBreak on Steam",
+      "url": "https://store.steampowered.com/app/420790/StarBreak/",
+      "type": "official_store",
+      "use": "Release date, developer/publisher, platforms/features, and official description."
+    },
+    "eschaton_index": {
+      "title": "Eschaton Eye StarBreak Wiki",
+      "url": "https://ee.wrya.net/wiki/starbreak:index",
+      "type": "community",
+      "use": "Historical mechanics and numerical tables. Pages may describe older builds."
+    },
+    "eschaton_controls": {
+      "title": "Eschaton controls",
+      "url": "https://ee.wrya.net/wiki/starbreak:controls",
+      "type": "community",
+      "use": "Default keyboard/controller bindings."
+    },
+    "eschaton_stats": {
+      "title": "Eschaton stats",
+      "url": "https://ee.wrya.net/wiki/starbreak:stats",
+      "type": "community",
+      "use": "Definitions of status values, Max Level behavior, shell names, gravity factor."
+    },
+    "eschaton_boosts": {
+      "title": "Eschaton boosts",
+      "url": "https://ee.wrya.net/wiki/starbreak:boosts",
+      "type": "community",
+      "use": "Boost effects, mark progression, and zone distribution."
+    },
+    "eschaton_score": {
+      "title": "Eschaton score",
+      "url": "https://ee.wrya.net/wiki/starbreak:score",
+      "type": "community",
+      "use": "Mission score, bonuses, gear score, implant score, and rank thresholds."
+    },
+    "eschaton_items": {
+      "title": "Eschaton items database",
+      "url": "https://ee.wrya.net/wiki/starbreak:items",
+      "type": "community",
+      "use": "Large historical item-stat database. Consult item-by-item before implementation."
+    },
+    "eschaton_implants": {
+      "title": "Eschaton implants",
+      "url": "https://ee.wrya.net/wiki/starbreak:implants",
+      "type": "community",
+      "use": "Implant effects and drop notes; page modified in 2024."
+    },
+    "fandom_mechanics": {
+      "title": "Fandom Mechanics",
+      "url": "https://starbreak.fandom.com/wiki/Mechanics",
+      "type": "community",
+      "use": "Hit control lock, invulnerability, homing, variable jump, portals, armor formula."
+    },
+    "fandom_wildfire": {
+      "title": "Fandom Wildfire",
+      "url": "https://starbreak.fandom.com/wiki/Wildfire",
+      "type": "community",
+      "use": "Wildfire MK stats, starting gear, max values, and Blast mechanics."
+    },
+    "fandom_duskwing": {
+      "title": "Fandom Duskwing",
+      "url": "https://starbreak.fandom.com/wiki/Duskwing",
+      "type": "community",
+      "use": "Duskwing MK stats, starting gear, max values, and Warp/Skein mechanics."
+    },
+    "fandom_ironclad": {
+      "title": "Fandom Ironclad",
+      "url": "https://starbreak.fandom.com/wiki/Ironclad",
+      "type": "community",
+      "use": "Ironclad MK stats, starting gear, max values, shield and dash mechanics."
+    },
+    "fandom_fabricator": {
+      "title": "Fandom Fabricator",
+      "url": "https://starbreak.fandom.com/wiki/Fabricator",
+      "type": "community",
+      "use": "Fabricator MK stats, starting gear, max values, and class mechanics."
+    },
+    "fandom_shells": {
+      "title": "Fandom Shells",
+      "url": "https://starbreak.fandom.com/wiki/Shells",
+      "type": "community",
+      "use": "Cross-shell MK VI and maximum-achievable stat comparison."
+    },
+    "fandom_levels": {
+      "title": "Fandom Levels",
+      "url": "https://starbreak.fandom.com/wiki/Levels",
+      "type": "community",
+      "use": "Level cap and shell unlock thresholds."
+    },
+    "fandom_zones": {
+      "title": "Fandom Zones",
+      "url": "https://starbreak.fandom.com/wiki/Zones",
+      "type": "community",
+      "use": "Zone tiers, portal/key claim."
+    },
+    "fandom_gear": {
+      "title": "Fandom Gear",
+      "url": "https://starbreak.fandom.com/wiki/Gear",
+      "type": "community",
+      "use": "Standard/exotic gear, modifiers, implants, shell-specific gear."
+    },
+    "fandom_ancient": {
+      "title": "Fandom Ancient",
+      "url": "https://starbreak.fandom.com/wiki/Ancient",
+      "type": "community",
+      "use": "Tutorial shell stats, gear, and invulnerability behavior."
+    },
+    "fandom_star_cathedral": {
+      "title": "Fandom Star Cathedral",
+      "url": "https://starbreak.fandom.com/wiki/Star_Cathedral",
+      "type": "community",
+      "use": "Final-dungeon overview, guardians, and one timing claim."
+    },
+    "jp_level_wiki": {
+      "title": "Historical Japanese StarBreak level page",
+      "url": "https://w.atwiki.jp/starbreak/pages/59.html",
+      "type": "community_historical",
+      "use": "Version-1.10 XP thresholds and corroborating score tables; last updated 2017."
+    },
+    "steam_wildfire_guide": {
+      "title": "Way of the Wildfire",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=760273701",
+      "type": "community_guide_historical",
+      "use": "Historical item tables and play notes; updated 2018 and partly self-qualified."
+    },
+    "steam_rebuild_guide": {
+      "title": "Quick Rebuilding Handbook",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=782178794",
+      "type": "community_guide_historical",
+      "use": "Gear/drop lists, secrets, keys, and older implant notes; explicitly incomplete in places."
+    }
+  }
+}

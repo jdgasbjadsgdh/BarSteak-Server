@@ -1,0 +1,152 @@
+{
+  "original_art": true,
+  "rigged": true,
+  "enemies": {
+    "skimmer": {
+      "move": {
+        "key": "sheet-skimmer-move-15-v3",
+        "frames": 15,
+        "duration_ms": 1320,
+        "columns": 15,
+        "tile": 128
+      },
+      "attack": {
+        "key": "sheet-skimmer-attack-21-v3",
+        "frames": 21,
+        "duration_ms": 1386,
+        "columns": 21,
+        "tile": 128
+      },
+      "death": {
+        "key": "sheet-skimmer-death-9-v3",
+        "frames": 9,
+        "duration_ms": 297,
+        "columns": 9,
+        "tile": 128,
+        "reference_duration_ms": 594
+      }
+    },
+    "warden": {
+      "move": {
+        "key": "sheet-warden-move-14-v3",
+        "frames": 14,
+        "duration_ms": 1000,
+        "columns": 14,
+        "tile": 128
+      },
+      "attack": {
+        "key": "sheet-warden-attack-26-v3",
+        "frames": 26,
+        "duration_ms": 1782,
+        "columns": 24,
+        "tile": 128
+      },
+      "death": {
+        "key": "sheet-warden-death-24-v3",
+        "frames": 24,
+        "duration_ms": 825,
+        "columns": 24,
+        "tile": 128,
+        "reference_duration_ms": 1650
+      }
+    },
+    "lancer": {
+      "move": {
+        "key": "sheet-lancer-move-15-v3",
+        "frames": 15,
+        "duration_ms": 1320,
+        "columns": 15,
+        "tile": 128
+      },
+      "attack": {
+        "key": "sheet-lancer-attack-21-v3",
+        "frames": 21,
+        "duration_ms": 1386,
+        "columns": 21,
+        "tile": 128
+      },
+      "death": {
+        "key": "sheet-lancer-death-9-v3",
+        "frames": 9,
+        "duration_ms": 297,
+        "columns": 9,
+        "tile": 128,
+        "reference_duration_ms": 594
+      }
+    },
+    "bomber": {
+      "move": {
+        "key": "sheet-bomber-move-15-v3",
+        "frames": 15,
+        "duration_ms": 1320,
+        "columns": 15,
+        "tile": 128
+      },
+      "attack": {
+        "key": "sheet-bomber-attack-21-v3",
+        "frames": 21,
+        "duration_ms": 1386,
+        "columns": 21,
+        "tile": 128
+      },
+      "death": {
+        "key": "sheet-bomber-death-9-v3",
+        "frames": 9,
+        "duration_ms": 297,
+        "columns": 9,
+        "tile": 128,
+        "reference_duration_ms": 594
+      }
+    },
+    "bulwark": {
+      "move": {
+        "key": "sheet-bulwark-move-14-v3",
+        "frames": 14,
+        "duration_ms": 1000,
+        "columns": 14,
+        "tile": 192
+      },
+      "attack": {
+        "key": "sheet-bulwark-attack-48-v3",
+        "frames": 48,
+        "duration_ms": 5544,
+        "columns": 24,
+        "tile": 192
+      },
+      "death": {
+        "key": "sheet-bulwark-death-27-v3",
+        "frames": 27,
+        "duration_ms": 990,
+        "columns": 24,
+        "tile": 192,
+        "reference_duration_ms": 1980
+      }
+    },
+    "prism": {
+      "move": {
+        "key": "sheet-prism-move-15-v3",
+        "frames": 15,
+        "duration_ms": 1320,
+        "columns": 15,
+        "tile": 128
+      },
+      "attack": {
+        "key": "sheet-prism-attack-21-v3",
+        "frames": 21,
+        "duration_ms": 1386,
+        "columns": 21,
+        "tile": 128
+      },
+      "death": {
+        "key": "sheet-prism-death-9-v3",
+        "frames": 9,
+        "duration_ms": 297,
+        "columns": 9,
+        "tile": 128,
+        "reference_duration_ms": 594
+      }
+    }
+  },
+  "reference": "robosweeper 15/21/9; heavy 14-frame locomotion, 26/48-frame attacks, 24/27-frame deaths; boss 28/31/30/23 pose timelines",
+  "death_speed_multiplier": 2
+}

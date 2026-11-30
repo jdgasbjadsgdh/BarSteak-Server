@@ -1,0 +1,1232 @@
+{
+  "schema": 2,
+  "session": "20261020-212616-599898000-52924",
+  "native_status": {
+    "schema": 1,
+    "closed_cleanly": true,
+    "failed": false,
+    "records_written": 54368,
+    "lost_records": 0,
+    "asset_files": 103,
+    "asset_errors": 0
+  },
+  "counts": {
+    "10": 8,
+    "12": 1752,
+    "256": 17196,
+    "259": 17196,
+    "258": 12,
+    "257": 17196,
+    "38": 15,
+    "37": 992,
+    "21": 1
+  },
+  "uncompressed_bytes": {
+    "10": 33496,
+    "12": 578539,
+    "256": 783231800,
+    "259": 1695892,
+    "258": 5088,
+    "257": 1235867892,
+    "38": 16971,
+    "37": 104457,
+    "21": 38
+  },
+  "errors": [],
+  "sheets": {
+    "1": {
+      "page": 0,
+      "pack": "title",
+      "desc": "d.DFuvQXVXrvrg_p9Q0Xk1PA",
+      "image": "0.qwwVZtekzv-2pd5fYl1zPw"
+    },
+    "2": {
+      "page": 0,
+      "pack": "ui",
+      "desc": "d.kOoDAgkICoc4Fgu5_f8hlQ",
+      "image": "0.clnXQ21vegl24LiO9GpOyw"
+    },
+    "11": {
+      "page": 0,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "0.qL0rBMlFn6ac60uUrvSc0w"
+    },
+    "12": {
+      "page": 1,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "1.j_z_6z4bG7QN93eXF12ccw"
+    },
+    "7": {
+      "page": 0,
+      "pack": "home",
+      "desc": "d.gpL5oSng41sTwnu-m9HX1A",
+      "image": "0.Mc_Eky3aMxPoS233zZH7Uw"
+    },
+    "8": {
+      "page": 1,
+      "pack": "home",
+      "desc": "d.gpL5oSng41sTwnu-m9HX1A",
+      "image": "1.rho5n2X4mzj7dANgRtCNAA"
+    },
+    "5": {
+      "page": 0,
+      "pack": "lobby",
+      "desc": "d.wCxo5wPFczLN4GHOohcBkQ",
+      "image": "0.uYU8_bQDb4_kKYOp4WwEfA"
+    },
+    "6": {
+      "page": 1,
+      "pack": "lobby",
+      "desc": "d.wCxo5wPFczLN4GHOohcBkQ",
+      "image": "1.OiuTJSxSQNLpVmbAjPB0MA"
+    },
+    "13": {
+      "page": 0,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "0.ChlHgwfY_yBRVkkzOoYMjA"
+    },
+    "16": {
+      "page": 1,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "1.44MsrhO6JYCuPQidD49qjg"
+    },
+    "17": {
+      "page": 2,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "2.--E5AiKYptM0fx7MvYusSA"
+    },
+    "19": {
+      "page": 3,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "3.LaWca5TdvANp7tZBSlHiPg"
+    }
+  },
+  "rooms": [
+    {
+      "visit": 1,
+      "first_ns": 1148148395505000,
+      "last_ns": 1148161475794000,
+      "frames": 1604,
+      "draw_frames": 1604,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 2681738422,
+        "zone": "forestHard",
+        "floor": 0,
+        "gdv": 1,
+        "seed": 514186667,
+        "music": "forest",
+        "allowteleport": true,
+        "allowrejoin": true
+      },
+      "initial_objects": 258,
+      "initial_types": {
+        "forest.jumper": 2,
+        "forest.goblinfirethrower": 13,
+        "forest.goblinhopling": 7,
+        "forest.brier128": 8,
+        "forest.goblinsworder": 9,
+        "forest.goblinthrower": 9,
+        "forest.gsshield": 4,
+        "": 4,
+        "forest.bombdropper": 4,
+        "forest.largeplant": 3,
+        "forest.bombcrawler": 1
+      },
+      "creates": {
+        "forest.gftseed": 25,
+        "forest.gftfire": 25,
+        "forest.gtproj": 10,
+        "forest.bdbomb": 4,
+        "forest.bdbombx": 4,
+        "forest.lpseed": 5,
+        "forest.lpflame": 10,
+        "forest.bcbomb": 5,
+        "forest.bcbombx": 4
+      },
+      "shots": {
+        "forest.goblinfirethrower -> forest.gftseed": 25,
+        "forest.gftseed -> forest.gftfire": 25,
+        "forest.goblinthrower -> forest.gtproj": 10,
+        "forest.bombdropper -> forest.bdbomb": 4,
+        "forest.bdbomb -> forest.bdbombx": 4,
+        "forest.largeplant -> forest.lpseed": 5,
+        "forest.lpseed -> forest.lpflame": 10,
+        "forest.bombcrawler -> forest.bcbomb": 5,
+        "forest.bcbomb -> forest.bcbombx": 4
+      },
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 1584
+      },
+      "velocities": {
+        "forest.gtproj": {
+          "{\"xvel\": -10000, \"yvel\": 0}": 10
+        },
+        "forest.bdbomb": {
+          "{\"xvel\": -12202, \"yvel\": 27406}": 2,
+          "{\"xvel\": 0, \"yvel\": 30000}": 1,
+          "{\"xvel\": 19283, \"yvel\": 22981}": 1
+        },
+        "forest.lpseed": {
+          "{\"xvel\": -5724, \"yaccel\": 30, \"yvel\": -29448}": 1,
+          "{\"xvel\": 1570, \"yaccel\": 30, \"yvel\": -29958}": 1,
+          "{\"xvel\": 7257, \"yaccel\": 30, \"yvel\": -29108}": 1,
+          "{\"xvel\": 4693, \"yaccel\": 30, \"yvel\": -29630}": 1,
+          "{\"xvel\": -7764, \"yaccel\": 30, \"yvel\": -28977}": 1
+        },
+        "forest.bcbomb": {
+          "{\"xvel\": 20784, \"yaccel\": 40, \"yvel\": -12000}": 2,
+          "{\"xvel\": 19283, \"yaccel\": 40, \"yvel\": -22981}": 2,
+          "{\"xvel\": 15732, \"yaccel\": 40, \"yvel\": -43225}": 1
+        },
+        "forest.bcbombx": {
+          "{\"xvel\": 1000, \"yvel\": -500}": 4
+        }
+      },
+      "poses": {
+        "forest.jumper": {
+          "4": 2,
+          "5": 1,
+          "3": 1,
+          "1": 1
+        },
+        "forest.goblinfirethrower": {
+          "4": 13,
+          "5": 13
+        },
+        "forest.goblinhopling": {
+          "4": 12,
+          "5": 13,
+          "1": 20,
+          "3": 12
+        },
+        "forest.goblinsworder": {
+          "4": 10,
+          "5": 6,
+          "1": 1
+        },
+        "forest.goblinthrower": {
+          "4": 9,
+          "5": 9
+        },
+        "forest.gsshield": {
+          "4": 4,
+          "5": 2
+        },
+        "forest.bombcrawler": {
+          "4": 3,
+          "5": 2
+        },
+        "forest.gftseed": {
+          "3": 25,
+          "5": 25
+        },
+        "forest.bombdropper": {
+          "3": 3,
+          "2": 2,
+          "1": 1
+        },
+        "forest.lpseed": {
+          "3": 5,
+          "1": 5
+        },
+        "forest.lpflame": {
+          "3": 10,
+          "1": 11,
+          "5": 9
+        }
+      }
+    },
+    {
+      "visit": 2,
+      "first_ns": 1148161479680000,
+      "last_ns": 1148187581760000,
+      "frames": 2972,
+      "draw_frames": 2972,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 6963,
+        "zone": "forestHard",
+        "floor": 1,
+        "gdv": 1,
+        "seed": 787979151,
+        "music": "forest",
+        "allowteleport": true,
+        "allowrejoin": true
+      },
+      "initial_objects": 341,
+      "initial_types": {
+        "forest.goblinhopling": 25,
+        "forest.goblinthrower": 27,
+        "forest.jumper": 14,
+        "forest.goblinfirethrower": 22,
+        "forest.goblinsworder": 8,
+        "forest.bombdropper": 3,
+        "forest.bombcrawler": 5,
+        "forest.gsshield": 7,
+        "": 7,
+        "forest.brier128": 4,
+        "forest.largeplant": 1
+      },
+      "creates": {
+        "forest.gftseed": 54,
+        "forest.gtproj": 63,
+        "forest.gftfire": 54,
+        "forest.bcbomb": 39,
+        "forest.bcbombx": 37,
+        "forest.bdbomb": 5,
+        "forest.bdbombx": 5
+      },
+      "shots": {
+        "forest.goblinfirethrower -> forest.gftseed": 54,
+        "forest.goblinthrower -> forest.gtproj": 63,
+        "forest.gftseed -> forest.gftfire": 54,
+        "forest.bombcrawler -> forest.bcbomb": 39,
+        "forest.bcbomb -> forest.bcbombx": 37,
+        "forest.bombdropper -> forest.bdbomb": 5,
+        "forest.bdbomb -> forest.bdbombx": 5
+      },
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 2959
+      },
+      "velocities": {
+        "forest.gtproj": {
+          "{\"xvel\": -10000, \"yvel\": 0}": 51,
+          "{\"xvel\": 10000, \"yvel\": 0}": 12
+        },
+        "forest.bcbomb": {
+          "{\"xvel\": 20784, \"yaccel\": 40, \"yvel\": -12000}": 6,
+          "{\"xvel\": 19283, \"yaccel\": 40, \"yvel\": -22981}": 6,
+          "{\"xvel\": 15732, \"yaccel\": 40, \"yvel\": -43225}": 5,
+          "{\"xvel\": -20784, \"yaccel\": 40, \"yvel\": -12000}": 8,
+          "{\"xvel\": -19283, \"yaccel\": 40, \"yvel\": -22981}": 7,
+          "{\"xvel\": -15732, \"yaccel\": 40, \"yvel\": -43225}": 7
+        },
+        "forest.bcbombx": {
+          "{\"xvel\": 1000, \"yvel\": -500}": 37
+        },
+        "forest.bdbomb": {
+          "{\"xvel\": -12202, \"yvel\": 27406}": 3,
+          "{\"xvel\": 0, \"yvel\": 30000}": 1,
+          "{\"xvel\": 19283, \"yvel\": 22981}": 1
+        }
+      },
+      "poses": {
+        "forest.goblinhopling": {
+          "4": 31,
+          "5": 31,
+          "1": 44,
+          "3": 34
+        },
+        "forest.goblinthrower": {
+          "4": 27,
+          "5": 27
+        },
+        "forest.jumper": {
+          "4": 14,
+          "5": 46,
+          "3": 22,
+          "1": 35
+        },
+        "forest.goblinfirethrower": {
+          "4": 22,
+          "5": 22
+        },
+        "forest.goblinsworder": {
+          "4": 11,
+          "5": 6,
+          "1": 1
+        },
+        "forest.bombcrawler": {
+          "4": 19,
+          "5": 17
+        },
+        "forest.gsshield": {
+          "4": 13,
+          "5": 7,
+          "1": 1
+        },
+        "forest.gftseed": {
+          "3": 54,
+          "5": 54
+        },
+        "forest.bombdropper": {
+          "3": 4,
+          "2": 2,
+          "1": 1
+        }
+      }
+    },
+    {
+      "visit": 3,
+      "first_ns": 1148187586900000,
+      "last_ns": 1148190303573000,
+      "frames": 411,
+      "draw_frames": 411,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 6964,
+        "zone": "forestHard",
+        "floor": 2,
+        "gdv": 1,
+        "seed": 499464660,
+        "music": "forest",
+        "allowteleport": true,
+        "allowrejoin": true
+      },
+      "initial_objects": 32,
+      "initial_types": {
+        "forest.brier128": 3
+      },
+      "creates": {
+        "": 14
+      },
+      "shots": {},
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 379
+      },
+      "velocities": {
+        "": {
+          "{\"minyvel\": -10735, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10361, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12687, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11852, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11886, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10539, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10771, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11825, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11399, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14593, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12638, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10261, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10735, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -10361, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -10345, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12687, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -10818, \"yaccel\": -5, \"yvel\": 0}": 1
+        }
+      },
+      "poses": {}
+    },
+    {
+      "visit": 4,
+      "first_ns": 1148190305908000,
+      "last_ns": 1148202385233000,
+      "frames": 1836,
+      "draw_frames": 1836,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 6965,
+        "zone": "forestHard",
+        "floor": 3,
+        "gdv": 1,
+        "seed": 1063176959,
+        "music": "forest",
+        "allowteleport": true,
+        "allowrejoin": true
+      },
+      "initial_objects": 128,
+      "initial_types": {
+        "forest.goblinfirethrower": 13,
+        "forest.gobling": 20,
+        "forest.bombcrawler": 8,
+        "forest.bombdropper": 6,
+        "forest.brier128": 2
+      },
+      "creates": {
+        "forest.bdbomb": 14,
+        "forest.gftseed": 42,
+        "forest.bdbombx": 13,
+        "forest.gftfire": 41,
+        "forest.bcbomb": 34,
+        "forest.bcbombx": 32
+      },
+      "shots": {
+        "forest.bombdropper -> forest.bdbomb": 14,
+        "forest.goblinfirethrower -> forest.gftseed": 42,
+        "forest.bdbomb -> forest.bdbombx": 13,
+        "forest.gftseed -> forest.gftfire": 41,
+        "forest.bombcrawler -> forest.bcbomb": 34,
+        "forest.bcbomb -> forest.bcbombx": 32
+      },
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 1812
+      },
+      "velocities": {
+        "forest.bdbomb": {
+          "{\"xvel\": -12202, \"yvel\": 27406}": 7,
+          "{\"xvel\": 0, \"yvel\": 30000}": 4,
+          "{\"xvel\": 19283, \"yvel\": 22981}": 3
+        },
+        "forest.bcbomb": {
+          "{\"xvel\": -20784, \"yaccel\": 40, \"yvel\": -12000}": 7,
+          "{\"xvel\": -19283, \"yaccel\": 40, \"yvel\": -22981}": 7,
+          "{\"xvel\": -15732, \"yaccel\": 40, \"yvel\": -43225}": 7,
+          "{\"xvel\": 20784, \"yaccel\": 40, \"yvel\": -12000}": 5,
+          "{\"xvel\": 19283, \"yaccel\": 40, \"yvel\": -22981}": 4,
+          "{\"xvel\": 15732, \"yaccel\": 40, \"yvel\": -43225}": 4
+        },
+        "forest.bcbombx": {
+          "{\"xvel\": 1000, \"yvel\": -500}": 32
+        }
+      },
+      "poses": {
+        "forest.goblinfirethrower": {
+          "4": 13,
+          "5": 13
+        },
+        "forest.gobling": {
+          "5": 20
+        },
+        "forest.bombcrawler": {
+          "4": 20,
+          "5": 18
+        },
+        "forest.bombdropper": {
+          "3": 10,
+          "2": 8,
+          "1": 2
+        },
+        "forest.gftseed": {
+          "3": 42,
+          "5": 41
+        }
+      }
+    },
+    {
+      "visit": 5,
+      "first_ns": 1148202386761000,
+      "last_ns": 1148233993660000,
+      "frames": 4742,
+      "draw_frames": 4742,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 6966,
+        "zone": "forestHard",
+        "floor": 4,
+        "gdv": 1,
+        "seed": 983350756,
+        "music": "forest"
+      },
+      "initial_objects": 27,
+      "initial_types": {
+        "forest.egoblinmaster": 1
+      },
+      "creates": {
+        "forest.gmseed": 11,
+        "forest.gmseedx": 11,
+        "forest.gmseedpart": 55,
+        "forest.yjball": 15,
+        "forest.mbseed": 1,
+        "forest.lpflame": 2
+      },
+      "shots": {
+        "forest.egoblinmaster -> forest.gmseed": 11,
+        "forest.gmseed -> forest.gmseedx": 11,
+        "forest.gmseed -> forest.gmseedpart": 55,
+        "forest.egoblinmaster -> forest.yjball": 15,
+        "forest.egoblinmaster -> forest.mbseed": 1,
+        "forest.mbseed -> forest.lpflame": 2
+      },
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 4709
+      },
+      "velocities": {
+        "forest.gmseed": {
+          "{\"xvel\": -21213, \"yaccel\": 40, \"yvel\": -21213}": 1,
+          "{\"xvel\": -12202, \"yaccel\": 40, \"yvel\": -27406}": 1,
+          "{\"xvel\": -23314, \"yaccel\": 40, \"yvel\": -18879}": 1,
+          "{\"xvel\": -19681, \"yaccel\": 40, \"yvel\": -22641}": 1,
+          "{\"xvel\": -17633, \"yaccel\": 40, \"yvel\": -24270}": 1,
+          "{\"xvel\": -10751, \"yaccel\": 40, \"yvel\": -28007}": 1,
+          "{\"xvel\": -22294, \"yaccel\": 40, \"yvel\": -20073}": 1,
+          "{\"xvel\": -11721, \"yaccel\": 40, \"yvel\": -27615}": 1,
+          "{\"xvel\": -13151, \"yaccel\": 40, \"yvel\": -26963}": 2,
+          "{\"xvel\": -22981, \"yaccel\": 40, \"yvel\": -19283}": 1
+        },
+        "forest.gmseedpart": {
+          "{\"xvel\": 11643, \"yvel\": 2903}": 1,
+          "{\"xvel\": 837, \"yvel\": 11970}": 1,
+          "{\"xvel\": -11126, \"yvel\": 4495}": 1,
+          "{\"xvel\": -7713, \"yvel\": -9192}": 1,
+          "{\"xvel\": 6359, \"yvel\": -10176}": 1,
+          "{\"xvel\": 4495, \"yvel\": 11126}": 1,
+          "{\"xvel\": -9192, \"yvel\": 7713}": 1,
+          "{\"xvel\": -10176, \"yvel\": -6359}": 1,
+          "{\"xvel\": 2903, \"yvel\": -11643}": 1,
+          "{\"xvel\": 11970, \"yvel\": -837}": 1,
+          "{\"xvel\": 5447, \"yvel\": 10692}": 1,
+          "{\"xvel\": -8485, \"yvel\": 8485}": 1,
+          "{\"xvel\": -10692, \"yvel\": -5447}": 1,
+          "{\"xvel\": 1877, \"yvel\": -11852}": 1,
+          "{\"xvel\": 11852, \"yvel\": -1877}": 1,
+          "{\"xvel\": 11591, \"yvel\": 3105}": 1,
+          "{\"xvel\": 628, \"yvel\": 11983}": 1,
+          "{\"xvel\": -11202, \"yvel\": 4300}": 1,
+          "{\"xvel\": -7551, \"yvel\": -9325}": 1,
+          "{\"xvel\": 6535, \"yvel\": -10064}": 1,
+          "{\"xvel\": 6882, \"yvel\": 9829}": 1,
+          "{\"xvel\": -7221, \"yvel\": 9583}": 1,
+          "{\"xvel\": -11346, \"yvel\": -3906}": 1,
+          "{\"xvel\": 209, \"yvel\": -11998}": 1,
+          "{\"xvel\": 11475, \"yvel\": -3508}": 1,
+          "{\"xvel\": 10392, \"yvel\": 5999}": 1,
+          "{\"xvel\": -2494, \"yvel\": 11737}": 1,
+          "{\"xvel\": -11934, \"yvel\": 1254}": 1,
+          "{\"xvel\": -4880, \"yvel\": -10962}": 1,
+          "{\"xvel\": 8917, \"yvel\": -8029}": 1,
+          "{\"xvel\": 11883, \"yvel\": 1670}": 1,
+          "{\"xvel\": 2083, \"yvel\": 11817}": 1,
+          "{\"xvel\": -10595, \"yvel\": 5633}": 1,
+          "{\"xvel\": -8632, \"yvel\": -8335}": 1,
+          "{\"xvel\": 5260, \"yvel\": -10785}": 1,
+          "{\"xvel\": 10692, \"yvel\": 5447}": 1,
+          "{\"xvel\": -1877, \"yvel\": 11852}": 1,
+          "{\"xvel\": -11852, \"yvel\": 1877}": 1,
+          "{\"xvel\": -5447, \"yvel\": -10692}": 1,
+          "{\"xvel\": 8485, \"yvel\": -8485}": 1,
+          "{\"xvel\": 11779, \"yvel\": 2289}": 1,
+          "{\"xvel\": 1462, \"yvel\": 11910}": 1,
+          "{\"xvel\": -10875, \"yvel\": 5071}": 1,
+          "{\"xvel\": -8183, \"yvel\": -8776}": 1,
+          "{\"xvel\": 5817, \"yvel\": -10495}": 1,
+          "{\"xvel\": 12000, \"yvel\": 0}": 1,
+          "{\"xvel\": 3708, \"yvel\": 11412}": 1,
+          "{\"xvel\": -9708, \"yvel\": 7053}": 1,
+          "{\"xvel\": -9708, \"yvel\": -7053}": 1,
+          "{\"xvel\": 3708, \"yvel\": -11412}": 1,
+          "{\"xvel\": 7221, \"yvel\": 9583}": 1,
+          "{\"xvel\": -6882, \"yvel\": 9829}": 1,
+          "{\"xvel\": -11475, \"yvel\": -3508}": 1,
+          "{\"xvel\": -209, \"yvel\": -11998}": 1,
+          "{\"xvel\": 11346, \"yvel\": -3906}": 1
+        },
+        "forest.mbseed": {
+          "{\"xvel\": -3169, \"yaccel\": 15, \"yvel\": -13594}": 1
+        }
+      },
+      "poses": {
+        "forest.yjball": {
+          "3": 40,
+          "1": 47,
+          "4": 14,
+          "5": 35
+        },
+        "forest.lpflame": {
+          "3": 2,
+          "1": 2,
+          "5": 2
+        }
+      }
+    },
+    {
+      "visit": 6,
+      "first_ns": 1148233994890000,
+      "last_ns": 1148249088283000,
+      "frames": 1659,
+      "draw_frames": 1659,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 6967,
+        "zone": "forestHard",
+        "floor": 5,
+        "gdv": 1,
+        "seed": 2090566224,
+        "music": "forest",
+        "allowrejoin": true
+      },
+      "initial_objects": 405,
+      "initial_types": {
+        "forest.jumper": 4,
+        "forest.bombcrawler": 3,
+        "forest.goblinfirethrower": 12,
+        "forest.goblinthrower": 7,
+        "forest.goblinsworder": 4,
+        "forest.goblinhopling": 10,
+        "forest.gsshield": 3,
+        "": 3,
+        "forest.brier128": 1,
+        "forest.largeplant": 4,
+        "forest.bombdropper": 2
+      },
+      "creates": {
+        "": 61,
+        "forest.bcbomb": 29,
+        "forest.bcbombx": 27,
+        "forest.lpseed": 2,
+        "forest.gtproj": 7,
+        "forest.gftseed": 22,
+        "forest.gftfire": 21,
+        "forest.lpflame": 4,
+        "forest.bdbomb": 1,
+        "forest.bdbombx": 1
+      },
+      "shots": {
+        "forest.bombcrawler -> forest.bcbomb": 29,
+        "forest.bcbomb -> forest.bcbombx": 27,
+        "forest.largeplant -> forest.lpseed": 2,
+        "forest.goblinthrower -> forest.gtproj": 7,
+        "forest.goblinfirethrower -> forest.gftseed": 22,
+        "forest.gftseed -> forest.gftfire": 21,
+        "forest.lpseed -> forest.lpflame": 4,
+        "forest.bombdropper -> forest.bdbomb": 1,
+        "forest.bdbomb -> forest.bdbombx": 1
+      },
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 1640
+      },
+      "velocities": {
+        "": {
+          "{\"minyvel\": -14333, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11091, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11587, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12330, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10479, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10754, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13320, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12802, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14333, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -13142, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14778, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11091, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12497, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11587, \"yaccel\": -20, \"yvel\": -9975}": 1,
+          "{\"minyvel\": -10781, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12330, \"yaccel\": -20, \"yvel\": -9975}": 1,
+          "{\"minyvel\": -13515, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10479, \"yaccel\": -20, \"yvel\": -9875}": 1,
+          "{\"minyvel\": -10592, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10011, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10754, \"yaccel\": -20, \"yvel\": -9835}": 1,
+          "{\"minyvel\": -13320, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -13157, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13660, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12802, \"yaccel\": -20, \"yvel\": -9875}": 1,
+          "{\"minyvel\": -13038, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13142, \"yaccel\": -20, \"yvel\": -9885}": 1,
+          "{\"minyvel\": -14778, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -14044, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13330, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14051, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12497, \"yaccel\": -20, \"yvel\": -9880}": 1,
+          "{\"minyvel\": -10781, \"yaccel\": -20, \"yvel\": -9885}": 1,
+          "{\"minyvel\": -13515, \"yaccel\": -20, \"yvel\": -9855}": 1,
+          "{\"minyvel\": -10374, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10550, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10592, \"yaccel\": -20, \"yvel\": -9955}": 1,
+          "{\"minyvel\": -10011, \"yaccel\": -20, \"yvel\": -9970}": 1,
+          "{\"minyvel\": -11369, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13157, \"yaccel\": -20, \"yvel\": -9950}": 1,
+          "{\"minyvel\": -13104, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13660, \"yaccel\": -20, \"yvel\": -9925}": 1,
+          "{\"minyvel\": -14510, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13038, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -14044, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -11295, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12131, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13330, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -14051, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -14123, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10374, \"yaccel\": -20, \"yvel\": -9935}": 1,
+          "{\"minyvel\": -11115, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10550, \"yaccel\": -20, \"yvel\": -9935}": 1,
+          "{\"minyvel\": -14653, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11369, \"yaccel\": -20, \"yvel\": -9935}": 1,
+          "{\"minyvel\": -13151, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12457, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13104, \"yaccel\": -20, \"yvel\": -9935}": 1,
+          "{\"minyvel\": -14510, \"yaccel\": -20, \"yvel\": -9935}": 1,
+          "{\"minyvel\": -11520, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10491, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11295, \"yaccel\": -20, \"yvel\": -9985}": 1,
+          "{\"minyvel\": -12131, \"yaccel\": -20, \"yvel\": -9985}": 1,
+          "{\"minyvel\": -12469, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14132, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13324, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14123, \"yaccel\": -20, \"yvel\": -9985}": 1,
+          "{\"minyvel\": -11115, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -13809, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14653, \"yaccel\": -20, \"yvel\": -9775}": 1,
+          "{\"minyvel\": -11633, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13151, \"yaccel\": -20, \"yvel\": -9775}": 1,
+          "{\"minyvel\": -12227, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12457, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12851, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14350, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11520, \"yaccel\": -20, \"yvel\": -9765}": 1,
+          "{\"minyvel\": -10491, \"yaccel\": -20, \"yvel\": -9765}": 1,
+          "{\"minyvel\": -14573, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12469, \"yaccel\": -20, \"yvel\": -9995}": 1,
+          "{\"minyvel\": -11720, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14132, \"yaccel\": -20, \"yvel\": -9765}": 1,
+          "{\"minyvel\": -13324, \"yaccel\": -20, \"yvel\": -9745}": 1,
+          "{\"minyvel\": -13390, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13809, \"yaccel\": -20, \"yvel\": -9995}": 1,
+          "{\"minyvel\": -10751, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11633, \"yaccel\": -20, \"yvel\": -9995}": 1,
+          "{\"minyvel\": -12795, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12227, \"yaccel\": -20, \"yvel\": -9770}": 1,
+          "{\"minyvel\": -13411, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13754, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12851, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -14350, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -13912, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11600, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14573, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -11357, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11720, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -14356, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13390, \"yaccel\": -20, \"yvel\": -9975}": 1,
+          "{\"minyvel\": -12438, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14156, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10751, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12795, \"yaccel\": -20, \"yvel\": -9970}": 1,
+          "{\"minyvel\": -12274, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13411, \"yaccel\": -20, \"yvel\": -9950}": 1,
+          "{\"minyvel\": -13754, \"yaccel\": -20, \"yvel\": -9945}": 1,
+          "{\"minyvel\": -11847, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10305, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13912, \"yaccel\": -20, \"yvel\": -9945}": 1,
+          "{\"minyvel\": -11600, \"yaccel\": -20, \"yvel\": -9955}": 1,
+          "{\"minyvel\": -10972, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11357, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -14356, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13669, \"yaccel\": -5, \"yvel\": 0}": 1
+        },
+        "forest.bcbomb": {
+          "{\"xvel\": 20784, \"yaccel\": 40, \"yvel\": -12000}": 5,
+          "{\"xvel\": -20784, \"yaccel\": 40, \"yvel\": -12000}": 5,
+          "{\"xvel\": 19283, \"yaccel\": 40, \"yvel\": -22981}": 5,
+          "{\"xvel\": -19283, \"yaccel\": 40, \"yvel\": -22981}": 5,
+          "{\"xvel\": 15732, \"yaccel\": 40, \"yvel\": -43225}": 4,
+          "{\"xvel\": -15732, \"yaccel\": 40, \"yvel\": -43225}": 5
+        },
+        "forest.bcbombx": {
+          "{\"xvel\": 1000, \"yvel\": -500}": 27
+        },
+        "forest.lpseed": {
+          "{\"xvel\": 6748, \"yaccel\": 30, \"yvel\": -29231}": 1,
+          "{\"xvel\": -3135, \"yaccel\": 30, \"yvel\": -29835}": 1
+        },
+        "forest.gtproj": {
+          "{\"xvel\": -10000, \"yvel\": 0}": 7
+        },
+        "forest.bdbomb": {
+          "{\"xvel\": -12202, \"yvel\": 27406}": 1
+        }
+      },
+      "poses": {
+        "forest.jumper": {
+          "4": 4,
+          "5": 8,
+          "3": 5,
+          "1": 6
+        },
+        "forest.bombcrawler": {
+          "4": 13,
+          "5": 11
+        },
+        "forest.goblinfirethrower": {
+          "4": 12,
+          "5": 11
+        },
+        "forest.goblinthrower": {
+          "4": 7,
+          "5": 6
+        },
+        "forest.goblinsworder": {
+          "4": 6,
+          "5": 3
+        },
+        "forest.goblinhopling": {
+          "4": 14,
+          "5": 15,
+          "1": 25,
+          "3": 20
+        },
+        "forest.gsshield": {
+          "4": 4,
+          "5": 2,
+          "3": 1,
+          "1": 1
+        },
+        "forest.lpseed": {
+          "3": 2,
+          "1": 2
+        },
+        "forest.gftseed": {
+          "3": 22,
+          "5": 21
+        },
+        "forest.lpflame": {
+          "3": 4,
+          "1": 3,
+          "5": 3
+        },
+        "forest.bombdropper": {
+          "3": 1,
+          "2": 1
+        }
+      }
+    },
+    {
+      "visit": 7,
+      "first_ns": 1148249093890000,
+      "last_ns": 1148268140196000,
+      "frames": 2441,
+      "draw_frames": 2441,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 6968,
+        "zone": "forestHard",
+        "floor": 6,
+        "gdv": 1,
+        "seed": 303062198,
+        "music": "forest",
+        "allowrejoin": true
+      },
+      "initial_objects": 125,
+      "initial_types": {
+        "forest.trooper": 20
+      },
+      "creates": {
+        "forest.bullet": 17,
+        "forest.teleportfxenemy": 10,
+        "forest.trooper": 10
+      },
+      "shots": {
+        "forest.trooper -> forest.bullet": 17,
+        " -> forest.teleportfxenemy": 10,
+        " -> forest.trooper": 10
+      },
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 2415
+      },
+      "velocities": {},
+      "poses": {
+        "forest.trooper": {
+          "4": 39,
+          "5": 29
+        },
+        "forest.bullet": {
+          "2": 14,
+          "3": 3
+        }
+      }
+    },
+    {
+      "visit": 8,
+      "first_ns": 1148268143672000,
+      "last_ns": 1148280016793000,
+      "frames": 1531,
+      "draw_frames": 1531,
+      "props": {
+        "zoneid": 2681738422,
+        "gameid": 6999,
+        "zone": "",
+        "floor": 0,
+        "gdv": 1,
+        "seed": 1780254270,
+        "music": "forest_boss"
+      },
+      "initial_objects": 127,
+      "initial_types": {
+        "forest.goblinmother": 1
+      },
+      "creates": {
+        "": 142,
+        "forest.gobling": 8
+      },
+      "shots": {
+        "forest.goblinmother -> forest.gobling": 8
+      },
+      "max_characters": 1,
+      "character_census": {
+        "2:1:2:assassin": 1505
+      },
+      "velocities": {
+        "": {
+          "{\"minyvel\": -14391, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12287, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12440, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11410, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11481, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13486, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13475, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11944, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11749, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11240, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13091, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11352, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10907, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12859, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11078, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14841, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14297, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10105, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10461, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12499, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14680, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12513, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13784, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11979, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11890, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10790, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14468, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14023, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14391, \"yaccel\": -20, \"yvel\": -9780}": 1,
+          "{\"minyvel\": -12287, \"yaccel\": -20, \"yvel\": -9795}": 1,
+          "{\"minyvel\": -12440, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -11410, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -11481, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13436, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13486, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13911, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10409, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11679, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13475, \"yaccel\": -20, \"yvel\": -9780}": 1,
+          "{\"minyvel\": -11944, \"yaccel\": -20, \"yvel\": -9775}": 1,
+          "{\"minyvel\": -11749, \"yaccel\": -20, \"yvel\": -9770}": 1,
+          "{\"minyvel\": -12704, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11240, \"yaccel\": -20, \"yvel\": -9750}": 1,
+          "{\"minyvel\": -11648, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13969, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13091, \"yaccel\": -20, \"yvel\": -9780}": 1,
+          "{\"minyvel\": -11070, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14667, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11352, \"yaccel\": -20, \"yvel\": -9780}": 1,
+          "{\"minyvel\": -12371, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10907, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -12859, \"yaccel\": -20, \"yvel\": -9805}": 1,
+          "{\"minyvel\": -11078, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -14841, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -13824, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14297, \"yaccel\": -20, \"yvel\": -9805}": 1,
+          "{\"minyvel\": -11178, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13748, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13465, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12185, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10105, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -13791, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10461, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -12499, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -14680, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -14416, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12743, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12513, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -13784, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -10557, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10186, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11979, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -10665, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11890, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -10790, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -14468, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -12854, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12832, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12053, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14023, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -10982, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12718, \"yaccel\": -5, \"yvel\": 0}": 2,
+          "{\"minyvel\": -13436, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13911, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -10409, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -11223, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11679, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -13170, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10450, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10095, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14108, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12704, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -10720, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11648, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -13969, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -11070, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -14667, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -12371, \"yaccel\": -20, \"yvel\": -9805}": 1,
+          "{\"minyvel\": -10737, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12802, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14656, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12432, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12583, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10302, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13824, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -11178, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13748, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13465, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13034, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12185, \"yaccel\": -20, \"yvel\": -9800}": 1,
+          "{\"minyvel\": -13791, \"yaccel\": -20, \"yvel\": -9775}": 1,
+          "{\"minyvel\": -10226, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14416, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12254, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12743, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -13447, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11199, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13342, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10715, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10557, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -10186, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -13049, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10665, \"yaccel\": -20, \"yvel\": -9970}": 1,
+          "{\"minyvel\": -12854, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12832, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12053, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12453, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13873, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13667, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10982, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12718, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -12229, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14086, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10724, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11223, \"yaccel\": -20, \"yvel\": -9930}": 1,
+          "{\"minyvel\": -14800, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13170, \"yaccel\": -20, \"yvel\": -9975}": 1,
+          "{\"minyvel\": -13388, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10950, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10450, \"yaccel\": -20, \"yvel\": -9980}": 1,
+          "{\"minyvel\": -10095, \"yaccel\": -20, \"yvel\": -9980}": 1,
+          "{\"minyvel\": -10171, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14108, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -11144, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10720, \"yaccel\": -20, \"yvel\": -10000}": 1,
+          "{\"minyvel\": -13140, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10737, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -12802, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -13600, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14656, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -12432, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -12583, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -10302, \"yaccel\": -20, \"yvel\": -9820}": 1,
+          "{\"minyvel\": -10789, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11092, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14603, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13034, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -14749, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12105, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10226, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -14772, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11221, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12278, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12254, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -13447, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -11199, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -13342, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -10715, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -13909, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13049, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -14378, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12430, \"yaccel\": -5, \"yvel\": 0}": 2,
+          "{\"minyvel\": -13512, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14875, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12162, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12453, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -13873, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -13667, \"yaccel\": -20, \"yvel\": -9825}": 1,
+          "{\"minyvel\": -14586, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12229, \"yaccel\": -20, \"yvel\": -9845}": 1,
+          "{\"minyvel\": -11911, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14086, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -10724, \"yaccel\": -20, \"yvel\": -9850}": 1,
+          "{\"minyvel\": -14000, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14408, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12146, \"yaccel\": -5, \"yvel\": 0}": 2,
+          "{\"minyvel\": -14800, \"yaccel\": -20, \"yvel\": -9955}": 1,
+          "{\"minyvel\": -13388, \"yaccel\": -20, \"yvel\": -9930}": 1,
+          "{\"minyvel\": -10950, \"yaccel\": -20, \"yvel\": -9930}": 1,
+          "{\"minyvel\": -10171, \"yaccel\": -20, \"yvel\": -9935}": 1,
+          "{\"minyvel\": -11144, \"yaccel\": -20, \"yvel\": -9930}": 1,
+          "{\"minyvel\": -11142, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14383, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12814, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13140, \"yaccel\": -20, \"yvel\": -9880}": 1,
+          "{\"minyvel\": -11560, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13600, \"yaccel\": -20, \"yvel\": -9840}": 1,
+          "{\"minyvel\": -10789, \"yaccel\": -20, \"yvel\": -9860}": 1,
+          "{\"minyvel\": -10865, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11092, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -14603, \"yaccel\": -20, \"yvel\": -9830}": 1,
+          "{\"minyvel\": -12992, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14749, \"yaccel\": -20, \"yvel\": -9810}": 1,
+          "{\"minyvel\": -10411, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10893, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12105, \"yaccel\": -20, \"yvel\": -9810}": 1,
+          "{\"minyvel\": -14772, \"yaccel\": -20, \"yvel\": -9810}": 1,
+          "{\"minyvel\": -11221, \"yaccel\": -20, \"yvel\": -9805}": 1,
+          "{\"minyvel\": -11114, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12278, \"yaccel\": -20, \"yvel\": -9805}": 1,
+          "{\"minyvel\": -13094, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10977, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13909, \"yaccel\": -20, \"yvel\": -9785}": 1,
+          "{\"minyvel\": -14578, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14378, \"yaccel\": -20, \"yvel\": -9780}": 1,
+          "{\"minyvel\": -13095, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12430, \"yaccel\": -20, \"yvel\": -9780}": 2,
+          "{\"minyvel\": -11276, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12174, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13512, \"yaccel\": -20, \"yvel\": -9760}": 1,
+          "{\"minyvel\": -14875, \"yaccel\": -20, \"yvel\": -9760}": 1,
+          "{\"minyvel\": -12162, \"yaccel\": -20, \"yvel\": -9760}": 1,
+          "{\"minyvel\": -14586, \"yaccel\": -20, \"yvel\": -9785}": 1,
+          "{\"minyvel\": -13376, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11911, \"yaccel\": -20, \"yvel\": -9780}": 1,
+          "{\"minyvel\": -12198, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14881, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13390, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13668, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14000, \"yaccel\": -20, \"yvel\": -9755}": 1,
+          "{\"minyvel\": -13709, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14408, \"yaccel\": -20, \"yvel\": -9945}": 1,
+          "{\"minyvel\": -12146, \"yaccel\": -20, \"yvel\": -9945}": 1,
+          "{\"minyvel\": -10662, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14744, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11003, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11142, \"yaccel\": -20, \"yvel\": -9925}": 1,
+          "{\"minyvel\": -14383, \"yaccel\": -20, \"yvel\": -9925}": 1,
+          "{\"minyvel\": -12814, \"yaccel\": -20, \"yvel\": -9925}": 1,
+          "{\"minyvel\": -12516, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12718, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -12875, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -11560, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -11846, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -14243, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -10865, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -10229, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13960, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -13647, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12992, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -11817, \"yaccel\": -5, \"yvel\": 0}": 1,
+          "{\"minyvel\": -12146, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -10411, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -10893, \"yaccel\": -20, \"yvel\": -9900}": 1,
+          "{\"minyvel\": -14625, \"yaccel\": -5, \"yvel\": 0}": 1
+        }
+      },
+      "poses": {
+        "forest.gobling": {
+          "5": 18,
+          "1": 20,
+          "3": 13
+        },
+        "forest.goblinmother": {
+          "1": 1,
+          "4": 1
+        }
+      }
+    }
+  ]
+}

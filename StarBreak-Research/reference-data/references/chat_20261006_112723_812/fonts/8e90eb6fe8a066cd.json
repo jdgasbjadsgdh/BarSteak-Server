@@ -1,0 +1,1057 @@
+{
+  "style": {
+    "font": "TenbyFive",
+    "size": 14,
+    "outline_size": 2,
+    "outline_argb": 4278190080
+  },
+  "glyphs": {
+    "32": {
+      "character": " ",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        15
+      ],
+      "png": "textures/f7ba5b67e832cd0349f19635ff3cdec7e3a56d8fb459882628be23279d719b01.png",
+      "method": "glGetTexImage"
+    },
+    "33": {
+      "character": "!",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        15
+      ],
+      "png": "textures/c25c98065e85793e361ca0376cd8d72adf6770a1e6882877fadd70f9512cbb9d.png",
+      "method": "glGetTexImage"
+    },
+    "34": {
+      "character": "\"",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        15
+      ],
+      "png": "textures/3a5217b54be581a21de3ab94b09dd0434fe7a756cd9b604aaefa321bce258fde.png",
+      "method": "glGetTexImage"
+    },
+    "35": {
+      "character": "#",
+      "width": 14,
+      "line_spacing": 17,
+      "size": [
+        14,
+        15
+      ],
+      "png": "textures/c22e8da778ce6140a387eae1afb47eb5fa52892d92c4c9af720ebe7256d0ea8e.png",
+      "method": "glGetTexImage"
+    },
+    "36": {
+      "character": "$",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        16
+      ],
+      "png": "textures/2116d6243aefa9f31e7567c20cf508b16a63e41af1682a8d7724fe051e518550.png",
+      "method": "glGetTexImage"
+    },
+    "37": {
+      "character": "%",
+      "width": 14,
+      "line_spacing": 17,
+      "size": [
+        14,
+        15
+      ],
+      "png": "textures/7f34a97ef3b020e79b45bdf10cea51c81720f6e06029205bb6e72fc8ea1c55c5.png",
+      "method": "glGetTexImage"
+    },
+    "38": {
+      "character": "&",
+      "width": 12,
+      "line_spacing": 17,
+      "size": [
+        12,
+        15
+      ],
+      "png": "textures/b6b3022d2c39340fc8099770e36d74b61d992ed3c44303edb485243bb9b71254.png",
+      "method": "glGetTexImage"
+    },
+    "39": {
+      "character": "'",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        15
+      ],
+      "png": "textures/441a9ebb54d07334f161bd39e10d73bf98ca12bf78668b4f60774abea21a6285.png",
+      "method": "glGetTexImage"
+    },
+    "40": {
+      "character": "(",
+      "width": 8,
+      "line_spacing": 17,
+      "size": [
+        8,
+        16
+      ],
+      "png": "textures/f3865feaa2f30ce14dcd57d9fa5c9b7164117cc5ca799c65e2b8515fd52aef5e.png",
+      "method": "glGetTexImage"
+    },
+    "41": {
+      "character": ")",
+      "width": 8,
+      "line_spacing": 17,
+      "size": [
+        8,
+        16
+      ],
+      "png": "textures/5143d0ca0f9e76fe5d2e4f992dc329e813aead9b220c700f589be5be8b45c1e2.png",
+      "method": "glGetTexImage"
+    },
+    "42": {
+      "character": "*",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        15
+      ],
+      "png": "textures/6b4d805d8821c1f2bf6256f14bd82c486f31bcffe822d5bb606f8aa6ce3f44a7.png",
+      "method": "glGetTexImage"
+    },
+    "43": {
+      "character": "+",
+      "width": 13,
+      "line_spacing": 17,
+      "size": [
+        13,
+        15
+      ],
+      "png": "textures/174ed0a021c64b10941afdfe61ee8669eaff5391731ef77eccdd5a0a7e5e01bd.png",
+      "method": "glGetTexImage"
+    },
+    "44": {
+      "character": ",",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        16
+      ],
+      "png": "textures/aaa38bd914dd9f2487fec6720391bc0b3e2e1f9c0fd4ac4385f30f65aa5d263f.png",
+      "method": "glGetTexImage"
+    },
+    "45": {
+      "character": "-",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        15
+      ],
+      "png": "textures/ef7235c3f3d9a3088f36bccf70b384a7d84fd8a6da9056602663c9f8469efa8c.png",
+      "method": "glGetTexImage"
+    },
+    "46": {
+      "character": ".",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        15
+      ],
+      "png": "textures/9acde311a64ed612e09188512da6a0dae6a6928c05f9155a9303fb014282c8e3.png",
+      "method": "glGetTexImage"
+    },
+    "47": {
+      "character": "/",
+      "width": 9,
+      "line_spacing": 17,
+      "size": [
+        9,
+        15
+      ],
+      "png": "textures/53e4d675d7710a4bd14d1ed1919aa78b22611fb8786798d80d9b8ee934ca2d3e.png",
+      "method": "glGetTexImage"
+    },
+    "48": {
+      "character": "0",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/b230401cfda28e8f4ca5b00feb38093047baf91dc6509e9faac847f5ac251efb.png",
+      "method": "glGetTexImage"
+    },
+    "49": {
+      "character": "1",
+      "width": 9,
+      "line_spacing": 17,
+      "size": [
+        9,
+        15
+      ],
+      "png": "textures/faaea8570c195b699ecfe868281259d0aee5ad053b7d605f24f9706745b1d43b.png",
+      "method": "glGetTexImage"
+    },
+    "50": {
+      "character": "2",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/abe2ce344c9b7abf44b060d469776a8c0d10eeef71e3412c98f4f198a0ff2e21.png",
+      "method": "glGetTexImage"
+    },
+    "51": {
+      "character": "3",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/ad0f6be03e3b1d8c9e050fa1592990fdba67e5d32204b85e2d0e923012652727.png",
+      "method": "glGetTexImage"
+    },
+    "52": {
+      "character": "4",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/184382774b133e6fdaf570b625747df5f780b457d15505e91e1114be168796dc.png",
+      "method": "glGetTexImage"
+    },
+    "53": {
+      "character": "5",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/e6a89546f0f09ccd9810361d777c06f59cfe77a447ee16e6095d6fc0f2bbb9f5.png",
+      "method": "glGetTexImage"
+    },
+    "54": {
+      "character": "6",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/4bdf63138a7fa1729797a2e59ef241fc36dabf98897dfbe41961754a05edfde0.png",
+      "method": "glGetTexImage"
+    },
+    "55": {
+      "character": "7",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/f04ae0ebb17fb1fec88c073c725bfa3195ad49a7c3aa2205c46d1ff61972b640.png",
+      "method": "glGetTexImage"
+    },
+    "56": {
+      "character": "8",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/d9b7d2ed8d73a45e463fb6944d02447243b84ff8cd66bf86ccec901969971c92.png",
+      "method": "glGetTexImage"
+    },
+    "57": {
+      "character": "9",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/b68175c0bfe00948b492b278eab2fc28a7441f9cae7efe23ac4f8859933309bc.png",
+      "method": "glGetTexImage"
+    },
+    "58": {
+      "character": ":",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        15
+      ],
+      "png": "textures/8118e0c5d97d9c902a5228e202a66b30dfbf22658a7b989fcd08cebf3b2a6adb.png",
+      "method": "glGetTexImage"
+    },
+    "59": {
+      "character": ";",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        16
+      ],
+      "png": "textures/b70421f916f8606a408511e4f7eb4f71b2d0b7250179ff133f40539820a39da3.png",
+      "method": "glGetTexImage"
+    },
+    "60": {
+      "character": "<",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/32221b90e0cc5cb01c14cd576cfd4992611343493363e2be0c8aae193e505290.png",
+      "method": "glGetTexImage"
+    },
+    "61": {
+      "character": "=",
+      "width": 13,
+      "line_spacing": 17,
+      "size": [
+        13,
+        15
+      ],
+      "png": "textures/ab01c843c7423ecdfa2de4357341d42c81adcb1b9e9cf77a38fadfde90052d88.png",
+      "method": "glGetTexImage"
+    },
+    "62": {
+      "character": ">",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/0722ce10957b6aad0ac15fbb9586bb192c4ecc6e59bf9f63904d83da71bef26e.png",
+      "method": "glGetTexImage"
+    },
+    "63": {
+      "character": "?",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/313faa952b0d731ae461d2a5f5fb60fa09d880d89eb7f546dfab38c0fae69273.png",
+      "method": "glGetTexImage"
+    },
+    "64": {
+      "character": "@",
+      "width": 15,
+      "line_spacing": 17,
+      "size": [
+        15,
+        15
+      ],
+      "png": "textures/408bf0823a3876139338af94e6f185c3c81d7712f26363dc63f4f26fc7824df6.png",
+      "method": "glGetTexImage"
+    },
+    "65": {
+      "character": "A",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/62fcb6b08871b214ee7f3d0d0e443127cae856dca6fe87553194a73fef021575.png",
+      "method": "glGetTexImage"
+    },
+    "66": {
+      "character": "B",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/7722bb73e0b18c474e6754d1da35b60f5b4e34e858f661f8cb5ca32a0d7232c9.png",
+      "method": "glGetTexImage"
+    },
+    "67": {
+      "character": "C",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/c2818ac48ac1fd84c95a956bf7e236a949f61e015a3e446038c1e0c372c62287.png",
+      "method": "glGetTexImage"
+    },
+    "68": {
+      "character": "D",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/be35de75be452abbe43a5679f7cac2f602631c7827917c625c594c5c88fda028.png",
+      "method": "glGetTexImage"
+    },
+    "69": {
+      "character": "E",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/a9aba616c8581e8987f163fcd90d093744b2e5f1fadbfb6974d5946a26f9137d.png",
+      "method": "glGetTexImage"
+    },
+    "70": {
+      "character": "F",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/93b61cbffe7467c5e15b2bec7f29f2836b264255fb96e19059d191c057e740b0.png",
+      "method": "glGetTexImage"
+    },
+    "71": {
+      "character": "G",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/4786193547a265b81deafaafc97e24247e98c395a09274464f957336213f8d03.png",
+      "method": "glGetTexImage"
+    },
+    "72": {
+      "character": "H",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/7e5835b43a4b141c6c77504504e0dede26557bb35d12300ef919472de72a7c47.png",
+      "method": "glGetTexImage"
+    },
+    "73": {
+      "character": "I",
+      "width": 9,
+      "line_spacing": 17,
+      "size": [
+        9,
+        15
+      ],
+      "png": "textures/2c24b72b99cf492a78f58a0346f7ed8e522bdfbe01102e305644aff5f1f6f093.png",
+      "method": "glGetTexImage"
+    },
+    "74": {
+      "character": "J",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        15
+      ],
+      "png": "textures/3b8c4972137cc665ba946e5c8605670c4bbbd64abdb2ba4d5b76031828df3f40.png",
+      "method": "glGetTexImage"
+    },
+    "75": {
+      "character": "K",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/811d50e11c04864418037930aef8bbdd5f550ea589a8a680c92564a6206188fd.png",
+      "method": "glGetTexImage"
+    },
+    "76": {
+      "character": "L",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/503f0fb1cf951b8f6c3f6d2f94a683161dccaf0471c1503a6b9e37689ebc53e0.png",
+      "method": "glGetTexImage"
+    },
+    "77": {
+      "character": "M",
+      "width": 15,
+      "line_spacing": 17,
+      "size": [
+        15,
+        15
+      ],
+      "png": "textures/671ecbcde9dcaf7a5eb2af84abf7a10369e6ed97b45af65bec759be26cd29cc4.png",
+      "method": "glGetTexImage"
+    },
+    "78": {
+      "character": "N",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/5f8daa2ad125f445d8701b81dd27b7003762798ae9ff71bc010fd7e751dedb96.png",
+      "method": "glGetTexImage"
+    },
+    "79": {
+      "character": "O",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/72ca85d053f86db4f6237fc0263a5d8107f2ba13a19b5e85a6ffee9b81f6abd1.png",
+      "method": "glGetTexImage"
+    },
+    "80": {
+      "character": "P",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/bef7cceeefdd718f7db3d61121f6278ca4d90002a806ea055b8397c18393b46c.png",
+      "method": "glGetTexImage"
+    },
+    "81": {
+      "character": "Q",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        17
+      ],
+      "png": "textures/61bd8e8afac6c6e88e8c2142d4d17d1ca7dae2cf82afbe5eb183e1fb376798e3.png",
+      "method": "glGetTexImage"
+    },
+    "82": {
+      "character": "R",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/920144b550b79ef32515851c90d24c35ae5617a81f48aec3138159ad2580d99d.png",
+      "method": "glGetTexImage"
+    },
+    "83": {
+      "character": "S",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/207568861707f2b8e653f4acdd94aefd46ccd4d15c2a9a01b30c96ae3224cb13.png",
+      "method": "glGetTexImage"
+    },
+    "84": {
+      "character": "T",
+      "width": 12,
+      "line_spacing": 17,
+      "size": [
+        12,
+        15
+      ],
+      "png": "textures/73c31b5337d53060777f00d431a247bd4b146417d89823f888ba5a43b87721f7.png",
+      "method": "glGetTexImage"
+    },
+    "85": {
+      "character": "U",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/fbafa3752e04d4c8e738d1f922ddae20517a9af926174931fab168cc8cf4375b.png",
+      "method": "glGetTexImage"
+    },
+    "86": {
+      "character": "V",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/351b988beaf7f3b0a979741c2d1d1c956d192f0fcb0c1a4483c5a17df4e0a411.png",
+      "method": "glGetTexImage"
+    },
+    "87": {
+      "character": "W",
+      "width": 15,
+      "line_spacing": 17,
+      "size": [
+        15,
+        15
+      ],
+      "png": "textures/be530efcb6bda4d5f852d4602d33a13917b636505888da9b7568fab80d4fe003.png",
+      "method": "glGetTexImage"
+    },
+    "88": {
+      "character": "X",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/f62e8ce34d10ba68a8edded18f7b104e7a8b9198c4ac2ff5048ee62618fd5430.png",
+      "method": "glGetTexImage"
+    },
+    "89": {
+      "character": "Y",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/852cbe6f0ba52ced3d8066d2ef47d433054d95f7c1325547ca7f9c13a36aeafa.png",
+      "method": "glGetTexImage"
+    },
+    "90": {
+      "character": "Z",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/f215289f1c3708eb626883ed007c6bcaa255296a3e04822bd91aa0a99f8d60fc.png",
+      "method": "glGetTexImage"
+    },
+    "91": {
+      "character": "[",
+      "width": 8,
+      "line_spacing": 17,
+      "size": [
+        8,
+        17
+      ],
+      "png": "textures/15e5aa2d1f7fafd4b24c83c8b29bbbe92b52c23b317631e54def4a16116a498a.png",
+      "method": "glGetTexImage"
+    },
+    "92": {
+      "character": "\\",
+      "width": 9,
+      "line_spacing": 17,
+      "size": [
+        9,
+        15
+      ],
+      "png": "textures/d4a9c4b9878afecc226cd345b95c0ef6293befc134382a3956587f2262cb9e11.png",
+      "method": "glGetTexImage"
+    },
+    "93": {
+      "character": "]",
+      "width": 8,
+      "line_spacing": 17,
+      "size": [
+        8,
+        17
+      ],
+      "png": "textures/b81372ff9c840194983b6268bf60c69378ee18e6982b498371898f1f1882bb82.png",
+      "method": "glGetTexImage"
+    },
+    "94": {
+      "character": "^",
+      "width": 13,
+      "line_spacing": 17,
+      "size": [
+        13,
+        15
+      ],
+      "png": "textures/f1b0248ea48c833e3782d3cb87a1259eda2933572fba38c8815ebbf511bc4669.png",
+      "method": "glGetTexImage"
+    },
+    "95": {
+      "character": "_",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        18
+      ],
+      "png": "textures/a66bae46f25dac4eb0bfc460ff7135381343f601675754522a80acab8e274022.png",
+      "method": "glGetTexImage"
+    },
+    "96": {
+      "character": "`",
+      "width": 8,
+      "line_spacing": 17,
+      "size": [
+        8,
+        15
+      ],
+      "png": "textures/2dd6781b591a5368dade9f76bec92cbad06e07733eb8c854c0fed892f43b88c9.png",
+      "method": "glGetTexImage"
+    },
+    "97": {
+      "character": "a",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/35f0a06fa7b0ecb0fbee0e69f20bf1c27f2f48ea0700d283aff254b6201140d6.png",
+      "method": "glGetTexImage"
+    },
+    "98": {
+      "character": "b",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/edec0c3e70fef2c6bc84b72fb2b927dae4e6b9264553a8fc75a580e963bc5ba0.png",
+      "method": "glGetTexImage"
+    },
+    "99": {
+      "character": "c",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/d1ce15c1893c7119b072975267d79b727e5454ee574347b06eb99a8448ac611e.png",
+      "method": "glGetTexImage"
+    },
+    "100": {
+      "character": "d",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/074876e3fb903313e4ea47c6c189ba495a5073b79919e252633c4a7fc13214b2.png",
+      "method": "glGetTexImage"
+    },
+    "101": {
+      "character": "e",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/32f710488bfa462eff8c0d92a4ac8e22d2d2edc4cb73f8b4540c26c50203e202.png",
+      "method": "glGetTexImage"
+    },
+    "102": {
+      "character": "f",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        15
+      ],
+      "png": "textures/1ec2185f48ba431851c03d1377c7d4cb7fb943b1ea173518f208e5e01cb0cd8c.png",
+      "method": "glGetTexImage"
+    },
+    "103": {
+      "character": "g",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        18
+      ],
+      "png": "textures/2c7546b7ca2a2d7ad7086cdb6460b886e6438da91d8679d0f5c9fcb6de4e9ab8.png",
+      "method": "glGetTexImage"
+    },
+    "104": {
+      "character": "h",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/1f3e2ef79a04c57d06dca7932c9ebf4fdadc8a71e12a1fd65cbef8886cd65ddd.png",
+      "method": "glGetTexImage"
+    },
+    "105": {
+      "character": "i",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        15
+      ],
+      "png": "textures/d5087f30077876ad533864b8d2d48f6e3dd78755639e6ff27a302085241a1dc1.png",
+      "method": "glGetTexImage"
+    },
+    "106": {
+      "character": "j",
+      "width": 8,
+      "line_spacing": 17,
+      "size": [
+        8,
+        18
+      ],
+      "png": "textures/0cb91fafb29d86086d5f62a0a36386be38c3a898272a47fe6aadbb02aac8a836.png",
+      "method": "glGetTexImage"
+    },
+    "107": {
+      "character": "k",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/45bed3d05364387c3c5a889ed9c31b764b4ca78ef001e259474dbb8d890aa055.png",
+      "method": "glGetTexImage"
+    },
+    "108": {
+      "character": "l",
+      "width": 9,
+      "line_spacing": 17,
+      "size": [
+        9,
+        15
+      ],
+      "png": "textures/fb2c0a1ae5069b8a56c66cad290ef3e6e26c253f42b545900b5317412ab01e88.png",
+      "method": "glGetTexImage"
+    },
+    "109": {
+      "character": "m",
+      "width": 15,
+      "line_spacing": 17,
+      "size": [
+        15,
+        15
+      ],
+      "png": "textures/e138cf63036c945571aeb489736eafbd39c9b6f99c50af56e0d5858ec2a4c657.png",
+      "method": "glGetTexImage"
+    },
+    "110": {
+      "character": "n",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/4e83ac4515f7da397aadbf0ed7c11ca35b13bfbd5e44c19a21777c71cf9f10ac.png",
+      "method": "glGetTexImage"
+    },
+    "111": {
+      "character": "o",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/46b65d6c1a09c8243ef3a042456730a400842ec30379ee6a21ad4fe000bbc74d.png",
+      "method": "glGetTexImage"
+    },
+    "112": {
+      "character": "p",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        18
+      ],
+      "png": "textures/ef55df0945b8309f4ba007dfd17491cb16292b7aec5d6a84dfebc8e596882271.png",
+      "method": "glGetTexImage"
+    },
+    "113": {
+      "character": "q",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        18
+      ],
+      "png": "textures/53d8cc0bdbda6edfa2f22b7e223a199fbe30611b1705ea2369ed58f36cfb998c.png",
+      "method": "glGetTexImage"
+    },
+    "114": {
+      "character": "r",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        15
+      ],
+      "png": "textures/1badb7efa605c3643c2048fc720b6f1b8315c205d971ebebbc00865aa1b01be1.png",
+      "method": "glGetTexImage"
+    },
+    "115": {
+      "character": "s",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/78cf0cb3b8dd23b43b450e366cd6ef13d0a2bf4311c96366c8574bb5209a2c64.png",
+      "method": "glGetTexImage"
+    },
+    "116": {
+      "character": "t",
+      "width": 10,
+      "line_spacing": 17,
+      "size": [
+        10,
+        15
+      ],
+      "png": "textures/2322dee499efa8b66f6bb713aa07945b31566c5f49b42468ef66d71c887d079f.png",
+      "method": "glGetTexImage"
+    },
+    "117": {
+      "character": "u",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/f3302b507a33299de076ed6a6d57393e458af15857eefad0c192a4b3bba67b3e.png",
+      "method": "glGetTexImage"
+    },
+    "118": {
+      "character": "v",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/501880734a70052debfac6845f95ed7a0acf05c37810157425b09fe3f2945c2f.png",
+      "method": "glGetTexImage"
+    },
+    "119": {
+      "character": "w",
+      "width": 15,
+      "line_spacing": 17,
+      "size": [
+        15,
+        15
+      ],
+      "png": "textures/d1dca735ae96f7266b7e7fdb2a39454b510126026b97c1acf8560af442f58d27.png",
+      "method": "glGetTexImage"
+    },
+    "120": {
+      "character": "x",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/9bc798eadd4edc7668d17d095547a2cbc5d8b21f846d447cb23acc3459cc615f.png",
+      "method": "glGetTexImage"
+    },
+    "121": {
+      "character": "y",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        18
+      ],
+      "png": "textures/11d00266f296e95da2e9334c9be50c9ec7f320f95974e70530c8f98237606f2f.png",
+      "method": "glGetTexImage"
+    },
+    "122": {
+      "character": "z",
+      "width": 11,
+      "line_spacing": 17,
+      "size": [
+        11,
+        15
+      ],
+      "png": "textures/4116fb6406f4f9429aa12663ca8279097a8816e8b87cb1b9009d40586a72ebf1.png",
+      "method": "glGetTexImage"
+    },
+    "123": {
+      "character": "{",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        17
+      ],
+      "png": "textures/1c237a106462303b4098ec37b9d7752935f6f04bf5f38ded28086dd7668611d5.png",
+      "method": "glGetTexImage"
+    },
+    "124": {
+      "character": "|",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        16
+      ],
+      "png": "textures/15f52cf170e021f574c694d49280129973a8b6968aadbdc7e21cd3d45654d0df.png",
+      "method": "glGetTexImage"
+    },
+    "125": {
+      "character": "}",
+      "width": 7,
+      "line_spacing": 17,
+      "size": [
+        7,
+        17
+      ],
+      "png": "textures/8bf27f3fd03285fc4858665253b474eae40be404b750d03fd7a02a8d336b3ab6.png",
+      "method": "glGetTexImage"
+    },
+    "126": {
+      "character": "~",
+      "width": 13,
+      "line_spacing": 17,
+      "size": [
+        13,
+        15
+      ],
+      "png": "textures/4c9af4ef2325b185c3f00672fd4a14dc17889818d2c9403cead0a0962d116ac6.png",
+      "method": "glGetTexImage"
+    }
+  },
+  "foreground_argb": 4294967295,
+  "metrics": "Widths and line spacing returned by native XDL. PNG includes outline; preserve label colors separately."
+}

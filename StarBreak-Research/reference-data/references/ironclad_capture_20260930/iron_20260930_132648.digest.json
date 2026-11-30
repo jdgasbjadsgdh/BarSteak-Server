@@ -1,0 +1,13365 @@
+{
+ "actions": {
+  "BoosterAction": 1,
+  "HammerAction": 2,
+  "HomeAction": 1
+ },
+ "ammo_spent": 3,
+ "charges": [],
+ "counts": {
+  "acts": 4,
+  "enemy_shots_gone": 0,
+  "gu": 17,
+  "marks": 0,
+  "samples": 1201,
+  "spawns": 16,
+  "target_hp": 0
+ },
+ "damage_events": [
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1004,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 4141,
+   "t": 1432,
+   "ty": "damage",
+   "val": 39,
+   "x": 26,
+   "y": -34
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1004,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 4141,
+   "t": 1432,
+   "ty": "damage",
+   "val": 32,
+   "x": 26,
+   "y": -61
+  },
+  {
+   "armor": 0,
+   "crit": 1,
+   "fx": "skein3fx",
+   "gt": 1528,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 4214,
+   "t": 1432,
+   "ty": "damage",
+   "val": 115,
+   "x": 21,
+   "y": -5
+  },
+  {
+   "armor": 0,
+   "crit": 1,
+   "fx": "",
+   "gt": 1065,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 4141,
+   "t": 1461,
+   "ty": "damage",
+   "val": 156,
+   "x": 29,
+   "y": -28
+  },
+  {
+   "armor": 0,
+   "crit": 0,
+   "fx": "",
+   "gt": 1065,
+   "id": 101,
+   "k": "gu",
+   "owner": 1,
+   "srv": 0,
+   "sw": 4141,
+   "t": 1461,
+   "ty": "damage",
+   "val": 39,
+   "x": 29,
+   "y": -67
+  }
+ ],
+ "end": {
+  "errors": {},
+  "k": "end",
+  "lines": 2822,
+  "samples": 1200,
+  "skipped": 356,
+  "t": 20248,
+  "wall": 1790789230.048,
+  "why": "left the game"
+ },
+ "errors": [],
+ "file": "iron_20260930_132648.jsonl.gz",
+ "hurt": [
+  {
+   "act": null,
+   "crouched": 0,
+   "face": 0,
+   "fp": "fly_vert",
+   "hit_action": null,
+   "hit_dur": null,
+   "hit_dxdy_lpx": null,
+   "hp": 100,
+   "lost": 90,
+   "t": 1879
+  }
+ ],
+ "item_states": [
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9282,
+   "t": 1133
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9084,
+   "t": 1331
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9072,
+   "t": 1343
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9062,
+   "t": 1353
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9050,
+   "t": 1365
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9036,
+   "t": 1379
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9020,
+   "t": 1395
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9003,
+   "t": 1412
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8983,
+   "t": 1432
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8971,
+   "t": 1444
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8954,
+   "t": 1461
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8941,
+   "t": 1474
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8931,
+   "t": 1484
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9986,
+   "t": 138
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9949,
+   "t": 175
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9936,
+   "t": 188
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9924,
+   "t": 200
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9909,
+   "t": 215
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9895,
+   "t": 229
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9882,
+   "t": 242
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9867,
+   "t": 257
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9854,
+   "t": 270
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9840,
+   "t": 284
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9828,
+   "t": 296
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9815,
+   "t": 309
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9800,
+   "t": 324
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9787,
+   "t": 337
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9772,
+   "t": 352
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9759,
+   "t": 365
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9744,
+   "t": 380
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9730,
+   "t": 394
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9720,
+   "t": 404
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9707,
+   "t": 417
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9694,
+   "t": 430
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9681,
+   "t": 443
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9667,
+   "t": 457
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9655,
+   "t": 469
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9641,
+   "t": 483
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9627,
+   "t": 497
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9615,
+   "t": 509
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9601,
+   "t": 523
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9587,
+   "t": 537
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9573,
+   "t": 551
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9559,
+   "t": 565
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9547,
+   "t": 577
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9534,
+   "t": 590
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9521,
+   "t": 603
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9508,
+   "t": 616
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9495,
+   "t": 629
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9482,
+   "t": 642
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9467,
+   "t": 657
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9452,
+   "t": 672
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9438,
+   "t": 686
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9426,
+   "t": 698
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9413,
+   "t": 711
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9400,
+   "t": 724
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9386,
+   "t": 738
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9373,
+   "t": 751
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9361,
+   "t": 763
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9348,
+   "t": 776
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9334,
+   "t": 790
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9321,
+   "t": 803
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9308,
+   "t": 816
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9295,
+   "t": 829
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9282,
+   "t": 842
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9267,
+   "t": 857
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9254,
+   "t": 870
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9240,
+   "t": 884
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9226,
+   "t": 898
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9216,
+   "t": 908
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9202,
+   "t": 922
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9187,
+   "t": 937
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9174,
+   "t": 950
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9162,
+   "t": 962
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9148,
+   "t": 976
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9134,
+   "t": 990
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9078,
+   "t": 1046
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9059,
+   "t": 1065
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9045,
+   "t": 1079
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9032,
+   "t": 1092
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9019,
+   "t": 1105
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 9006,
+   "t": 1118
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8994,
+   "t": 1130
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8980,
+   "t": 1144
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8965,
+   "t": 1159
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8950,
+   "t": 1174
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8936,
+   "t": 1188
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8923,
+   "t": 1201
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8907,
+   "t": 1217
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8893,
+   "t": 1231
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8880,
+   "t": 1244
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8867,
+   "t": 1257
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8854,
+   "t": 1270
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8841,
+   "t": 1283
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8827,
+   "t": 1297
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8814,
+   "t": 1310
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8800,
+   "t": 1324
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8787,
+   "t": 1337
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8774,
+   "t": 1350
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8760,
+   "t": 1364
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8747,
+   "t": 1377
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8734,
+   "t": 1390
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8721,
+   "t": 1403
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8709,
+   "t": 1415
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8695,
+   "t": 1429
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8669,
+   "t": 1455
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8653,
+   "t": 1471
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8637,
+   "t": 1487
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8623,
+   "t": 1501
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8610,
+   "t": 1514
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8598,
+   "t": 1526
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8585,
+   "t": 1539
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8571,
+   "t": 1553
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8558,
+   "t": 1566
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8545,
+   "t": 1579
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8532,
+   "t": 1592
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8511,
+   "t": 1613
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8498,
+   "t": 1626
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8485,
+   "t": 1639
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 7,
+   "k": "is",
+   "spam": 8472,
+   "t": 1652
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9987,
+   "t": 1879
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9975,
+   "t": 1891
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9965,
+   "t": 1901
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9953,
+   "t": 1913
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9940,
+   "t": 1926
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9927,
+   "t": 1939
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9913,
+   "t": 1953
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9900,
+   "t": 1966
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9887,
+   "t": 1979
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9875,
+   "t": 1991
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9857,
+   "t": 2009
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9844,
+   "t": 2022
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9831,
+   "t": 2035
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9819,
+   "t": 2047
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9807,
+   "t": 2059
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9794,
+   "t": 2072
+  },
+  {
+   "100": {
+    "currs": -1
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9783,
+   "t": 2083
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9770,
+   "t": 2096
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9738,
+   "t": 2128
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9725,
+   "t": 2141
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9712,
+   "t": 2154
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9699,
+   "t": 2167
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9687,
+   "t": 2179
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9674,
+   "t": 2192
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9661,
+   "t": 2205
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9645,
+   "t": 2221
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9632,
+   "t": 2234
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9619,
+   "t": 2247
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9607,
+   "t": 2259
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9594,
+   "t": 2272
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9580,
+   "t": 2286
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9567,
+   "t": 2299
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9554,
+   "t": 2312
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9540,
+   "t": 2326
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9527,
+   "t": 2339
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9514,
+   "t": 2352
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9501,
+   "t": 2365
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9488,
+   "t": 2378
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9475,
+   "t": 2391
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9457,
+   "t": 2409
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9444,
+   "t": 2422
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9430,
+   "t": 2436
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9416,
+   "t": 2450
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9403,
+   "t": 2463
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9390,
+   "t": 2476
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9377,
+   "t": 2489
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9364,
+   "t": 2502
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9352,
+   "t": 2514
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9340,
+   "t": 2526
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9327,
+   "t": 2539
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9315,
+   "t": 2551
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9302,
+   "t": 2564
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9289,
+   "t": 2577
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9278,
+   "t": 2588
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9266,
+   "t": 2600
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9253,
+   "t": 2613
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9240,
+   "t": 2626
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9226,
+   "t": 2640
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9210,
+   "t": 2656
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9189,
+   "t": 2677
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9176,
+   "t": 2690
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9162,
+   "t": 2704
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9149,
+   "t": 2717
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9137,
+   "t": 2729
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9124,
+   "t": 2742
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9111,
+   "t": 2755
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9099,
+   "t": 2767
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9086,
+   "t": 2780
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9072,
+   "t": 2794
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9059,
+   "t": 2807
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9045,
+   "t": 2821
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9032,
+   "t": 2834
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9020,
+   "t": 2846
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 9007,
+   "t": 2859
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 8993,
+   "t": 2873
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 8979,
+   "t": 2887
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 8967,
+   "t": 2899
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 8955,
+   "t": 2911
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 8942,
+   "t": 2924
+  },
+  {
+   "100": {
+    "currs": 0
+   },
+   "200": {
+    "untilUse": 0
+   },
+   "ammo": 4,
+   "k": "is",
+   "spam": 8929,
+   "t": 2937
+  }
+ ],
+ "items": {
+  "Body Resilient Plating": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Item",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2575,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 0,
+    "itemclass_name": "ITEM",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-icbody5",
+    "maxheat": 0,
+    "name": "Resilient Plating",
+    "numsubs": 1,
+    "obj": [],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 1024,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "ARMOR",
+      "stat": 10,
+      "sub": -1,
+      "substr": "",
+      "val": 40
+     },
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "WALKSPEED",
+      "stat": 11,
+      "sub": -1,
+      "substr": "",
+      "val": -4
+     }
+    ],
+    "tier": 5,
+    "type": 246,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Resilient Plating",
+   "prng": [
+    616353412,
+    415,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 1024,
+   "slot_name": "Body",
+   "slot_pos": 1024,
+   "statboosts": [
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "WALKSPEED",
+     "stat": 11,
+     "sub": -1,
+     "substr": "",
+     "val": 5
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "DAMAGEBONUS",
+     "stat": 18,
+     "sub": -1,
+     "substr": "",
+     "val": 5
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "DAMAGEBONUS",
+     "stat": 18,
+     "sub": -1,
+     "substr": "",
+     "val": 5
+    }
+   ],
+   "type": 246
+  },
+  "Implant Salites": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Item",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 1,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2591,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 0,
+    "itemclass_name": "ITEM",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-salites",
+    "maxheat": 0,
+    "name": "Salites",
+    "numsubs": 1,
+    "obj": [],
+    "price": 25000,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 1536,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "MAXHP",
+      "stat": 2,
+      "sub": -1,
+      "substr": "",
+      "val": 40
+     }
+    ],
+    "tier": 5,
+    "type": 77,
+    "unhitcancel": 0,
+    "usableby": []
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Salites",
+   "prng": [
+    616353412,
+    415,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 1536,
+   "slot_name": "Implant",
+   "slot_pos": 1536,
+   "statboosts": [],
+   "type": 77
+  },
+  "Main Corrupt Sledge": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 20
+   },
+   "cls": "Hammer",
+   "desc": {
+    "aaid": "csledge",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     4655695,
+     0
+    ],
+    "imagemap": "sledge5",
+    "itemclass": 6,
+    "itemclass_name": "HAMMER",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-sledge5",
+    "maxheat": 0,
+    "name": "Corrupt Sledge",
+    "numsubs": 0,
+    "obj": [
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "sledge5fx",
+      "dist": 0,
+      "h": 0,
+      "hb": 131120,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 0,
+      "maxdamage": 250,
+      "mindamage": 130,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 256,
+    "sound": "pc.ironclad.csledge",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 5,
+    "type": 223,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Corrupt Sledge",
+   "prng": [
+    616353412,
+    415,
+    362436069,
+    521288629
+   ],
+   "runtime": {
+    "currs": 0
+   },
+   "slot": 256,
+   "slot_name": "Main",
+   "slot_pos": 256,
+   "statboosts": [
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "SPEED",
+     "stat": 37,
+     "sub": -1,
+     "substr": "",
+     "val": 20
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "KNOCKBACKRESIST",
+     "stat": 22,
+     "sub": -1,
+     "substr": "",
+     "val": 50
+    }
+   ],
+   "type": 223
+  },
+  "Main Sledge": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Hammer",
+   "desc": {
+    "aaid": "sledge",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     4655695,
+     0
+    ],
+    "imagemap": "sledge",
+    "itemclass": 6,
+    "itemclass_name": "HAMMER",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-sledge",
+    "maxheat": 0,
+    "name": "Sledge",
+    "numsubs": 0,
+    "obj": [
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "sledgefx",
+      "dist": 0,
+      "h": 0,
+      "hb": 131120,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 0,
+      "maxdamage": 50,
+      "mindamage": 30,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 256,
+    "sound": "pc.ironclad.sledge",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 0,
+    "type": 6,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Sledge",
+   "prng": [
+    616353412,
+    1866,
+    362436069,
+    521288629
+   ],
+   "runtime": {
+    "currs": 0
+   },
+   "slot": 256,
+   "slot_name": "Main",
+   "slot_pos": 256,
+   "statboosts": [],
+   "type": 6
+  },
+  "Mobility Overloaded Boosters": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Booster",
+   "desc": {
+    "aaid": "booster",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 1,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     68175,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 21,
+    "itemclass_name": "BOOSTER",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-boosters4",
+    "maxheat": 0,
+    "name": "Overloaded Boosters",
+    "numsubs": 1,
+    "obj": [
+     {
+      "accel": -600,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 0,
+      "hb": 704,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 750,
+      "maxdamage": 0,
+      "mindamage": 0,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": -150,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 1280,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 5,
+    "type": 274,
+    "unhitcancel": 0,
+    "usableby": [
+     3,
+     5
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Overloaded Boosters",
+   "prng": [
+    616353412,
+    415,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 1280,
+   "slot_name": "Mobility",
+   "slot_pos": 1280,
+   "statboosts": [],
+   "type": 274
+  },
+  "Second Kyeser": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Rocket",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 500,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2361935,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 7,
+    "itemclass_name": "ROCKET",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-kyeser",
+    "maxheat": 0,
+    "name": "Kyeser",
+    "numsubs": 1,
+    "obj": [
+     {
+      "accel": 40,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 20,
+      "hb": 638,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 2000,
+      "maxdamage": 50,
+      "mindamage": 30,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "kyeser",
+      "w": 20
+     },
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "pc.ironclad.kyeserx",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 50,
+      "hb": 262270,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 700,
+      "maxdamage": 80,
+      "mindamage": 40,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "kyeserx",
+      "w": 50
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 512,
+    "sound": "pc.ironclad.launch",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 0,
+    "type": 7,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Kyeser",
+   "prng": [
+    616353412,
+    1866,
+    362436069,
+    521288629
+   ],
+   "runtime": {
+    "untilUse": 0
+   },
+   "slot": 512,
+   "slot_name": "Second",
+   "slot_pos": 512,
+   "statboosts": [],
+   "type": 7
+  },
+  "Second Locust": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Rocket",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 1,
+    "candrop": 1,
+    "cooldown": 500,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     6556239,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 7,
+    "itemclass_name": "ROCKET",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-swarmer2",
+    "maxheat": 0,
+    "name": "Locust",
+    "numsubs": 7,
+    "obj": [
+     {
+      "accel": 40,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 16,
+      "hb": 33406,
+      "hitpoints": 0,
+      "jitter": 160,
+      "lifetime": 2000,
+      "maxdamage": 45,
+      "mindamage": 15,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "swarmer2",
+      "w": 16
+     },
+     {
+      "accel": 0,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "pc.ironclad.swarmerx",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 40,
+      "hb": 262270,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 700,
+      "maxdamage": 100,
+      "mindamage": 50,
+      "movetime": 0,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 0,
+      "speedjitter": 0,
+      "vid": "swarmer2x",
+      "w": 40
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 512,
+    "sound": "pc.ironclad.launch",
+    "speed": 0,
+    "statboosts": [],
+    "tier": 5,
+    "type": 227,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Locust",
+   "prng": [
+    616353412,
+    415,
+    362436069,
+    521288629
+   ],
+   "runtime": {
+    "untilUse": 0
+   },
+   "slot": 512,
+   "slot_name": "Second",
+   "slot_pos": 512,
+   "statboosts": [],
+   "type": 227
+  },
+  "Special Eternal Mantlet": {
+   "boost": {
+    "accelBoost": 40,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 40
+   },
+   "cls": "Shield",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2639,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 19,
+    "itemclass_name": "SHIELD",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-mantlet5",
+    "maxheat": 0,
+    "name": "Eternal Mantlet",
+    "numsubs": 1,
+    "obj": [
+     {
+      "accel": 40,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 0,
+      "hb": 2736,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 0,
+      "maxdamage": 110,
+      "mindamage": 90,
+      "movetime": 400,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 140,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 768,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "ARMOR",
+      "stat": 10,
+      "sub": -1,
+      "substr": "",
+      "val": 20
+     }
+    ],
+    "tier": 5,
+    "type": 228,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 1,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Eternal Mantlet",
+   "prng": [
+    616353412,
+    415,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 768,
+   "slot_name": "Special",
+   "slot_pos": 768,
+   "statboosts": [
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "KNOCKBACKRESIST",
+     "stat": 22,
+     "sub": -1,
+     "substr": "",
+     "val": 50
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "ACCEL",
+     "stat": 42,
+     "sub": -1,
+     "substr": "",
+     "val": 40
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "SPEED",
+     "stat": 37,
+     "sub": -1,
+     "substr": "",
+     "val": 40
+    },
+    {
+     "inc": 1,
+     "level": 0,
+     "name": "REFLECT",
+     "stat": 52,
+     "sub": -1,
+     "substr": "",
+     "val": 0
+    }
+   ],
+   "type": 228
+  },
+  "Special Mantlet": {
+   "boost": {
+    "accelBoost": 0,
+    "animSpeedBoost": 0,
+    "armorPierceBoost": 0,
+    "bounceBoost": 0,
+    "cooldownBoost": 0,
+    "critChanceBoost": 0,
+    "critMultBoost": 0,
+    "damageBoost": 0,
+    "extraHitBoost": 0,
+    "itemArmor": 0,
+    "leechBoost": 0,
+    "lifetimeBoost": 0,
+    "moveTimeBoost": 0,
+    "numSubsBoost": 0,
+    "precisionBoost": 0,
+    "radiusBoost": 0,
+    "rangeBoost": 0,
+    "secSubsBoost": 0,
+    "simulBoost": 0,
+    "speedBoost": 0
+   },
+   "cls": "Shield",
+   "desc": {
+    "aaid": "",
+    "altsound": "",
+    "anim": 0,
+    "autoapply": 0,
+    "bounces": 0,
+    "build": 0,
+    "candrop": 1,
+    "cooldown": 0,
+    "currency": 0,
+    "emitsound": "",
+    "hb": [
+     2639,
+     0
+    ],
+    "imagemap": "",
+    "itemclass": 19,
+    "itemclass_name": "SHIELD",
+    "itemsubclass": 0,
+    "jitter": 0,
+    "lootdestroyvid": "",
+    "lootisglobalplayerevent": 0,
+    "lootlifetime": 0,
+    "lootsound": "",
+    "lootvid": "loot-mantlet",
+    "maxheat": 0,
+    "name": "Mantlet",
+    "numsubs": 1,
+    "obj": [
+     {
+      "accel": 40,
+      "angle": 0,
+      "behavior": 0,
+      "chartype": 0,
+      "cooldown": 0,
+      "createsound": "",
+      "damagefxvid": "",
+      "dist": 0,
+      "h": 0,
+      "hb": 2736,
+      "hitpoints": 0,
+      "jitter": 0,
+      "lifetime": 0,
+      "maxdamage": 50,
+      "mindamage": 30,
+      "movetime": 400,
+      "name": "",
+      "radius": 0,
+      "rotate": 0,
+      "soundprefix": "",
+      "speed": 140,
+      "speedjitter": 0,
+      "vid": "",
+      "w": 0
+     }
+    ],
+    "price": 0,
+    "secondarysubs": 0,
+    "simultaneous": 1,
+    "slot": 768,
+    "sound": "",
+    "speed": 0,
+    "statboosts": [
+     {
+      "inc": 1,
+      "level": 0,
+      "name": "ARMOR",
+      "stat": 10,
+      "sub": -1,
+      "substr": "",
+      "val": 2
+     }
+    ],
+    "tier": 0,
+    "type": 11,
+    "unhitcancel": 0,
+    "usableby": [
+     3
+    ]
+   },
+   "flags": {
+    "barbed": 0,
+    "explosive": 0,
+    "incendiary": 0,
+    "penetrating": 0,
+    "reflect": 0,
+    "seeking": 0,
+    "shielded": 0,
+    "trisected": 0
+   },
+   "name": "Mantlet",
+   "prng": [
+    616353412,
+    1866,
+    362436069,
+    521288629
+   ],
+   "runtime": {},
+   "slot": 768,
+   "slot_name": "Special",
+   "slot_pos": 768,
+   "statboosts": [],
+   "type": 11
+  }
+ },
+ "looks": [
+  {
+   "drawmods": {
+    "anchored": [],
+    "imagemap": []
+   },
+   "image_map": "",
+   "k": "look",
+   "prop_drawmods": {
+    "anchored": [],
+    "imagemap": [
+     "sledge5"
+    ]
+   },
+   "t": 1133,
+   "vid": "heavy"
+  },
+  {
+   "drawmods": {
+    "anchored": [],
+    "imagemap": []
+   },
+   "image_map": "",
+   "k": "look",
+   "prop_drawmods": {
+    "anchored": [],
+    "imagemap": [
+     "sledge"
+    ]
+   },
+   "t": 1879,
+   "vid": "heavy"
+  }
+ ],
+ "marks": [],
+ "missile_groups": {
+  "air up": {
+   "accel": [
+    [
+     39,
+     -5
+    ]
+   ],
+   "aims": [
+    -7.31,
+    -7.31
+   ],
+   "life": [
+    1987
+   ],
+   "n": 2,
+   "rel": [
+    [
+     -30.98,
+     -100.56
+    ],
+    [
+     -30.98,
+     -101.62
+    ]
+   ]
+  },
+  "air up+side": {
+   "accel": [
+    [
+     39,
+     -5
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "aims": [
+    -7.31,
+    0.0
+   ],
+   "life": [
+    1988
+   ],
+   "n": 2,
+   "rel": [
+    [
+     -34.07,
+     -100.9
+    ],
+    [
+     -34.07,
+     -101.11
+    ]
+   ]
+  },
+  "ground crouched down": {
+   "accel": [
+    [
+     40,
+     0
+    ]
+   ],
+   "aims": [
+    0.0
+   ],
+   "life": [
+    1988
+   ],
+   "n": 1,
+   "rel": [
+    [
+     -29.98,
+     -73.0
+    ]
+   ]
+  },
+  "ground crouched down+side": {
+   "accel": [
+    [
+     39,
+     5
+    ]
+   ],
+   "aims": [
+    7.31,
+    7.31
+   ],
+   "life": [
+    1987
+   ],
+   "n": 2,
+   "rel": [
+    [
+     -29.98,
+     -73.0
+    ],
+    [
+     -29.98,
+     -73.0
+    ]
+   ]
+  },
+  "ground up": {
+   "accel": [
+    [
+     39,
+     -4
+    ]
+   ],
+   "aims": [
+    -5.86
+   ],
+   "life": [
+    1987
+   ],
+   "n": 1,
+   "rel": [
+    [
+     -9.98,
+     -77.02
+    ]
+   ]
+  }
+ },
+ "missiles": [
+  {
+   "accel_angle_deg": 7.31,
+   "aim_deg_facing_right": 7.31,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx"
+   ],
+   "crouched": 1,
+   "damage": [],
+   "dir": "down+side",
+   "end_offset_lpx": [
+    306.293,
+    39.137
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     306176,
+     55040
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 45,
+   "facing": 6,
+   "fp": 29,
+   "fp_name": "crouch-down",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    1446,
+    "removed"
+   ],
+   "grounded": 1,
+   "id": 3,
+   "input": [
+    "right",
+    "down",
+    "sec"
+   ],
+   "lifetime": 1987,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      507,
+      65,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     13,
+     [
+      1014,
+      130,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     26,
+     [
+      1521,
+      195,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     40,
+     [
+      2067,
+      265,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     52,
+     [
+      2535,
+      325,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     70,
+     [
+      3237,
+      415,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     87,
+     [
+      3900,
+      500,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     99,
+     [
+      4368,
+      560,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     112,
+     [
+      4875,
+      625,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     124,
+     [
+      5343,
+      685,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     136,
+     [
+      5811,
+      745,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     148,
+     [
+      6279,
+      805,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    507,
+    65,
+    39,
+    5,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 1433,
+   "offsetDT": 13,
+   "player_anim": 6,
+   "player_pos_points": [
+    [
+     -30.0,
+     -73.0,
+     0
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -29.98,
+    -73.0
+   ],
+   "t": 3866,
+   "vid": "kyeser"
+  },
+  {
+   "accel_angle_deg": 0.0,
+   "aim_deg_facing_right": 0.0,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx"
+   ],
+   "crouched": 1,
+   "damage": [],
+   "dir": "down",
+   "end_offset_lpx": [
+    306.467,
+    0.0
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     306176,
+     55040
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 0,
+   "facing": 0,
+   "fp": 7,
+   "fp_name": "crouch",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    1431,
+    "removed"
+   ],
+   "grounded": 1,
+   "id": 4,
+   "input": [
+    "down",
+    "sec"
+   ],
+   "lifetime": 1988,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      480,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     14,
+     [
+      1040,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     30,
+     [
+      1680,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     43,
+     [
+      2200,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     55,
+     [
+      2680,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     67,
+     [
+      3160,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     80,
+     [
+      3680,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     92,
+     [
+      4160,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     105,
+     [
+      4680,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     117,
+     [
+      5160,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     130,
+     [
+      5680,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     142,
+     [
+      6160,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    480,
+    0,
+    40,
+    0,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 1418,
+   "offsetDT": 12,
+   "player_anim": 6,
+   "player_pos_points": [
+    [
+     -30.0,
+     -73.0,
+     0
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -29.98,
+    -73.0
+   ],
+   "t": 5207,
+   "vid": "kyeser"
+  },
+  {
+   "accel_angle_deg": 7.31,
+   "aim_deg_facing_right": 7.31,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx"
+   ],
+   "crouched": 1,
+   "damage": [],
+   "dir": "down+side",
+   "end_offset_lpx": [
+    306.295,
+    39.146
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     306176,
+     55040
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 45,
+   "facing": 6,
+   "fp": 29,
+   "fp_name": "crouch-down",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    1445,
+    "removed"
+   ],
+   "grounded": 1,
+   "id": 6,
+   "input": [
+    "right",
+    "down",
+    "sec"
+   ],
+   "lifetime": 1987,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      507,
+      65,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     13,
+     [
+      1014,
+      130,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     25,
+     [
+      1482,
+      190,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     37,
+     [
+      1950,
+      250,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     51,
+     [
+      2496,
+      320,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     63,
+     [
+      2964,
+      380,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     75,
+     [
+      3432,
+      440,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     87,
+     [
+      3900,
+      500,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     100,
+     [
+      4407,
+      565,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     113,
+     [
+      4914,
+      630,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     126,
+     [
+      5421,
+      695,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     139,
+     [
+      5928,
+      760,
+      39,
+      5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    507,
+    65,
+    39,
+    5,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 1433,
+   "offsetDT": 13,
+   "player_anim": 6,
+   "player_pos_points": [
+    [
+     -30.0,
+     -73.0,
+     0
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -29.98,
+    -73.0
+   ],
+   "t": 6625,
+   "vid": "kyeser"
+  },
+  {
+   "accel_angle_deg": -5.86,
+   "aim_deg_facing_right": -5.86,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx",
+    "LaunchedRocket kyeser"
+   ],
+   "crouched": 0,
+   "damage": [],
+   "dir": "up",
+   "end_offset_lpx": [
+    294.896,
+    -31.264
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     311296,
+     54016
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 315,
+   "facing": 355,
+   "fp": 15,
+   "fp_name": "stand-up",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    1416,
+    "removed"
+   ],
+   "grounded": 1,
+   "id": 9,
+   "input": [
+    "up",
+    "sec"
+   ],
+   "lifetime": 1987,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      507,
+      -52,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     12,
+     [
+      975,
+      -100,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     25,
+     [
+      1482,
+      -152,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     38,
+     [
+      1989,
+      -204,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     51,
+     [
+      2496,
+      -256,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     65,
+     [
+      3042,
+      -312,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     78,
+     [
+      3549,
+      -364,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     92,
+     [
+      4095,
+      -420,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     105,
+     [
+      4602,
+      -472,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     119,
+     [
+      5148,
+      -528,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     133,
+     [
+      5694,
+      -584,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     148,
+     [
+      6279,
+      -644,
+      39,
+      -4,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    507,
+    -52,
+    39,
+    -4,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 1403,
+   "offsetDT": 13,
+   "player_anim": 5,
+   "player_pos_points": [
+    [
+     -10.0,
+     -77.0,
+     1
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -9.98,
+    -77.02
+   ],
+   "t": 9295,
+   "vid": "kyeser"
+  },
+  {
+   "accel_angle_deg": -7.31,
+   "aim_deg_facing_right": -7.31,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx"
+   ],
+   "crouched": 0,
+   "damage": [],
+   "dir": "up",
+   "end_offset_lpx": [
+    126.578,
+    -16.748
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     305920,
+     35861
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 315,
+   "facing": 354,
+   "fp": 14,
+   "fp_name": "fly_vert-up",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    923,
+    "removed"
+   ],
+   "grounded": 0,
+   "id": 11,
+   "input": [
+    "up",
+    "jump",
+    "sec"
+   ],
+   "lifetime": 1987,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      507,
+      -65,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     12,
+     [
+      975,
+      -125,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     26,
+     [
+      1521,
+      -195,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     38,
+     [
+      1989,
+      -255,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     50,
+     [
+      2457,
+      -315,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     63,
+     [
+      2964,
+      -380,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     76,
+     [
+      3471,
+      -445,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     88,
+     [
+      3939,
+      -505,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     100,
+     [
+      4407,
+      -565,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     113,
+     [
+      4914,
+      -630,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     125,
+     [
+      5382,
+      -690,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     137,
+     [
+      5850,
+      -750,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    507,
+    -65,
+    39,
+    -5,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 911,
+   "offsetDT": 13,
+   "player_anim": 4,
+   "player_pos_points": [
+    [
+     -31.0,
+     -108.0,
+     0
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -30.98,
+    -100.56
+   ],
+   "t": 10762,
+   "vid": "kyeser"
+  },
+  {
+   "accel_angle_deg": -7.31,
+   "aim_deg_facing_right": -7.31,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx"
+   ],
+   "crouched": 0,
+   "damage": [],
+   "dir": "up",
+   "end_offset_lpx": [
+    1.387,
+    -0.229
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     305920,
+     27272
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 315,
+   "facing": 354,
+   "fp": 14,
+   "fp_name": "fly_vert-up",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    98,
+    "removed"
+   ],
+   "grounded": 0,
+   "id": 13,
+   "input": [
+    "up",
+    "jump",
+    "sec"
+   ],
+   "lifetime": 1987,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      507,
+      -65,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     12,
+     [
+      975,
+      -125,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     24,
+     [
+      1443,
+      -185,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     36,
+     [
+      1911,
+      -245,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     49,
+     [
+      2418,
+      -310,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     61,
+     [
+      2886,
+      -370,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     74,
+     [
+      3393,
+      -435,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     86,
+     [
+      3861,
+      -495,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    507,
+    -65,
+    39,
+    -5,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 86,
+   "offsetDT": 13,
+   "player_anim": 4,
+   "player_pos_points": [
+    [
+     -31.0,
+     -108.0,
+     0
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -30.98,
+    -101.62
+   ],
+   "t": 12020,
+   "vid": "kyeser"
+  },
+  {
+   "accel_angle_deg": -7.31,
+   "aim_deg_facing_right": -7.31,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx"
+   ],
+   "crouched": 0,
+   "damage": [],
+   "dir": "up+side",
+   "end_offset_lpx": [
+    159.084,
+    -20.979
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     349150,
+     37968
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 315,
+   "facing": 354,
+   "fp": 14,
+   "fp_name": "fly_vert-up",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    1036,
+    "removed"
+   ],
+   "grounded": 0,
+   "id": 15,
+   "input": [
+    "right",
+    "up",
+    "jump",
+    "sec"
+   ],
+   "lifetime": 1988,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      468,
+      -60,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     12,
+     [
+      936,
+      -120,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     24,
+     [
+      1404,
+      -180,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     36,
+     [
+      1872,
+      -240,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     50,
+     [
+      2418,
+      -310,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     63,
+     [
+      2925,
+      -375,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     75,
+     [
+      3393,
+      -435,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     86,
+     [
+      3822,
+      -490,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     98,
+     [
+      4290,
+      -550,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     111,
+     [
+      4797,
+      -615,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     125,
+     [
+      5343,
+      -685,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     137,
+     [
+      5811,
+      -745,
+      39,
+      -5,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    468,
+    -60,
+    39,
+    -5,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 1024,
+   "offsetDT": 12,
+   "player_anim": 4,
+   "player_pos_points": [
+    [
+     -31.0,
+     -108.0,
+     0
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -34.07,
+    -100.9
+   ],
+   "t": 14363,
+   "vid": "kyeser"
+  },
+  {
+   "accel_angle_deg": 0.0,
+   "aim_deg_facing_right": 0.0,
+   "blocktype": 4,
+   "bursts": [
+    "Explosion kyeserx"
+   ],
+   "crouched": 0,
+   "damage": [],
+   "dir": "up+side",
+   "end_offset_lpx": [
+    187.072,
+    0.0
+   ],
+   "extra": {
+    "accel": 40,
+    "desc": "Kyeser",
+    "lastC": [
+     367300,
+     36012
+    ],
+    "secsubs": 0,
+    "seeking": 0,
+    "sinceSeek": 0,
+    "trisected": 0,
+    "xdmg": [
+     4000,
+     4001,
+     0,
+     140,
+     0
+    ]
+   },
+   "face": 315,
+   "facing": 0,
+   "fp": 14,
+   "fp_name": "fly_vert-up",
+   "gen": [
+    3000,
+    2001,
+    0,
+    140,
+    0
+   ],
+   "gone": [
+    1109,
+    "removed"
+   ],
+   "grounded": 0,
+   "id": 17,
+   "input": [
+    "right",
+    "up",
+    "jump",
+    "sec"
+   ],
+   "lifetime": 1988,
+   "max_speed_lpxs": 0.0,
+   "move_changes": [
+    [
+     0,
+     [
+      480,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     12,
+     [
+      960,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     23,
+     [
+      1400,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     35,
+     [
+      1880,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     48,
+     [
+      2400,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     62,
+     [
+      2960,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     74,
+     [
+      3440,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     88,
+     [
+      4000,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     101,
+     [
+      4520,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     114,
+     [
+      5040,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     127,
+     [
+      5560,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ],
+    [
+     139,
+     [
+      6040,
+      0,
+      40,
+      0,
+      -50000,
+      -50000,
+      50000,
+      50000,
+      15
+     ]
+    ]
+   ],
+   "move_vel_first_reading": [
+    480,
+    0,
+    40,
+    0,
+    -50000,
+    -50000,
+    50000,
+    50000,
+    15
+   ],
+   "movetrail": "msmoke",
+   "observed_ms": 1097,
+   "offsetDT": 12,
+   "player_anim": 4,
+   "player_pos_points": [
+    [
+     -31.0,
+     -108.0,
+     0
+    ]
+   ],
+   "removetype": 7,
+   "size_cpx": [
+    20.0,
+    20.0
+   ],
+   "spawn_rel_cpx": [
+    -34.07,
+    -101.11
+   ],
+   "t": 15957,
+   "vid": "kyeser"
+  }
+ ],
+ "movement": {
+  "jump_launch_vy": [
+   [
+    -46412,
+    1
+   ],
+   [
+    -42574,
+    1
+   ],
+   [
+    -42488,
+    1
+   ],
+   [
+    -42402,
+    3
+   ],
+   [
+    -42316,
+    1
+   ]
+  ],
+  "walk_lpxs": [
+   [
+    128.91,
+    11
+   ]
+  ],
+  "walk_vx_units": [
+   [
+    16896,
+    11
+   ]
+  ]
+ },
+ "notes": [],
+ "pages": [],
+ "plugin": "ironclad_capture",
+ "recorded_by": "1.0.0",
+ "rig": {
+  "anim_map": [
+   [
+    0,
+    "base",
+    [
+     [
+      1,
+      "air",
+      [
+       1
+      ]
+     ],
+     [
+      3,
+      "fly_vert",
+      [
+       4
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       5
+      ]
+     ],
+     [
+      5,
+      "walk",
+      [
+       8
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       6
+      ]
+     ]
+    ]
+   ],
+   [
+    1,
+    "hit",
+    [
+     [
+      1,
+      "air",
+      [
+       15
+      ]
+     ]
+    ]
+   ],
+   [
+    62,
+    "destroy_hitpoints",
+    [
+     [
+      1,
+      "air",
+      [
+       16
+      ]
+     ]
+    ]
+   ],
+   [
+    69,
+    "special",
+    [
+     [
+      1,
+      "air",
+      [
+       18
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       19
+      ]
+     ]
+    ]
+   ],
+   [
+    79,
+    "specialstart",
+    [
+     [
+      1,
+      "air",
+      [
+       17
+      ]
+     ]
+    ]
+   ],
+   [
+    80,
+    "specialend",
+    [
+     [
+      1,
+      "air",
+      [
+       22
+      ]
+     ]
+    ]
+   ],
+   [
+    81,
+    "specialhit",
+    [
+     [
+      1,
+      "air",
+      [
+       21
+      ]
+     ]
+    ]
+   ],
+   [
+    82,
+    "slot",
+    [
+     [
+      1,
+      "air",
+      [
+       0
+      ]
+     ]
+    ]
+   ],
+   [
+    258276175,
+    258276175,
+    [
+     [
+      1,
+      "air",
+      [
+       7
+      ]
+     ]
+    ]
+   ],
+   [
+    307630280,
+    307630280,
+    [
+     [
+      1,
+      "air",
+      [
+       3
+      ]
+     ]
+    ]
+   ],
+   [
+    319502482,
+    319502482,
+    [
+     [
+      1,
+      "air",
+      [
+       53
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       56
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       58
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       54
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       57
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       55
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       59
+      ]
+     ]
+    ]
+   ],
+   [
+    1393164345,
+    1393164345,
+    [
+     [
+      1,
+      "air",
+      [
+       39
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       42
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       44
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       40
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       43
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       41
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       45
+      ]
+     ]
+    ]
+   ],
+   [
+    1795914146,
+    1795914146,
+    [
+     [
+      1,
+      "air",
+      [
+       37
+      ]
+     ]
+    ]
+   ],
+   [
+    1840265570,
+    1840265570,
+    [
+     [
+      1,
+      "air",
+      [
+       38
+      ]
+     ]
+    ]
+   ],
+   [
+    2092255249,
+    2092255249,
+    [
+     [
+      1,
+      "air",
+      [
+       23
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       26
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       28
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       24
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       27
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       25
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       29
+      ]
+     ]
+    ]
+   ],
+   [
+    2222464362,
+    2222464362,
+    [
+     [
+      1,
+      "air",
+      [
+       20
+      ]
+     ]
+    ]
+   ],
+   [
+    2330174414,
+    2330174414,
+    [
+     [
+      1,
+      "air",
+      [
+       46
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       49
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       51
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       47
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       50
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       48
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       52
+      ]
+     ]
+    ]
+   ],
+   [
+    2474763531,
+    2474763531,
+    [
+     [
+      1,
+      "air",
+      [
+       30
+      ]
+     ],
+     [
+      4,
+      "stand",
+      [
+       33
+      ]
+     ],
+     [
+      7,
+      "crouch",
+      [
+       35
+      ]
+     ],
+     [
+      12,
+      "air-up",
+      [
+       31
+      ]
+     ],
+     [
+      15,
+      "stand-up",
+      [
+       34
+      ]
+     ],
+     [
+      23,
+      "air-down",
+      [
+       32
+      ]
+     ],
+     [
+      29,
+      "crouch-down",
+      [
+       36
+      ]
+     ]
+    ]
+   ]
+  ],
+  "anims": [
+   [
+    0,
+    82,
+    "slot",
+    1,
+    "air",
+    1584,
+    0,
+    0,
+    0,
+    {}
+   ],
+   [
+    1,
+    0,
+    "base",
+    1,
+    "air",
+    66,
+    1,
+    0,
+    0,
+    {
+     "anchor_back": 1,
+     "anchor_head": 1,
+     "aura": 1,
+     "pos": 1
+    }
+   ],
+   [
+    2,
+    0,
+    "base",
+    1,
+    "air",
+    198,
+    3,
+    0,
+    0,
+    {
+     "anchor_back": 1,
+     "anchor_head": 3,
+     "aura": 3,
+     "pos": 3
+    }
+   ],
+   [
+    3,
+    307630280,
+    307630280,
+    1,
+    "air",
+    396,
+    0,
+    0,
+    0,
+    {
+     "aura": 6
+    }
+   ],
+   [
+    4,
+    0,
+    "base",
+    3,
+    "fly_vert",
+    66,
+    1,
+    0,
+    0,
+    {
+     "anchor_back": 1,
+     "anchor_head": 1,
+     "aura": 1,
+     "pos": 1
+    }
+   ],
+   [
+    5,
+    0,
+    "base",
+    4,
+    "stand",
+    1584,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 13,
+     "anchor_head": 13,
+     "aura": 13,
+     "pos": 13
+    }
+   ],
+   [
+    6,
+    0,
+    "base",
+    7,
+    "crouch",
+    1584,
+    24,
+    0,
+    24,
+    {
+     "anchor_back": 24,
+     "anchor_head": 1,
+     "aura": 24,
+     "pos": 24
+    }
+   ],
+   [
+    7,
+    258276175,
+    258276175,
+    1,
+    "air",
+    1584,
+    3,
+    0,
+    2,
+    {
+     "anchor_back": 3,
+     "anchor_head": 3,
+     "aura": 3,
+     "pos": 3
+    }
+   ],
+   [
+    8,
+    0,
+    "base",
+    5,
+    "walk",
+    792,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "pos": 6
+    }
+   ],
+   [
+    9,
+    0,
+    "base",
+    7,
+    "crouch",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    10,
+    0,
+    "base",
+    29,
+    "crouch-down",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    11,
+    0,
+    "base",
+    7,
+    "crouch",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    12,
+    0,
+    "base",
+    29,
+    "crouch-down",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 4,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    13,
+    0,
+    "base",
+    7,
+    "crouch",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 3,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    14,
+    0,
+    "base",
+    29,
+    "crouch-down",
+    264,
+    4,
+    0,
+    1,
+    {
+     "anchor_back": 4,
+     "anchor_head": 3,
+     "aura": 4,
+     "pos": 4
+    }
+   ],
+   [
+    15,
+    1,
+    "hit",
+    1,
+    "air",
+    594,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9
+    }
+   ],
+   [
+    16,
+    62,
+    "destroy_hitpoints",
+    1,
+    "air",
+    990,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 5
+    }
+   ],
+   [
+    17,
+    79,
+    "specialstart",
+    1,
+    "air",
+    726,
+    0,
+    7,
+    7,
+    {
+     "anchor_back": 11,
+     "anchor_head": 11,
+     "aura": 11,
+     "pos": 11
+    }
+   ],
+   [
+    18,
+    69,
+    "special",
+    1,
+    "air",
+    396,
+    0,
+    6,
+    6,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "pos": 6
+    }
+   ],
+   [
+    19,
+    69,
+    "special",
+    4,
+    "stand",
+    396,
+    0,
+    6,
+    6,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "pos": 6
+    }
+   ],
+   [
+    20,
+    2222464362,
+    2222464362,
+    1,
+    "air",
+    1980,
+    0,
+    26,
+    26,
+    {
+     "anchor_head": 26,
+     "aura": 26,
+     "pos": 26
+    }
+   ],
+   [
+    21,
+    81,
+    "specialhit",
+    1,
+    "air",
+    1980,
+    0,
+    0,
+    30,
+    {
+     "anchor_back": 30,
+     "anchor_head": 30,
+     "aura": 30,
+     "pos": 30
+    }
+   ],
+   [
+    22,
+    80,
+    "specialend",
+    1,
+    "air",
+    462,
+    0,
+    0,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    23,
+    2092255249,
+    2092255249,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "pos": 8
+    }
+   ],
+   [
+    24,
+    2092255249,
+    2092255249,
+    12,
+    "air-up",
+    594,
+    7,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    25,
+    2092255249,
+    2092255249,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    26,
+    2092255249,
+    2092255249,
+    4,
+    "stand",
+    594,
+    9,
+    3,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    27,
+    2092255249,
+    2092255249,
+    15,
+    "stand-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    28,
+    2092255249,
+    2092255249,
+    7,
+    "crouch",
+    462,
+    7,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    29,
+    2092255249,
+    2092255249,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    30,
+    2474763531,
+    2474763531,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "pos": 8
+    }
+   ],
+   [
+    31,
+    2474763531,
+    2474763531,
+    12,
+    "air-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    32,
+    2474763531,
+    2474763531,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    33,
+    2474763531,
+    2474763531,
+    4,
+    "stand",
+    594,
+    9,
+    3,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    34,
+    2474763531,
+    2474763531,
+    15,
+    "stand-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    35,
+    2474763531,
+    2474763531,
+    7,
+    "crouch",
+    462,
+    7,
+    5,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    36,
+    2474763531,
+    2474763531,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    37,
+    1795914146,
+    1795914146,
+    1,
+    "air",
+    264,
+    0,
+    3,
+    0,
+    {
+     "emit": 1
+    }
+   ],
+   [
+    38,
+    1840265570,
+    1840265570,
+    1,
+    "air",
+    594,
+    0,
+    0,
+    0,
+    {}
+   ],
+   [
+    39,
+    1393164345,
+    1393164345,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "emit": 1,
+     "pos": 8
+    }
+   ],
+   [
+    40,
+    1393164345,
+    1393164345,
+    12,
+    "air-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    41,
+    1393164345,
+    1393164345,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    42,
+    1393164345,
+    1393164345,
+    4,
+    "stand",
+    594,
+    9,
+    5,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    43,
+    1393164345,
+    1393164345,
+    15,
+    "stand-up",
+    594,
+    0,
+    5,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    44,
+    1393164345,
+    1393164345,
+    7,
+    "crouch",
+    462,
+    7,
+    5,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    45,
+    1393164345,
+    1393164345,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    46,
+    2330174414,
+    2330174414,
+    1,
+    "air",
+    594,
+    8,
+    4,
+    0,
+    {
+     "anchor_back": 8,
+     "anchor_head": 8,
+     "aura": 8,
+     "emit": 1,
+     "pos": 8
+    }
+   ],
+   [
+    47,
+    2330174414,
+    2330174414,
+    12,
+    "air-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    48,
+    2330174414,
+    2330174414,
+    23,
+    "air-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    49,
+    2330174414,
+    2330174414,
+    4,
+    "stand",
+    594,
+    9,
+    3,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "emit": 1,
+     "pos": 9
+    }
+   ],
+   [
+    50,
+    2330174414,
+    2330174414,
+    15,
+    "stand-up",
+    594,
+    0,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    51,
+    2330174414,
+    2330174414,
+    7,
+    "crouch",
+    462,
+    7,
+    4,
+    0,
+    {
+     "anchor_back": 7,
+     "anchor_head": 7,
+     "aura": 7,
+     "pos": 7
+    }
+   ],
+   [
+    52,
+    2330174414,
+    2330174414,
+    29,
+    "crouch-down",
+    594,
+    9,
+    4,
+    0,
+    {
+     "anchor_back": 9,
+     "anchor_head": 9,
+     "aura": 9,
+     "pos": 9
+    }
+   ],
+   [
+    53,
+    319502482,
+    319502482,
+    1,
+    "air",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    54,
+    319502482,
+    319502482,
+    12,
+    "air-up",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 2,
+     "pos": 6
+    }
+   ],
+   [
+    55,
+    319502482,
+    319502482,
+    23,
+    "air-down",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    56,
+    319502482,
+    319502482,
+    4,
+    "stand",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    57,
+    319502482,
+    319502482,
+    15,
+    "stand-up",
+    396,
+    0,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 2,
+     "pos": 6
+    }
+   ],
+   [
+    58,
+    319502482,
+    319502482,
+    7,
+    "crouch",
+    396,
+    6,
+    4,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ],
+   [
+    59,
+    319502482,
+    319502482,
+    29,
+    "crouch-down",
+    396,
+    6,
+    3,
+    0,
+    {
+     "anchor_back": 6,
+     "anchor_head": 6,
+     "aura": 6,
+     "emit": 1,
+     "pos": 6
+    }
+   ]
+  ],
+  "anims_fields": [
+   "index",
+   "ganim",
+   "ganim name",
+   "fp",
+   "fp name",
+   "len ms",
+   "vul boxes",
+   "hit boxes",
+   "shield boxes",
+   "points"
+  ],
+  "base_by_pose": {
+   "air": [
+    1,
+    "lists"
+   ],
+   "air-down": [
+    1,
+    "lists"
+   ],
+   "air-up": [
+    1,
+    "lists"
+   ],
+   "crouch": [
+    6,
+    "lists"
+   ],
+   "crouch-down": [
+    6,
+    "lists"
+   ],
+   "crouch-up": [
+    6,
+    "lists"
+   ],
+   "fly_vert": [
+    4,
+    "lists"
+   ],
+   "stand": [
+    5,
+    "lists"
+   ],
+   "stand-down": [
+    5,
+    "lists"
+   ],
+   "stand-up": [
+    5,
+    "lists"
+   ],
+   "walk": [
+    8,
+    "lists"
+   ]
+  },
+  "shield_boxes": 1,
+  "trans_map": [
+   [
+    1,
+    "air",
+    [
+     [
+      3,
+      "fly_vert",
+      2
+     ]
+    ]
+   ],
+   [
+    7,
+    "crouch",
+    [
+     [
+      4,
+      "stand",
+      9
+     ],
+     [
+      5,
+      "walk",
+      11
+     ],
+     [
+      7,
+      "crouch",
+      13
+     ]
+    ]
+   ],
+   [
+    29,
+    "crouch-down",
+    [
+     [
+      4,
+      "stand",
+      10
+     ],
+     [
+      5,
+      "walk",
+      12
+     ],
+     [
+      7,
+      "crouch",
+      14
+     ]
+    ]
+   ]
+  ],
+  "vid": "heavy"
+ },
+ "schema": 1,
+ "shell": {
+  "accel": {
+   "air": 65535,
+   "gravity": 86,
+   "instant_walk_decel": 1,
+   "walk": 65535
+  },
+  "armor_prop": 0,
+  "changes": 2,
+  "cls": "Ironclad",
+  "desc": {
+   "airaccel": 65535,
+   "auravid": "auraironclad",
+   "canhome": 1,
+   "climbspeed": 30,
+   "deathsound": "pc.ironclad.death",
+   "h": 84,
+   "hasbodyslot": 1,
+   "hasmobslot": 1,
+   "hasspecialslot": 1,
+   "hb": 973078591,
+   "hitsound": "pc.ironclad.hit",
+   "jumpsound": "pc.ironclad.jump",
+   "lockfacingincrouch": 1,
+   "portraitvid": "ui.portironclad",
+   "startingitems": [
+    "Sledge",
+    "Kyeser",
+    "Mantlet"
+   ],
+   "type": 3,
+   "usecharstats": 1,
+   "vid": "heavy",
+   "w": 60,
+   "walkaccel": 65535
+  },
+  "desc_size_cpx": [
+   60,
+   84
+  ],
+  "hp": [
+   100,
+   100
+  ],
+  "image_map": "",
+  "knockbackResist": 0,
+  "maxAirDashes": 1,
+  "maxAirJumps": 0,
+  "maxAirMobility": 1,
+  "size_lpx": [
+   30.0,
+   42.0
+  ],
+  "size_mp": [
+   15360,
+   21504
+  ],
+  "statvals": {
+   "armor": [
+    0,
+    2
+   ],
+   "critChance": [
+    0,
+    0
+   ],
+   "critMult": [
+    140,
+    0
+   ],
+   "damageBonus": [
+    0,
+    0
+   ],
+   "jumpSpeed": [
+    170,
+    0
+   ],
+   "maxAmmo": [
+    4,
+    0
+   ],
+   "maxHitpoints": [
+    100,
+    0
+   ],
+   "walkSpeed": [
+    66,
+    0
+   ]
+  },
+  "tables": {
+   "armor": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30
+   ],
+   "critchance": [
+    0,
+    75,
+    150,
+    225,
+    300,
+    375
+   ],
+   "critmult": [
+    140,
+    180,
+    220,
+    260,
+    300,
+    340
+   ],
+   "damagebonus": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "impslots": [
+    0,
+    1
+   ],
+   "invslots": [
+    8
+   ],
+   "jumpspeed": [
+    170,
+    174,
+    178,
+    182,
+    186,
+    190
+   ],
+   "mainslots": [
+    1
+   ],
+   "maxammo": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "maxhitpoints": [
+    100,
+    110,
+    120,
+    130,
+    140,
+    150
+   ],
+   "secslots": [
+    1
+   ],
+   "walkspeed": [
+    66,
+    70,
+    74,
+    78,
+    82,
+    86
+   ]
+  },
+  "vid": "heavy"
+ },
+ "shield": {
+  "by_removetype": {},
+  "crouch_fps": {
+   "crouch": 258,
+   "crouch-down": 133
+  },
+  "crouch_frames": 391,
+  "crouch_moving_frames": 0,
+  "enemy_shots_gone_near": 0,
+  "examples": [],
+  "gone_in_shield": 0,
+  "gone_in_shield_but_hp_lost": 0,
+  "shield_by_anim": {
+   "6 fp crouch": {
+    "boxes": [
+     [
+      6,
+      1,
+      1,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      1,
+      1,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      1,
+      1,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      2,
+      2,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      2,
+      2,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      2,
+      2,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      9,
+      9,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      9,
+      9,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      9,
+      9,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      13,
+      13,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      13,
+      13,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      13,
+      13,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      14,
+      14,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      14,
+      14,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      14,
+      14,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      21,
+      21,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      21,
+      21,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      21,
+      21,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      25,
+      25,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      25,
+      25,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      25,
+      25,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      27,
+      27,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      27,
+      27,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      27,
+      27,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      34,
+      34,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      34,
+      34,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      34,
+      34,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      38,
+      38,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      38,
+      38,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      38,
+      38,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      39,
+      39,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      39,
+      39,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      39,
+      39,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      49,
+      49,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      49,
+      49,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      49,
+      49,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      51,
+      51,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      51,
+      51,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      51,
+      51,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      63,
+      63,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      63,
+      63,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      63,
+      63,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      64,
+      64,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      64,
+      64,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      64,
+      64,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      76,
+      76,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      76,
+      76,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      76,
+      76,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      77,
+      77,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      77,
+      77,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      77,
+      77,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      88,
+      88,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      88,
+      88,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      88,
+      88,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      100,
+      100,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      100,
+      100,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      100,
+      100,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      101,
+      101,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      101,
+      101,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      101,
+      101,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ]
+    ],
+    "frames": 231
+   },
+   "6 fp crouch-down": {
+    "boxes": [
+     [
+      6,
+      48,
+      48,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      48,
+      48,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      48,
+      48,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      60,
+      60,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      60,
+      60,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      60,
+      60,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      72,
+      72,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      72,
+      72,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      72,
+      72,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      85,
+      85,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      85,
+      85,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      85,
+      85,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      98,
+      98,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      98,
+      98,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      98,
+      98,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      110,
+      110,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      110,
+      110,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      110,
+      110,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      122,
+      122,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      122,
+      122,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      122,
+      122,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      134,
+      134,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      134,
+      134,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      134,
+      134,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      147,
+      147,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      147,
+      147,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      147,
+      147,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      160,
+      160,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      160,
+      160,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      160,
+      160,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      161,
+      161,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      161,
+      161,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      161,
+      161,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      172,
+      172,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      172,
+      172,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      172,
+      172,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      175,
+      175,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      175,
+      175,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      175,
+      175,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      185,
+      185,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      185,
+      185,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      185,
+      185,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      188,
+      188,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      188,
+      188,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      188,
+      188,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      198,
+      198,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      198,
+      198,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      198,
+      198,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      201,
+      201,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      201,
+      201,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      201,
+      201,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      210,
+      210,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      210,
+      210,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      210,
+      210,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      213,
+      213,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      213,
+      213,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      213,
+      213,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      6,
+      222,
+      222,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      6,
+      222,
+      222,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      6,
+      222,
+      222,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ]
+    ],
+    "frames": 133
+   },
+   "9 fp crouch": {
+    "boxes": [
+     [
+      9,
+      199,
+      199,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      9,
+      199,
+      199,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      9,
+      199,
+      199,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      9,
+      213,
+      213,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      9,
+      213,
+      213,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      9,
+      213,
+      213,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      9,
+      226,
+      226,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      9,
+      226,
+      226,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      9,
+      226,
+      226,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      9,
+      238,
+      238,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      9,
+      238,
+      238,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      9,
+      238,
+      238,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ],
+     [
+      9,
+      251,
+      251,
+      [
+       -23.0,
+       -66.0,
+       66.0,
+       67.0
+      ]
+     ],
+     [
+      9,
+      251,
+      251,
+      [
+       9.0,
+       -90.0,
+       66.0,
+       99.0
+      ]
+     ],
+     [
+      9,
+      251,
+      251,
+      [
+       39.0,
+       -130.0,
+       36.0,
+       41.0
+      ]
+     ]
+    ],
+    "frames": 5
+   }
+  },
+  "shield_destroys": []
+ },
+ "spawn_classes": {
+  "Explosion kyeserx": 8,
+  "LaunchedRocket kyeser": 8
+ },
+ "swing_groups": {
+  "air anim 24 (air-up) up+side": {
+   "damage": [],
+   "durs": [
+    580
+   ],
+   "faces": [
+    0,
+    315
+   ],
+   "hit_boxes": [
+    [
+     24,
+     143,
+     143,
+     [
+      -12.0,
+      -125.0,
+      119.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     143,
+     143,
+     [
+      3.0,
+      -158.0,
+      62.0,
+      21.0
+     ]
+    ],
+    [
+     24,
+     143,
+     143,
+     [
+      23.0,
+      -184.0,
+      73.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     143,
+     143,
+     [
+      34.0,
+      -208.0,
+      42.0,
+      79.0
+     ]
+    ],
+    [
+     24,
+     156,
+     156,
+     [
+      -12.0,
+      -125.0,
+      119.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     156,
+     156,
+     [
+      3.0,
+      -158.0,
+      62.0,
+      21.0
+     ]
+    ],
+    [
+     24,
+     156,
+     156,
+     [
+      23.0,
+      -184.0,
+      73.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     156,
+     156,
+     [
+      34.0,
+      -208.0,
+      42.0,
+      79.0
+     ]
+    ],
+    [
+     24,
+     168,
+     168,
+     [
+      -12.0,
+      -125.0,
+      119.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     168,
+     168,
+     [
+      3.0,
+      -158.0,
+      62.0,
+      21.0
+     ]
+    ],
+    [
+     24,
+     168,
+     168,
+     [
+      23.0,
+      -184.0,
+      73.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     168,
+     168,
+     [
+      34.0,
+      -208.0,
+      42.0,
+      79.0
+     ]
+    ],
+    [
+     24,
+     180,
+     180,
+     [
+      -12.0,
+      -125.0,
+      119.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     180,
+     180,
+     [
+      3.0,
+      -158.0,
+      62.0,
+      21.0
+     ]
+    ],
+    [
+     24,
+     180,
+     180,
+     [
+      23.0,
+      -184.0,
+      73.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     180,
+     180,
+     [
+      34.0,
+      -208.0,
+      42.0,
+      79.0
+     ]
+    ],
+    [
+     24,
+     192,
+     192,
+     [
+      -12.0,
+      -125.0,
+      119.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     192,
+     192,
+     [
+      3.0,
+      -158.0,
+      62.0,
+      21.0
+     ]
+    ],
+    [
+     24,
+     192,
+     192,
+     [
+      23.0,
+      -184.0,
+      73.0,
+      61.0
+     ]
+    ],
+    [
+     24,
+     192,
+     192,
+     [
+      34.0,
+      -208.0,
+      42.0,
+      79.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      -158.0,
+      -170.0,
+      133.0,
+      123.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      -151.0,
+      -70.0,
+      57.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      -142.0,
+      -46.0,
+      42.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      -141.0,
+      -203.0,
+      66.0,
+      46.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      -121.0,
+      -235.0,
+      54.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      -93.0,
+      -255.0,
+      116.0,
+      140.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      2.0,
+      -238.0,
+      51.0,
+      74.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      15.0,
+      -206.0,
+      66.0,
+      91.0
+     ]
+    ],
+    [
+     24,
+     204,
+     204,
+     [
+      43.0,
+      -159.0,
+      53.0,
+      54.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      -158.0,
+      -170.0,
+      133.0,
+      123.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      -151.0,
+      -70.0,
+      57.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      -142.0,
+      -46.0,
+      42.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      -141.0,
+      -203.0,
+      66.0,
+      46.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      -121.0,
+      -235.0,
+      54.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      -93.0,
+      -255.0,
+      116.0,
+      140.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      2.0,
+      -238.0,
+      51.0,
+      74.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      15.0,
+      -206.0,
+      66.0,
+      91.0
+     ]
+    ],
+    [
+     24,
+     217,
+     217,
+     [
+      43.0,
+      -159.0,
+      53.0,
+      54.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      -158.0,
+      -170.0,
+      133.0,
+      123.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      -151.0,
+      -70.0,
+      57.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      -142.0,
+      -46.0,
+      42.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      -141.0,
+      -203.0,
+      66.0,
+      46.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      -121.0,
+      -235.0,
+      54.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      -93.0,
+      -255.0,
+      116.0,
+      140.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      2.0,
+      -238.0,
+      51.0,
+      74.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      15.0,
+      -206.0,
+      66.0,
+      91.0
+     ]
+    ],
+    [
+     24,
+     230,
+     230,
+     [
+      43.0,
+      -159.0,
+      53.0,
+      54.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      -158.0,
+      -170.0,
+      133.0,
+      123.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      -151.0,
+      -70.0,
+      57.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      -142.0,
+      -46.0,
+      42.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      -141.0,
+      -203.0,
+      66.0,
+      46.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      -121.0,
+      -235.0,
+      54.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      -93.0,
+      -255.0,
+      116.0,
+      140.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      2.0,
+      -238.0,
+      51.0,
+      74.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      15.0,
+      -206.0,
+      66.0,
+      91.0
+     ]
+    ],
+    [
+     24,
+     244,
+     244,
+     [
+      43.0,
+      -159.0,
+      53.0,
+      54.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      -158.0,
+      -170.0,
+      133.0,
+      123.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      -151.0,
+      -70.0,
+      57.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      -142.0,
+      -46.0,
+      42.0,
+      53.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      -141.0,
+      -203.0,
+      66.0,
+      46.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      -121.0,
+      -235.0,
+      54.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      -93.0,
+      -255.0,
+      116.0,
+      140.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      2.0,
+      -238.0,
+      51.0,
+      74.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      15.0,
+      -206.0,
+      66.0,
+      91.0
+     ]
+    ],
+    [
+     24,
+     256,
+     256,
+     [
+      43.0,
+      -159.0,
+      53.0,
+      54.0
+     ]
+    ],
+    [
+     24,
+     270,
+     270,
+     [
+      -161.0,
+      -109.0,
+      117.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     270,
+     270,
+     [
+      -153.0,
+      -65.0,
+      118.0,
+      56.0
+     ]
+    ],
+    [
+     24,
+     270,
+     270,
+     [
+      -140.0,
+      -21.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     24,
+     283,
+     283,
+     [
+      -161.0,
+      -109.0,
+      117.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     283,
+     283,
+     [
+      -153.0,
+      -65.0,
+      118.0,
+      56.0
+     ]
+    ],
+    [
+     24,
+     283,
+     283,
+     [
+      -140.0,
+      -21.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     24,
+     295,
+     295,
+     [
+      -161.0,
+      -109.0,
+      117.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     295,
+     295,
+     [
+      -153.0,
+      -65.0,
+      118.0,
+      56.0
+     ]
+    ],
+    [
+     24,
+     295,
+     295,
+     [
+      -140.0,
+      -21.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     24,
+     308,
+     308,
+     [
+      -161.0,
+      -109.0,
+      117.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     308,
+     308,
+     [
+      -153.0,
+      -65.0,
+      118.0,
+      56.0
+     ]
+    ],
+    [
+     24,
+     308,
+     308,
+     [
+      -140.0,
+      -21.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     24,
+     320,
+     320,
+     [
+      -161.0,
+      -109.0,
+      117.0,
+      49.0
+     ]
+    ],
+    [
+     24,
+     320,
+     320,
+     [
+      -153.0,
+      -65.0,
+      118.0,
+      56.0
+     ]
+    ],
+    [
+     24,
+     320,
+     320,
+     [
+      -140.0,
+      -21.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     24,
+     333,
+     333,
+     [
+      -148.0,
+      -61.0,
+      111.0,
+      52.0
+     ]
+    ],
+    [
+     24,
+     333,
+     333,
+     [
+      -141.0,
+      -34.0,
+      45.0,
+      43.0
+     ]
+    ],
+    [
+     24,
+     333,
+     333,
+     [
+      -135.0,
+      -17.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     24,
+     345,
+     345,
+     [
+      -148.0,
+      -61.0,
+      111.0,
+      52.0
+     ]
+    ],
+    [
+     24,
+     345,
+     345,
+     [
+      -141.0,
+      -34.0,
+      45.0,
+      43.0
+     ]
+    ],
+    [
+     24,
+     345,
+     345,
+     [
+      -135.0,
+      -17.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     24,
+     357,
+     357,
+     [
+      -148.0,
+      -61.0,
+      111.0,
+      52.0
+     ]
+    ],
+    [
+     24,
+     357,
+     357,
+     [
+      -141.0,
+      -34.0,
+      45.0,
+      43.0
+     ]
+    ],
+    [
+     24,
+     357,
+     357,
+     [
+      -135.0,
+      -17.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     27,
+     370,
+     370,
+     [
+      -148.0,
+      -34.0,
+      65.0,
+      49.0
+     ]
+    ],
+    [
+     27,
+     370,
+     370,
+     [
+      -148.0,
+      -9.0,
+      52.0,
+      56.0
+     ]
+    ],
+    [
+     27,
+     370,
+     370,
+     [
+      -136.0,
+      21.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     27,
+     383,
+     383,
+     [
+      -148.0,
+      -34.0,
+      65.0,
+      49.0
+     ]
+    ],
+    [
+     27,
+     383,
+     383,
+     [
+      -148.0,
+      -9.0,
+      52.0,
+      56.0
+     ]
+    ],
+    [
+     27,
+     383,
+     383,
+     [
+      -136.0,
+      21.0,
+      42.0,
+      42.0
+     ]
+    ],
+    [
+     27,
+     395,
+     395,
+     [
+      -148.0,
+      -34.0,
+      65.0,
+      49.0
+     ]
+    ],
+    [
+     27,
+     395,
+     395,
+     [
+      -148.0,
+      -9.0,
+      52.0,
+      56.0
+     ]
+    ],
+    [
+     27,
+     395,
+     395,
+     [
+      -136.0,
+      21.0,
+      42.0,
+      42.0
+     ]
+    ]
+   ],
+   "hits": 0,
+   "moved_max_lpx": 33.795,
+   "n": 1
+  },
+  "air anim 25 (air-down) down+side": {
+   "damage": [],
+   "durs": [
+    592
+   ],
+   "faces": [
+    135,
+    180
+   ],
+   "hit_boxes": [
+    [
+     25,
+     138,
+     138,
+     [
+      -140.0,
+      -123.0,
+      83.0,
+      50.0
+     ]
+    ],
+    [
+     25,
+     138,
+     138,
+     [
+      -135.0,
+      -151.0,
+      93.0,
+      66.0
+     ]
+    ],
+    [
+     25,
+     138,
+     138,
+     [
+      -119.0,
+      -175.0,
+      86.0,
+      77.0
+     ]
+    ],
+    [
+     25,
+     138,
+     138,
+     [
+      -95.0,
+      -200.0,
+      67.0,
+      82.0
+     ]
+    ],
+    [
+     25,
+     151,
+     151,
+     [
+      -140.0,
+      -123.0,
+      83.0,
+      50.0
+     ]
+    ],
+    [
+     25,
+     151,
+     151,
+     [
+      -135.0,
+      -151.0,
+      93.0,
+      66.0
+     ]
+    ],
+    [
+     25,
+     151,
+     151,
+     [
+      -119.0,
+      -175.0,
+      86.0,
+      77.0
+     ]
+    ],
+    [
+     25,
+     151,
+     151,
+     [
+      -95.0,
+      -200.0,
+      67.0,
+      82.0
+     ]
+    ],
+    [
+     25,
+     164,
+     164,
+     [
+      -140.0,
+      -123.0,
+      83.0,
+      50.0
+     ]
+    ],
+    [
+     25,
+     164,
+     164,
+     [
+      -135.0,
+      -151.0,
+      93.0,
+      66.0
+     ]
+    ],
+    [
+     25,
+     164,
+     164,
+     [
+      -119.0,
+      -175.0,
+      86.0,
+      77.0
+     ]
+    ],
+    [
+     25,
+     164,
+     164,
+     [
+      -95.0,
+      -200.0,
+      67.0,
+      82.0
+     ]
+    ],
+    [
+     25,
+     176,
+     176,
+     [
+      -140.0,
+      -123.0,
+      83.0,
+      50.0
+     ]
+    ],
+    [
+     25,
+     176,
+     176,
+     [
+      -135.0,
+      -151.0,
+      93.0,
+      66.0
+     ]
+    ],
+    [
+     25,
+     176,
+     176,
+     [
+      -119.0,
+      -175.0,
+      86.0,
+      77.0
+     ]
+    ],
+    [
+     25,
+     176,
+     176,
+     [
+      -95.0,
+      -200.0,
+      67.0,
+      82.0
+     ]
+    ],
+    [
+     25,
+     188,
+     188,
+     [
+      -140.0,
+      -123.0,
+      83.0,
+      50.0
+     ]
+    ],
+    [
+     25,
+     188,
+     188,
+     [
+      -135.0,
+      -151.0,
+      93.0,
+      66.0
+     ]
+    ],
+    [
+     25,
+     188,
+     188,
+     [
+      -119.0,
+      -175.0,
+      86.0,
+      77.0
+     ]
+    ],
+    [
+     25,
+     188,
+     188,
+     [
+      -95.0,
+      -200.0,
+      67.0,
+      82.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      -155.0,
+      -138.0,
+      105.0,
+      137.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      -143.0,
+      -70.0,
+      43.0,
+      97.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      -127.0,
+      -53.0,
+      43.0,
+      110.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      -100.0,
+      -94.0,
+      60.0,
+      168.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      -59.0,
+      -81.0,
+      92.0,
+      166.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      -17.0,
+      -54.0,
+      87.0,
+      122.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      24.0,
+      -57.0,
+      84.0,
+      104.0
+     ]
+    ],
+    [
+     25,
+     201,
+     201,
+     [
+      45.0,
+      -59.0,
+      87.0,
+      79.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      -155.0,
+      -138.0,
+      105.0,
+      137.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      -143.0,
+      -70.0,
+      43.0,
+      97.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      -127.0,
+      -53.0,
+      43.0,
+      110.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      -100.0,
+      -94.0,
+      60.0,
+      168.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      -59.0,
+      -81.0,
+      92.0,
+      166.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      -17.0,
+      -54.0,
+      87.0,
+      122.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      24.0,
+      -57.0,
+      84.0,
+      104.0
+     ]
+    ],
+    [
+     25,
+     213,
+     213,
+     [
+      45.0,
+      -59.0,
+      87.0,
+      79.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      -155.0,
+      -138.0,
+      105.0,
+      137.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      -143.0,
+      -70.0,
+      43.0,
+      97.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      -127.0,
+      -53.0,
+      43.0,
+      110.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      -100.0,
+      -94.0,
+      60.0,
+      168.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      -59.0,
+      -81.0,
+      92.0,
+      166.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      -17.0,
+      -54.0,
+      87.0,
+      122.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      24.0,
+      -57.0,
+      84.0,
+      104.0
+     ]
+    ],
+    [
+     25,
+     226,
+     226,
+     [
+      45.0,
+      -59.0,
+      87.0,
+      79.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      -155.0,
+      -138.0,
+      105.0,
+      137.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      -143.0,
+      -70.0,
+      43.0,
+      97.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      -127.0,
+      -53.0,
+      43.0,
+      110.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      -100.0,
+      -94.0,
+      60.0,
+      168.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      -59.0,
+      -81.0,
+      92.0,
+      166.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      -17.0,
+      -54.0,
+      87.0,
+      122.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      24.0,
+      -57.0,
+      84.0,
+      104.0
+     ]
+    ],
+    [
+     25,
+     238,
+     238,
+     [
+      45.0,
+      -59.0,
+      87.0,
+      79.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      -155.0,
+      -138.0,
+      105.0,
+      137.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      -143.0,
+      -70.0,
+      43.0,
+      97.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      -127.0,
+      -53.0,
+      43.0,
+      110.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      -100.0,
+      -94.0,
+      60.0,
+      168.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      -59.0,
+      -81.0,
+      92.0,
+      166.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      -17.0,
+      -54.0,
+      87.0,
+      122.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      24.0,
+      -57.0,
+      84.0,
+      104.0
+     ]
+    ],
+    [
+     25,
+     250,
+     250,
+     [
+      45.0,
+      -59.0,
+      87.0,
+      79.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      -155.0,
+      -138.0,
+      105.0,
+      137.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      -143.0,
+      -70.0,
+      43.0,
+      97.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      -127.0,
+      -53.0,
+      43.0,
+      110.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      -100.0,
+      -94.0,
+      60.0,
+      168.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      -59.0,
+      -81.0,
+      92.0,
+      166.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      -17.0,
+      -54.0,
+      87.0,
+      122.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      24.0,
+      -57.0,
+      84.0,
+      104.0
+     ]
+    ],
+    [
+     25,
+     262,
+     262,
+     [
+      45.0,
+      -59.0,
+      87.0,
+      79.0
+     ]
+    ],
+    [
+     25,
+     272,
+     272,
+     [
+      -9.0,
+      -103.0,
+      158.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     272,
+     272,
+     [
+      55.0,
+      -69.0,
+      75.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     285,
+     285,
+     [
+      -9.0,
+      -103.0,
+      158.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     285,
+     285,
+     [
+      55.0,
+      -69.0,
+      75.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     297,
+     297,
+     [
+      -9.0,
+      -103.0,
+      158.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     297,
+     297,
+     [
+      55.0,
+      -69.0,
+      75.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     311,
+     311,
+     [
+      -9.0,
+      -103.0,
+      158.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     311,
+     311,
+     [
+      55.0,
+      -69.0,
+      75.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     323,
+     323,
+     [
+      -9.0,
+      -103.0,
+      158.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     323,
+     323,
+     [
+      55.0,
+      -69.0,
+      75.0,
+      84.0
+     ]
+    ],
+    [
+     25,
+     336,
+     336,
+     [
+      -9.0,
+      -108.0,
+      160.0,
+      74.0
+     ]
+    ],
+    [
+     25,
+     336,
+     336,
+     [
+      81.0,
+      -70.0,
+      60.0,
+      60.0
+     ]
+    ],
+    [
+     25,
+     348,
+     348,
+     [
+      -9.0,
+      -108.0,
+      160.0,
+      74.0
+     ]
+    ],
+    [
+     25,
+     348,
+     348,
+     [
+      81.0,
+      -70.0,
+      60.0,
+      60.0
+     ]
+    ],
+    [
+     25,
+     361,
+     361,
+     [
+      -9.0,
+      -108.0,
+      160.0,
+      74.0
+     ]
+    ],
+    [
+     25,
+     361,
+     361,
+     [
+      81.0,
+      -70.0,
+      60.0,
+      60.0
+     ]
+    ],
+    [
+     25,
+     382,
+     382,
+     [
+      -9.0,
+      -108.0,
+      160.0,
+      74.0
+     ]
+    ],
+    [
+     25,
+     382,
+     382,
+     [
+      81.0,
+      -70.0,
+      60.0,
+      60.0
+     ]
+    ],
+    [
+     25,
+     394,
+     394,
+     [
+      -9.0,
+      -108.0,
+      160.0,
+      74.0
+     ]
+    ],
+    [
+     25,
+     394,
+     394,
+     [
+      81.0,
+      -70.0,
+      60.0,
+      60.0
+     ]
+    ]
+   ],
+   "hits": 0,
+   "moved_max_lpx": 55.816,
+   "n": 1
+  }
+ },
+ "swings": [
+  {
+   "anim": 24,
+   "anims_seen": [
+    24,
+    27
+   ],
+   "attack": {
+    "air": 0,
+    "cf": 0,
+    "dmg": [
+     3000,
+     2001,
+     0,
+     140,
+     0
+    ],
+    "emit_groups": 0,
+    "es": "",
+    "fp": 14,
+    "fx": "sledgefx",
+    "gnd": 1,
+    "hit": [],
+    "jc": 0,
+    "tt": 0
+   },
+   "crouched": 0,
+   "damage": [],
+   "dir": "up+side",
+   "dur": 580,
+   "end_dxdy_lpx": [
+    31.195,
+    33.447
+   ],
+   "face": 315,
+   "faces_seen": [
+    0,
+    315
+   ],
+   "fields": {
+    "extraHit": 0,
+    "hit": -1
+   },
+   "fp": 14,
+   "fp_name": "fly_vert-up",
+   "fps_seen": [
+    14,
+    15
+   ],
+   "grounded": 0,
+   "hit_boxes": [
+    [
+     24,
+     143,
+     -12.0,
+     -125.0,
+     119.0,
+     61.0
+    ],
+    [
+     24,
+     143,
+     23.0,
+     -184.0,
+     73.0,
+     61.0
+    ],
+    [
+     24,
+     143,
+     34.0,
+     -208.0,
+     42.0,
+     79.0
+    ],
+    [
+     24,
+     143,
+     3.0,
+     -158.0,
+     62.0,
+     21.0
+    ],
+    [
+     24,
+     156,
+     -12.0,
+     -125.0,
+     119.0,
+     61.0
+    ],
+    [
+     24,
+     156,
+     23.0,
+     -184.0,
+     73.0,
+     61.0
+    ],
+    [
+     24,
+     156,
+     34.0,
+     -208.0,
+     42.0,
+     79.0
+    ],
+    [
+     24,
+     156,
+     3.0,
+     -158.0,
+     62.0,
+     21.0
+    ],
+    [
+     24,
+     168,
+     -12.0,
+     -125.0,
+     119.0,
+     61.0
+    ],
+    [
+     24,
+     168,
+     23.0,
+     -184.0,
+     73.0,
+     61.0
+    ],
+    [
+     24,
+     168,
+     34.0,
+     -208.0,
+     42.0,
+     79.0
+    ],
+    [
+     24,
+     168,
+     3.0,
+     -158.0,
+     62.0,
+     21.0
+    ],
+    [
+     24,
+     180,
+     -12.0,
+     -125.0,
+     119.0,
+     61.0
+    ],
+    [
+     24,
+     180,
+     23.0,
+     -184.0,
+     73.0,
+     61.0
+    ],
+    [
+     24,
+     180,
+     34.0,
+     -208.0,
+     42.0,
+     79.0
+    ],
+    [
+     24,
+     180,
+     3.0,
+     -158.0,
+     62.0,
+     21.0
+    ],
+    [
+     24,
+     192,
+     -12.0,
+     -125.0,
+     119.0,
+     61.0
+    ],
+    [
+     24,
+     192,
+     23.0,
+     -184.0,
+     73.0,
+     61.0
+    ],
+    [
+     24,
+     192,
+     34.0,
+     -208.0,
+     42.0,
+     79.0
+    ],
+    [
+     24,
+     192,
+     3.0,
+     -158.0,
+     62.0,
+     21.0
+    ],
+    [
+     24,
+     204,
+     -158.0,
+     -170.0,
+     133.0,
+     123.0
+    ],
+    [
+     24,
+     204,
+     -142.0,
+     -46.0,
+     42.0,
+     53.0
+    ],
+    [
+     24,
+     204,
+     -141.0,
+     -203.0,
+     66.0,
+     46.0
+    ],
+    [
+     24,
+     204,
+     43.0,
+     -159.0,
+     53.0,
+     54.0
+    ],
+    [
+     24,
+     204,
+     -121.0,
+     -235.0,
+     54.0,
+     49.0
+    ],
+    [
+     24,
+     204,
+     -93.0,
+     -255.0,
+     116.0,
+     140.0
+    ],
+    [
+     24,
+     204,
+     15.0,
+     -206.0,
+     66.0,
+     91.0
+    ],
+    [
+     24,
+     204,
+     -151.0,
+     -70.0,
+     57.0,
+     53.0
+    ],
+    [
+     24,
+     204,
+     2.0,
+     -238.0,
+     51.0,
+     74.0
+    ],
+    [
+     24,
+     217,
+     -158.0,
+     -170.0,
+     133.0,
+     123.0
+    ],
+    [
+     24,
+     217,
+     -142.0,
+     -46.0,
+     42.0,
+     53.0
+    ],
+    [
+     24,
+     217,
+     -141.0,
+     -203.0,
+     66.0,
+     46.0
+    ],
+    [
+     24,
+     217,
+     43.0,
+     -159.0,
+     53.0,
+     54.0
+    ],
+    [
+     24,
+     217,
+     -121.0,
+     -235.0,
+     54.0,
+     49.0
+    ],
+    [
+     24,
+     217,
+     -93.0,
+     -255.0,
+     116.0,
+     140.0
+    ],
+    [
+     24,
+     217,
+     15.0,
+     -206.0,
+     66.0,
+     91.0
+    ],
+    [
+     24,
+     217,
+     -151.0,
+     -70.0,
+     57.0,
+     53.0
+    ],
+    [
+     24,
+     217,
+     2.0,
+     -238.0,
+     51.0,
+     74.0
+    ],
+    [
+     24,
+     230,
+     -158.0,
+     -170.0,
+     133.0,
+     123.0
+    ],
+    [
+     24,
+     230,
+     -142.0,
+     -46.0,
+     42.0,
+     53.0
+    ],
+    [
+     24,
+     230,
+     -141.0,
+     -203.0,
+     66.0,
+     46.0
+    ],
+    [
+     24,
+     230,
+     43.0,
+     -159.0,
+     53.0,
+     54.0
+    ],
+    [
+     24,
+     230,
+     -121.0,
+     -235.0,
+     54.0,
+     49.0
+    ],
+    [
+     24,
+     230,
+     -93.0,
+     -255.0,
+     116.0,
+     140.0
+    ],
+    [
+     24,
+     230,
+     15.0,
+     -206.0,
+     66.0,
+     91.0
+    ],
+    [
+     24,
+     230,
+     -151.0,
+     -70.0,
+     57.0,
+     53.0
+    ],
+    [
+     24,
+     230,
+     2.0,
+     -238.0,
+     51.0,
+     74.0
+    ],
+    [
+     24,
+     244,
+     -158.0,
+     -170.0,
+     133.0,
+     123.0
+    ],
+    [
+     24,
+     244,
+     -142.0,
+     -46.0,
+     42.0,
+     53.0
+    ],
+    [
+     24,
+     244,
+     -141.0,
+     -203.0,
+     66.0,
+     46.0
+    ],
+    [
+     24,
+     244,
+     43.0,
+     -159.0,
+     53.0,
+     54.0
+    ],
+    [
+     24,
+     244,
+     -121.0,
+     -235.0,
+     54.0,
+     49.0
+    ],
+    [
+     24,
+     244,
+     -93.0,
+     -255.0,
+     116.0,
+     140.0
+    ],
+    [
+     24,
+     244,
+     15.0,
+     -206.0,
+     66.0,
+     91.0
+    ],
+    [
+     24,
+     244,
+     -151.0,
+     -70.0,
+     57.0,
+     53.0
+    ],
+    [
+     24,
+     244,
+     2.0,
+     -238.0,
+     51.0,
+     74.0
+    ],
+    [
+     24,
+     256,
+     -158.0,
+     -170.0,
+     133.0,
+     123.0
+    ],
+    [
+     24,
+     256,
+     -142.0,
+     -46.0,
+     42.0,
+     53.0
+    ],
+    [
+     24,
+     256,
+     -141.0,
+     -203.0,
+     66.0,
+     46.0
+    ],
+    [
+     24,
+     256,
+     43.0,
+     -159.0,
+     53.0,
+     54.0
+    ],
+    [
+     24,
+     256,
+     -121.0,
+     -235.0,
+     54.0,
+     49.0
+    ],
+    [
+     24,
+     256,
+     -93.0,
+     -255.0,
+     116.0,
+     140.0
+    ],
+    [
+     24,
+     256,
+     15.0,
+     -206.0,
+     66.0,
+     91.0
+    ],
+    [
+     24,
+     256,
+     -151.0,
+     -70.0,
+     57.0,
+     53.0
+    ],
+    [
+     24,
+     256,
+     2.0,
+     -238.0,
+     51.0,
+     74.0
+    ],
+    [
+     24,
+     270,
+     -153.0,
+     -65.0,
+     118.0,
+     56.0
+    ],
+    [
+     24,
+     270,
+     -140.0,
+     -21.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     270,
+     -161.0,
+     -109.0,
+     117.0,
+     49.0
+    ],
+    [
+     24,
+     283,
+     -153.0,
+     -65.0,
+     118.0,
+     56.0
+    ],
+    [
+     24,
+     283,
+     -140.0,
+     -21.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     283,
+     -161.0,
+     -109.0,
+     117.0,
+     49.0
+    ],
+    [
+     24,
+     295,
+     -153.0,
+     -65.0,
+     118.0,
+     56.0
+    ],
+    [
+     24,
+     295,
+     -140.0,
+     -21.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     295,
+     -161.0,
+     -109.0,
+     117.0,
+     49.0
+    ],
+    [
+     24,
+     308,
+     -153.0,
+     -65.0,
+     118.0,
+     56.0
+    ],
+    [
+     24,
+     308,
+     -140.0,
+     -21.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     308,
+     -161.0,
+     -109.0,
+     117.0,
+     49.0
+    ],
+    [
+     24,
+     320,
+     -153.0,
+     -65.0,
+     118.0,
+     56.0
+    ],
+    [
+     24,
+     320,
+     -140.0,
+     -21.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     320,
+     -161.0,
+     -109.0,
+     117.0,
+     49.0
+    ],
+    [
+     24,
+     333,
+     -141.0,
+     -34.0,
+     45.0,
+     43.0
+    ],
+    [
+     24,
+     333,
+     -135.0,
+     -17.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     333,
+     -148.0,
+     -61.0,
+     111.0,
+     52.0
+    ],
+    [
+     24,
+     345,
+     -141.0,
+     -34.0,
+     45.0,
+     43.0
+    ],
+    [
+     24,
+     345,
+     -135.0,
+     -17.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     345,
+     -148.0,
+     -61.0,
+     111.0,
+     52.0
+    ],
+    [
+     24,
+     357,
+     -141.0,
+     -34.0,
+     45.0,
+     43.0
+    ],
+    [
+     24,
+     357,
+     -135.0,
+     -17.0,
+     42.0,
+     42.0
+    ],
+    [
+     24,
+     357,
+     -148.0,
+     -61.0,
+     111.0,
+     52.0
+    ],
+    [
+     27,
+     370,
+     -148.0,
+     -9.0,
+     52.0,
+     56.0
+    ],
+    [
+     27,
+     370,
+     -136.0,
+     21.0,
+     42.0,
+     42.0
+    ],
+    [
+     27,
+     370,
+     -148.0,
+     -34.0,
+     65.0,
+     49.0
+    ],
+    [
+     27,
+     383,
+     -148.0,
+     -9.0,
+     52.0,
+     56.0
+    ],
+    [
+     27,
+     383,
+     -136.0,
+     21.0,
+     42.0,
+     42.0
+    ],
+    [
+     27,
+     383,
+     -148.0,
+     -34.0,
+     65.0,
+     49.0
+    ],
+    [
+     27,
+     395,
+     -148.0,
+     -9.0,
+     52.0,
+     56.0
+    ],
+    [
+     27,
+     395,
+     -136.0,
+     21.0,
+     42.0,
+     42.0
+    ],
+    [
+     27,
+     395,
+     -148.0,
+     -34.0,
+     65.0,
+     49.0
+    ]
+   ],
+   "hits": [],
+   "input": [
+    "right",
+    "up",
+    "main",
+    "sec"
+   ],
+   "item": {
+    "cls": "Hammer",
+    "name": "Sledge",
+    "slot": 256
+   },
+   "moved_lpx": [
+    31.195,
+    33.795
+   ],
+   "n": 3,
+   "next": null,
+   "rig_anim": {
+    "fp": 12,
+    "fp_name": "air-up",
+    "ganim": 2092255249,
+    "ganim_name": null,
+    "len": 594
+   },
+   "shield_box_frames": 0,
+   "sound": "pc.ironclad.sledge",
+   "speed": 100,
+   "t": 16019
+  },
+  {
+   "anim": 25,
+   "anims_seen": [
+    25,
+    29
+   ],
+   "attack": {
+    "air": 0,
+    "cf": 0,
+    "dmg": [
+     3000,
+     2001,
+     0,
+     140,
+     0
+    ],
+    "emit_groups": 0,
+    "es": "",
+    "fp": 25,
+    "fx": "sledgefx",
+    "gnd": 1,
+    "hit": [],
+    "jc": 0,
+    "tt": 0
+   },
+   "crouched": 0,
+   "damage": [],
+   "dir": "down+side",
+   "dur": 592,
+   "end_dxdy_lpx": [
+    -55.816,
+    32.711
+   ],
+   "face": 135,
+   "faces_seen": [
+    135,
+    180
+   ],
+   "fields": {
+    "extraHit": 0,
+    "hit": -1
+   },
+   "fp": 25,
+   "fp_name": "fly_vert-down",
+   "fps_seen": [
+    25,
+    26
+   ],
+   "grounded": 0,
+   "hit_boxes": [
+    [
+     25,
+     138,
+     -140.0,
+     -123.0,
+     83.0,
+     50.0
+    ],
+    [
+     25,
+     138,
+     -135.0,
+     -151.0,
+     93.0,
+     66.0
+    ],
+    [
+     25,
+     138,
+     -119.0,
+     -175.0,
+     86.0,
+     77.0
+    ],
+    [
+     25,
+     138,
+     -95.0,
+     -200.0,
+     67.0,
+     82.0
+    ],
+    [
+     25,
+     151,
+     -140.0,
+     -123.0,
+     83.0,
+     50.0
+    ],
+    [
+     25,
+     151,
+     -135.0,
+     -151.0,
+     93.0,
+     66.0
+    ],
+    [
+     25,
+     151,
+     -119.0,
+     -175.0,
+     86.0,
+     77.0
+    ],
+    [
+     25,
+     151,
+     -95.0,
+     -200.0,
+     67.0,
+     82.0
+    ],
+    [
+     25,
+     164,
+     -140.0,
+     -123.0,
+     83.0,
+     50.0
+    ],
+    [
+     25,
+     164,
+     -135.0,
+     -151.0,
+     93.0,
+     66.0
+    ],
+    [
+     25,
+     164,
+     -119.0,
+     -175.0,
+     86.0,
+     77.0
+    ],
+    [
+     25,
+     164,
+     -95.0,
+     -200.0,
+     67.0,
+     82.0
+    ],
+    [
+     25,
+     176,
+     -140.0,
+     -123.0,
+     83.0,
+     50.0
+    ],
+    [
+     25,
+     176,
+     -135.0,
+     -151.0,
+     93.0,
+     66.0
+    ],
+    [
+     25,
+     176,
+     -119.0,
+     -175.0,
+     86.0,
+     77.0
+    ],
+    [
+     25,
+     176,
+     -95.0,
+     -200.0,
+     67.0,
+     82.0
+    ],
+    [
+     25,
+     188,
+     -140.0,
+     -123.0,
+     83.0,
+     50.0
+    ],
+    [
+     25,
+     188,
+     -135.0,
+     -151.0,
+     93.0,
+     66.0
+    ],
+    [
+     25,
+     188,
+     -119.0,
+     -175.0,
+     86.0,
+     77.0
+    ],
+    [
+     25,
+     188,
+     -95.0,
+     -200.0,
+     67.0,
+     82.0
+    ],
+    [
+     25,
+     201,
+     45.0,
+     -59.0,
+     87.0,
+     79.0
+    ],
+    [
+     25,
+     201,
+     24.0,
+     -57.0,
+     84.0,
+     104.0
+    ],
+    [
+     25,
+     201,
+     -59.0,
+     -81.0,
+     92.0,
+     166.0
+    ],
+    [
+     25,
+     201,
+     -17.0,
+     -54.0,
+     87.0,
+     122.0
+    ],
+    [
+     25,
+     201,
+     -100.0,
+     -94.0,
+     60.0,
+     168.0
+    ],
+    [
+     25,
+     201,
+     -127.0,
+     -53.0,
+     43.0,
+     110.0
+    ],
+    [
+     25,
+     201,
+     -143.0,
+     -70.0,
+     43.0,
+     97.0
+    ],
+    [
+     25,
+     201,
+     -155.0,
+     -138.0,
+     105.0,
+     137.0
+    ],
+    [
+     25,
+     213,
+     45.0,
+     -59.0,
+     87.0,
+     79.0
+    ],
+    [
+     25,
+     213,
+     24.0,
+     -57.0,
+     84.0,
+     104.0
+    ],
+    [
+     25,
+     213,
+     -59.0,
+     -81.0,
+     92.0,
+     166.0
+    ],
+    [
+     25,
+     213,
+     -17.0,
+     -54.0,
+     87.0,
+     122.0
+    ],
+    [
+     25,
+     213,
+     -100.0,
+     -94.0,
+     60.0,
+     168.0
+    ],
+    [
+     25,
+     213,
+     -127.0,
+     -53.0,
+     43.0,
+     110.0
+    ],
+    [
+     25,
+     213,
+     -143.0,
+     -70.0,
+     43.0,
+     97.0
+    ],
+    [
+     25,
+     213,
+     -155.0,
+     -138.0,
+     105.0,
+     137.0
+    ],
+    [
+     25,
+     226,
+     45.0,
+     -59.0,
+     87.0,
+     79.0
+    ],
+    [
+     25,
+     226,
+     24.0,
+     -57.0,
+     84.0,
+     104.0
+    ],
+    [
+     25,
+     226,
+     -59.0,
+     -81.0,
+     92.0,
+     166.0
+    ],
+    [
+     25,
+     226,
+     -17.0,
+     -54.0,
+     87.0,
+     122.0
+    ],
+    [
+     25,
+     226,
+     -100.0,
+     -94.0,
+     60.0,
+     168.0
+    ],
+    [
+     25,
+     226,
+     -127.0,
+     -53.0,
+     43.0,
+     110.0
+    ],
+    [
+     25,
+     226,
+     -143.0,
+     -70.0,
+     43.0,
+     97.0
+    ],
+    [
+     25,
+     226,
+     -155.0,
+     -138.0,
+     105.0,
+     137.0
+    ],
+    [
+     25,
+     238,
+     45.0,
+     -59.0,
+     87.0,
+     79.0
+    ],
+    [
+     25,
+     238,
+     24.0,
+     -57.0,
+     84.0,
+     104.0
+    ],
+    [
+     25,
+     238,
+     -59.0,
+     -81.0,
+     92.0,
+     166.0
+    ],
+    [
+     25,
+     238,
+     -17.0,
+     -54.0,
+     87.0,
+     122.0
+    ],
+    [
+     25,
+     238,
+     -100.0,
+     -94.0,
+     60.0,
+     168.0
+    ],
+    [
+     25,
+     238,
+     -127.0,
+     -53.0,
+     43.0,
+     110.0
+    ],
+    [
+     25,
+     238,
+     -143.0,
+     -70.0,
+     43.0,
+     97.0
+    ],
+    [
+     25,
+     238,
+     -155.0,
+     -138.0,
+     105.0,
+     137.0
+    ],
+    [
+     25,
+     250,
+     45.0,
+     -59.0,
+     87.0,
+     79.0
+    ],
+    [
+     25,
+     250,
+     24.0,
+     -57.0,
+     84.0,
+     104.0
+    ],
+    [
+     25,
+     250,
+     -59.0,
+     -81.0,
+     92.0,
+     166.0
+    ],
+    [
+     25,
+     250,
+     -17.0,
+     -54.0,
+     87.0,
+     122.0
+    ],
+    [
+     25,
+     250,
+     -100.0,
+     -94.0,
+     60.0,
+     168.0
+    ],
+    [
+     25,
+     250,
+     -127.0,
+     -53.0,
+     43.0,
+     110.0
+    ],
+    [
+     25,
+     250,
+     -143.0,
+     -70.0,
+     43.0,
+     97.0
+    ],
+    [
+     25,
+     250,
+     -155.0,
+     -138.0,
+     105.0,
+     137.0
+    ],
+    [
+     25,
+     262,
+     45.0,
+     -59.0,
+     87.0,
+     79.0
+    ],
+    [
+     25,
+     262,
+     24.0,
+     -57.0,
+     84.0,
+     104.0
+    ],
+    [
+     25,
+     262,
+     -59.0,
+     -81.0,
+     92.0,
+     166.0
+    ],
+    [
+     25,
+     262,
+     -17.0,
+     -54.0,
+     87.0,
+     122.0
+    ],
+    [
+     25,
+     262,
+     -100.0,
+     -94.0,
+     60.0,
+     168.0
+    ],
+    [
+     25,
+     262,
+     -127.0,
+     -53.0,
+     43.0,
+     110.0
+    ],
+    [
+     25,
+     262,
+     -143.0,
+     -70.0,
+     43.0,
+     97.0
+    ],
+    [
+     25,
+     262,
+     -155.0,
+     -138.0,
+     105.0,
+     137.0
+    ],
+    [
+     25,
+     272,
+     -9.0,
+     -103.0,
+     158.0,
+     84.0
+    ],
+    [
+     25,
+     272,
+     55.0,
+     -69.0,
+     75.0,
+     84.0
+    ],
+    [
+     25,
+     285,
+     -9.0,
+     -103.0,
+     158.0,
+     84.0
+    ],
+    [
+     25,
+     285,
+     55.0,
+     -69.0,
+     75.0,
+     84.0
+    ],
+    [
+     25,
+     297,
+     -9.0,
+     -103.0,
+     158.0,
+     84.0
+    ],
+    [
+     25,
+     297,
+     55.0,
+     -69.0,
+     75.0,
+     84.0
+    ],
+    [
+     25,
+     311,
+     -9.0,
+     -103.0,
+     158.0,
+     84.0
+    ],
+    [
+     25,
+     311,
+     55.0,
+     -69.0,
+     75.0,
+     84.0
+    ],
+    [
+     25,
+     323,
+     -9.0,
+     -103.0,
+     158.0,
+     84.0
+    ],
+    [
+     25,
+     323,
+     55.0,
+     -69.0,
+     75.0,
+     84.0
+    ],
+    [
+     25,
+     336,
+     -9.0,
+     -108.0,
+     160.0,
+     74.0
+    ],
+    [
+     25,
+     336,
+     81.0,
+     -70.0,
+     60.0,
+     60.0
+    ],
+    [
+     25,
+     348,
+     -9.0,
+     -108.0,
+     160.0,
+     74.0
+    ],
+    [
+     25,
+     348,
+     81.0,
+     -70.0,
+     60.0,
+     60.0
+    ],
+    [
+     25,
+     361,
+     -9.0,
+     -108.0,
+     160.0,
+     74.0
+    ],
+    [
+     25,
+     361,
+     81.0,
+     -70.0,
+     60.0,
+     60.0
+    ],
+    [
+     25,
+     382,
+     -9.0,
+     -108.0,
+     160.0,
+     74.0
+    ],
+    [
+     25,
+     382,
+     81.0,
+     -70.0,
+     60.0,
+     60.0
+    ],
+    [
+     25,
+     394,
+     -9.0,
+     -108.0,
+     160.0,
+     74.0
+    ],
+    [
+     25,
+     394,
+     81.0,
+     -70.0,
+     60.0,
+     60.0
+    ]
+   ],
+   "hits": [],
+   "input": [
+    "left",
+    "down",
+    "jump",
+    "main",
+    "sec"
+   ],
+   "item": {
+    "cls": "Hammer",
+    "name": "Sledge",
+    "slot": 256
+   },
+   "moved_lpx": [
+    55.816,
+    40.449
+   ],
+   "n": 4,
+   "next": null,
+   "rig_anim": {
+    "fp": 23,
+    "fp_name": "air-down",
+    "ganim": 2092255249,
+    "ganim_name": null,
+    "len": 594
+   },
+   "shield_box_frames": 0,
+   "sound": "pc.ironclad.sledge",
+   "speed": 100,
+   "t": 17015
+  }
+ ],
+ "symbols": {
+  "k": "symbols",
+  "near_names": [
+   [
+    "pose::getFullPose",
+    4532208
+   ],
+   [
+    "pose::getFullPoseList",
+    4532240
+   ],
+   [
+    "_GLOBAL__sub_I__ZN4pose11getFullPoseE4Pose5PoseV",
+    6530032
+   ],
+   [
+    "AnimationDescription::kFullPoseFieldNumber",
+    6750184
+   ]
+  ],
+  "pose_lists": {
+   "layout": "2d[10]",
+   "lists": [
+    [
+     0,
+     []
+    ],
+    [
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     2,
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     3,
+     [
+      3,
+      1
+     ]
+    ],
+    [
+     4,
+     [
+      4,
+      1
+     ]
+    ],
+    [
+     5,
+     [
+      5,
+      4,
+      1
+     ]
+    ],
+    [
+     6,
+     [
+      6,
+      5,
+      4,
+      1
+     ]
+    ],
+    [
+     7,
+     [
+      7,
+      4,
+      1
+     ]
+    ],
+    [
+     8,
+     [
+      8,
+      1
+     ]
+    ],
+    [
+     9,
+     [
+      9,
+      8,
+      1
+     ]
+    ],
+    [
+     10,
+     [
+      10,
+      8,
+      1
+     ]
+    ],
+    [
+     11,
+     []
+    ],
+    [
+     12,
+     [
+      12,
+      1
+     ]
+    ],
+    [
+     13,
+     [
+      13,
+      2,
+      12,
+      1
+     ]
+    ],
+    [
+     14,
+     [
+      14,
+      3,
+      12,
+      1
+     ]
+    ],
+    [
+     15,
+     [
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     16,
+     [
+      16,
+      5,
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     17,
+     [
+      17,
+      6,
+      16,
+      5,
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     18,
+     [
+      18,
+      7,
+      15,
+      4,
+      12,
+      1
+     ]
+    ],
+    [
+     19,
+     [
+      19,
+      8,
+      12,
+      1
+     ]
+    ],
+    [
+     20,
+     [
+      20,
+      9,
+      19,
+      8,
+      12,
+      1
+     ]
+    ],
+    [
+     21,
+     [
+      21,
+      10,
+      19,
+      8,
+      12,
+      1
+     ]
+    ],
+    [
+     22,
+     []
+    ],
+    [
+     23,
+     [
+      23,
+      1
+     ]
+    ],
+    [
+     24,
+     [
+      24,
+      2,
+      23,
+      1
+     ]
+    ],
+    [
+     25,
+     [
+      25,
+      3,
+      23,
+      1
+     ]
+    ],
+    [
+     26,
+     [
+      26,
+      29,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     27,
+     [
+      27,
+      5,
+      26,
+      29,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     28,
+     [
+      28,
+      6,
+      27,
+      5,
+      26,
+      29,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     29,
+     [
+      29,
+      7,
+      26,
+      4,
+      23,
+      1
+     ]
+    ],
+    [
+     30,
+     [
+      30,
+      8,
+      23,
+      1
+     ]
+    ],
+    [
+     31,
+     [
+      31,
+      9,
+      30,
+      8,
+      23,
+      1
+     ]
+    ],
+    [
+     32,
+     [
+      32,
+      10,
+      30,
+      8,
+      23,
+      1
+     ]
+    ]
+   ],
+   "symbol": "pose::lists"
+  },
+  "pose_lists_status": "read (2d[10], pose::lists)",
+  "status": "resolved: texture manager yes, 1 pose table candidates",
+  "t": 1133,
+  "texture_manager": 6909248,
+  "tried": [
+   [
+    "pose::lists",
+    6578624,
+    1344,
+    1
+   ]
+  ]
+ },
+ "target_hp": [],
+ "version": "1.0.0",
+ "worlds": [
+  {
+   "floor": 0,
+   "gdv": 0,
+   "gravity": 100,
+   "invultime": 1500,
+   "me": 2861,
+   "movemult": 100,
+   "music": "lobby",
+   "my_sw": 2861,
+   "safe": 1,
+   "server_sw": 1,
+   "zone": ""
+  },
+  {
+   "floor": 0,
+   "gdv": 0,
+   "gravity": 100,
+   "invultime": 1500,
+   "me": 2,
+   "movemult": 100,
+   "music": "home",
+   "my_sw": 2,
+   "safe": 1,
+   "server_sw": 1,
+   "zone": "home"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+  "original_art": true,
+  "turret_native_size": [
+    96,
+    96
+  ],
+  "turret_logical_size": [
+    48,
+    48
+  ],
+  "turret_idle": {
+    "frames": 10,
+    "duration_ms": 1320
+  },
+  "turret_death": {
+    "frames": 13,
+    "duration_ms": 462,
+    "reference_duration_ms": 924
+  },
+  "normal_gun_angles": 72,
+  "normal_gun_degrees_per_frame": 5,
+  "arm_clips": {
+    "sheet-custodianleft-idle-28-v3": {
+      "frames": 28,
+      "duration_ms": 4620,
+      "native_tile": [
+        256,
+        384
+      ],
+      "shoulder_pivot_native": [
+        204,
+        62
+      ]
+    },
+    "sheet-custodianleft-charge-31-v3": {
+      "frames": 31,
+      "duration_ms": 1980,
+      "native_tile": [
+        256,
+        384
+      ],
+      "shoulder_pivot_native": [
+        204,
+        62
+      ]
+    },
+    "sheet-custodianleft-attack-30-v3": {
+      "frames": 30,
+      "duration_ms": 1980,
+      "native_tile": [
+        256,
+        384
+      ],
+      "shoulder_pivot_native": [
+        204,
+        62
+      ]
+    },
+    "sheet-custodianright-idle-28-v3": {
+      "frames": 28,
+      "duration_ms": 4620,
+      "native_tile": [
+        256,
+        384
+      ],
+      "shoulder_pivot_native": [
+        60,
+        64
+      ]
+    },
+    "sheet-custodianright-charge-31-v3": {
+      "frames": 31,
+      "duration_ms": 1980,
+      "native_tile": [
+        256,
+        384
+      ],
+      "shoulder_pivot_native": [
+        60,
+        64
+      ]
+    },
+    "sheet-custodianright-attack-30-v3": {
+      "frames": 30,
+      "duration_ms": 1980,
+      "native_tile": [
+        256,
+        384
+      ],
+      "shoulder_pivot_native": [
+        60,
+        64
+      ]
+    }
+  },
+  "death_speed_multiplier": 2,
+  "reference": "hulk.bossgunturret idle10/1320,death13/924; dumb.boss idle28/4620,charge31/1980,attack30/1980. All new pixels."
+}

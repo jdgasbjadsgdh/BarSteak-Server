@@ -1,0 +1,126 @@
+{
+  "schema": 2,
+  "session": "20261021-135053-548890000-2272",
+  "native_status": {
+    "schema": 2,
+    "closed_cleanly": true,
+    "failed": false,
+    "records_written": 82,
+    "lost_records": 0,
+    "asset_files": 11,
+    "asset_errors": 0
+  },
+  "counts": {
+    "10": 1,
+    "37": 21,
+    "256": 28,
+    "259": 16,
+    "258": 6,
+    "12": 9,
+    "38": 1
+  },
+  "uncompressed_bytes": {
+    "10": 7521,
+    "37": 5243,
+    "256": 2285344,
+    "259": 1296,
+    "258": 2544,
+    "12": 3385,
+    "38": 1276
+  },
+  "errors": [],
+  "sheets": {
+    "11": {
+      "page": 0,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "0.qL0rBMlFn6ac60uUrvSc0w"
+    },
+    "12": {
+      "page": 1,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "1.j_z_6z4bG7QN93eXF12ccw"
+    },
+    "7": {
+      "page": 0,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "0.ChlHgwfY_yBRVkkzOoYMjA"
+    },
+    "8": {
+      "page": 1,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "1.44MsrhO6JYCuPQidD49qjg"
+    },
+    "9": {
+      "page": 2,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "2.--E5AiKYptM0fx7MvYusSA"
+    },
+    "10": {
+      "page": 3,
+      "pack": "forest",
+      "desc": "d.MxLs0glJdSxHb5P0jgkWrw",
+      "image": "3.LaWca5TdvANp7tZBSlHiPg"
+    }
+  },
+  "rooms": [
+    {
+      "visit": 1,
+      "first_ns": 256162758000,
+      "last_ns": 257737427000,
+      "frames": 28,
+      "draw_frames": 0,
+      "props": {
+        "zoneid": 3369663139,
+        "gameid": 3369663139,
+        "zone": "forestHard",
+        "floor": 0,
+        "gdv": 1,
+        "seed": 1115273785,
+        "music": "forest",
+        "allowteleport": true,
+        "allowrejoin": true
+      },
+      "initial_objects": 334,
+      "initial_types": {
+        "forest.goblinthrower": 14,
+        "forest.jumper": 6,
+        "forest.bombcrawler": 4,
+        "forest.largeplant": 3,
+        "forest.goblinfirethrower": 12,
+        "forest.goblinsworder": 3,
+        "forest.brier128": 7,
+        "forest.goblinhopling": 8,
+        "forest.gsshield": 2,
+        "": 2,
+        "forest.bombdropper": 9,
+        "forest.bcbombx": 7,
+        "forest.bcbomb": 1
+      },
+      "creates": {
+        "forest.bcbombx": 1
+      },
+      "shots": {
+        "forest.bcbomb -> forest.bcbombx": 1
+      },
+      "max_characters": 1,
+      "character_census": {
+        "4:1:2:heavy": 25
+      },
+      "velocities": {
+        "forest.bcbombx": {
+          "{\"xvel\": 1000, \"yvel\": -500}": 1
+        }
+      },
+      "poses": {
+        "forest.bombcrawler": {
+          "5": 1
+        }
+      }
+    }
+  ]
+}

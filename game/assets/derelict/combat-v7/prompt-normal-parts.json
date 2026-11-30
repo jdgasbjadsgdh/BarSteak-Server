@@ -1,0 +1,9 @@
+{
+  "tool": "built-in image generation",
+  "prompt": "Use case: precise-object-edit. Convert the attached ORIGINAL custom wall turret into a TWO-PART animation kit, preserving its steel/ivory/cyan art style and details. Output a clean TWO COLUMN by ONE ROW atlas of two isolated components on transparent alpha, equal square cells with generous clear margins and no outlines around the cells. LEFT CELL: ONLY the fixed vertical wall backing plate, its upper and lower support brackets, and a compact round rotating bearing/socket protruding to the right at the middle. No barrels or gun housing in this cell. The wall spine remains vertical and the socket pivot is at the right-middle. RIGHT CELL: ONLY the complete rotating gun assembly: round rear pivot housing, the white armored breech and the two cyan-lensed horizontal barrels projecting right. No wall plate or support brackets in this cell. The gun's pivot is near the rear/left quarter of its silhouette and at half its height; the rear bearing must clearly fit the other cell's socket. The entire turret in use consists of the fixed plate behind this rotating gun. Both parts are opaque mechanical sprites with fully empty transparent space around them. No background, duplicate whole turret, floor, effects, glow, text, labels, numbers or cell frames. Two separated parts only, at the same scale; never overlap the center dividing line. Crisp 2D StarBreak-like sprite artwork, side elevation, no perspective change. The gun needs to pivot up and down while the wall plate stays fixed, so the complete projecting weapon must be isolated from all stationary supports.",
+  "reference": "source/normal-turret-generated.png",
+  "layout": [
+    2,
+    1
+  ]
+}

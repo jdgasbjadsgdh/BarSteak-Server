@@ -1,0 +1,1732 @@
+{
+  "version": 6,
+  "rim_client_pixels": 32,
+  "wall_source": "original Derelict v6 surface kit; no reused StarBreak sprite pixels",
+  "fill": "original patterned steel hull",
+  "pieces": {
+    "crumpled-entry": {
+      "hover": [
+        {
+          "box": [
+            408,
+            624,
+            112,
+            12
+          ],
+          "source_box": [
+            416,
+            632,
+            112,
+            12
+          ],
+          "period_ms": 4000
+        }
+      ],
+      "fixed": [],
+      "skip_ledges": [
+        0
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "crumpled-entry-v2.png",
+      "corner_count": 5
+    },
+    "low-passage": {
+      "hover": [
+        {
+          "box": [
+            256,
+            752,
+            112,
+            12
+          ],
+          "source_box": [
+            272,
+            736,
+            112,
+            12
+          ],
+          "period_ms": 4000
+        }
+      ],
+      "fixed": [],
+      "skip_ledges": [
+        0
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "low-passage-v2.png",
+      "corner_count": 14
+    },
+    "split-deck": {
+      "hover": [
+        {
+          "box": [
+            200,
+            632,
+            184,
+            12
+          ],
+          "source_box": [
+            208,
+            624,
+            184,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            376,
+            776,
+            80,
+            12
+          ],
+          "source_box": [
+            352,
+            704,
+            144,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            208,
+            736,
+            80,
+            12
+          ],
+          "source_box": [
+            192,
+            704,
+            112,
+            12
+          ],
+          "period_ms": 4800
+        },
+        {
+          "box": [
+            256,
+            504,
+            112,
+            12
+          ],
+          "source_box": [
+            256,
+            552,
+            112,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            256,
+            448,
+            112,
+            12
+          ],
+          "source_box": [
+            256,
+            480,
+            112,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            16,
+            776,
+            64,
+            12
+          ],
+          "source_box": [
+            96,
+            768,
+            96,
+            12
+          ],
+          "period_ms": 4800
+        },
+        {
+          "box": [
+            288,
+            392,
+            96,
+            12
+          ],
+          "source_box": [
+            288,
+            408,
+            96,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            544,
+            720,
+            80,
+            12
+          ],
+          "source_box": [
+            496,
+            768,
+            80,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            96,
+            768,
+            96,
+            12
+          ],
+          "supports": [
+            [
+              108,
+              768,
+              108,
+              767
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            496,
+            768,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              508,
+              768,
+              508,
+              767
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            192,
+            704,
+            112,
+            12
+          ],
+          "supports": [
+            [
+              303,
+              710,
+              304,
+              710
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            352,
+            704,
+            144,
+            12
+          ],
+          "supports": [
+            [
+              495,
+              710,
+              495,
+              710
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            256,
+            552,
+            112,
+            12
+          ],
+          "supports": [
+            [
+              256,
+              558,
+              255,
+              558
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "split-deck-v2.png",
+      "corner_count": 24
+    },
+    "storage-bank": {
+      "hover": [
+        {
+          "box": [
+            112,
+            584,
+            176,
+            12
+          ],
+          "source_box": [
+            128,
+            552,
+            176,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            432,
+            584,
+            144,
+            12
+          ],
+          "source_box": [
+            416,
+            552,
+            144,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            128,
+            552,
+            176,
+            12
+          ],
+          "supports": [
+            [
+              303,
+              558,
+              304,
+              558
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            416,
+            552,
+            144,
+            12
+          ],
+          "supports": [
+            [
+              416,
+              558,
+              415,
+              558
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "storage-bank-v2.png",
+      "corner_count": 24
+    },
+    "crane-bay": {
+      "hover": [
+        {
+          "box": [
+            184,
+            696,
+            288,
+            12
+          ],
+          "source_box": [
+            192,
+            704,
+            288,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            216,
+            544,
+            192,
+            12
+          ],
+          "source_box": [
+            224,
+            552,
+            192,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            240,
+            616,
+            160,
+            12
+          ],
+          "source_box": [
+            248,
+            624,
+            160,
+            12
+          ],
+          "period_ms": 4800
+        },
+        {
+          "box": [
+            240,
+            768,
+            64,
+            12
+          ],
+          "source_box": [
+            320,
+            768,
+            96,
+            12
+          ],
+          "period_ms": 4000
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            320,
+            768,
+            96,
+            12
+          ],
+          "supports": [
+            [
+              415,
+              774,
+              416,
+              774
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "crane-bay-v2.png",
+      "corner_count": 20
+    },
+    "cooling-trench": {
+      "hover": [
+        {
+          "box": [
+            224,
+            656,
+            64,
+            12
+          ],
+          "source_box": [
+            224,
+            704,
+            64,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            352,
+            656,
+            64,
+            12
+          ],
+          "source_box": [
+            352,
+            704,
+            64,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            224,
+            704,
+            64,
+            12
+          ],
+          "supports": [
+            [
+              287,
+              710,
+              288,
+              710
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            352,
+            704,
+            64,
+            12
+          ],
+          "supports": [
+            [
+              352,
+              710,
+              351,
+              710
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "cooling-trench-v2.png",
+      "corner_count": 20
+    },
+    "core-tower": {
+      "hover": [
+        {
+          "box": [
+            88,
+            760,
+            96,
+            12
+          ],
+          "source_box": [
+            96,
+            768,
+            96,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            136,
+            696,
+            96,
+            12
+          ],
+          "source_box": [
+            144,
+            704,
+            96,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            536,
+            760,
+            80,
+            12
+          ],
+          "source_box": [
+            544,
+            768,
+            80,
+            12
+          ],
+          "period_ms": 4800
+        },
+        {
+          "box": [
+            536,
+            696,
+            80,
+            12
+          ],
+          "source_box": [
+            544,
+            704,
+            80,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            536,
+            544,
+            80,
+            12
+          ],
+          "source_box": [
+            544,
+            552,
+            80,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            168,
+            616,
+            80,
+            12
+          ],
+          "source_box": [
+            176,
+            624,
+            80,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            536,
+            616,
+            80,
+            12
+          ],
+          "source_box": [
+            544,
+            624,
+            80,
+            12
+          ],
+          "period_ms": 4800
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            528,
+            408,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              540,
+              408,
+              540,
+              407
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            192,
+            256,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              192,
+              262,
+              192,
+              262
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            496,
+            256,
+            64,
+            12
+          ],
+          "supports": [
+            [
+              559,
+              262,
+              559,
+              262
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            464,
+            192,
+            64,
+            12
+          ],
+          "supports": [
+            [
+              464,
+              198,
+              463,
+              198
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            240,
+            128,
+            64,
+            12
+          ],
+          "supports": [
+            [
+              303,
+              134,
+              304,
+              134
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            512,
+            336,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              579,
+              336,
+              579,
+              327
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            536,
+            480,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              536,
+              486,
+              495,
+              486
+            ]
+          ],
+          "reason": "structural_route"
+        },
+        {
+          "box": [
+            224,
+            192,
+            64,
+            12
+          ],
+          "supports": [
+            [
+              224,
+              198,
+              207,
+              198
+            ]
+          ],
+          "reason": "structural_route"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "core-tower-v2.png",
+      "corner_count": 24
+    },
+    "broken-span": {
+      "hover": [
+        {
+          "box": [
+            336,
+            720,
+            208,
+            12
+          ],
+          "source_box": [
+            336,
+            768,
+            208,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            240,
+            664,
+            208,
+            12
+          ],
+          "source_box": [
+            240,
+            704,
+            208,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            128,
+            720,
+            176,
+            12
+          ],
+          "source_box": [
+            128,
+            768,
+            176,
+            12
+          ],
+          "period_ms": 4800
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            128,
+            768,
+            176,
+            12
+          ],
+          "supports": [
+            [
+              303,
+              774,
+              304,
+              774
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            336,
+            768,
+            208,
+            12
+          ],
+          "supports": [
+            [
+              336,
+              774,
+              335,
+              774
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "broken-span-v2.png",
+      "corner_count": 20
+    },
+    "robot-racks": {
+      "hover": [
+        {
+          "box": [
+            256,
+            504,
+            128,
+            12
+          ],
+          "source_box": [
+            240,
+            552,
+            240,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            232,
+            656,
+            80,
+            12
+          ],
+          "source_box": [
+            200,
+            624,
+            80,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            128,
+            704,
+            112,
+            12
+          ],
+          "supports": [
+            [
+              140,
+              704,
+              140,
+              703
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            352,
+            704,
+            192,
+            12
+          ],
+          "supports": [
+            [
+              364,
+              724,
+              364,
+              768
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            240,
+            552,
+            240,
+            12
+          ],
+          "supports": [
+            [
+              240,
+              558,
+              239,
+              558
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            200,
+            624,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              200,
+              630,
+              200,
+              630
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "robot-racks-v2.png",
+      "corner_count": 30
+    },
+    "press-line": {
+      "hover": [
+        {
+          "box": [
+            448,
+            688,
+            144,
+            12
+          ],
+          "source_box": [
+            416,
+            736,
+            144,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            72,
+            728,
+            112,
+            12
+          ],
+          "source_box": [
+            80,
+            736,
+            112,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            416,
+            736,
+            144,
+            12
+          ],
+          "supports": [
+            [
+              416,
+              742,
+              416,
+              742
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "press-line-v2.png",
+      "corner_count": 24
+    },
+    "fractured-ribs": {
+      "hover": [
+        {
+          "box": [
+            512,
+            720,
+            96,
+            12
+          ],
+          "source_box": [
+            464,
+            768,
+            96,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            344,
+            624,
+            96,
+            12
+          ],
+          "source_box": [
+            352,
+            632,
+            96,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            112,
+            768,
+            160,
+            12
+          ],
+          "supports": [
+            [
+              271,
+              774,
+              272,
+              774
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            464,
+            768,
+            96,
+            12
+          ],
+          "supports": [
+            [
+              464,
+              774,
+              463,
+              774
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            336,
+            736,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              415,
+              742,
+              416,
+              742
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "fractured-ribs-v2.png",
+      "corner_count": 16
+    },
+    "engine-nozzle": {
+      "hover": [
+        {
+          "box": [
+            272,
+            680,
+            112,
+            12
+          ],
+          "source_box": [
+            272,
+            632,
+            112,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            80,
+            720,
+            80,
+            12
+          ],
+          "source_box": [
+            96,
+            768,
+            80,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            496,
+            720,
+            80,
+            12
+          ],
+          "source_box": [
+            480,
+            768,
+            80,
+            12
+          ],
+          "period_ms": 4800
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            96,
+            768,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              175,
+              774,
+              176,
+              774
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            480,
+            768,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              480,
+              774,
+              479,
+              774
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            272,
+            632,
+            112,
+            12
+          ],
+          "supports": [
+            [
+              284,
+              632,
+              284,
+              631
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "engine-nozzle-v2.png",
+      "corner_count": 16
+    },
+    "bulkhead-chicane": {
+      "hover": [
+        {
+          "box": [
+            208,
+            720,
+            80,
+            12
+          ],
+          "source_box": [
+            224,
+            768,
+            80,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            400,
+            688,
+            80,
+            12
+          ],
+          "source_box": [
+            400,
+            768,
+            80,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            224,
+            768,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              303,
+              774,
+              304,
+              774
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            400,
+            768,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              400,
+              774,
+              399,
+              774
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "bulkhead-chicane-v2.png",
+      "corner_count": 16
+    },
+    "control-gallery": {
+      "hover": [
+        {
+          "box": [
+            232,
+            616,
+            160,
+            12
+          ],
+          "source_box": [
+            240,
+            624,
+            160,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            408,
+            656,
+            128,
+            12
+          ],
+          "source_box": [
+            400,
+            704,
+            128,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            248,
+            544,
+            128,
+            12
+          ],
+          "source_box": [
+            256,
+            552,
+            128,
+            12
+          ],
+          "period_ms": 4800
+        },
+        {
+          "box": [
+            104,
+            656,
+            112,
+            12
+          ],
+          "source_box": [
+            128,
+            704,
+            112,
+            12
+          ],
+          "period_ms": 4000
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            128,
+            704,
+            112,
+            12
+          ],
+          "supports": [
+            [
+              239,
+              710,
+              240,
+              710
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            400,
+            704,
+            128,
+            12
+          ],
+          "supports": [
+            [
+              400,
+              710,
+              399,
+              710
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "control-gallery-v2.png",
+      "corner_count": 20
+    },
+    "open-control": {
+      "hover": [
+        {
+          "box": [
+            568,
+            544,
+            344,
+            12
+          ],
+          "source_box": [
+            576,
+            552,
+            344,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            2144,
+            544,
+            344,
+            12
+          ],
+          "source_box": [
+            2152,
+            552,
+            344,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            312,
+            760,
+            256,
+            12
+          ],
+          "source_box": [
+            320,
+            768,
+            256,
+            12
+          ],
+          "period_ms": 4800
+        },
+        {
+          "box": [
+            2488,
+            760,
+            256,
+            12
+          ],
+          "source_box": [
+            2496,
+            768,
+            256,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            336,
+            696,
+            168,
+            12
+          ],
+          "source_box": [
+            344,
+            704,
+            168,
+            12
+          ],
+          "period_ms": 4400
+        },
+        {
+          "box": [
+            2552,
+            696,
+            168,
+            12
+          ],
+          "source_box": [
+            2560,
+            704,
+            168,
+            12
+          ],
+          "period_ms": 4800
+        }
+      ],
+      "fixed": [],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "open-control-v2.png",
+      "corner_count": 8
+    },
+    "crew-cabins": {
+      "hover": [
+        {
+          "box": [
+            248,
+            560,
+            176,
+            12
+          ],
+          "source_box": [
+            256,
+            552,
+            176,
+            12
+          ],
+          "period_ms": 4000
+        },
+        {
+          "box": [
+            528,
+            736,
+            96,
+            12
+          ],
+          "source_box": [
+            432,
+            704,
+            112,
+            12
+          ],
+          "period_ms": 4400
+        }
+      ],
+      "fixed": [
+        {
+          "box": [
+            176,
+            704,
+            112,
+            12
+          ],
+          "supports": [
+            [
+              287,
+              710,
+              288,
+              710
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            432,
+            704,
+            112,
+            12
+          ],
+          "supports": [
+            [
+              444,
+              724,
+              444,
+              768
+            ]
+          ],
+          "reason": "attached"
+        },
+        {
+          "box": [
+            224,
+            624,
+            80,
+            12
+          ],
+          "supports": [
+            [
+              291,
+              644,
+              291,
+              644
+            ]
+          ],
+          "reason": "attached"
+        }
+      ],
+      "skip_ledges": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "crew-cabins-v2.png",
+      "corner_count": 28
+    },
+    "arrival-cap": {
+      "hover": [],
+      "fixed": [],
+      "skip_ledges": [],
+      "hover_air_margin": 12,
+      "layout_revision": 3,
+      "file": "arrival-cap-v2.png",
+      "corner_count": 2
+    }
+  },
+  "platform_widths": [
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    168,
+    176,
+    184,
+    192,
+    208,
+    256,
+    288,
+    344
+  ],
+  "platform_layout_revision": 3
+}

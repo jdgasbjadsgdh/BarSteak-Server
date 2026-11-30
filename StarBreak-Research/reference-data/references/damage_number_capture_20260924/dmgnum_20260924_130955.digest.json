@@ -1,0 +1,12158 @@
+{
+ "ally_ignored": 0,
+ "counts": {
+  "armor": 160,
+  "crit": 24,
+  "hit": 44,
+  "hurt": 2
+ },
+ "crops": [
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_130955_px/hit_173_v82.png",
+   "id": 173,
+   "kind": "hit",
+   "rows": 59
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/crit_174_v266.png",
+   "id": 174,
+   "kind": "crit",
+   "rows": 56
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/armor_183_v15.png",
+   "id": 183,
+   "kind": "armor",
+   "rows": 62
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/armor_199_v13.png",
+   "id": 199,
+   "kind": "armor",
+   "rows": 62
+  },
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_130955_px/hurt_210_v35.png",
+   "id": 210,
+   "kind": "hurt",
+   "rows": 62
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/armor_211_v24.png",
+   "id": 211,
+   "kind": "armor",
+   "rows": 57
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/crit_255_v295.png",
+   "id": 255,
+   "kind": "crit",
+   "rows": 60
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/hit_273_v26.png",
+   "id": 273,
+   "kind": "hit",
+   "rows": 57
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/hit_312_v21.png",
+   "id": 312,
+   "kind": "hit",
+   "rows": 52
+  },
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_130955_px/hurt_334_v30.png",
+   "id": 334,
+   "kind": "hurt",
+   "rows": 52
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/armor_335_v6.png",
+   "id": 335,
+   "kind": "armor",
+   "rows": 51
+  },
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_130955_px/armor_344_v21.png",
+   "id": 344,
+   "kind": "armor",
+   "rows": 49
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/armor_345_v4.png",
+   "id": 345,
+   "kind": "armor",
+   "rows": 55
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/armor_353_v4.png",
+   "id": 353,
+   "kind": "armor",
+   "rows": 61
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/armor_363_v5.png",
+   "id": 363,
+   "kind": "armor",
+   "rows": 61
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/hit_392_v22.png",
+   "id": 392,
+   "kind": "hit",
+   "rows": 61
+  },
+  {
+   "clean": false,
+   "file": "dmgnum_20260924_130955_px/hit_401_v21.png",
+   "id": 401,
+   "kind": "hit",
+   "rows": 64
+  }
+ ],
+ "damage_events": {
+  "events": 1043,
+  "fx": {
+   "adjudicator2fx": 23,
+   "adjudicator2x": 41,
+   "dancer4seedx": 131,
+   "dancerseedx": 20,
+   "gavotteseedx": 88,
+   "skein3fx": 50
+  },
+  "joined": 79,
+  "origin_exact": 1,
+  "with_target": 913
+ },
+ "digits": {
+  "calls": 1787,
+  "fields": {
+   "blend == BLEND": 3605,
+   "colorMod == ff000000": 3605,
+   "no rotation or flip": 3605,
+   "rows": 3605,
+   "tex == the number's texture": 3605
+  },
+  "matches": {
+   "half_even": 1252,
+   "half_up": 1248,
+   "trunc": 1787
+  },
+  "mismatches": []
+ },
+ "end": {
+  "clean": {
+   "armor": 1,
+   "hit": 1,
+   "hurt": 2
+  },
+  "counts": {
+   "armor": 160,
+   "crit": 24,
+   "hit": 44,
+   "hurt": 2
+  },
+  "errors": {},
+  "gl": {
+   "errors_ours": {},
+   "errors_pending_before_us": {},
+   "reads": {
+    "glGetTexImage": 4,
+    "glReadPixels": 3330
+   }
+  },
+  "hooks": {
+   "XDL_DrawFromNumberDict": {
+    "calls": 89209,
+    "errors": 0,
+    "trampoline": true
+   },
+   "XDL_DrawTexture": {
+    "calls": 43984,
+    "errors": 0,
+    "trampoline": true
+   },
+   "XDL_GetNumberDict": {
+    "calls": 408,
+    "errors": 0,
+    "trampoline": true
+   }
+  },
+  "k": "end",
+  "lines": 3745,
+  "stats": {
+   "frames": 2204,
+   "gu_damage": 1043,
+   "numbers": 230,
+   "order_frames": 6
+  },
+  "t": 63296,
+  "tracked": {
+   "armor": 8,
+   "crit": 2,
+   "hit": 5,
+   "hurt": 2
+  },
+  "wall": 1790269846.738,
+  "why": "left the game world"
+ },
+ "hdr": {
+  "canvas": [
+   2560,
+   1600
+  ],
+  "decompiled": {
+   "blend": "GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA",
+   "draw_color": "ff000000",
+   "filter": "GL_LINEAR",
+   "first_scale": 0.66,
+   "font": "HemiHeadBold",
+   "frame_ms": 66,
+   "life_ms": 1000,
+   "outline": 2,
+   "outline_color": "ff000000",
+   "quartic": 64.0,
+   "shader": "rgb + colorMod.rgb, a * colorMod.a",
+   "wrap": "GL_CLAMP_TO_EDGE",
+   "z": -30
+  },
+  "gl": {
+   "missing": [],
+   "renderer": "SVGA3D; build: RELEASE;  LLVM;",
+   "vendor": "VMware, Inc.",
+   "version": "4.3 (Compatibility Profile) Mesa 24.1.0"
+  },
+  "kinds": {
+   "0": "hurt",
+   "2": "hit",
+   "4": "crit",
+   "6": "armor"
+  },
+  "local": "2026-09-24 13:09:55",
+  "other_plugins": {
+   "plugin_extra_info": {
+    "show_hp": "no"
+   },
+   "plugin_misc": {
+    "centered": "1",
+    "drawBoxes": "no",
+    "drawHitBoxes": "no"
+   },
+   "plugin_noise": {
+    "damage_flash_intensity": "0.2",
+    "hide_effects": "yes",
+    "replace_shake": "yes"
+   },
+   "plugin_zoom": {
+    "fast": "yes",
+    "level": "2560"
+   }
+  },
+  "sbpe": "v1.7.0",
+  "symbols": {
+   "candidates": {
+    "cmults": [
+     [
+      "cmults",
+      6666416
+     ]
+    ],
+    "mults": [
+     [
+      "mults",
+      6666440
+     ]
+    ],
+    "number_dict_data": [
+     [
+      "numberDictData_",
+      6909840
+     ]
+    ],
+    "text_props": [
+     [
+      "HitNumberGraphic::textProps_",
+      6666464
+     ]
+    ]
+   },
+   "found": {
+    "cmults": "0x65b8b0",
+    "mults": "0x65b8c8",
+    "number_dict_data": "0x696f90",
+    "text_props": "0x65b8e0"
+   },
+   "status": "resolved 4 of 4"
+  },
+  "sys": "PyPy v3.6.9 32bit @ Windows-8-6.2.9200-SP0",
+  "window": [
+   2560,
+   1600
+  ]
+ },
+ "kinds": {
+  "armor": {
+   "culled_frames": 33,
+   "digits": {
+    "1": 101,
+    "2": 59
+   },
+   "first_age": {
+    "max": 26,
+    "mean": 17.0,
+    "median": 16,
+    "min": 14,
+    "n": 160,
+    "sd": 3.0
+   },
+   "frames_drawn": {
+    "max": 138,
+    "mean": 90.0,
+    "median": 82,
+    "min": 46,
+    "n": 160,
+    "sd": 31.0
+   },
+   "isCrit": {
+    "0": 160
+   },
+   "isSelf": {
+    "1": 160
+   },
+   "last_age": {
+    "max": 999,
+    "mean": 991.0,
+    "median": 991,
+    "min": 960,
+    "n": 160,
+    "sd": 6.0
+   },
+   "n": 160,
+   "origin_from_player_anchor": {
+    "dx": {
+     "max": 115,
+     "mean": 23.0,
+     "median": 24,
+     "min": -60,
+     "n": 160,
+     "sd": 35.5
+    },
+    "dx_of_width": null,
+    "dy": {
+     "max": 16,
+     "mean": -29.1,
+     "median": -25,
+     "min": -85,
+     "n": 160,
+     "sd": 28.2
+    },
+    "dy_of_height": null,
+    "n": 160
+   },
+   "origin_from_vanished_shot_centre": null,
+   "origin_on_target": {
+    "dx": {
+     "max": 44,
+     "mean": -6.3,
+     "median": -6,
+     "min": -110,
+     "n": 160,
+     "sd": 20.3
+    },
+    "dx_of_width": {
+     "max": 0.885,
+     "mean": -0.151,
+     "median": -0.188,
+     "min": -3.438,
+     "n": 160,
+     "sd": 0.38
+    },
+    "dy": {
+     "max": -32,
+     "mean": -83.1,
+     "median": -84,
+     "min": -142,
+     "n": 160,
+     "sd": 25.5
+    },
+    "dy_of_height": {
+     "max": -0.2,
+     "mean": -0.714,
+     "median": -0.719,
+     "min": -1.0,
+     "n": 160,
+     "sd": 0.14
+    },
+    "n": 160
+   },
+   "table": {
+    "color": 4288194712,
+    "color_hex": "ff98a898",
+    "dz": 0,
+    "kind": "armor",
+    "nt": 6,
+    "size": 18
+   },
+   "values": {
+    "max": 24,
+    "mean": 8.6,
+    "median": 6,
+    "min": 3,
+    "n": 160,
+    "sd": 5.3
+   },
+   "z": {
+    "-30": 160
+   },
+   "z_expected": -30
+  },
+  "crit": {
+   "culled_frames": 0,
+   "digits": {
+    "2": 4,
+    "3": 20
+   },
+   "first_age": {
+    "max": 35,
+    "mean": 17.0,
+    "median": 16,
+    "min": 13,
+    "n": 24,
+    "sd": 5.0
+   },
+   "frames_drawn": {
+    "max": 135,
+    "mean": 81.0,
+    "median": 65,
+    "min": 51,
+    "n": 24,
+    "sd": 30.0
+   },
+   "isCrit": {
+    "1": 24
+   },
+   "isSelf": {
+    "1": 24
+   },
+   "last_age": {
+    "max": 998,
+    "mean": 992.0,
+    "median": 992,
+    "min": 984,
+    "n": 24,
+    "sd": 4.0
+   },
+   "n": 24,
+   "origin_from_player_anchor": {
+    "dx": {
+     "max": 113,
+     "mean": 21.7,
+     "median": 24,
+     "min": -55,
+     "n": 24,
+     "sd": 38.3
+    },
+    "dx_of_width": null,
+    "dy": {
+     "max": 10,
+     "mean": -44.3,
+     "median": -40,
+     "min": -85,
+     "n": 24,
+     "sd": 30.6
+    },
+    "dy_of_height": null,
+    "n": 24
+   },
+   "origin_from_vanished_shot_centre": null,
+   "origin_on_target": {
+    "dx": {
+     "max": 27,
+     "mean": -4.1,
+     "median": -5,
+     "min": -21,
+     "n": 23,
+     "sd": 11.0
+    },
+    "dx_of_width": {
+     "max": 0.338,
+     "mean": -0.133,
+     "median": -0.156,
+     "min": -0.438,
+     "n": 23,
+     "sd": 0.205
+    },
+    "dy": {
+     "max": -2,
+     "mean": -68.8,
+     "median": -72,
+     "min": -128,
+     "n": 23,
+     "sd": 30.5
+    },
+    "dy_of_height": {
+     "max": -0.022,
+     "mean": -0.659,
+     "median": -0.689,
+     "min": -1.267,
+     "n": 23,
+     "sd": 0.279
+    },
+    "n": 23
+   },
+   "table": {
+    "color": 4294901888,
+    "color_hex": "ffff0080",
+    "dz": -1,
+    "kind": "crit",
+    "nt": 4,
+    "size": 24
+   },
+   "values": {
+    "max": 470,
+    "mean": 223.8,
+    "median": 242,
+    "min": 82,
+    "n": 24,
+    "sd": 125.6
+   },
+   "z": {
+    "-31": 24
+   },
+   "z_expected": -31
+  },
+  "hit": {
+   "culled_frames": 0,
+   "digits": {
+    "2": 44
+   },
+   "first_age": {
+    "max": 23,
+    "mean": 16.0,
+    "median": 16,
+    "min": 14,
+    "n": 44,
+    "sd": 2.0
+   },
+   "frames_drawn": {
+    "max": 133,
+    "mean": 72.0,
+    "median": 64,
+    "min": 50,
+    "n": 44,
+    "sd": 23.0
+   },
+   "isCrit": {
+    "0": 44
+   },
+   "isSelf": {
+    "1": 44
+   },
+   "last_age": {
+    "max": 998,
+    "mean": 990.0,
+    "median": 991,
+    "min": 960,
+    "n": 44,
+    "sd": 7.0
+   },
+   "n": 44,
+   "origin_from_player_anchor": {
+    "dx": {
+     "max": 58,
+     "mean": 10.4,
+     "median": 14,
+     "min": -60,
+     "n": 44,
+     "sd": 29.8
+    },
+    "dx_of_width": null,
+    "dy": {
+     "max": 24,
+     "mean": -35.9,
+     "median": -34,
+     "min": -87,
+     "n": 44,
+     "sd": 38.1
+    },
+    "dy_of_height": null,
+    "n": 44
+   },
+   "origin_from_vanished_shot_centre": null,
+   "origin_on_target": {
+    "dx": {
+     "max": 14,
+     "mean": -7.2,
+     "median": 0,
+     "min": -24,
+     "n": 44,
+     "sd": 11.3
+    },
+    "dx_of_width": {
+     "max": 0.467,
+     "mean": -0.136,
+     "median": 0.0,
+     "min": -0.48,
+     "n": 44,
+     "sd": 0.232
+    },
+    "dy": {
+     "max": -1,
+     "mean": -48.8,
+     "median": -45,
+     "min": -143,
+     "n": 44,
+     "sd": 35.4
+    },
+    "dy_of_height": {
+     "max": -0.011,
+     "mean": -0.523,
+     "median": -0.5,
+     "min": -1.171,
+     "n": 44,
+     "sd": 0.367
+    },
+    "n": 44
+   },
+   "table": {
+    "color": 4294967295,
+    "color_hex": "ffffffff",
+    "dz": 0,
+    "kind": "hit",
+    "nt": 2,
+    "size": 18
+   },
+   "values": {
+    "max": 86,
+    "mean": 24.5,
+    "median": 20,
+    "min": 16,
+    "n": 44,
+    "sd": 16.4
+   },
+   "z": {
+    "-30": 44
+   },
+   "z_expected": -30
+  },
+  "hurt": {
+   "culled_frames": 0,
+   "digits": {
+    "2": 2
+   },
+   "first_age": {
+    "max": 17,
+    "mean": 16.0,
+    "median": 17,
+    "min": 14,
+    "n": 2,
+    "sd": 2.0
+   },
+   "frames_drawn": {
+    "max": 62,
+    "mean": 57.0,
+    "median": 62,
+    "min": 52,
+    "n": 2,
+    "sd": 5.0
+   },
+   "isCrit": {
+    "0": 2
+   },
+   "isSelf": {
+    "1": 2
+   },
+   "last_age": {
+    "max": 997,
+    "mean": 989.0,
+    "median": 997,
+    "min": 981,
+    "n": 2,
+    "sd": 8.0
+   },
+   "n": 2,
+   "origin_from_player_anchor": {
+    "dx": {
+     "max": 11,
+     "mean": 1.0,
+     "median": 11,
+     "min": -9,
+     "n": 2,
+     "sd": 10.0
+    },
+    "dx_of_width": null,
+    "dy": {
+     "max": -14,
+     "mean": -22.5,
+     "median": -14,
+     "min": -31,
+     "n": 2,
+     "sd": 8.5
+    },
+    "dy_of_height": null,
+    "n": 2
+   },
+   "origin_from_vanished_shot_centre": null,
+   "origin_on_target": {
+    "dx": {
+     "max": 11,
+     "mean": 1.0,
+     "median": 11,
+     "min": -9,
+     "n": 2,
+     "sd": 10.0
+    },
+    "dx_of_width": {
+     "max": 0.423,
+     "mean": 0.038,
+     "median": 0.423,
+     "min": -0.346,
+     "n": 2,
+     "sd": 0.385
+    },
+    "dy": {
+     "max": -14,
+     "mean": -22.5,
+     "median": -14,
+     "min": -31,
+     "n": 2,
+     "sd": 8.5
+    },
+    "dy_of_height": {
+     "max": -0.226,
+     "mean": -0.363,
+     "median": -0.226,
+     "min": -0.5,
+     "n": 2,
+     "sd": 0.137
+    },
+    "n": 2
+   },
+   "table": {
+    "color": 4294901760,
+    "color_hex": "ffff0000",
+    "dz": 0,
+    "kind": "hurt",
+    "nt": 0,
+    "size": 18
+   },
+   "values": {
+    "max": 35,
+    "mean": 32.5,
+    "median": 35,
+    "min": 30,
+    "n": 2,
+    "sd": 2.5
+   },
+   "z": {
+    "-30": 2
+   },
+   "z_expected": -30
+  }
+ },
+ "lifetime": {
+  "frames_older_than_999": 0
+ },
+ "motion": {
+  "frames": 19724,
+  "matches": {
+   "exact_half_even x": 10043,
+   "exact_half_even y": 12021,
+   "exact_half_up x": 10010,
+   "exact_half_up y": 12021,
+   "exact_trunc x": 19724,
+   "exact_trunc y": 19724,
+   "f32_double_sum_half_even x": 10040,
+   "f32_double_sum_half_even y": 12021,
+   "f32_double_sum_half_up x": 10040,
+   "f32_double_sum_half_up y": 12021,
+   "f32_double_sum_trunc x": 19703,
+   "f32_double_sum_trunc y": 19724,
+   "f32_half_even x": 10043,
+   "f32_half_even y": 12021,
+   "f32_half_up x": 10010,
+   "f32_half_up y": 12021,
+   "f32_trunc x": 19724,
+   "f32_trunc y": 19724
+  }
+ },
+ "nd_calls": [
+  {
+   "by_plugin": null,
+   "color": "ffffffff",
+   "font": "TenbyFive",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 16,
+   "tex": 94
+  },
+  {
+   "by_plugin": null,
+   "color": "ffffff80",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 16,
+   "tex": 106
+  },
+  {
+   "by_plugin": null,
+   "color": "ffffffff",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 18,
+   "tex": 24
+  },
+  {
+   "by_plugin": null,
+   "color": "ffff0080",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 24,
+   "tex": 25
+  },
+  {
+   "by_plugin": null,
+   "color": "ffff0000",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 18,
+   "tex": 27
+  },
+  {
+   "by_plugin": false,
+   "color": "ff98a898",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 18,
+   "tex": 26
+  }
+ ],
+ "notes": [],
+ "numbers": [
+  {
+   "crit": 0,
+   "drawn": 59,
+   "first_age": 16,
+   "frames": 59,
+   "id": 173,
+   "kind": "hit",
+   "last_age": 984,
+   "origin": [
+    5343,
+    982
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5333,
+     976,
+     50,
+     90
+    ],
+    "id": 125,
+    "off": [
+     -15,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengercommando"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 82,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 3.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 56,
+   "first_age": 19,
+   "frames": 56,
+   "id": 174,
+   "kind": "crit",
+   "last_age": 991,
+   "origin": [
+    5928,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -8,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": true,
+   "v": 266,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": 43.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 19,
+   "frames": 61,
+   "id": 175,
+   "kind": "armor",
+   "last_age": 994,
+   "origin": [
+    6019,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -13,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -19.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 19,
+   "frames": 61,
+   "id": 176,
+   "kind": "armor",
+   "last_age": 994,
+   "origin": [
+    5920,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -16,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -23.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 177,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    5930,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 22.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 84,
+   "first_age": 15,
+   "frames": 84,
+   "id": 178,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    5928,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -8,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 2.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 88,
+   "first_age": 15,
+   "frames": 88,
+   "id": 179,
+   "kind": "armor",
+   "last_age": 993,
+   "origin": [
+    6019,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -13,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 88,
+   "first_age": 15,
+   "frames": 88,
+   "id": 180,
+   "kind": "armor",
+   "last_age": 993,
+   "origin": [
+    5920,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -16,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 24.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 92,
+   "first_age": 17,
+   "frames": 92,
+   "id": 181,
+   "kind": "crit",
+   "last_age": 986,
+   "origin": [
+    5930,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 266,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": -1.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 110,
+   "first_age": 16,
+   "frames": 110,
+   "id": 182,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    5936,
+    1088
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     0,
+     -32
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 48.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 62,
+   "first_age": 15,
+   "frames": 62,
+   "id": 183,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    5930,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 6.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 65,
+   "first_age": 17,
+   "frames": 65,
+   "id": 184,
+   "kind": "crit",
+   "last_age": 993,
+   "origin": [
+    6020,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 320,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": -34.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 65,
+   "first_age": 17,
+   "frames": 65,
+   "id": 185,
+   "kind": "armor",
+   "last_age": 993,
+   "origin": [
+    5922,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 29.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 71,
+   "first_age": 17,
+   "frames": 71,
+   "id": 186,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    5931,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -24.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 88,
+   "first_age": 16,
+   "frames": 88,
+   "id": 187,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    5930,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -20.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 94,
+   "first_age": 19,
+   "frames": 94,
+   "id": 188,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    6020,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 14,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 22.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 94,
+   "first_age": 19,
+   "frames": 94,
+   "id": 189,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    5922,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -48.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 98,
+   "first_age": 15,
+   "frames": 98,
+   "id": 190,
+   "kind": "crit",
+   "last_age": 988,
+   "origin": [
+    5931,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 305,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": 31.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 191,
+   "kind": "armor",
+   "last_age": 983,
+   "origin": [
+    5930,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -37.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 192,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    6020,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -30.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 193,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    5922,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 16,
+   "frames": 131,
+   "id": 194,
+   "kind": "armor",
+   "last_age": 984,
+   "origin": [
+    5931,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 14,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 5.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 135,
+   "first_age": 14,
+   "frames": 135,
+   "id": 195,
+   "kind": "armor",
+   "last_age": 995,
+   "origin": [
+    5930,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 17.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 135,
+   "first_age": 14,
+   "frames": 135,
+   "id": 196,
+   "kind": "armor",
+   "last_age": 993,
+   "origin": [
+    6020,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -32.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 135,
+   "first_age": 14,
+   "frames": 135,
+   "id": 197,
+   "kind": "crit",
+   "last_age": 993,
+   "origin": [
+    5922,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 291,
+   "wh": [
+    41,
+    30
+   ],
+   "xv": -20.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 135,
+   "first_age": 15,
+   "frames": 135,
+   "id": 198,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    5931,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 14,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -16.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 62,
+   "first_age": 15,
+   "frames": 62,
+   "id": 199,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    5930,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 15.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 65,
+   "first_age": 16,
+   "frames": 65,
+   "id": 200,
+   "kind": "crit",
+   "last_age": 990,
+   "origin": [
+    6020,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 242,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": -14.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 65,
+   "first_age": 16,
+   "frames": 65,
+   "id": 201,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    5922,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 43.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 69,
+   "first_age": 16,
+   "frames": 69,
+   "id": 202,
+   "kind": "armor",
+   "last_age": 988,
+   "origin": [
+    5931,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -29.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 91,
+   "first_age": 17,
+   "frames": 91,
+   "id": 203,
+   "kind": "armor",
+   "last_age": 994,
+   "origin": [
+    5930,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 22.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 95,
+   "first_age": 17,
+   "frames": 95,
+   "id": 204,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    6020,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -13.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 95,
+   "first_age": 17,
+   "frames": 95,
+   "id": 205,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    5922,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 2.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 101,
+   "first_age": 16,
+   "frames": 101,
+   "id": 206,
+   "kind": "armor",
+   "last_age": 996,
+   "origin": [
+    5931,
+    1036
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -39.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 122,
+   "first_age": 16,
+   "frames": 122,
+   "id": 207,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    5930,
+    1062
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     5920,
+     1024,
+     32,
+     96
+    ],
+    "id": 151,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -47.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 126,
+   "first_age": 16,
+   "frames": 126,
+   "id": 208,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    6020,
+    1068
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -24.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 126,
+   "first_age": 16,
+   "frames": 126,
+   "id": 209,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    5922,
+    1035
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6016,
+     1024,
+     32,
+     96
+    ],
+    "id": 152,
+    "off": [
+     -110,
+     -85
+    ],
+    "outside_px": 94,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 17,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -17.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 62,
+   "first_age": 14,
+   "frames": 62,
+   "id": 210,
+   "kind": "hurt",
+   "last_age": 981,
+   "origin": [
+    6215,
+    1089
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     6191,
+     1058,
+     26,
+     62
+    ],
+    "id": 1,
+    "off": [
+     11,
+     -31
+    ],
+    "vid": "player"
+   },
+   "tex": 27,
+   "tracked": true,
+   "v": 35,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -33.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 57,
+   "first_age": 14,
+   "frames": 57,
+   "id": 211,
+   "kind": "armor",
+   "last_age": 983,
+   "origin": [
+    7040,
+    448
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -16,
+     -32
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 24,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 1.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 78,
+   "first_age": 17,
+   "frames": 78,
+   "id": 212,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    7056,
+    398
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -82
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 13.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 78,
+   "first_age": 17,
+   "frames": 78,
+   "id": 213,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    7050,
+    409
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -71
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 78,
+   "first_age": 17,
+   "frames": 78,
+   "id": 214,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    7056,
+    405
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -75
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -35.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 82,
+   "first_age": 16,
+   "frames": 82,
+   "id": 215,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    7056,
+    394
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -86
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 26.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 82,
+   "first_age": 16,
+   "frames": 82,
+   "id": 216,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    7050,
+    405
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -75
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -10.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 82,
+   "first_age": 16,
+   "frames": 82,
+   "id": 217,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    7056,
+    400
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -80
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": -34.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 89,
+   "first_age": 17,
+   "frames": 89,
+   "id": 218,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    7056,
+    390
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -90
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 39.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 89,
+   "first_age": 17,
+   "frames": 89,
+   "id": 219,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    7050,
+    401
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -79
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 89,
+   "first_age": 17,
+   "frames": 89,
+   "id": 220,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    7056,
+    397
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -83
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 0.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 96,
+   "first_age": 15,
+   "frames": 96,
+   "id": 221,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    7056,
+    392
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -88
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -7.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 96,
+   "first_age": 15,
+   "frames": 96,
+   "id": 222,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    7050,
+    403
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -77
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 3,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -14.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 96,
+   "first_age": 15,
+   "frames": 96,
+   "id": 223,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    7056,
+    399
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -81
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 102,
+   "first_age": 17,
+   "frames": 102,
+   "id": 224,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7056,
+    401
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -79
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 4.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 102,
+   "first_age": 17,
+   "frames": 102,
+   "id": 225,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7050,
+    412
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -68
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 41.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 102,
+   "first_age": 17,
+   "frames": 102,
+   "id": 226,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7056,
+    408
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -72
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -44.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 110,
+   "first_age": 16,
+   "frames": 110,
+   "id": 227,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    7056,
+    417
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -63
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -22.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 110,
+   "first_age": 16,
+   "frames": 110,
+   "id": 228,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    7050,
+    428
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 21.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 110,
+   "first_age": 16,
+   "frames": 110,
+   "id": 229,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    7056,
+    423
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -57
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -1.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 127,
+   "first_age": 17,
+   "frames": 127,
+   "id": 230,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7056,
+    401
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -79
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -21.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 125,
+   "first_age": 17,
+   "frames": 127,
+   "id": 231,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7050,
+    412
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -68
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 27.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 127,
+   "first_age": 17,
+   "frames": 127,
+   "id": 232,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7056,
+    408
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -72
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 39.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 128,
+   "first_age": 16,
+   "frames": 128,
+   "id": 233,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7056,
+    397
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -83
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 25.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 122,
+   "first_age": 16,
+   "frames": 128,
+   "id": 234,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7050,
+    408
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -72
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 128,
+   "first_age": 16,
+   "frames": 128,
+   "id": 235,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7056,
+    403
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -77
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 23.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 129,
+   "first_age": 16,
+   "frames": 129,
+   "id": 236,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7056,
+    392
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -88
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -46.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 127,
+   "first_age": 16,
+   "frames": 129,
+   "id": 237,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7050,
+    403
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -77
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 9.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 123,
+   "first_age": 16,
+   "frames": 129,
+   "id": 238,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    7056,
+    399
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -81
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -24.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 16,
+   "frames": 130,
+   "id": 239,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7056,
+    395
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 16.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 16,
+   "frames": 130,
+   "id": 240,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7050,
+    406
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -74
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 16,
+   "frames": 130,
+   "id": 241,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7056,
+    402
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -78
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 11.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 15,
+   "frames": 130,
+   "id": 242,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    7056,
+    403
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -77
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -30.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 15,
+   "frames": 130,
+   "id": 243,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    7050,
+    414
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -66
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 3.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 15,
+   "frames": 130,
+   "id": 244,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    7056,
+    410
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -70
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -35.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 245,
+   "kind": "armor",
+   "last_age": 995,
+   "origin": [
+    7056,
+    419
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -61
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -31.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 246,
+   "kind": "armor",
+   "last_age": 995,
+   "origin": [
+    7050,
+    430
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -50
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 25.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 247,
+   "kind": "armor",
+   "last_age": 995,
+   "origin": [
+    7056,
+    425
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -55
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -2.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 16,
+   "frames": 132,
+   "id": 248,
+   "kind": "armor",
+   "last_age": 994,
+   "origin": [
+    7050,
+    422
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -35.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 18,
+   "frames": 132,
+   "id": 249,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    7056,
+    406
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -74
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 3,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -5.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 18,
+   "frames": 132,
+   "id": 250,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    7050,
+    417
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -63
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 20.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 18,
+   "frames": 132,
+   "id": 251,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    7056,
+    413
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -67
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 47.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 15,
+   "frames": 134,
+   "id": 252,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7056,
+    402
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -78
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": -37.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 134,
+   "first_age": 15,
+   "frames": 134,
+   "id": 253,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7050,
+    413
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     -6,
+     -67
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 134,
+   "first_age": 15,
+   "frames": 134,
+   "id": 254,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7056,
+    408
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7040,
+     384,
+     32,
+     96
+    ],
+    "id": 191,
+    "off": [
+     0,
+     -72
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -42.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 60,
+   "first_age": 13,
+   "frames": 60,
+   "id": 255,
+   "kind": "crit",
+   "last_age": 998,
+   "origin": [
+    7818,
+    486
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": true,
+   "v": 295,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": -32.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 16,
+   "frames": 61,
+   "id": 256,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    7908,
+    492
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7904,
+     448,
+     32,
+     96
+    ],
+    "id": 211,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -43.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 16,
+   "frames": 61,
+   "id": 257,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    7810,
+    459
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -25.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 67,
+   "first_age": 16,
+   "frames": 67,
+   "id": 258,
+   "kind": "crit",
+   "last_age": 992,
+   "origin": [
+    7819,
+    460
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 237,
+   "wh": [
+    47,
+    30
+   ],
+   "xv": -38.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 88,
+   "first_age": 16,
+   "frames": 88,
+   "id": 259,
+   "kind": "armor",
+   "last_age": 996,
+   "origin": [
+    7818,
+    486
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -23.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 92,
+   "first_age": 16,
+   "frames": 92,
+   "id": 260,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    7908,
+    492
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7904,
+     448,
+     32,
+     96
+    ],
+    "id": 211,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 14,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 92,
+   "first_age": 16,
+   "frames": 92,
+   "id": 261,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    7810,
+    459
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -7.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 97,
+   "first_age": 20,
+   "frames": 97,
+   "id": 262,
+   "kind": "armor",
+   "last_age": 994,
+   "origin": [
+    7819,
+    460
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 14,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 33.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 118,
+   "first_age": 14,
+   "frames": 118,
+   "id": 263,
+   "kind": "crit",
+   "last_age": 986,
+   "origin": [
+    7818,
+    486
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 368,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": -25.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 122,
+   "first_age": 16,
+   "frames": 122,
+   "id": 264,
+   "kind": "armor",
+   "last_age": 988,
+   "origin": [
+    7908,
+    492
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7904,
+     448,
+     32,
+     96
+    ],
+    "id": 211,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -48.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 122,
+   "first_age": 16,
+   "frames": 122,
+   "id": 265,
+   "kind": "armor",
+   "last_age": 988,
+   "origin": [
+    7810,
+    459
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -50.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 128,
+   "first_age": 18,
+   "frames": 128,
+   "id": 266,
+   "kind": "crit",
+   "last_age": 995,
+   "origin": [
+    7819,
+    460
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 344,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": 8.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 136,
+   "first_age": 14,
+   "frames": 136,
+   "id": 267,
+   "kind": "armor",
+   "last_age": 995,
+   "origin": [
+    7818,
+    486
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -6,
+     -58
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 17,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -15.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 136,
+   "first_age": 15,
+   "frames": 136,
+   "id": 268,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7908,
+    492
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7904,
+     448,
+     32,
+     96
+    ],
+    "id": 211,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 13,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -10.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 136,
+   "first_age": 15,
+   "frames": 136,
+   "id": 269,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7810,
+    459
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -14,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 17,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 136,
+   "first_age": 15,
+   "frames": 136,
+   "id": 270,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    7819,
+    460
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7808,
+     448,
+     32,
+     96
+    ],
+    "id": 210,
+    "off": [
+     -5,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 15,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -13.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 138,
+   "first_age": 14,
+   "frames": 138,
+   "id": 271,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    7818,
+    486
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7782,
+     482,
+     26,
+     62
+    ],
+    "id": 2,
+    "off": [
+     23,
+     -58
+    ],
+    "outside_px": 10,
+    "sub": "client10",
+    "vid": "assassin"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 30.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 138,
+   "first_age": 14,
+   "frames": 138,
+   "id": 272,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    7908,
+    492
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     7904,
+     448,
+     32,
+     96
+    ],
+    "id": 211,
+    "off": [
+     -12,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.fgen"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 14,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 21.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 57,
+   "first_age": 14,
+   "frames": 57,
+   "id": 273,
+   "kind": "hit",
+   "last_age": 987,
+   "origin": [
+    9033,
+    396
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9031,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -23,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 26,
+   "wh": [
+    27,
+    22
+   ],
+   "xv": -15.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 57,
+   "first_age": 14,
+   "frames": 57,
+   "id": 274,
+   "kind": "crit",
+   "last_age": 987,
+   "origin": [
+    9035,
+    395
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9031,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -21,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 92,
+   "wh": [
+    32,
+    30
+   ],
+   "xv": 44.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 58,
+   "first_age": 21,
+   "frames": 58,
+   "id": 275,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    9040,
+    387
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     384,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     -19,
+     -61
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -49.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 58,
+   "first_age": 21,
+   "frames": 58,
+   "id": 276,
+   "kind": "hit",
+   "last_age": 990,
+   "origin": [
+    9030,
+    396
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9029,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -24,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 22,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 6.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 59,
+   "first_age": 19,
+   "frames": 59,
+   "id": 277,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    9037,
+    390
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9028,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -16,
+     -90
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 10,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 40.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 60,
+   "first_age": 15,
+   "frames": 60,
+   "id": 278,
+   "kind": "hit",
+   "last_age": 990,
+   "origin": [
+    9031,
+    398
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9029,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -23,
+     -82
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 20,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -19.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 16,
+   "frames": 61,
+   "id": 279,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    9037,
+    390
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9030,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -18,
+     -90
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 11,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 62,
+   "first_age": 17,
+   "frames": 62,
+   "id": 280,
+   "kind": "hit",
+   "last_age": 991,
+   "origin": [
+    9071,
+    309
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     -21,
+     -11
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 63,
+   "first_age": 18,
+   "frames": 63,
+   "id": 281,
+   "kind": "hit",
+   "last_age": 989,
+   "origin": [
+    9068,
+    302
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     -24,
+     -18
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 282,
+   "kind": "hit",
+   "last_age": 987,
+   "origin": [
+    9078,
+    308
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     -14,
+     -12
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 20,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 48.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 283,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    9059,
+    373
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     368,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     0,
+     -59
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 9,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -11.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 284,
+   "kind": "hit",
+   "last_age": 987,
+   "origin": [
+    9048,
+    395
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9034,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -11,
+     -85
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 21,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 285,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    9049,
+    384
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     368,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     -10,
+     -48
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -29.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 286,
+   "kind": "hit",
+   "last_age": 987,
+   "origin": [
+    9071,
+    302
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     -21,
+     -18
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 23,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 10.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 287,
+   "kind": "hit",
+   "last_age": 987,
+   "origin": [
+    9055,
+    391
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9034,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -4,
+     -89
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -5.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 16,
+   "frames": 64,
+   "id": 288,
+   "kind": "armor",
+   "last_age": 987,
+   "origin": [
+    9055,
+    380
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     368,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     -4,
+     -52
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 8,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -37.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 65,
+   "first_age": 23,
+   "frames": 65,
+   "id": 289,
+   "kind": "hit",
+   "last_age": 987,
+   "origin": [
+    9070,
+    296
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     -22,
+     -24
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 25,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -27.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 290,
+   "kind": "hit",
+   "last_age": 992,
+   "origin": [
+    9092,
+    309
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     0,
+     -11
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 22,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 48.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 291,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    9059,
+    367
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     352,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     0,
+     -49
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 9,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -25.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 292,
+   "kind": "hit",
+   "last_age": 992,
+   "origin": [
+    9087,
+    298
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     -5,
+     -22
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 20,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 293,
+   "kind": "hit",
+   "last_age": 992,
+   "origin": [
+    9062,
+    396
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     2,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 21.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 294,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    9061,
+    378
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     352,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     2,
+     -38
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 10,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 7.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 295,
+   "kind": "hit",
+   "last_age": 992,
+   "origin": [
+    9092,
+    303
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     0,
+     -17
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 40.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 296,
+   "kind": "hit",
+   "last_age": 992,
+   "origin": [
+    9060,
+    392
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     0,
+     -88
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -48.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 297,
+   "kind": "armor",
+   "last_age": 992,
+   "origin": [
+    9059,
+    373
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     352,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     0,
+     -43
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 8,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 30.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 74,
+   "first_age": 20,
+   "frames": 74,
+   "id": 298,
+   "kind": "armor",
+   "last_age": 994,
+   "origin": [
+    9150,
+    353
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9146,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -36,
+     -127
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 9.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 74,
+   "first_age": 22,
+   "frames": 74,
+   "id": 299,
+   "kind": "hit",
+   "last_age": 990,
+   "origin": [
+    9060,
+    390
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     0,
+     -90
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -24.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 300,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9150,
+    359
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9146,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -36,
+     -121
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 47.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 301,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9092,
+    318
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     0,
+     -2
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 17,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 302,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9060,
+    394
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     0,
+     -86
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 21,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -45.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 303,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9059,
+    367
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     336,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     0,
+     -33
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 11,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -39.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 304,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9092,
+    306
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     0,
+     -14
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 7.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 305,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9073,
+    405
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     13,
+     -75
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 22,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -33.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 306,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9071,
+    368
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     336,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     12,
+     -32
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 12,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 14.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 307,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9092,
+    312
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9067,
+     230,
+     50,
+     90
+    ],
+    "id": 236,
+    "off": [
+     0,
+     -8
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengermissiler"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -26.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 308,
+   "kind": "crit",
+   "last_age": 998,
+   "origin": [
+    9066,
+    400
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     6,
+     -80
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 97,
+   "wh": [
+    31,
+    30
+   ],
+   "xv": 31.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 15,
+   "frames": 75,
+   "id": 309,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9064,
+    368
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     336,
+     48,
+     64
+    ],
+    "id": 621,
+    "off": [
+     5,
+     -32
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.bdrone"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 11,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 2.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 75,
+   "first_age": 16,
+   "frames": 75,
+   "id": 310,
+   "kind": "crit",
+   "last_age": 989,
+   "origin": [
+    9059,
+    366
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9035,
+     390,
+     50,
+     90
+    ],
+    "id": 238,
+    "off": [
+     -1,
+     -114
+    ],
+    "outside_px": 24,
+    "sub": "server",
+    "vid": "hulk.scavengerengineer"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 397,
+   "wh": [
+    47,
+    30
+   ],
+   "xv": 49.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 75,
+   "first_age": 19,
+   "frames": 75,
+   "id": 311,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    9154,
+    366
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9146,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -32,
+     -114
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 29.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 15,
+   "frames": 52,
+   "id": 312,
+   "kind": "hit",
+   "last_age": 981,
+   "origin": [
+    9593,
+    318
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     -24,
+     -2
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 21,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -20.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 313,
+   "kind": "hit",
+   "last_age": 986,
+   "origin": [
+    9594,
+    310
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     -23,
+     -10
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -41.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 15,
+   "frames": 52,
+   "id": 314,
+   "kind": "hit",
+   "last_age": 997,
+   "origin": [
+    9614,
+    319
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     -3,
+     -1
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 14.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 315,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    9647,
+    359
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -36,
+     -121
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -8.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 316,
+   "kind": "crit",
+   "last_age": 997,
+   "origin": [
+    9617,
+    318
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     0,
+     -2
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 111,
+   "wh": [
+    27,
+    30
+   ],
+   "xv": -39.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 317,
+   "kind": "hit",
+   "last_age": 997,
+   "origin": [
+    9608,
+    307
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     -9,
+     -13
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 26,
+   "wh": [
+    27,
+    22
+   ],
+   "xv": 24.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 318,
+   "kind": "crit",
+   "last_age": 997,
+   "origin": [
+    9615,
+    312
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     -2,
+     -8
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 87,
+   "wh": [
+    31,
+    30
+   ],
+   "xv": -9.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 19,
+   "frames": 52,
+   "id": 319,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    9644,
+    365
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -39,
+     -115
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 320,
+   "kind": "armor",
+   "last_age": 996,
+   "origin": [
+    9645,
+    370
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -38,
+     -110
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -37.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 321,
+   "kind": "armor",
+   "last_age": 983,
+   "origin": [
+    9668,
+    360
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -15,
+     -120
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 41.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 322,
+   "kind": "hit",
+   "last_age": 983,
+   "origin": [
+    9617,
+    319
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     0,
+     -1
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 23,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -39.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 323,
+   "kind": "armor",
+   "last_age": 983,
+   "origin": [
+    9655,
+    371
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -28,
+     -109
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": -16.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 324,
+   "kind": "hit",
+   "last_age": 983,
+   "origin": [
+    9620,
+    308
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     3,
+     -12
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -20.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 325,
+   "kind": "armor",
+   "last_age": 983,
+   "origin": [
+    9662,
+    367
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -21,
+     -113
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -23.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 326,
+   "kind": "hit",
+   "last_age": 983,
+   "origin": [
+    9617,
+    313
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9592,
+     230,
+     50,
+     90
+    ],
+    "id": 249,
+    "off": [
+     0,
+     -7
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershotgunner"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 22,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -13.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 327,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    9683,
+    375
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     0,
+     -105
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -37.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 328,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    9677,
+    379
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -6,
+     -101
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -2.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 329,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    9683,
+    376
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     0,
+     -104
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -31.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 330,
+   "kind": "armor",
+   "last_age": 984,
+   "origin": [
+    9683,
+    402
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     0,
+     -78
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -41.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 331,
+   "kind": "crit",
+   "last_age": 984,
+   "origin": [
+    9690,
+    402
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     7,
+     -78
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 106,
+   "wh": [
+    41,
+    30
+   ],
+   "xv": -12.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 15,
+   "frames": 51,
+   "id": 332,
+   "kind": "armor",
+   "last_age": 984,
+   "origin": [
+    9683,
+    403
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     0,
+     -77
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": -42.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 17,
+   "frames": 51,
+   "id": 333,
+   "kind": "armor",
+   "last_age": 984,
+   "origin": [
+    9683,
+    410
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     0,
+     -70
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 21,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -19.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 17,
+   "frames": 52,
+   "id": 334,
+   "kind": "hurt",
+   "last_age": 997,
+   "origin": [
+    9892,
+    428
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9888,
+     380,
+     26,
+     62
+    ],
+    "id": 1,
+    "off": [
+     -9,
+     -14
+    ],
+    "vid": "player"
+   },
+   "tex": 27,
+   "tracked": true,
+   "v": 30,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -17.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 24,
+   "frames": 51,
+   "id": 335,
+   "kind": "armor",
+   "last_age": 979,
+   "origin": [
+    9720,
+    364
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     37,
+     -116
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 18.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 25,
+   "frames": 51,
+   "id": 336,
+   "kind": "armor",
+   "last_age": 993,
+   "origin": [
+    9721,
+    371
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     38,
+     -109
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 33.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 51,
+   "first_age": 24,
+   "frames": 51,
+   "id": 337,
+   "kind": "armor",
+   "last_age": 984,
+   "origin": [
+    9723,
+    378
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     40,
+     -102
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 48.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 50,
+   "first_age": 21,
+   "frames": 50,
+   "id": 338,
+   "kind": "armor",
+   "last_age": 960,
+   "origin": [
+    9705,
+    378
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     22,
+     -102
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 44.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 50,
+   "first_age": 21,
+   "frames": 50,
+   "id": 339,
+   "kind": "hit",
+   "last_age": 960,
+   "origin": [
+    9687,
+    337
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     4,
+     -143
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 20,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 26.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 50,
+   "first_age": 21,
+   "frames": 50,
+   "id": 340,
+   "kind": "armor",
+   "last_age": 960,
+   "origin": [
+    9718,
+    380
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     35,
+     -100
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 34.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 46,
+   "first_age": 21,
+   "frames": 50,
+   "id": 341,
+   "kind": "armor",
+   "last_age": 960,
+   "origin": [
+    9712,
+    379
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     29,
+     -101
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 17.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 53,
+   "first_age": 35,
+   "frames": 53,
+   "id": 342,
+   "kind": "crit",
+   "last_age": 997,
+   "origin": [
+    9701,
+    408
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     18,
+     -72
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 470,
+   "wh": [
+    47,
+    30
+   ],
+   "xv": 11.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 54,
+   "first_age": 22,
+   "frames": 54,
+   "id": 343,
+   "kind": "hit",
+   "last_age": 983,
+   "origin": [
+    9663,
+    396
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9643,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -20,
+     -84
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 85,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -18.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 49,
+   "first_age": 16,
+   "frames": 49,
+   "id": 344,
+   "kind": "armor",
+   "last_age": 981,
+   "origin": [
+    9184,
+    448
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9108,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     36,
+     -32
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 21,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 12.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 52,
+   "first_age": 16,
+   "frames": 52,
+   "id": 345,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    9078,
+    338
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9076,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -38,
+     -142
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -36.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 50,
+   "first_age": 26,
+   "frames": 53,
+   "id": 346,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    9084,
+    340
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9075,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -31,
+     -140
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -50.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 53,
+   "first_age": 26,
+   "frames": 53,
+   "id": 347,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    9078,
+    346
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9075,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -37,
+     -134
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 39.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 54,
+   "first_age": 26,
+   "frames": 54,
+   "id": 348,
+   "kind": "armor",
+   "last_age": 985,
+   "origin": [
+    9076,
+    353
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9074,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -38,
+     -127
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 49.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 60,
+   "first_age": 25,
+   "frames": 60,
+   "id": 349,
+   "kind": "crit",
+   "last_age": 989,
+   "origin": [
+    9097,
+    352
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9070,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -13,
+     -128
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 106,
+   "wh": [
+    41,
+    30
+   ],
+   "xv": -33.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 60,
+   "first_age": 25,
+   "frames": 60,
+   "id": 350,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    9085,
+    363
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9070,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -25,
+     -117
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 21.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 60,
+   "first_age": 25,
+   "frames": 60,
+   "id": 351,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    9092,
+    359
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9070,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -18,
+     -121
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 11.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 70,
+   "first_age": 24,
+   "frames": 70,
+   "id": 352,
+   "kind": "armor",
+   "last_age": 995,
+   "origin": [
+    9093,
+    371
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9066,
+     320,
+     80,
+     160
+    ],
+    "id": 234,
+    "off": [
+     -13,
+     -109
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengerloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 17,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 0.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 15,
+   "frames": 61,
+   "id": 353,
+   "kind": "armor",
+   "last_age": 993,
+   "origin": [
+    9707,
+    356
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9704,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -37,
+     -124
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -46.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 62,
+   "first_age": 15,
+   "frames": 62,
+   "id": 354,
+   "kind": "armor",
+   "last_age": 996,
+   "origin": [
+    9708,
+    362
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9706,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -38,
+     -118
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 2.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 15,
+   "frames": 64,
+   "id": 355,
+   "kind": "armor",
+   "last_age": 990,
+   "origin": [
+    9710,
+    367
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9707,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -37,
+     -113
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 42.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 66,
+   "first_age": 15,
+   "frames": 66,
+   "id": 356,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    9731,
+    357
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9709,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -18,
+     -123
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 49.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 66,
+   "first_age": 15,
+   "frames": 66,
+   "id": 357,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    9718,
+    368
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9709,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -31,
+     -112
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 4.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 66,
+   "first_age": 15,
+   "frames": 66,
+   "id": 358,
+   "kind": "armor",
+   "last_age": 991,
+   "origin": [
+    9724,
+    364
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9709,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -25,
+     -116
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 74,
+   "first_age": 15,
+   "frames": 74,
+   "id": 359,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9751,
+    369
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9713,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -2,
+     -111
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 0.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 74,
+   "first_age": 15,
+   "frames": 74,
+   "id": 360,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9738,
+    376
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9713,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -15,
+     -104
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 29.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 74,
+   "first_age": 15,
+   "frames": 74,
+   "id": 361,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9744,
+    371
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9713,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -9,
+     -109
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": -38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 79,
+   "first_age": 19,
+   "frames": 79,
+   "id": 362,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    9756,
+    387
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9716,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     0,
+     -93
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -29.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 60,
+   "first_age": 15,
+   "frames": 60,
+   "id": 363,
+   "kind": "armor",
+   "last_age": 999,
+   "origin": [
+    9653,
+    383
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9660,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -47,
+     -97
+    ],
+    "outside_px": 7,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": true,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 37.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 59,
+   "first_age": 19,
+   "frames": 59,
+   "id": 364,
+   "kind": "armor",
+   "last_age": 984,
+   "origin": [
+    9649,
+    387
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9656,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -47,
+     -93
+    ],
+    "outside_px": 7,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 41.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 60,
+   "first_age": 17,
+   "frames": 60,
+   "id": 365,
+   "kind": "armor",
+   "last_age": 983,
+   "origin": [
+    9644,
+    390
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9652,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -48,
+     -90
+    ],
+    "outside_px": 8,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": -45.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 17,
+   "frames": 61,
+   "id": 366,
+   "kind": "armor",
+   "last_age": 988,
+   "origin": [
+    9659,
+    378
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9648,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -29,
+     -102
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 17,
+   "frames": 61,
+   "id": 367,
+   "kind": "armor",
+   "last_age": 988,
+   "origin": [
+    9646,
+    389
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9648,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -42,
+     -91
+    ],
+    "outside_px": 2,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 3.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 60,
+   "first_age": 17,
+   "frames": 61,
+   "id": 368,
+   "kind": "armor",
+   "last_age": 988,
+   "origin": [
+    9652,
+    385
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9648,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -36,
+     -95
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 66,
+   "first_age": 18,
+   "frames": 66,
+   "id": 369,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    9663,
+    374
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9625,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     -2,
+     -106
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 18.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 65,
+   "first_age": 18,
+   "frames": 66,
+   "id": 370,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    9669,
+    385
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9625,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     4,
+     -95
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 3.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 63,
+   "first_age": 18,
+   "frames": 66,
+   "id": 371,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    9669,
+    380
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9625,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     4,
+     -100
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -15.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 71,
+   "first_age": 17,
+   "frames": 72,
+   "id": 372,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9673,
+    376
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9602,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     31,
+     -104
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -26.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 373,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9686,
+    387
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9602,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     44,
+     -93
+    ],
+    "outside_px": 4,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 9.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 72,
+   "first_age": 17,
+   "frames": 72,
+   "id": 374,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9679,
+    382
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9602,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     37,
+     -98
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 30.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 130,
+   "first_age": 21,
+   "frames": 130,
+   "id": 375,
+   "kind": "armor",
+   "last_age": 989,
+   "origin": [
+    9615,
+    357
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     40,
+     -123
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -8.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 15,
+   "frames": 132,
+   "id": 376,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    9611,
+    356
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9534,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     37,
+     -124
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 15,
+   "frames": 132,
+   "id": 377,
+   "kind": "armor",
+   "last_age": 998,
+   "origin": [
+    9611,
+    361
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9533,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     38,
+     -119
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": 4.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 15,
+   "frames": 132,
+   "id": 378,
+   "kind": "armor",
+   "last_age": 997,
+   "origin": [
+    9610,
+    365
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9531,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     39,
+     -115
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 47.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 14,
+   "frames": 132,
+   "id": 379,
+   "kind": "armor",
+   "last_age": 996,
+   "origin": [
+    9590,
+    354
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9530,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     20,
+     -126
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 38.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 14,
+   "frames": 132,
+   "id": 380,
+   "kind": "armor",
+   "last_age": 996,
+   "origin": [
+    9603,
+    365
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9530,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     33,
+     -115
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": 31.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 132,
+   "first_age": 14,
+   "frames": 132,
+   "id": 381,
+   "kind": "crit",
+   "last_age": 996,
+   "origin": [
+    9597,
+    360
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9530,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     27,
+     -120
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 121,
+   "wh": [
+    34,
+    30
+   ],
+   "xv": 34.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 382,
+   "kind": "armor",
+   "last_age": 986,
+   "origin": [
+    9566,
+    357
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9525,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     1,
+     -123
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 6,
+   "wh": [
+    13,
+    22
+   ],
+   "xv": -30.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 383,
+   "kind": "armor",
+   "last_age": 986,
+   "origin": [
+    9579,
+    368
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9525,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     14,
+     -112
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 5,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -13.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 131,
+   "first_age": 15,
+   "frames": 131,
+   "id": 384,
+   "kind": "armor",
+   "last_age": 986,
+   "origin": [
+    9573,
+    363
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9525,
+     320,
+     80,
+     160
+    ],
+    "id": 247,
+    "off": [
+     8,
+     -117
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.eloader"
+   },
+   "tex": 26,
+   "tracked": false,
+   "v": 4,
+   "wh": [
+    14,
+    22
+   ],
+   "xv": -46.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 15,
+   "frames": 132,
+   "id": 385,
+   "kind": "hit",
+   "last_age": 988,
+   "origin": [
+    9560,
+    366
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     320,
+     50,
+     90
+    ],
+    "id": 673,
+    "off": [
+     0,
+     -44
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 17,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": -24.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 15,
+   "frames": 132,
+   "id": 386,
+   "kind": "hit",
+   "last_age": 988,
+   "origin": [
+    9560,
+    365
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     320,
+     50,
+     90
+    ],
+    "id": 673,
+    "off": [
+     0,
+     -45
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 25,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 20.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 132,
+   "first_age": 15,
+   "frames": 132,
+   "id": 387,
+   "kind": "hit",
+   "last_age": 988,
+   "origin": [
+    9560,
+    365
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     320,
+     50,
+     90
+    ],
+    "id": 673,
+    "off": [
+     0,
+     -45
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -32.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 133,
+   "first_age": 14,
+   "frames": 133,
+   "id": 388,
+   "kind": "hit",
+   "last_age": 992,
+   "origin": [
+    9560,
+    370
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     320,
+     50,
+     90
+    ],
+    "id": 673,
+    "off": [
+     0,
+     -40
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 24,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -33.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 133,
+   "first_age": 14,
+   "frames": 133,
+   "id": 389,
+   "kind": "hit",
+   "last_age": 992,
+   "origin": [
+    9560,
+    365
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     320,
+     50,
+     90
+    ],
+    "id": 673,
+    "off": [
+     0,
+     -45
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 11.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 133,
+   "first_age": 14,
+   "frames": 133,
+   "id": 390,
+   "kind": "crit",
+   "last_age": 992,
+   "origin": [
+    9560,
+    365
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     320,
+     50,
+     90
+    ],
+    "id": 673,
+    "off": [
+     0,
+     -45
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 82,
+   "wh": [
+    32,
+    30
+   ],
+   "xv": -40.0,
+   "z": -31
+  },
+  {
+   "crit": 1,
+   "drawn": 134,
+   "first_age": 14,
+   "frames": 134,
+   "id": 391,
+   "kind": "crit",
+   "last_age": 997,
+   "origin": [
+    9560,
+    380
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9535,
+     315,
+     50,
+     90
+    ],
+    "id": 673,
+    "off": [
+     0,
+     -25
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 460,
+   "wh": [
+    48,
+    30
+   ],
+   "xv": 43.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 61,
+   "first_age": 14,
+   "frames": 61,
+   "id": 392,
+   "kind": "hit",
+   "last_age": 988,
+   "origin": [
+    9637,
+    413
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9636,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     -24,
+     -67
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 22,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -13.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 62,
+   "first_age": 20,
+   "frames": 62,
+   "id": 393,
+   "kind": "crit",
+   "last_age": 988,
+   "origin": [
+    9632,
+    418
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9628,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     -21,
+     -62
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 101,
+   "wh": [
+    34,
+    30
+   ],
+   "xv": 25.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 62,
+   "first_age": 17,
+   "frames": 62,
+   "id": 394,
+   "kind": "hit",
+   "last_age": 991,
+   "origin": [
+    9639,
+    410
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9622,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     -8,
+     -70
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 19,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 18.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 62,
+   "first_age": 17,
+   "frames": 62,
+   "id": 395,
+   "kind": "hit",
+   "last_age": 991,
+   "origin": [
+    9626,
+    421
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9622,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     -21,
+     -59
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 21,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -48.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 62,
+   "first_age": 17,
+   "frames": 62,
+   "id": 396,
+   "kind": "crit",
+   "last_age": 991,
+   "origin": [
+    9632,
+    416
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9622,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     -15,
+     -64
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 25,
+   "tracked": false,
+   "v": 101,
+   "wh": [
+    34,
+    30
+   ],
+   "xv": 39.0,
+   "z": -31
+  },
+  {
+   "crit": 0,
+   "drawn": 69,
+   "first_age": 16,
+   "frames": 69,
+   "id": 397,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9611,
+    405
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9586,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     0,
+     -75
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 16,
+   "wh": [
+    20,
+    22
+   ],
+   "xv": 35.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 69,
+   "first_age": 16,
+   "frames": 69,
+   "id": 398,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9620,
+    416
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9586,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     9,
+     -64
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 25,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -31.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 69,
+   "first_age": 16,
+   "frames": 69,
+   "id": 399,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9613,
+    411
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9586,
+     390,
+     50,
+     90
+    ],
+    "id": 289,
+    "off": [
+     2,
+     -69
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.scavengershredderenergy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 18,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": 47.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 90,
+   "first_age": 16,
+   "frames": 90,
+   "id": 400,
+   "kind": "hit",
+   "last_age": 998,
+   "origin": [
+    9532,
+    398
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     9503,
+     410,
+     30,
+     70
+    ],
+    "id": 2,
+    "off": [
+     14,
+     -82
+    ],
+    "outside_px": 12,
+    "sub": "client13",
+    "vid": "soldier"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 86,
+   "wh": [
+    27,
+    22
+   ],
+   "xv": 12.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 64,
+   "first_age": 14,
+   "frames": 64,
+   "id": 401,
+   "kind": "hit",
+   "last_age": 995,
+   "origin": [
+    10053,
+    399
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     10051,
+     390,
+     50,
+     90
+    ],
+    "id": 312,
+    "off": [
+     -23,
+     -81
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "hulk.rpgscavenger"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 21,
+   "wh": [
+    21,
+    22
+   ],
+   "xv": -47.0,
+   "z": -30
+  },
+  {
+   "crit": 1,
+   "drawn": 65,
+   "first_age": 20,
+   "frames": 65,
+   "id": 402,
+   "kind": "crit",
+   "last_age": 997,
+   "origin": [
+    10047,
+    406
+   ],
+   "self": 1,
+   "target": null,
+   "tex": 25,
+   "tracked": false,
+   "v": 106,
+   "wh": [
+    41,
+    30
+   ],
+   "xv": 33.0,
+   "z": -31
+  }
+ ],
+ "order": [
+  {
+   "draw_index": 2930,
+   "drawn_over_it": 0,
+   "num": 173,
+   "of": 2968,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 12138,
+   "under_it": 16
+  },
+  {
+   "draw_index": 2875,
+   "drawn_over_it": 0,
+   "num": 173,
+   "of": 2913,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 12495,
+   "under_it": 1
+  },
+  {
+   "draw_index": 2889,
+   "drawn_over_it": 0,
+   "num": 173,
+   "of": 2927,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 12817,
+   "under_it": 1
+  },
+  {
+   "draw_index": 2903,
+   "drawn_over_it": 0,
+   "num": 174,
+   "of": 2941,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 13143,
+   "under_it": 10
+  },
+  {
+   "draw_index": 2896,
+   "drawn_over_it": 0,
+   "num": 175,
+   "of": 2941,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 13506,
+   "under_it": 7
+  },
+  {
+   "draw_index": 2898,
+   "drawn_over_it": 2,
+   "num": 176,
+   "of": 2941,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    25,
+    26
+   ],
+   "t": 13506,
+   "under_it": 1
+  },
+  {
+   "draw_index": 2900,
+   "drawn_over_it": 2,
+   "num": 177,
+   "of": 2941,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    25
+   ],
+   "t": 13506,
+   "under_it": 3
+  },
+  {
+   "draw_index": 2903,
+   "drawn_over_it": 0,
+   "num": 174,
+   "of": 2941,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 13506,
+   "under_it": 10
+  },
+  {
+   "draw_index": 2895,
+   "drawn_over_it": 2,
+   "num": 175,
+   "of": 2949,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    26
+   ],
+   "t": 13855,
+   "under_it": 5
+  },
+  {
+   "draw_index": 2897,
+   "drawn_over_it": 3,
+   "num": 176,
+   "of": 2949,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    25,
+    26
+   ],
+   "t": 13855,
+   "under_it": 1
+  },
+  {
+   "draw_index": 2899,
+   "drawn_over_it": 5,
+   "num": 177,
+   "of": 2949,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    25,
+    26
+   ],
+   "t": 13855,
+   "under_it": 2
+  },
+  {
+   "draw_index": 2901,
+   "drawn_over_it": 2,
+   "num": 178,
+   "of": 2949,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    25
+   ],
+   "t": 13855,
+   "under_it": 4
+  },
+  {
+   "draw_index": 2903,
+   "drawn_over_it": 0,
+   "num": 179,
+   "of": 2949,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 13855,
+   "under_it": 8
+  },
+  {
+   "draw_index": 2905,
+   "drawn_over_it": 3,
+   "num": 180,
+   "of": 2949,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    25
+   ],
+   "t": 13855,
+   "under_it": 3
+  },
+  {
+   "draw_index": 2908,
+   "drawn_over_it": 2,
+   "num": 174,
+   "of": 2949,
+   "over_blends": [
+    1
+   ],
+   "over_textures": [
+    25
+   ],
+   "t": 13855,
+   "under_it": 10
+  },
+  {
+   "draw_index": 2911,
+   "drawn_over_it": 0,
+   "num": 181,
+   "of": 2949,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 13855,
+   "under_it": 21
+  }
+ ],
+ "other_number_draws": 0,
+ "pixel_model": {
+  "numbers": [
+   {
+    "frames": 59,
+    "id": 173,
+    "kind": "hit",
+    "linear_max": 1,
+    "linear_mean": 0.012,
+    "nearest_max": 173,
+    "nearest_mean": 3.549
+   },
+   {
+    "frames": 56,
+    "id": 174,
+    "kind": "crit",
+    "linear_max": 1,
+    "linear_mean": 0.007,
+    "nearest_max": 166,
+    "nearest_mean": 2.382
+   },
+   {
+    "frames": 62,
+    "id": 183,
+    "kind": "armor",
+    "linear_max": 1,
+    "linear_mean": 0.009,
+    "nearest_max": 131,
+    "nearest_mean": 2.663
+   },
+   {
+    "frames": 62,
+    "id": 199,
+    "kind": "armor",
+    "linear_max": 1,
+    "linear_mean": 0.008,
+    "nearest_max": 168,
+    "nearest_mean": 2.612
+   },
+   {
+    "frames": 62,
+    "id": 210,
+    "kind": "hurt",
+    "linear_max": 1,
+    "linear_mean": 0.007,
+    "nearest_max": 191,
+    "nearest_mean": 1.666
+   },
+   {
+    "frames": 57,
+    "id": 211,
+    "kind": "armor",
+    "linear_max": 2,
+    "linear_mean": 0.009,
+    "nearest_max": 137,
+    "nearest_mean": 2.803
+   },
+   {
+    "frames": 60,
+    "id": 255,
+    "kind": "crit",
+    "linear_max": 1,
+    "linear_mean": 0.006,
+    "nearest_max": 188,
+    "nearest_mean": 2.252
+   },
+   {
+    "frames": 57,
+    "id": 273,
+    "kind": "hit",
+    "linear_max": 1,
+    "linear_mean": 0.015,
+    "nearest_max": 173,
+    "nearest_mean": 4.235
+   },
+   {
+    "frames": 52,
+    "id": 312,
+    "kind": "hit",
+    "linear_max": 1,
+    "linear_mean": 0.012,
+    "nearest_max": 160,
+    "nearest_mean": 3.404
+   },
+   {
+    "frames": 52,
+    "id": 334,
+    "kind": "hurt",
+    "linear_max": 1,
+    "linear_mean": 0.005,
+    "nearest_max": 135,
+    "nearest_mean": 1.392
+   },
+   {
+    "frames": 51,
+    "id": 335,
+    "kind": "armor",
+    "linear_max": 1,
+    "linear_mean": 0.004,
+    "nearest_max": 110,
+    "nearest_mean": 1.448
+   },
+   {
+    "frames": 49,
+    "id": 344,
+    "kind": "armor",
+    "linear_max": 1,
+    "linear_mean": 0.006,
+    "nearest_max": 120,
+    "nearest_mean": 1.83
+   },
+   {
+    "frames": 55,
+    "id": 345,
+    "kind": "armor",
+    "linear_max": 1,
+    "linear_mean": 0.004,
+    "nearest_max": 127,
+    "nearest_mean": 1.345
+   },
+   {
+    "frames": 61,
+    "id": 353,
+    "kind": "armor",
+    "linear_max": 1,
+    "linear_mean": 0.005,
+    "nearest_max": 127,
+    "nearest_mean": 1.576
+   },
+   {
+    "frames": 61,
+    "id": 363,
+    "kind": "armor",
+    "linear_max": 1,
+    "linear_mean": 0.008,
+    "nearest_max": 134,
+    "nearest_mean": 2.493
+   },
+   {
+    "frames": 61,
+    "id": 392,
+    "kind": "hit",
+    "linear_max": 2,
+    "linear_mean": 0.015,
+    "nearest_max": 173,
+    "nearest_mean": 4.402
+   },
+   {
+    "frames": 64,
+    "id": 401,
+    "kind": "hit",
+    "linear_max": 1,
+    "linear_mean": 0.01,
+    "nearest_max": 160,
+    "nearest_mean": 3.155
+   }
+  ],
+  "totals": {
+   "linear": {
+    "frames": 981,
+    "frames_within_2": 981,
+    "max_abs": 2,
+    "mean_abs": 0.0084
+   },
+   "nearest": {
+    "frames": 981,
+    "frames_within_2": 624,
+    "max_abs": 191,
+    "mean_abs": 2.5637
+   }
+  }
+ },
+ "plugin_version": "1.0.0",
+ "scale": {
+  "draws": 19691,
+  "matches": {
+   "half_even": 13388,
+   "half_up": 13162,
+   "trunc": 19688
+  },
+  "mismatches": [
+   {
+    "age": 253,
+    "call": [
+     1304,
+     775,
+     13,
+     21
+    ],
+    "expected": [
+     1301,
+     767,
+     18,
+     28
+    ],
+    "id": 234,
+    "rect": [
+     1304,
+     774,
+     14,
+     22
+    ],
+    "scale": 1.29167
+   },
+   {
+    "age": 253,
+    "call": [
+     1304,
+     775,
+     13,
+     21
+    ],
+    "expected": [
+     1301,
+     767,
+     18,
+     28
+    ],
+    "id": 234,
+    "rect": [
+     1304,
+     774,
+     14,
+     22
+    ],
+    "scale": 1.29167
+   },
+   {
+    "age": 260,
+    "call": [
+     1164,
+     749,
+     12,
+     19
+    ],
+    "expected": [
+     1162,
+     740,
+     17,
+     27
+    ],
+    "id": 371,
+    "rect": [
+     1164,
+     746,
+     14,
+     22
+    ],
+    "scale": 1.26515
+   }
+  ],
+  "tables_known": true
+ },
+ "scale_measured": {
+  "armor": {
+   "first_frame": {
+    "max": 0.6429,
+    "mean": 0.635,
+    "median": 0.6389,
+    "min": 0.6279,
+    "n": 696,
+    "sd": 0.0056
+   },
+   "keys": [
+    0.634,
+    1.4842,
+    1.4863,
+    1.22,
+    0.7745,
+    0.9844
+   ],
+   "per_frame": {
+    "1": [
+     0.634,
+     1.4732,
+     817
+    ],
+    "2": [
+     1.4952,
+     1.4951,
+     855
+    ],
+    "3": [
+     1.4776,
+     1.2165,
+     837
+    ],
+    "4": [
+     1.2236,
+     0.7729,
+     884
+    ],
+    "5": [
+     0.7761,
+     0.9688,
+     901
+    ]
+   },
+   "samples": 14468
+  },
+  "crit": {
+   "first_frame": {
+    "max": 0.6494,
+    "mean": 0.6429,
+    "median": 0.641,
+    "min": 0.6316,
+    "n": 92,
+    "sd": 0.004
+   },
+   "keys": [
+    0.6449,
+    1.9943,
+    1.9934,
+    1.486,
+    0.7879,
+    0.9917
+   ],
+   "per_frame": {
+    "1": [
+     0.6449,
+     1.9887,
+     115
+    ],
+    "2": [
+     2.0,
+     2.0,
+     120
+    ],
+    "3": [
+     1.9869,
+     1.484,
+     115
+    ],
+    "4": [
+     1.4881,
+     0.7868,
+     129
+    ],
+    "5": [
+     0.7891,
+     0.9835,
+     121
+    ]
+   },
+   "samples": 1947
+  },
+  "hit": {
+   "first_frame": {
+    "max": 0.6429,
+    "mean": 0.6361,
+    "median": 0.64,
+    "min": 0.6279,
+    "n": 147,
+    "sd": 0.0063
+   },
+   "keys": [
+    0.6387,
+    1.4861,
+    1.4864,
+    1.2283,
+    0.7797,
+    0.9874
+   ],
+   "per_frame": {
+    "1": [
+     0.6387,
+     1.4774,
+     199
+    ],
+    "2": [
+     1.4949,
+     1.4958,
+     188
+    ],
+    "3": [
+     1.477,
+     1.2279,
+     191
+    ],
+    "4": [
+     1.2288,
+     0.7785,
+     194
+    ],
+    "5": [
+     0.7809,
+     0.9748,
+     201
+    ]
+   },
+   "samples": 3162
+  },
+  "hurt": {
+   "first_frame": {
+    "max": 0.64,
+    "mean": 0.64,
+    "median": 0.64,
+    "min": 0.64,
+    "n": 5,
+    "sd": 0.0
+   },
+   "keys": [
+    0.643,
+    1.4889,
+    1.4891,
+    1.2279,
+    0.7852,
+    0.9868
+   ],
+   "per_frame": {
+    "1": [
+     0.643,
+     1.4779,
+     8
+    ],
+    "2": [
+     1.5,
+     1.5,
+     7
+    ],
+    "3": [
+     1.4783,
+     1.2282,
+     6
+    ],
+    "4": [
+     1.2276,
+     0.7743,
+     7
+    ],
+    "5": [
+     0.7962,
+     0.9737,
+     7
+    ]
+   },
+   "samples": 114
+  }
+ },
+ "source": "dmgnum_20260924_130955.jsonl.gz",
+ "tables": {
+  "addr": {
+   "cmults": "0x65b8b0",
+   "mults": "0x65b8c8",
+   "text_props": "0x65b8e0"
+  },
+  "candidates": {
+   "cmults": [
+    {
+     "addr": "0x65b8b0",
+     "name": "cmults",
+     "ok": true,
+     "values": [
+      0.6600000262260437,
+      2.0,
+      2.0,
+      1.5,
+      0.800000011920929,
+      1.0
+     ]
+    }
+   ],
+   "mults": [
+    {
+     "addr": "0x65b8c8",
+     "name": "mults",
+     "ok": true,
+     "values": [
+      0.6600000262260437,
+      1.5,
+      1.5,
+      1.25,
+      0.800000011920929,
+      1.0
+     ]
+    }
+   ]
+  },
+  "cmults": [
+   0.6600000262260437,
+   2.0,
+   2.0,
+   1.5,
+   0.800000011920929,
+   1.0
+  ],
+  "mults": [
+   0.6600000262260437,
+   1.5,
+   1.5,
+   1.25,
+   0.800000011920929,
+   1.0
+  ],
+  "status": {
+   "cmults": "ok",
+   "mults": "ok",
+   "text_props": "ok"
+  },
+  "text_props": {
+   "0": {
+    "color": 4294901760,
+    "color_hex": "ffff0000",
+    "dz": 0,
+    "kind": "hurt",
+    "nt": 0,
+    "size": 18
+   },
+   "2": {
+    "color": 4294967295,
+    "color_hex": "ffffffff",
+    "dz": 0,
+    "kind": "hit",
+    "nt": 2,
+    "size": 18
+   },
+   "4": {
+    "color": 4294901888,
+    "color_hex": "ffff0080",
+    "dz": -1,
+    "kind": "crit",
+    "nt": 4,
+    "size": 24
+   },
+   "6": {
+    "color": 4288194712,
+    "color_hex": "ff98a898",
+    "dz": 0,
+    "kind": "armor",
+    "nt": 6,
+    "size": 18
+   }
+  }
+ },
+ "textures": [
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    16,
+    25,
+    41,
+    57,
+    73,
+    89,
+    104,
+    119,
+    135
+   ],
+   "digit_width": [
+    16,
+    9,
+    16,
+    16,
+    16,
+    16,
+    15,
+    15,
+    16,
+    16
+   ],
+   "height": 22,
+   "kinds": [
+    "hit"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ffffffff",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 18
+   },
+   "png": "dmgnum_20260924_130955_tex/dict_24_ffffffff.png",
+   "read": "glGetTexImage",
+   "sha256": "71cdfbfd56e78ad89f355245e70bafbd8e2c9bd86bfb6d149bdec3415e7e7faa",
+   "size": [
+    151,
+    22
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 2,
+   "stats": [
+    {
+     "alpha_levels": 18,
+     "cell": [
+      0,
+      0,
+      16,
+      22
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       88
+      ],
+      [
+       "ffffff",
+       60
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 21,
+     "cell": [
+      16,
+      0,
+      9,
+      22
+     ],
+     "digit": 1,
+     "ink_box": [
+      0,
+      5,
+      9,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      7,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       50
+      ],
+      [
+       "ffffff",
+       26
+      ]
+     ],
+     "transparent_px": 73
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      25,
+      0,
+      16,
+      22
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ffffff",
+       58
+      ]
+     ],
+     "transparent_px": 130
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      41,
+      0,
+      16,
+      22
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ffffff",
+       50
+      ]
+     ],
+     "transparent_px": 133
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      57,
+      0,
+      16,
+      22
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       61
+      ],
+      [
+       "ffffff",
+       48
+      ]
+     ],
+     "transparent_px": 171
+    },
+    {
+     "alpha_levels": 29,
+     "cell": [
+      73,
+      0,
+      16,
+      22
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       85
+      ],
+      [
+       "ffffff",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      89,
+      0,
+      15,
+      22
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       77
+      ],
+      [
+       "ffffff",
+       61
+      ]
+     ],
+     "transparent_px": 110
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      104,
+      0,
+      15,
+      22
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       59
+      ],
+      [
+       "ffffff",
+       29
+      ]
+     ],
+     "transparent_px": 163
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      119,
+      0,
+      16,
+      22
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ffffff",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 24,
+     "cell": [
+      135,
+      0,
+      16,
+      22
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ffffff",
+       64
+      ]
+     ],
+     "transparent_px": 132
+    }
+   ],
+   "table_kinds": [
+    "hit"
+   ],
+   "tex": 24
+  },
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    19,
+    31,
+    50,
+    69,
+    88,
+    107,
+    126,
+    144,
+    163
+   ],
+   "digit_width": [
+    19,
+    12,
+    19,
+    19,
+    19,
+    19,
+    19,
+    18,
+    19,
+    19
+   ],
+   "height": 30,
+   "kinds": [
+    "crit"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ffff0080",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 24
+   },
+   "png": "dmgnum_20260924_130955_tex/dict_25_ffff0080.png",
+   "read": "glGetTexImage",
+   "sha256": "1e43568e4c0459de7ca7355d89e98ed1d0181d2286972c3b4c1571a98dd3a495",
+   "size": [
+    182,
+    30
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 3,
+   "stats": [
+    {
+     "alpha_levels": 31,
+     "cell": [
+      0,
+      0,
+      19,
+      30
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       122
+      ],
+      [
+       "ff0080",
+       104
+      ]
+     ],
+     "transparent_px": 240
+    },
+    {
+     "alpha_levels": 16,
+     "cell": [
+      19,
+      0,
+      12,
+      30
+     ],
+     "digit": 1,
+     "ink_box": [
+      1,
+      7,
+      10,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      9,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       71
+      ],
+      [
+       "ff0080",
+       52
+      ]
+     ],
+     "transparent_px": 188
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      31,
+      0,
+      19,
+      30
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       143
+      ],
+      [
+       "ff0080",
+       100
+      ]
+     ],
+     "transparent_px": 232
+    },
+    {
+     "alpha_levels": 42,
+     "cell": [
+      50,
+      0,
+      19,
+      30
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       124
+      ],
+      [
+       "ff0080",
+       87
+      ]
+     ],
+     "transparent_px": 240
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      69,
+      0,
+      19,
+      30
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "ff0080",
+       89
+      ],
+      [
+       "000000",
+       87
+      ]
+     ],
+     "transparent_px": 304
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      88,
+      0,
+      19,
+      30
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       144
+      ],
+      [
+       "ff0080",
+       102
+      ]
+     ],
+     "transparent_px": 232
+    },
+    {
+     "alpha_levels": 38,
+     "cell": [
+      107,
+      0,
+      19,
+      30
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      7,
+      18,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       128
+      ],
+      [
+       "ff0080",
+       104
+      ]
+     ],
+     "transparent_px": 231
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      126,
+      0,
+      18,
+      30
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      7,
+      16,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      16,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       71
+      ],
+      [
+       "ff0080",
+       58
+      ]
+     ],
+     "transparent_px": 307
+    },
+    {
+     "alpha_levels": 35,
+     "cell": [
+      144,
+      0,
+      19,
+      30
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       120
+      ],
+      [
+       "ff0080",
+       108
+      ]
+     ],
+     "transparent_px": 234
+    },
+    {
+     "alpha_levels": 35,
+     "cell": [
+      163,
+      0,
+      19,
+      30
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       128
+      ],
+      [
+       "ff0080",
+       106
+      ]
+     ],
+     "transparent_px": 234
+    }
+   ],
+   "table_kinds": [
+    "crit"
+   ],
+   "tex": 25
+  },
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    16,
+    25,
+    41,
+    57,
+    73,
+    89,
+    104,
+    119,
+    135
+   ],
+   "digit_width": [
+    16,
+    9,
+    16,
+    16,
+    16,
+    16,
+    15,
+    15,
+    16,
+    16
+   ],
+   "height": 22,
+   "kinds": [
+    "armor"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ff98a898",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 18
+   },
+   "png": "dmgnum_20260924_130955_tex/dict_26_ff98a898.png",
+   "read": "glGetTexImage",
+   "sha256": "1815b361d0a57dda3bc68fadaea57776a21d7b900af58c2056064e15ef357506",
+   "size": [
+    151,
+    22
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 2,
+   "stats": [
+    {
+     "alpha_levels": 18,
+     "cell": [
+      0,
+      0,
+      16,
+      22
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       88
+      ],
+      [
+       "98a898",
+       60
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 21,
+     "cell": [
+      16,
+      0,
+      9,
+      22
+     ],
+     "digit": 1,
+     "ink_box": [
+      0,
+      5,
+      9,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      7,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       50
+      ],
+      [
+       "98a898",
+       26
+      ]
+     ],
+     "transparent_px": 73
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      25,
+      0,
+      16,
+      22
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "98a898",
+       58
+      ]
+     ],
+     "transparent_px": 130
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      41,
+      0,
+      16,
+      22
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "98a898",
+       50
+      ]
+     ],
+     "transparent_px": 133
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      57,
+      0,
+      16,
+      22
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       61
+      ],
+      [
+       "98a898",
+       48
+      ]
+     ],
+     "transparent_px": 171
+    },
+    {
+     "alpha_levels": 29,
+     "cell": [
+      73,
+      0,
+      16,
+      22
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       85
+      ],
+      [
+       "98a898",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      89,
+      0,
+      15,
+      22
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       77
+      ],
+      [
+       "98a898",
+       61
+      ]
+     ],
+     "transparent_px": 110
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      104,
+      0,
+      15,
+      22
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       59
+      ],
+      [
+       "98a898",
+       29
+      ]
+     ],
+     "transparent_px": 163
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      119,
+      0,
+      16,
+      22
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "98a898",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 24,
+     "cell": [
+      135,
+      0,
+      16,
+      22
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "98a898",
+       64
+      ]
+     ],
+     "transparent_px": 132
+    }
+   ],
+   "table_kinds": [
+    "armor"
+   ],
+   "tex": 26
+  },
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    16,
+    25,
+    41,
+    57,
+    73,
+    89,
+    104,
+    119,
+    135
+   ],
+   "digit_width": [
+    16,
+    9,
+    16,
+    16,
+    16,
+    16,
+    15,
+    15,
+    16,
+    16
+   ],
+   "height": 22,
+   "kinds": [
+    "hurt"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ffff0000",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 18
+   },
+   "png": "dmgnum_20260924_130955_tex/dict_27_ffff0000.png",
+   "read": "glGetTexImage",
+   "sha256": "25a621e5bd14d84c70dc571d6805805b3b38bfad169e930580ec07ce7efd5602",
+   "size": [
+    151,
+    22
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 2,
+   "stats": [
+    {
+     "alpha_levels": 18,
+     "cell": [
+      0,
+      0,
+      16,
+      22
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       88
+      ],
+      [
+       "ff0000",
+       60
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 21,
+     "cell": [
+      16,
+      0,
+      9,
+      22
+     ],
+     "digit": 1,
+     "ink_box": [
+      0,
+      5,
+      9,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      7,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       50
+      ],
+      [
+       "ff0000",
+       26
+      ]
+     ],
+     "transparent_px": 73
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      25,
+      0,
+      16,
+      22
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ff0000",
+       58
+      ]
+     ],
+     "transparent_px": 130
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      41,
+      0,
+      16,
+      22
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ff0000",
+       50
+      ]
+     ],
+     "transparent_px": 133
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      57,
+      0,
+      16,
+      22
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       61
+      ],
+      [
+       "ff0000",
+       48
+      ]
+     ],
+     "transparent_px": 171
+    },
+    {
+     "alpha_levels": 29,
+     "cell": [
+      73,
+      0,
+      16,
+      22
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       85
+      ],
+      [
+       "ff0000",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      89,
+      0,
+      15,
+      22
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       77
+      ],
+      [
+       "ff0000",
+       61
+      ]
+     ],
+     "transparent_px": 110
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      104,
+      0,
+      15,
+      22
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       59
+      ],
+      [
+       "ff0000",
+       29
+      ]
+     ],
+     "transparent_px": 163
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      119,
+      0,
+      16,
+      22
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ff0000",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 24,
+     "cell": [
+      135,
+      0,
+      16,
+      22
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ff0000",
+       64
+      ]
+     ],
+     "transparent_px": 132
+    }
+   ],
+   "table_kinds": [
+    "hurt"
+   ],
+   "tex": 27
+  }
+ ],
+ "world": [
+  {
+   "canvas": [
+    2560,
+    1600
+   ],
+   "floor": 0,
+   "k": "world",
+   "music": "hulk",
+   "t": 12138,
+   "view": [
+    2560,
+    1600
+   ],
+   "window": [
+    2560,
+    1600
+   ],
+   "world_id": 4,
+   "zone": "hulkHard"
+  }
+ ],
+ "xvel": {
+  "deciles": [
+   -50.0,
+   -39.0,
+   -32.0,
+   -24.0,
+   -14.0,
+   0.0,
+   8.0,
+   18.0,
+   30.0,
+   39.0
+  ],
+  "in_range_-50_49": 230,
+  "integers": 230,
+  "n": 230,
+  "stats": {
+   "max": 49.0,
+   "mean": -1.93,
+   "median": 0.0,
+   "min": -50.0,
+   "n": 230,
+   "sd": 29.31
+  }
+ }
+}

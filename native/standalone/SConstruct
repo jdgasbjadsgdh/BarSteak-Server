@@ -1,0 +1,98 @@
+#!/usr/bin/env python
+# Standalone (no-Godot) BarSteak server build. macOS (clang) and Linux (GCC).
+#
+#   cd native/standalone && scons -j8            # optimized build -> build/<platform>/
+#   scons debug=1                                # -O0 -g
+#   scons CXX=g++-13                             # pick a compiler
+#
+# Module sources compile from ../src against the compat headers in
+# compat/include, which shadow godot-cpp's engine-bound headers (Variant,
+# String, Dictionary, Array, packed arrays, Object/ClassDB, FileAccess,
+# ZIPReader, Time, OS, JSON). godot-cpp's pure math headers and sources
+# (Vector2, Rect2, Color...) are reused as they are, from the copies in
+# third_party/godot-cpp (no Godot and no header generation needed).
+#
+# Objects go to build/, never into ../src.
+import os
+import platform as host_platform
+
+ported = [l.split("#", 1)[0].strip() for l in open("PORTED_MODULES").read().splitlines()]
+ported = [l for l in ported if l]
+
+debug = ARGUMENTS.get("debug", "0") == "1"
+plat = "macos" if host_platform.system() == "Darwin" else "linux"
+build = "build/%s-%s" % (plat, "debug" if debug else "release")
+# build_dir=<dir>: build elsewhere (a check may be running on the usual binary)
+build = ARGUMENTS.get("build_dir", build)
+# cache_dir=<dir>: share compiled objects between checkouts and worktrees
+# (SCons CacheDir; a hit needs the same sources, compiler and flags)
+if "cache_dir" in ARGUMENTS:
+    CacheDir(ARGUMENTS["cache_dir"])
+
+env = Environment(ENV=os.environ)
+if "CXX" in ARGUMENTS:
+    env["CXX"] = ARGUMENTS["CXX"]
+elif plat == "macos":
+    env["CXX"] = "clang++"
+env.Append(CPPPATH=[
+    "#compat/include",          # first: shadows godot-cpp's engine-bound headers
+    "#third_party/godot-cpp/include",      # godot-cpp's pure math headers (vector2.hpp, ...)
+    "#third_party/godot-cpp/gen/include",  # its generated constants (Error) and gdextension_interface.h typedefs
+    "#../src",
+    "#.",
+])
+# Same rounding as the Godot build had (its native/SConstruct, removed 2026-11-29):
+# no fused multiply-adds. C++17 like that build: module sources compile under the
+# same language rules (e.g. fullrun_egy.cpp names a variable `requires`).
+env.Append(CXXFLAGS=["-std=c++17", "-ffp-contract=off", "-Wall", "-Wno-unused-parameter", "-Wno-unused-function",
+                     "-Wno-sign-compare", "-Wno-unused-variable", "-Wno-unused-but-set-variable"])
+env.Append(CCFLAGS=["-O0", "-g"] if debug else ["-O2", "-g"])
+env.Append(CPPDEFINES=["BARSTEAK_STANDALONE"])
+env.Append(LIBS=["z", "pthread"])
+if plat == "linux":
+    env.Append(LINKFLAGS=["-Wl,--as-needed"])
+
+env.VariantDir(build + "/compat", "compat/src", duplicate=0)
+env.VariantDir(build + "/math", "third_party/godot-cpp/src/variant", duplicate=0)
+env.VariantDir(build + "/modules", "../src", duplicate=0)
+env.VariantDir(build + "/server", "server", duplicate=0)
+env.VariantDir(build + "/data", "data", duplicate=0)
+env.VariantDir(build + "/web", "web", duplicate=0)
+
+compat = [build + "/compat/" + f for f in ("string.cpp", "variant.cpp", "io.cpp", "json.cpp", "math_extra.cpp", "random.cpp")]
+# rect2.cpp and color.cpp need godot-cpp's allocator/templates (memory.hpp);
+# their few methods the compat layer uses are in compat/src/math_extra.cpp.
+math = [build + "/math/" + f for f in ("vector2.cpp", "vector2i.cpp", "rect2i.cpp", "vector3.cpp", "vector3i.cpp",
+                                       "basis.cpp", "quaternion.cpp")]
+modules = [build + "/modules/" + m for m in ported]
+data = [build + "/data/" + f for f in ("world_data.cpp",)]
+server = [build + "/server/" + f for f in ("event_loop.cpp", "session.cpp", "run_room.cpp", "godot_run_room.cpp", "retail_play.cpp", "hub_shops.cpp", "run_chests.cpp", "run_loot.cpp", "ma_run_room.cpp", "egy_boss_room.cpp", "home_room.cpp", "hive_room.cpp", "sc_fight_room.cpp", "hub_rights.cpp", "hub_commands.cpp", "ip_limit.cpp", "room_offers.cpp", "main.cpp")]
+
+core = env.StaticLibrary(build + "/barsteak_core", compat + math + modules + data)
+# the server links the core library whole too: the native room's runs
+# register themselves (whole is defined below)
+exe = None
+tools = [
+    env.Program(build + "/load_room", [build + "/data/load_room_main.cpp"], LIBS=[core] + env["LIBS"]),
+    env.Program(build + "/compat_selftest", [build + "/data/compat_selftest.cpp"], LIBS=[core] + env["LIBS"]),
+    env.Program(build + "/modules_smoke", [build + "/data/modules_smoke.cpp"], LIBS=[core] + env["LIBS"]),
+    env.Program(build + "/rng_selftest", [build + "/data/rng_selftest.cpp"], LIBS=[core] + env["LIBS"]),
+    env.Program(build + "/kill_drops_replay", [build + "/data/kill_drops_replay.cpp"], LIBS=[core] + env["LIBS"]),
+    env.Program(build + "/save_check", [build + "/data/save_check.cpp"], LIBS=[core] + env["LIBS"]),
+]
+# The runs register themselves (static Registrar objects): kernel_replay links
+# the whole library, or the linker drops every run nothing refers to.
+whole = ["-Wl,-force_load," + str(core[0])] if plat == "macos" else ["-Wl,--whole-archive", str(core[0]), "-Wl,--no-whole-archive"]
+exe = env.Program(build + "/barsteak_server", server, LIBS=env["LIBS"], LINKFLAGS=env["LINKFLAGS"] + whole)
+env.Depends(exe, core)
+kernel_replay = env.Program(build + "/kernel_replay", [build + "/data/kernel_replay.cpp"], LIBS=env["LIBS"], LINKFLAGS=env["LINKFLAGS"] + whole)
+env.Depends(kernel_replay, core)
+tools.append(kernel_replay)
+probe = env.Program(build + "/archive_mutation_probe", [build + "/data/archive_mutation_probe.cpp"], LIBS=env["LIBS"], LINKFLAGS=env["LINKFLAGS"] + whole)
+env.Depends(probe, core)
+tools.append(probe)
+# The StarBreak web client bridge (game/server/web_bridge.gd without Godot)
+web_bridge = env.Program(build + "/barsteak_web_bridge", [build + "/web/" + f for f in ("web_bridge.cpp", "web_accounts.cpp", "web_net.cpp")],
+                         LIBS=[core] + env["LIBS"])
+tools.append(web_bridge)
+Default(exe, tools)

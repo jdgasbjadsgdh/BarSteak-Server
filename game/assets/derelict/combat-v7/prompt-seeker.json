@@ -1,0 +1,15 @@
+{
+  "key": "seeker",
+  "prompt": "Use case: stylized-concept / style-transfer. Asset type: one original transparent 2D game sprite for a compact WALL-MOUNTED defense turret in the Derelict spaceship mission. The attached existing custom turret is a palette/detail reference only; design new original shapes. Crisp StarBreak-like cel-shaded sprite work, thin dark contour seams, steel-blue and off-white chipped industrial armor, navy/violet shadow planes, fine compact mechanical details and hard narrow highlights. No realistic rendering or cartoon sticker outline. A flat VERTICAL bolted backing plate is on the LEFT, attached flush to a wall; the gun projects horizontally to the RIGHT. No floor pedestal or feet. A compact pivot housing and two visible support brackets mechanically join the gun to that plate. Clear flat wall-contact spine and a clearly defined muzzle. Single complete turret, side elevation, no perspective/isometric view, no text or symbols. Entire shape centered with transparent margins, roughly square overall footprint, designed to read at 96x96 native pixels (48x48 logical). Genuine transparent alpha background, no wall or room painted behind it, no ground, shadow, halo or surrounding fog. Do not include bullets, beams, muzzle flashes, sparks, labels, a frame or multiple separate views.\nVariant: SEEKING-SHOT type: a compact single guided-projectile launcher with a large circular AMBER tracking sensor above its muzzle, a small radar fin and a pair of angular guidance vanes. A short hollow launch tube with an amber internal power ring. Steel-blue body with a few amber stripes, visibly different from the twin-barrel straight-shot variant, but clearly the same manufacturer and mounting size.",
+  "tool": "built-in image generation",
+  "reference": "../scene-v3/pieces/trap-turret-v3.png",
+  "size_native": [
+    96,
+    96
+  ],
+  "size_logical": [
+    48,
+    48
+  ],
+  "reference_scale": "EGY hulk.bossgunturret 80x80 logical object; this compact 48x48 adaptation follows the existing Derelict fixture scale. Real EGY captures and BPB idle10/death13 are retained for reference."
+}

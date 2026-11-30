@@ -1,0 +1,3288 @@
+{
+  "attacks": [
+    {
+      "direction": {
+        "facing": 180,
+        "full_pose": 4,
+        "grounded": true,
+        "input_guess": "forward"
+      },
+      "k": "attack",
+      "n": 1,
+      "player": {
+        "action": {
+          "address": 712967488,
+          "anim_id": 43,
+          "attack": {
+            "can_air": true,
+            "can_ground": true,
+            "change_facing": true,
+            "damage": {
+              "armorPierce": 0,
+              "critChance": 0,
+              "critMult": 0,
+              "diff100": 0,
+              "min100": 0
+            },
+            "emit_sound": "pc.wildfire.stonebow",
+            "full_pose": 4,
+            "fx_vid": "",
+            "hit_targets": [],
+            "jump_cancels": false
+          },
+          "class": "GunAction",
+          "loop": false,
+          "sound": "",
+          "speed": 100,
+          "unhit_cancel": false
+        },
+        "ammo": 10,
+        "attached": [
+          1,
+          45
+        ],
+        "blocked": [
+          false,
+          false
+        ],
+        "facing": 180,
+        "h": 15872,
+        "id": 2,
+        "input": 32,
+        "max_ammo": [
+          8,
+          2
+        ],
+        "pose": 4,
+        "posetime": 762,
+        "t": 6757,
+        "vel": [
+          0,
+          0
+        ],
+        "w": 6656,
+        "x": 379728,
+        "y": 57856
+      },
+      "preroll": [
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 470,
+          "t": 6465,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 487,
+          "t": 6482,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 487,
+          "t": 6482,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 503,
+          "t": 6498,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 503,
+          "t": 6498,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 519,
+          "t": 6514,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 519,
+          "t": 6514,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 533,
+          "t": 6528,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 533,
+          "t": 6528,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 547,
+          "t": 6542,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 547,
+          "t": 6542,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 560,
+          "t": 6555,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 560,
+          "t": 6555,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 576,
+          "t": 6571,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 576,
+          "t": 6571,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 591,
+          "t": 6586,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 591,
+          "t": 6586,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 608,
+          "t": 6603,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 608,
+          "t": 6603,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 624,
+          "t": 6619,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 638,
+          "t": 6633,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 638,
+          "t": 6633,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 656,
+          "t": 6651,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 667,
+          "t": 6662,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 667,
+          "t": 6662,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 686,
+          "t": 6681,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 686,
+          "t": 6681,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 704,
+          "t": 6699,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 704,
+          "t": 6699,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 727,
+          "t": 6722,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 727,
+          "t": 6722,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 746,
+          "t": 6741,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        }
+      ],
+      "signature": "b979d2fa2926a7de5004496f6e041c2785bd380c8f71edc6ea11b58751d25350",
+      "t": 6757,
+      "trigger": "action"
+    },
+    {
+      "direction": {
+        "facing": 180,
+        "full_pose": 4,
+        "grounded": true,
+        "input_guess": "forward"
+      },
+      "k": "attack",
+      "n": 2,
+      "player": {
+        "action": {
+          "address": 712969072,
+          "anim_id": 43,
+          "attack": {
+            "can_air": true,
+            "can_ground": true,
+            "change_facing": true,
+            "damage": {
+              "armorPierce": 0,
+              "critChance": 0,
+              "critMult": 0,
+              "diff100": 0,
+              "min100": 0
+            },
+            "emit_sound": "pc.wildfire.stonebow",
+            "full_pose": 4,
+            "fx_vid": "",
+            "hit_targets": [],
+            "jump_cancels": false
+          },
+          "class": "GunAction",
+          "loop": false,
+          "sound": "",
+          "speed": 100,
+          "unhit_cancel": false
+        },
+        "ammo": 10,
+        "attached": [
+          1,
+          45
+        ],
+        "blocked": [
+          false,
+          false
+        ],
+        "facing": 180,
+        "h": 15872,
+        "id": 2,
+        "input": 32,
+        "max_ammo": [
+          8,
+          2
+        ],
+        "pose": 4,
+        "posetime": 3064,
+        "t": 9059,
+        "vel": [
+          0,
+          0
+        ],
+        "w": 6656,
+        "x": 379728,
+        "y": 57856
+      },
+      "preroll": [
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2805,
+          "t": 8800,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2805,
+          "t": 8800,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2819,
+          "t": 8814,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2819,
+          "t": 8814,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2835,
+          "t": 8830,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2835,
+          "t": 8830,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2852,
+          "t": 8847,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2852,
+          "t": 8847,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2867,
+          "t": 8862,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2867,
+          "t": 8862,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2884,
+          "t": 8879,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2884,
+          "t": 8879,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2898,
+          "t": 8893,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2898,
+          "t": 8893,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2917,
+          "t": 8912,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2917,
+          "t": 8912,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2934,
+          "t": 8929,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2934,
+          "t": 8929,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2949,
+          "t": 8944,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2949,
+          "t": 8944,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2963,
+          "t": 8958,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2963,
+          "t": 8958,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2977,
+          "t": 8972,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2977,
+          "t": 8972,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2992,
+          "t": 8987,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 2992,
+          "t": 8987,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 3009,
+          "t": 9004,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 3009,
+          "t": 9004,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 3024,
+          "t": 9019,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 3024,
+          "t": 9019,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 3041,
+          "t": 9036,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            45
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 3041,
+          "t": 9036,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 57856
+        }
+      ],
+      "signature": "b979d2fa2926a7de5004496f6e041c2785bd380c8f71edc6ea11b58751d25350",
+      "t": 9059,
+      "trigger": "action"
+    },
+    {
+      "direction": {
+        "facing": 180,
+        "full_pose": 4,
+        "grounded": true,
+        "input_guess": "forward"
+      },
+      "k": "attack",
+      "n": 3,
+      "player": {
+        "action": {
+          "address": 712969216,
+          "anim_id": 43,
+          "attack": {
+            "can_air": true,
+            "can_ground": true,
+            "change_facing": true,
+            "damage": {
+              "armorPierce": 0,
+              "critChance": 0,
+              "critMult": 0,
+              "diff100": 0,
+              "min100": 0
+            },
+            "emit_sound": "pc.wildfire.stonebow",
+            "full_pose": 4,
+            "fx_vid": "",
+            "hit_targets": [],
+            "jump_cancels": false
+          },
+          "class": "GunAction",
+          "loop": false,
+          "sound": "",
+          "speed": 100,
+          "unhit_cancel": false
+        },
+        "ammo": 10,
+        "attached": [
+          1,
+          44
+        ],
+        "blocked": [
+          false,
+          false
+        ],
+        "facing": 180,
+        "h": 15872,
+        "id": 2,
+        "input": 32,
+        "max_ammo": [
+          8,
+          2
+        ],
+        "pose": 4,
+        "posetime": 541,
+        "t": 10905,
+        "vel": [
+          0,
+          0
+        ],
+        "w": 6656,
+        "x": 379728,
+        "y": 115200
+      },
+      "preroll": [
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 296,
+          "t": 10660,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 311,
+          "t": 10675,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 311,
+          "t": 10675,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 324,
+          "t": 10688,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 324,
+          "t": 10688,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 338,
+          "t": 10702,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 338,
+          "t": 10702,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 353,
+          "t": 10717,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 353,
+          "t": 10717,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 369,
+          "t": 10733,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 382,
+          "t": 10746,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 382,
+          "t": 10746,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 397,
+          "t": 10761,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 397,
+          "t": 10761,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 412,
+          "t": 10776,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 412,
+          "t": 10776,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 425,
+          "t": 10789,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 425,
+          "t": 10789,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 439,
+          "t": 10803,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 439,
+          "t": 10803,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 453,
+          "t": 10817,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 453,
+          "t": 10817,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 470,
+          "t": 10834,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 470,
+          "t": 10834,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 485,
+          "t": 10849,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 485,
+          "t": 10849,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 498,
+          "t": 10862,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 498,
+          "t": 10862,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 512,
+          "t": 10876,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 512,
+          "t": 10876,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 526,
+          "t": 10890,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        },
+        {
+          "action": null,
+          "ammo": 10,
+          "attached": [
+            1,
+            44
+          ],
+          "blocked": [
+            false,
+            false
+          ],
+          "facing": 180,
+          "h": 15872,
+          "id": 2,
+          "input": 0,
+          "max_ammo": [
+            8,
+            2
+          ],
+          "pose": 4,
+          "posetime": 526,
+          "t": 10890,
+          "vel": [
+            0,
+            0
+          ],
+          "w": 6656,
+          "x": 379728,
+          "y": 115200
+        }
+      ],
+      "signature": "b979d2fa2926a7de5004496f6e041c2785bd380c8f71edc6ea11b58751d25350",
+      "t": 10905,
+      "trigger": "action"
+    }
+  ],
+  "hit_box_poses": {},
+  "hits": [],
+  "items": {
+    "b979d2fa2926a7de5004496f6e041c2785bd380c8f71edc6ea11b58751d25350": {
+      "boost": {
+        "accelBoost": 0,
+        "animSpeedBoost": 0,
+        "armorPierceBoost": 0,
+        "bounceBoost": 1,
+        "cooldownBoost": 0,
+        "critChanceBoost": 0,
+        "critMultBoost": 0,
+        "damageBoost": 0,
+        "extraHitBoost": 0,
+        "itemArmor": 0,
+        "leechBoost": 0,
+        "lifetimeBoost": 0,
+        "moveTimeBoost": 0,
+        "numSubsBoost": 0,
+        "precisionBoost": 0,
+        "radiusBoost": 0,
+        "rangeBoost": 100,
+        "secSubsBoost": 0,
+        "simulBoost": 0,
+        "speedBoost": 0
+      },
+      "class": "Gun",
+      "description": {
+        "aaid": "stonebow",
+        "altsound": "",
+        "anim": 0,
+        "autoapply": 0,
+        "bounces": 0,
+        "build": 1,
+        "cooldown": 750,
+        "emitsound": "pc.wildfire.stonebow",
+        "imagemap": "stonebow",
+        "itemclass": 3,
+        "itemsubclass": 0,
+        "jitter": 0,
+        "lootvid": "loot-stonebow",
+        "maxheat": 0,
+        "name": "Stonebow",
+        "numsubs": 1,
+        "obj": [
+          {
+            "accel": 0,
+            "angle": 0,
+            "behavior": 0,
+            "chartype": 0,
+            "cooldown": 0,
+            "createsound": "",
+            "damagefxvid": "",
+            "dist": 0,
+            "h": 10,
+            "hitpoints": 0,
+            "jitter": 0,
+            "lifetime": 256,
+            "maxdamage": 240,
+            "mindamage": 160,
+            "movetime": 0,
+            "name": "",
+            "radius": 0,
+            "rotate": 0,
+            "soundprefix": "",
+            "speed": 450,
+            "speedjitter": 0,
+            "vid": "stonebow",
+            "w": 10
+          }
+        ],
+        "secondarysubs": 0,
+        "simultaneous": 1,
+        "slot": 256,
+        "sound": "",
+        "speed": 0,
+        "statboosts": [],
+        "tier": 4,
+        "type": 144,
+        "unhitcancel": 0,
+        "usableby": [
+          1,
+          2
+        ]
+      },
+      "flags": {
+        "barbed": false,
+        "explosive": false,
+        "incendiary": false,
+        "penetrating": false,
+        "reflect": false,
+        "seeking": false,
+        "shielded": false,
+        "trisected": false
+      },
+      "props": {
+        "slotpos": 0,
+        "statboosts": [
+          {
+            "increment": true,
+            "level": 0,
+            "stat": 13,
+            "subtype": -1,
+            "subtypestr": "",
+            "val": 100
+          },
+          {
+            "increment": true,
+            "level": 0,
+            "stat": 33,
+            "subtype": -1,
+            "subtypestr": "",
+            "val": 1
+          }
+        ],
+        "type": 144
+      },
+      "slot": 256
+    }
+  },
+  "peak_alive_by_class": {
+    "BounceBullet": 1
+  },
+  "plugin": "stonebow_capture",
+  "projectiles": {
+    "5": {
+      "bounces_seen": 1,
+      "class": "BounceBullet",
+      "first_t": 6757,
+      "first_xy": [
+        371536,
+        61952
+      ],
+      "last_t": 7312,
+      "last_xy": [
+        384902,
+        61952
+      ],
+      "lifetime_minmax": [
+        21,
+        312
+      ],
+      "max_displacement_lpx": 229.656,
+      "mean_native_speed_lpx_s": 130.208,
+      "observed_ms": 555,
+      "path_lpx": 485.418
+    },
+    "6": {
+      "bounces_seen": 1,
+      "class": "BounceBullet",
+      "first_t": 9059,
+      "first_xy": [
+        371536,
+        61952
+      ],
+      "last_t": 9639,
+      "last_xy": [
+        391202,
+        61952
+      ],
+      "lifetime_minmax": [
+        7,
+        312
+      ],
+      "max_displacement_lpx": 229.656,
+      "mean_native_speed_lpx_s": 309.245,
+      "observed_ms": 580,
+      "path_lpx": 497.723
+    },
+    "7": {
+      "bounces_seen": 0,
+      "class": "BounceBullet",
+      "first_t": 10905,
+      "first_xy": [
+        371536,
+        119296
+      ],
+      "last_t": 11216,
+      "last_xy": [
+        231586,
+        119296
+      ],
+      "lifetime_minmax": [
+        1,
+        312
+      ],
+      "max_displacement_lpx": 273.34,
+      "mean_native_speed_lpx_s": 878.906,
+      "observed_ms": 311,
+      "path_lpx": 273.34
+    }
+  },
+  "schema": 1,
+  "target_hp_events": []
+}

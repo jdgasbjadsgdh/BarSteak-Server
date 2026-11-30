@@ -1,0 +1,10 @@
+{
+  "key": "right",
+  "tool": "built-in image generation",
+  "prompt": "Use case: precise-object-edit / style-transfer. Asset type: original replacement arm component for the huge Custodian robot boss in a 2D side-scrolling game. Match the attached robot torso's white chipped steel armor, navy joints, cyan mechanical power channels, restrained amber service lights, thin pixel-art contour seams and crisp StarBreak-like cel shading. The old arms looked like floating extra heads. This replacement must be clearly an ARM, with a compact round shoulder ball joint, one continuous upper arm, a clear circular elbow pivot and a connected forearm. NO head-like shoulder pod, no face, visor, eye or sensor in the shoulder. No separate floating parts or broken joints. One complete isolated arm component only on genuine transparent alpha, no torso, head, legs, text, labels, scene or floor. The arm must hang predominantly vertically in its rest pose and fit a narrow 184x304-native-pixel component box, with a small shoulder joint at the INNER TOP CORNER so it attaches to the torso. Keep the silhouette readable at half that size in logical game pixels. No glow outside the part, soft blur, surrounding shadow, background or checkerboard. Draw NEW original artwork, not a literal copy of the old arm.\nSpecific component: RIGHT arm on the RIGHT side of the front-view robot. Its shoulder attachment is at the TOP LEFT of the image, upper arm angles a little down-right into a compact elbow, and a thick integrated forearm cannon points diagonally down-right with a short cyan-lit muzzle cluster. The barrel must grow naturally out of the forearm rather than float under a helmet-shaped shoulder pod. A continuous structural spine and a visible hydraulic rod connect shoulder, elbow and weapon. Shoulder pivot approximately (8,20) within the intended 184x304 component. Keep the shoulder cap SMALL and mechanically simple.",
+  "native_size": [
+    184,
+    304
+  ],
+  "reference": "../scene-v3/pieces/custodian-core-v3.png"
+}

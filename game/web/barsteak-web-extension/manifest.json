@@ -1,0 +1,15 @@
+{
+	"manifest_version": 3,
+	"name": "BarSteak for StarBreak",
+	"version": "1.21.0",
+	"description": "Plays the official StarBreak web client (www.starbreak.com) on the BarSteak server. Turn it off to play on the official servers.",
+	"content_scripts": [
+		{
+			"matches": ["https://www.starbreak.com/*", "https://starbreak.com/*"],
+			"js": ["loader.js", "inject.js"],
+			"run_at": "document_start",
+			"world": "MAIN",
+			"all_frames": false
+		}
+	]
+}

@@ -1,0 +1,127 @@
+{
+  "schema": 2,
+  "session": "20261021-213641-629909000-29837",
+  "native_status": {
+    "schema": 2,
+    "closed_cleanly": true,
+    "failed": false,
+    "records_written": 318,
+    "lost_records": 0,
+    "asset_files": 10,
+    "asset_errors": 0
+  },
+  "counts": {
+    "10": 1,
+    "12": 71,
+    "256": 55,
+    "259": 12,
+    "258": 5,
+    "37": 173,
+    "38": 1
+  },
+  "uncompressed_bytes": {
+    "10": 8094,
+    "12": 14228,
+    "256": 6031776,
+    "259": 944,
+    "258": 2120,
+    "37": 7185,
+    "38": 1290
+  },
+  "errors": [],
+  "sheets": {
+    "11": {
+      "page": 0,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "0.qL0rBMlFn6ac60uUrvSc0w"
+    },
+    "12": {
+      "page": 1,
+      "pack": "base",
+      "desc": "d.krtr_qDcGGKK6e7e1Hjk2w",
+      "image": "1.j_z_6z4bG7QN93eXF12ccw"
+    },
+    "21": {
+      "page": 0,
+      "pack": "cave",
+      "desc": "d.etZoP3OJMY-ratnQ7xyL1Q",
+      "image": "0.jQ16KOfzXSMMr5Y0-o1IGg"
+    },
+    "23": {
+      "page": 1,
+      "pack": "cave",
+      "desc": "d.etZoP3OJMY-ratnQ7xyL1Q",
+      "image": "1.C0QTOviwmqHpdp1yJOiEBA"
+    },
+    "29": {
+      "page": 2,
+      "pack": "cave",
+      "desc": "d.etZoP3OJMY-ratnQ7xyL1Q",
+      "image": "2.RzGZ8Sm5RZtCOgyhBokLgA"
+    }
+  },
+  "rooms": [
+    {
+      "visit": 1,
+      "first_ns": 28204303194000,
+      "last_ns": 28207355850000,
+      "frames": 55,
+      "draw_frames": 0,
+      "props": {
+        "zoneid": 4158220287,
+        "gameid": 4158220287,
+        "zone": "caveHard",
+        "floor": 0,
+        "gdv": 1,
+        "seed": 1832534039,
+        "music": "cave",
+        "allowteleport": true
+      },
+      "initial_objects": 450,
+      "initial_types": {
+        "cave.nativeswarmer": 10,
+        "cave.drillbat": 14,
+        "cave.meleenative": 6,
+        "cave.flingernative": 11,
+        "cave.rangednative": 11,
+        "cave.lungeroom": 2,
+        "cave.lworm": 13,
+        "cave.munchroom": 2,
+        "cave.nativespear": 1
+      },
+      "creates": {
+        "cave.nativespear": 2
+      },
+      "shots": {
+        "cave.flingernative -> cave.nativespear": 2
+      },
+      "max_characters": 2,
+      "character_census": {
+        "4:1:3:heavy": 55,
+        "2:1:2:assassin": 52
+      },
+      "velocities": {
+        "cave.nativespear": {
+          "{\"xvel\": 26893, \"yaccel\": 60, \"yvel\": -14609}": 1,
+          "{\"xvel\": 30832, \"yaccel\": 60, \"yvel\": -18509}": 1
+        }
+      },
+      "poses": {
+        "cave.munchroom": {
+          "1": 3,
+          "5": 4,
+          "3": 2
+        },
+        "cave.lungeroom": {
+          "1": 1
+        },
+        "cave.nativeswarmer": {
+          "1": 4,
+          "5": 4,
+          "3": 2
+        }
+      }
+    }
+  ]
+}

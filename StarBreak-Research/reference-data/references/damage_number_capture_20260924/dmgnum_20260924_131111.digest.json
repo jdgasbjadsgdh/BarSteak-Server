@@ -1,0 +1,2563 @@
+{
+ "ally_ignored": 0,
+ "counts": {
+  "hit": 6
+ },
+ "crops": [
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_131111_px/hit_403_v66.png",
+   "id": 403,
+   "kind": "hit",
+   "rows": 57
+  },
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_131111_px/hit_404_v54.png",
+   "id": 404,
+   "kind": "hit",
+   "rows": 59
+  },
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_131111_px/hit_405_v62.png",
+   "id": 405,
+   "kind": "hit",
+   "rows": 63
+  },
+  {
+   "clean": true,
+   "file": "dmgnum_20260924_131111_px/hit_406_v55.png",
+   "id": 406,
+   "kind": "hit",
+   "rows": 59
+  }
+ ],
+ "damage_events": {
+  "events": 13,
+  "fx": {
+   "swarm2x": 1
+  },
+  "joined": 0,
+  "origin_exact": 0,
+  "with_target": 13
+ },
+ "digits": {
+  "calls": 492,
+  "fields": {
+   "blend == BLEND": 984,
+   "colorMod == ff000000": 984,
+   "no rotation or flip": 984,
+   "rows": 984,
+   "tex == the number's texture": 984
+  },
+  "matches": {
+   "half_even": 355,
+   "half_up": 350,
+   "trunc": 492
+  },
+  "mismatches": []
+ },
+ "end": {
+  "clean": {
+   "hit": 4
+  },
+  "counts": {
+   "hit": 6
+  },
+  "errors": {},
+  "gl": {
+   "errors_ours": {},
+   "errors_pending_before_us": {},
+   "reads": {
+    "glGetTexImage": 4,
+    "glReadPixels": 3806
+   }
+  },
+  "hooks": {
+   "XDL_DrawFromNumberDict": {
+    "calls": 103723,
+    "errors": 0,
+    "trampoline": true
+   },
+   "XDL_DrawTexture": {
+    "calls": 50072,
+    "errors": 0,
+    "trampoline": true
+   },
+   "XDL_GetNumberDict": {
+    "calls": 414,
+    "errors": 0,
+    "trampoline": true
+   }
+  },
+  "k": "end",
+  "lines": 541,
+  "stats": {
+   "frames": 492,
+   "gu_damage": 13,
+   "numbers": 6,
+   "order_frames": 6
+  },
+  "t": 32724,
+  "tracked": {
+   "hit": 4
+  },
+  "wall": 1790269882.797,
+  "why": "left the game world"
+ },
+ "hdr": {
+  "canvas": [
+   2560,
+   1600
+  ],
+  "decompiled": {
+   "blend": "GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA",
+   "draw_color": "ff000000",
+   "filter": "GL_LINEAR",
+   "first_scale": 0.66,
+   "font": "HemiHeadBold",
+   "frame_ms": 66,
+   "life_ms": 1000,
+   "outline": 2,
+   "outline_color": "ff000000",
+   "quartic": 64.0,
+   "shader": "rgb + colorMod.rgb, a * colorMod.a",
+   "wrap": "GL_CLAMP_TO_EDGE",
+   "z": -30
+  },
+  "gl": {
+   "missing": [],
+   "renderer": "SVGA3D; build: RELEASE;  LLVM;",
+   "vendor": "VMware, Inc.",
+   "version": "4.3 (Compatibility Profile) Mesa 24.1.0"
+  },
+  "kinds": {
+   "0": "hurt",
+   "2": "hit",
+   "4": "crit",
+   "6": "armor"
+  },
+  "local": "2026-09-24 13:11:11",
+  "other_plugins": {
+   "plugin_extra_info": {
+    "show_hp": "no"
+   },
+   "plugin_misc": {
+    "centered": "1",
+    "drawBoxes": "no",
+    "drawHitBoxes": "no"
+   },
+   "plugin_noise": {
+    "damage_flash_intensity": "0.2",
+    "hide_effects": "yes",
+    "replace_shake": "yes"
+   },
+   "plugin_zoom": {
+    "fast": "yes",
+    "level": "2560"
+   }
+  },
+  "sbpe": "v1.7.0",
+  "symbols": {
+   "candidates": {
+    "cmults": [
+     [
+      "cmults",
+      6666416
+     ]
+    ],
+    "mults": [
+     [
+      "mults",
+      6666440
+     ]
+    ],
+    "number_dict_data": [
+     [
+      "numberDictData_",
+      6909840
+     ]
+    ],
+    "text_props": [
+     [
+      "HitNumberGraphic::textProps_",
+      6666464
+     ]
+    ]
+   },
+   "found": {
+    "cmults": "0x65b8b0",
+    "mults": "0x65b8c8",
+    "number_dict_data": "0x696f90",
+    "text_props": "0x65b8e0"
+   },
+   "status": "resolved 4 of 4"
+  },
+  "sys": "PyPy v3.6.9 32bit @ Windows-8-6.2.9200-SP0",
+  "window": [
+   2560,
+   1600
+  ]
+ },
+ "kinds": {
+  "armor": {
+   "n": 0,
+   "table": {
+    "color": 4288194712,
+    "color_hex": "ff98a898",
+    "dz": 0,
+    "kind": "armor",
+    "nt": 6,
+    "size": 18
+   }
+  },
+  "crit": {
+   "n": 0,
+   "table": {
+    "color": 4294901888,
+    "color_hex": "ffff0080",
+    "dz": -1,
+    "kind": "crit",
+    "nt": 4,
+    "size": 24
+   }
+  },
+  "hit": {
+   "culled_frames": 0,
+   "digits": {
+    "2": 6
+   },
+   "first_age": {
+    "max": 17,
+    "mean": 15.0,
+    "median": 15,
+    "min": 13,
+    "n": 6,
+    "sd": 1.0
+   },
+   "frames_drawn": {
+    "max": 127,
+    "mean": 82.0,
+    "median": 63,
+    "min": 57,
+    "n": 6,
+    "sd": 32.0
+   },
+   "isCrit": {
+    "0": 6
+   },
+   "isSelf": {
+    "1": 6
+   },
+   "last_age": {
+    "max": 994,
+    "mean": 990.0,
+    "median": 991,
+    "min": 985,
+    "n": 6,
+    "sd": 3.0
+   },
+   "n": 6,
+   "origin_from_player_anchor": {
+    "dx": {
+     "max": -18,
+     "mean": -89.7,
+     "median": -104,
+     "min": -104,
+     "n": 6,
+     "sd": 32.1
+    },
+    "dx_of_width": null,
+    "dy": {
+     "max": -32,
+     "mean": -51.2,
+     "median": -55,
+     "min": -55,
+     "n": 6,
+     "sd": 8.6
+    },
+    "dy_of_height": null,
+    "n": 6
+   },
+   "origin_from_vanished_shot_centre": null,
+   "origin_on_target": {
+    "dx": {
+     "max": 26,
+     "mean": 3.5,
+     "median": -1,
+     "min": -1,
+     "n": 6,
+     "sd": 10.1
+    },
+    "dx_of_width": {
+     "max": 0.406,
+     "mean": 0.055,
+     "median": -0.016,
+     "min": -0.016,
+     "n": 6,
+     "sd": 0.157
+    },
+    "dy": {
+     "max": -32,
+     "mean": -51.2,
+     "median": -55,
+     "min": -55,
+     "n": 6,
+     "sd": 8.6
+    },
+    "dy_of_height": {
+     "max": -0.333,
+     "mean": -0.533,
+     "median": -0.573,
+     "min": -0.573,
+     "n": 6,
+     "sd": 0.089
+    },
+    "n": 6
+   },
+   "table": {
+    "color": 4294967295,
+    "color_hex": "ffffffff",
+    "dz": 0,
+    "kind": "hit",
+    "nt": 2,
+    "size": 18
+   },
+   "values": {
+    "max": 70,
+    "mean": 62.0,
+    "median": 65,
+    "min": 54,
+    "n": 6,
+    "sd": 5.8
+   },
+   "z": {
+    "-30": 6
+   },
+   "z_expected": -30
+  },
+  "hurt": {
+   "n": 0,
+   "table": {
+    "color": 4294901760,
+    "color_hex": "ffff0000",
+    "dz": 0,
+    "kind": "hurt",
+    "nt": 0,
+    "size": 18
+   }
+  }
+ },
+ "lifetime": {
+  "frames_older_than_999": 0
+ },
+ "motion": {
+  "frames": 492,
+  "matches": {
+   "exact_half_even x": 251,
+   "exact_half_even y": 306,
+   "exact_half_up x": 249,
+   "exact_half_up y": 306,
+   "exact_trunc x": 492,
+   "exact_trunc y": 492,
+   "f32_double_sum_half_even x": 249,
+   "f32_double_sum_half_even y": 306,
+   "f32_double_sum_half_up x": 249,
+   "f32_double_sum_half_up y": 306,
+   "f32_double_sum_trunc x": 489,
+   "f32_double_sum_trunc y": 492,
+   "f32_half_even x": 251,
+   "f32_half_even y": 306,
+   "f32_half_up x": 249,
+   "f32_half_up y": 306,
+   "f32_trunc x": 492,
+   "f32_trunc y": 492
+  }
+ },
+ "nd_calls": [
+  {
+   "by_plugin": null,
+   "color": "ffffffff",
+   "font": "TenbyFive",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 16,
+   "tex": 94
+  },
+  {
+   "by_plugin": null,
+   "color": "ffffff80",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 16,
+   "tex": 106
+  },
+  {
+   "by_plugin": null,
+   "color": "ffffffff",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 18,
+   "tex": 24
+  },
+  {
+   "by_plugin": null,
+   "color": "ffff0080",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 24,
+   "tex": 25
+  },
+  {
+   "by_plugin": null,
+   "color": "ffff0000",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 18,
+   "tex": 27
+  },
+  {
+   "by_plugin": null,
+   "color": "ff98a898",
+   "font": "HemiHeadBold",
+   "outline": 2,
+   "outline_color": "ff000000",
+   "size": 18,
+   "tex": 26
+  }
+ ],
+ "notes": [],
+ "numbers": [
+  {
+   "crit": 0,
+   "drawn": 57,
+   "first_age": 15,
+   "frames": 57,
+   "id": 403,
+   "kind": "hit",
+   "last_age": 990,
+   "origin": [
+    2815,
+    681
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     2784,
+     640,
+     64,
+     96
+    ],
+    "id": 101,
+    "off": [
+     -1,
+     -55
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "lobby.tdummy"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 66,
+   "wh": [
+    26,
+    22
+   ],
+   "xv": -16.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 59,
+   "first_age": 17,
+   "frames": 59,
+   "id": 404,
+   "kind": "hit",
+   "last_age": 987,
+   "origin": [
+    2815,
+    681
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     2784,
+     640,
+     64,
+     96
+    ],
+    "id": 101,
+    "off": [
+     -1,
+     -55
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "lobby.tdummy"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 54,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": -5.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 63,
+   "first_age": 15,
+   "frames": 63,
+   "id": 405,
+   "kind": "hit",
+   "last_age": 994,
+   "origin": [
+    2815,
+    681
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     2784,
+     640,
+     64,
+     96
+    ],
+    "id": 101,
+    "off": [
+     -1,
+     -55
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "lobby.tdummy"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 62,
+   "wh": [
+    27,
+    22
+   ],
+   "xv": 29.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 59,
+   "first_age": 15,
+   "frames": 59,
+   "id": 406,
+   "kind": "hit",
+   "last_age": 985,
+   "origin": [
+    2815,
+    681
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     2784,
+     640,
+     64,
+     96
+    ],
+    "id": 101,
+    "off": [
+     -1,
+     -55
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "lobby.tdummy"
+   },
+   "tex": 24,
+   "tracked": true,
+   "v": 55,
+   "wh": [
+    28,
+    22
+   ],
+   "xv": 7.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 127,
+   "first_age": 13,
+   "frames": 127,
+   "id": 407,
+   "kind": "hit",
+   "last_age": 991,
+   "origin": [
+    2815,
+    681
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     2784,
+     640,
+     64,
+     96
+    ],
+    "id": 101,
+    "off": [
+     -1,
+     -55
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "lobby.tdummy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 65,
+   "wh": [
+    27,
+    22
+   ],
+   "xv": -25.0,
+   "z": -30
+  },
+  {
+   "crit": 0,
+   "drawn": 127,
+   "first_age": 15,
+   "frames": 127,
+   "id": 408,
+   "kind": "hit",
+   "last_age": 991,
+   "origin": [
+    2842,
+    704
+   ],
+   "self": 1,
+   "target": {
+    "box": [
+     2784,
+     640,
+     64,
+     96
+    ],
+    "id": 101,
+    "off": [
+     26,
+     -32
+    ],
+    "outside_px": 0,
+    "sub": "server",
+    "vid": "lobby.tdummy"
+   },
+   "tex": 24,
+   "tracked": false,
+   "v": 70,
+   "wh": [
+    27,
+    22
+   ],
+   "xv": -20.0,
+   "z": -30
+  }
+ ],
+ "order": [
+  {
+   "draw_index": 816,
+   "drawn_over_it": 0,
+   "num": 403,
+   "of": 852,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 21669,
+   "under_it": 6
+  },
+  {
+   "draw_index": 809,
+   "drawn_over_it": 0,
+   "num": 403,
+   "of": 845,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 22052,
+   "under_it": 3
+  },
+  {
+   "draw_index": 808,
+   "drawn_over_it": 0,
+   "num": 403,
+   "of": 844,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 22380,
+   "under_it": 3
+  },
+  {
+   "draw_index": 823,
+   "drawn_over_it": 0,
+   "num": 404,
+   "of": 859,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 23492,
+   "under_it": 6
+  },
+  {
+   "draw_index": 816,
+   "drawn_over_it": 0,
+   "num": 404,
+   "of": 852,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 23845,
+   "under_it": 3
+  },
+  {
+   "draw_index": 816,
+   "drawn_over_it": 0,
+   "num": 404,
+   "of": 852,
+   "over_blends": [],
+   "over_textures": [],
+   "t": 24172,
+   "under_it": 3
+  }
+ ],
+ "other_number_draws": 0,
+ "pixel_model": {
+  "numbers": [
+   {
+    "frames": 57,
+    "id": 403,
+    "kind": "hit",
+    "linear_max": 1,
+    "linear_mean": 0.013,
+    "nearest_max": 139,
+    "nearest_mean": 4.545
+   },
+   {
+    "frames": 59,
+    "id": 404,
+    "kind": "hit",
+    "linear_max": 2,
+    "linear_mean": 0.014,
+    "nearest_max": 191,
+    "nearest_mean": 4.166
+   },
+   {
+    "frames": 63,
+    "id": 405,
+    "kind": "hit",
+    "linear_max": 1,
+    "linear_mean": 0.016,
+    "nearest_max": 173,
+    "nearest_mean": 4.589
+   },
+   {
+    "frames": 59,
+    "id": 406,
+    "kind": "hit",
+    "linear_max": 2,
+    "linear_mean": 0.017,
+    "nearest_max": 191,
+    "nearest_mean": 4.701
+   }
+  ],
+  "totals": {
+   "linear": {
+    "frames": 238,
+    "frames_within_2": 238,
+    "max_abs": 2,
+    "mean_abs": 0.015
+   },
+   "nearest": {
+    "frames": 238,
+    "frames_within_2": 151,
+    "max_abs": 191,
+    "mean_abs": 4.5016
+   }
+  }
+ },
+ "plugin_version": "1.0.0",
+ "scale": {
+  "draws": 492,
+  "matches": {
+   "half_even": 312,
+   "half_up": 311,
+   "trunc": 492
+  },
+  "mismatches": [],
+  "tables_known": true
+ },
+ "scale_measured": {
+  "hit": {
+   "first_frame": {
+    "max": 0.6458,
+    "mean": 0.6349,
+    "median": 0.6327,
+    "min": 0.6327,
+    "n": 26,
+    "sd": 0.0038
+   },
+   "keys": [
+    0.6427,
+    1.4849,
+    1.4892,
+    1.229,
+    0.7819,
+    0.9899
+   ],
+   "per_frame": {
+    "1": [
+     0.6427,
+     1.4778,
+     30
+    ],
+    "2": [
+     1.4921,
+     1.4952,
+     33
+    ],
+    "3": [
+     1.4833,
+     1.2275,
+     36
+    ],
+    "4": [
+     1.2304,
+     0.7787,
+     31
+    ],
+    "5": [
+     0.7851,
+     0.9798,
+     33
+    ]
+   },
+   "samples": 492
+  }
+ },
+ "source": "dmgnum_20260924_131111.jsonl.gz",
+ "tables": {
+  "addr": {
+   "cmults": "0x65b8b0",
+   "mults": "0x65b8c8",
+   "text_props": "0x65b8e0"
+  },
+  "candidates": {
+   "cmults": [
+    {
+     "addr": "0x65b8b0",
+     "name": "cmults",
+     "ok": true,
+     "values": [
+      0.6600000262260437,
+      2.0,
+      2.0,
+      1.5,
+      0.800000011920929,
+      1.0
+     ]
+    }
+   ],
+   "mults": [
+    {
+     "addr": "0x65b8c8",
+     "name": "mults",
+     "ok": true,
+     "values": [
+      0.6600000262260437,
+      1.5,
+      1.5,
+      1.25,
+      0.800000011920929,
+      1.0
+     ]
+    }
+   ]
+  },
+  "cmults": [
+   0.6600000262260437,
+   2.0,
+   2.0,
+   1.5,
+   0.800000011920929,
+   1.0
+  ],
+  "mults": [
+   0.6600000262260437,
+   1.5,
+   1.5,
+   1.25,
+   0.800000011920929,
+   1.0
+  ],
+  "status": {
+   "cmults": "ok",
+   "mults": "ok",
+   "text_props": "ok"
+  },
+  "text_props": {
+   "0": {
+    "color": 4294901760,
+    "color_hex": "ffff0000",
+    "dz": 0,
+    "kind": "hurt",
+    "nt": 0,
+    "size": 18
+   },
+   "2": {
+    "color": 4294967295,
+    "color_hex": "ffffffff",
+    "dz": 0,
+    "kind": "hit",
+    "nt": 2,
+    "size": 18
+   },
+   "4": {
+    "color": 4294901888,
+    "color_hex": "ffff0080",
+    "dz": -1,
+    "kind": "crit",
+    "nt": 4,
+    "size": 24
+   },
+   "6": {
+    "color": 4288194712,
+    "color_hex": "ff98a898",
+    "dz": 0,
+    "kind": "armor",
+    "nt": 6,
+    "size": 18
+   }
+  }
+ },
+ "textures": [
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    16,
+    25,
+    41,
+    57,
+    73,
+    89,
+    104,
+    119,
+    135
+   ],
+   "digit_width": [
+    16,
+    9,
+    16,
+    16,
+    16,
+    16,
+    15,
+    15,
+    16,
+    16
+   ],
+   "height": 22,
+   "kinds": [
+    "hit"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ffffffff",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 18
+   },
+   "png": "dmgnum_20260924_131111_tex/dict_24_ffffffff.png",
+   "read": "glGetTexImage",
+   "sha256": "71cdfbfd56e78ad89f355245e70bafbd8e2c9bd86bfb6d149bdec3415e7e7faa",
+   "size": [
+    151,
+    22
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 2,
+   "stats": [
+    {
+     "alpha_levels": 18,
+     "cell": [
+      0,
+      0,
+      16,
+      22
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       88
+      ],
+      [
+       "ffffff",
+       60
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 21,
+     "cell": [
+      16,
+      0,
+      9,
+      22
+     ],
+     "digit": 1,
+     "ink_box": [
+      0,
+      5,
+      9,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      7,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       50
+      ],
+      [
+       "ffffff",
+       26
+      ]
+     ],
+     "transparent_px": 73
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      25,
+      0,
+      16,
+      22
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ffffff",
+       58
+      ]
+     ],
+     "transparent_px": 130
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      41,
+      0,
+      16,
+      22
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ffffff",
+       50
+      ]
+     ],
+     "transparent_px": 133
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      57,
+      0,
+      16,
+      22
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       61
+      ],
+      [
+       "ffffff",
+       48
+      ]
+     ],
+     "transparent_px": 171
+    },
+    {
+     "alpha_levels": 29,
+     "cell": [
+      73,
+      0,
+      16,
+      22
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       85
+      ],
+      [
+       "ffffff",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      89,
+      0,
+      15,
+      22
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       77
+      ],
+      [
+       "ffffff",
+       61
+      ]
+     ],
+     "transparent_px": 110
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      104,
+      0,
+      15,
+      22
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       59
+      ],
+      [
+       "ffffff",
+       29
+      ]
+     ],
+     "transparent_px": 163
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      119,
+      0,
+      16,
+      22
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ffffff",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 24,
+     "cell": [
+      135,
+      0,
+      16,
+      22
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ffffff",
+       64
+      ]
+     ],
+     "transparent_px": 132
+    }
+   ],
+   "table_kinds": [
+    "hit"
+   ],
+   "tex": 24
+  },
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    19,
+    31,
+    50,
+    69,
+    88,
+    107,
+    126,
+    144,
+    163
+   ],
+   "digit_width": [
+    19,
+    12,
+    19,
+    19,
+    19,
+    19,
+    19,
+    18,
+    19,
+    19
+   ],
+   "height": 30,
+   "kinds": [
+    "crit"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ffff0080",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 24
+   },
+   "png": "dmgnum_20260924_131111_tex/dict_25_ffff0080.png",
+   "read": "glGetTexImage",
+   "sha256": "1e43568e4c0459de7ca7355d89e98ed1d0181d2286972c3b4c1571a98dd3a495",
+   "size": [
+    182,
+    30
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 3,
+   "stats": [
+    {
+     "alpha_levels": 31,
+     "cell": [
+      0,
+      0,
+      19,
+      30
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       122
+      ],
+      [
+       "ff0080",
+       104
+      ]
+     ],
+     "transparent_px": 240
+    },
+    {
+     "alpha_levels": 16,
+     "cell": [
+      19,
+      0,
+      12,
+      30
+     ],
+     "digit": 1,
+     "ink_box": [
+      1,
+      7,
+      10,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      9,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       71
+      ],
+      [
+       "ff0080",
+       52
+      ]
+     ],
+     "transparent_px": 188
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      31,
+      0,
+      19,
+      30
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       143
+      ],
+      [
+       "ff0080",
+       100
+      ]
+     ],
+     "transparent_px": 232
+    },
+    {
+     "alpha_levels": 42,
+     "cell": [
+      50,
+      0,
+      19,
+      30
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       124
+      ],
+      [
+       "ff0080",
+       87
+      ]
+     ],
+     "transparent_px": 240
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      69,
+      0,
+      19,
+      30
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "ff0080",
+       89
+      ],
+      [
+       "000000",
+       87
+      ]
+     ],
+     "transparent_px": 304
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      88,
+      0,
+      19,
+      30
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       144
+      ],
+      [
+       "ff0080",
+       102
+      ]
+     ],
+     "transparent_px": 232
+    },
+    {
+     "alpha_levels": 38,
+     "cell": [
+      107,
+      0,
+      19,
+      30
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      7,
+      18,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       128
+      ],
+      [
+       "ff0080",
+       104
+      ]
+     ],
+     "transparent_px": 231
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      126,
+      0,
+      18,
+      30
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      7,
+      16,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      16,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       71
+      ],
+      [
+       "ff0080",
+       58
+      ]
+     ],
+     "transparent_px": 307
+    },
+    {
+     "alpha_levels": 35,
+     "cell": [
+      144,
+      0,
+      19,
+      30
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       120
+      ],
+      [
+       "ff0080",
+       108
+      ]
+     ],
+     "transparent_px": 234
+    },
+    {
+     "alpha_levels": 35,
+     "cell": [
+      163,
+      0,
+      19,
+      30
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_box": [
+      1,
+      7,
+      17,
+      20
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       128
+      ],
+      [
+       "ff0080",
+       106
+      ]
+     ],
+     "transparent_px": 234
+    }
+   ],
+   "table_kinds": [
+    "crit"
+   ],
+   "tex": 25
+  },
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    16,
+    25,
+    41,
+    57,
+    73,
+    89,
+    104,
+    119,
+    135
+   ],
+   "digit_width": [
+    16,
+    9,
+    16,
+    16,
+    16,
+    16,
+    15,
+    15,
+    16,
+    16
+   ],
+   "height": 22,
+   "kinds": [
+    "armor"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ff98a898",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 18
+   },
+   "png": "dmgnum_20260924_131111_tex/dict_26_ff98a898.png",
+   "read": "glGetTexImage",
+   "sha256": "1815b361d0a57dda3bc68fadaea57776a21d7b900af58c2056064e15ef357506",
+   "size": [
+    151,
+    22
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 2,
+   "stats": [
+    {
+     "alpha_levels": 18,
+     "cell": [
+      0,
+      0,
+      16,
+      22
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       88
+      ],
+      [
+       "98a898",
+       60
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 21,
+     "cell": [
+      16,
+      0,
+      9,
+      22
+     ],
+     "digit": 1,
+     "ink_box": [
+      0,
+      5,
+      9,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      7,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       50
+      ],
+      [
+       "98a898",
+       26
+      ]
+     ],
+     "transparent_px": 73
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      25,
+      0,
+      16,
+      22
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "98a898",
+       58
+      ]
+     ],
+     "transparent_px": 130
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      41,
+      0,
+      16,
+      22
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "98a898",
+       50
+      ]
+     ],
+     "transparent_px": 133
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      57,
+      0,
+      16,
+      22
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       61
+      ],
+      [
+       "98a898",
+       48
+      ]
+     ],
+     "transparent_px": 171
+    },
+    {
+     "alpha_levels": 29,
+     "cell": [
+      73,
+      0,
+      16,
+      22
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       85
+      ],
+      [
+       "98a898",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      89,
+      0,
+      15,
+      22
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       77
+      ],
+      [
+       "98a898",
+       61
+      ]
+     ],
+     "transparent_px": 110
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      104,
+      0,
+      15,
+      22
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       59
+      ],
+      [
+       "98a898",
+       29
+      ]
+     ],
+     "transparent_px": 163
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      119,
+      0,
+      16,
+      22
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "98a898",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 24,
+     "cell": [
+      135,
+      0,
+      16,
+      22
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "98a898",
+       64
+      ]
+     ],
+     "transparent_px": 132
+    }
+   ],
+   "table_kinds": [
+    "armor"
+   ],
+   "tex": 26
+  },
+  {
+   "checks": {
+    "GL size == XDL size": true,
+    "height == texture height": true,
+    "numberDictData_ == derived": true,
+    "spacing == size / 8": true,
+    "texture width == sum(digitWidth)": true
+   },
+   "digit_pos": [
+    0,
+    16,
+    25,
+    41,
+    57,
+    73,
+    89,
+    104,
+    119,
+    135
+   ],
+   "digit_width": [
+    16,
+    9,
+    16,
+    16,
+    16,
+    16,
+    15,
+    15,
+    16,
+    16
+   ],
+   "height": 22,
+   "kinds": [
+    "hurt"
+   ],
+   "metrics_from": "direct",
+   "params": {
+    "color": "ffff0000",
+    "font": "HemiHeadBold",
+    "outline": 2,
+    "outline_color": "ff000000",
+    "size": 18
+   },
+   "png": "dmgnum_20260924_131111_tex/dict_27_ffff0000.png",
+   "read": "glGetTexImage",
+   "sha256": "25a621e5bd14d84c70dc571d6805805b3b38bfad169e930580ec07ce7efd5602",
+   "size": [
+    151,
+    22
+   ],
+   "sources": [
+    "table",
+    "live"
+   ],
+   "spacing": 2,
+   "stats": [
+    {
+     "alpha_levels": 18,
+     "cell": [
+      0,
+      0,
+      16,
+      22
+     ],
+     "digit": 0,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       88
+      ],
+      [
+       "ff0000",
+       60
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 21,
+     "cell": [
+      16,
+      0,
+      9,
+      22
+     ],
+     "digit": 1,
+     "ink_box": [
+      0,
+      5,
+      9,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      7,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       50
+      ],
+      [
+       "ff0000",
+       26
+      ]
+     ],
+     "transparent_px": 73
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      25,
+      0,
+      16,
+      22
+     ],
+     "digit": 2,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ff0000",
+       58
+      ]
+     ],
+     "transparent_px": 130
+    },
+    {
+     "alpha_levels": 43,
+     "cell": [
+      41,
+      0,
+      16,
+      22
+     ],
+     "digit": 3,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ff0000",
+       50
+      ]
+     ],
+     "transparent_px": 133
+    },
+    {
+     "alpha_levels": 32,
+     "cell": [
+      57,
+      0,
+      16,
+      22
+     ],
+     "digit": 4,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       61
+      ],
+      [
+       "ff0000",
+       48
+      ]
+     ],
+     "transparent_px": 171
+    },
+    {
+     "alpha_levels": 29,
+     "cell": [
+      73,
+      0,
+      16,
+      22
+     ],
+     "digit": 5,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       85
+      ],
+      [
+       "ff0000",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      89,
+      0,
+      15,
+      22
+     ],
+     "digit": 6,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       77
+      ],
+      [
+       "ff0000",
+       61
+      ]
+     ],
+     "transparent_px": 110
+    },
+    {
+     "alpha_levels": 33,
+     "cell": [
+      104,
+      0,
+      15,
+      22
+     ],
+     "digit": 7,
+     "ink_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       59
+      ],
+      [
+       "ff0000",
+       29
+      ]
+     ],
+     "transparent_px": 163
+    },
+    {
+     "alpha_levels": 34,
+     "cell": [
+      119,
+      0,
+      16,
+      22
+     ],
+     "digit": 8,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      13,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       73
+      ],
+      [
+       "ff0000",
+       62
+      ]
+     ],
+     "transparent_px": 132
+    },
+    {
+     "alpha_levels": 24,
+     "cell": [
+      135,
+      0,
+      16,
+      22
+     ],
+     "digit": 9,
+     "ink_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_box": [
+      1,
+      5,
+      14,
+      16
+     ],
+     "opaque_colors": [
+      [
+       "000000",
+       82
+      ],
+      [
+       "ff0000",
+       64
+      ]
+     ],
+     "transparent_px": 132
+    }
+   ],
+   "table_kinds": [
+    "hurt"
+   ],
+   "tex": 27
+  }
+ ],
+ "world": [
+  {
+   "canvas": [
+    2560,
+    1600
+   ],
+   "floor": 0,
+   "k": "world",
+   "music": "lobby",
+   "t": 21669,
+   "view": [
+    2560,
+    1600
+   ],
+   "window": [
+    2560,
+    1600
+   ],
+   "world_id": 895,
+   "zone": ""
+  }
+ ],
+ "xvel": {
+  "deciles": [
+   -25.0,
+   -25.0,
+   -20.0,
+   -20.0,
+   -16.0,
+   -5.0,
+   -5.0,
+   7.0,
+   7.0,
+   29.0
+  ],
+  "in_range_-50_49": 6,
+  "integers": 6,
+  "n": 6,
+  "stats": {
+   "max": 29.0,
+   "mean": -5.0,
+   "median": -5.0,
+   "min": -25.0,
+   "n": 6,
+   "sd": 18.47
+  }
+ }
+}

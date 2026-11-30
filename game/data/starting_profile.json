@@ -1,0 +1,559 @@
+{
+	"boost_filled": {
+		"ammo": 5.0,
+		"armor": 20.0,
+		"crit_chance": 20.0,
+		"crit_damage": 10.0,
+		"damage": 25.0,
+		"hp": 25.0,
+		"jump": 25.0,
+		"speed": 25.0
+	},
+	"ec": 0.0,
+	"implant_slot_unlocked": true,
+	"last_combat_shell": "Wildfire",
+	"shell": "Wildfire",
+	"shell_boost_filled": {
+		"Duskwing": {
+			"ammo": 5.0,
+			"armor": 10.0,
+			"crit_chance": 30.0,
+			"crit_damage": 20.0,
+			"damage": 25.0,
+			"hp": 25.0,
+			"jump": 25.0,
+			"speed": 25.0
+		},
+		"Fabricator": {
+			"ammo": 5.0,
+			"armor": 15.0,
+			"crit_chance": 25.0,
+			"crit_damage": 15.0,
+			"damage": 25.0,
+			"hp": 25.0,
+			"jump": 25.0,
+			"speed": 20.0
+		},
+		"Ironclad": {
+			"ammo": 5.0,
+			"armor": 30.0,
+			"crit_chance": 15.0,
+			"crit_damage": 10.0,
+			"damage": 25.0,
+			"hp": 25.0,
+			"jump": 20.0,
+			"speed": 20.0
+		},
+		"Wildfire": {
+			"ammo": 5.0,
+			"armor": 20.0,
+			"crit_chance": 20.0,
+			"crit_damage": 10.0,
+			"damage": 25.0,
+			"hp": 25.0,
+			"jump": 25.0,
+			"speed": 25.0
+		}
+	},
+	"shell_cosmetic": "",
+	"shell_cosmetics": {
+		"Duskwing": "",
+		"Fabricator": "",
+		"Ironclad": "",
+		"Wildfire": ""
+	},
+	"shell_loadouts": {
+		"Duskwing": {
+			"equipment": {
+				"body": {
+					"id": "frenzied_berserker",
+					"mods": {
+						"armor": 1.0,
+						"damage_bonus": 1.0
+					}
+				},
+				"implant": {
+					"id": "ultrites"
+				},
+				"main": {
+					"id": "motley",
+					"mods": {
+						"critical_chance": 1.0,
+						"critical_damage": 1.0,
+						"leech": 1.0,
+						"spin_time_ms": 1.0
+					}
+				},
+				"mobility": {
+					"id": "aeonic_empyreals",
+					"mods": {
+						"critical_chance": 1.0,
+						"critical_damage": 1.0,
+						"jump_height": 1.0,
+						"movement_speed": 1.0
+					}
+				},
+				"second": {
+					"id": "kunai",
+					"mods": {
+						"ammo": 1.0,
+						"lifetime": 1.0,
+						"simultaneous": 2.0
+					}
+				},
+				"special": {
+					"id": "mimic",
+					"mods": {
+						"air_warps": 1.0,
+						"lifetime_ms": 1.0,
+						"speed": 1.0
+					}
+				}
+			},
+			"inventory": [
+				{
+					"id": "stonebow",
+					"mods": {
+						"armor_pierce": 2.0,
+						"bounces": 1.0,
+						"penetrating": true,
+						"range": 1.0
+					}
+				},
+				{
+					"id": "balefire_skein",
+					"mods": {
+						"critical_chance": 1.0,
+						"critical_damage": 1.0,
+						"extra_hit": 1.0,
+						"spin_time_ms": 1.0
+					}
+				},
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		"Fabricator": {
+			"equipment": {
+				"body": {
+					"id": "resilient_woven",
+					"mods": {
+						"critical_chance": 1.0,
+						"critical_damage": 1.0,
+						"movement_speed": 2.0
+					}
+				},
+				"implant": {
+					"id": "ultrites"
+				},
+				"main": {
+					"id": "volta",
+					"mods": {
+						"cooldown": 2.0,
+						"shots": 2.0
+					}
+				},
+				"mobility": {
+					"id": "overloaded_boosters",
+					"mods": {
+						"armor": 1.0,
+						"jump_height": 1.0,
+						"movement_speed": 1.0
+					}
+				},
+				"second": {
+					"id": "scorpion",
+					"mods": {
+						"cooldown": 1.0,
+						"item_armor": 1.0,
+						"penetrating": true,
+						"quick_shot": 1.0
+					}
+				},
+				"special": {
+					"id": "devoted_macron",
+					"mods": {
+						"fabricator_shielded": true,
+						"lifetime_ms": 1.0,
+						"simultaneous": 1.0
+					}
+				}
+			},
+			"inventory": [
+				{
+					"id": "quickstep",
+					"mods": {
+						"cooldown": 2.0,
+						"critical_damage": 1.0,
+						"range": 1.0
+					}
+				},
+				{
+					"id": "whispered_antiphon",
+					"mods": {
+						"item_armor": 1.0,
+						"lifetime_ms": 1.0,
+						"penetrating": true,
+						"quick_shot": 1.0
+					}
+				},
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		"Ironclad": {
+			"equipment": {
+				"body": {
+					"id": "resilient_plating",
+					"mods": {
+						"damage_bonus": 2.0,
+						"movement_speed": 1.0
+					}
+				},
+				"implant": {
+					"id": "ultrites"
+				},
+				"main": {
+					"id": "quaestor",
+					"mods": {
+						"hammer_speed_bonus": 1.0,
+						"knockback_resistance": 1.0,
+						"plinks": 2.0
+					}
+				},
+				"mobility": {
+					"id": "overloaded_boosters",
+					"mods": {
+						"armor": 1.0,
+						"jump_height": 1.0,
+						"movement_speed": 1.0
+					}
+				},
+				"second": {
+					"id": "locust",
+					"mods": {
+						"armor_pierce": 1.0,
+						"shots": 2.0,
+						"trisected": true
+					}
+				},
+				"special": {
+					"id": "eternal_mantlet",
+					"mods": {
+						"accel": 1.0,
+						"knockback_resistance": 1.0,
+						"reflect": true,
+						"speed": 1.0
+					}
+				}
+			},
+			"inventory": [
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		},
+		"Wildfire": {
+			"equipment": {
+				"body": {
+					"id": "frenzied_berserker",
+					"mods": {
+						"armor": 1.0,
+						"damage_bonus": 1.0
+					}
+				},
+				"implant": {
+					"id": "ultrites"
+				},
+				"main": {
+					"id": "soidal_repeater",
+					"mods": {
+						"explosive": true,
+						"penetrating": true,
+						"range": 5.0,
+						"shots": 1.0
+					}
+				},
+				"mobility": {
+					"id": "aeonic_empyreals",
+					"mods": {
+						"critical_chance": 1.0,
+						"critical_damage": 1.0,
+						"jump_height": 1.0,
+						"movement_speed": 1.0
+					}
+				},
+				"second": {
+					"id": "proxies",
+					"mods": {
+						"ammo": 2.0,
+						"armor_pierce": 1.0,
+						"incendiary": true,
+						"trisected": true
+					}
+				},
+				"special": {
+					"id": "fireform",
+					"mods": {
+						"air_blasts": 1.0,
+						"armor_pierce": 1.0,
+						"blasts": 1.0,
+						"trisected": true
+					}
+				}
+			},
+			"inventory": [
+				{
+					"id": "bombard",
+					"mods": {
+						"explosive": true,
+						"penetrating": true,
+						"quick_shot": true,
+						"shots": 1.0
+					}
+				},
+				null,
+				null,
+				null,
+				null,
+				null,
+				null,
+				null
+			]
+		}
+	},
+	"shell_storage": [
+		"Ironclad",
+		"Duskwing",
+		"Fabricator",
+		""
+	],
+	"stash": {
+		"chest:1040,487": [
+			{
+				"id": "volta",
+				"mods": {
+					"cooldown": 2.0,
+					"range": 1.0,
+					"shots": 1.0
+				}
+			},
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"chest:1040,568": [
+			{
+				"id": "frenzied_berserker",
+				"mods": {
+					"armor": 1.0,
+					"damage_bonus": 1.0
+				}
+			},
+			{
+				"id": "frenzied_berserker",
+				"mods": {
+					"armor": 1.0,
+					"damage_bonus": 1.0
+				}
+			},
+			{
+				"id": "frenzied_berserker",
+				"mods": {
+					"armor": 1.0,
+					"damage_bonus": 1.0
+				}
+			},
+			null,
+			null,
+			null
+		],
+		"chest:1120,568": [
+			{
+				"id": "fireform",
+				"mods": {
+					"air_blasts": 1.0,
+					"blasts": 2.0,
+					"trisected": true
+				}
+			},
+			{
+				"id": "quaestor",
+				"mods": {
+					"armor_pierce": 1.0,
+					"hammer_speed_bonus": 1.0,
+					"knockback_resistance": 1.0,
+					"plinks": 1.0
+				}
+			},
+			{
+				"id": "quaestor",
+				"mods": {
+					"armor_pierce": 1.0,
+					"hammer_speed_bonus": 1.0,
+					"plinks": 2.0
+				}
+			},
+			{
+				"id": "swarmer",
+				"mods": {
+					"armor_pierce": 1.0,
+					"shots": 2.0,
+					"trisected": true
+				}
+			},
+			{
+				"id": "locust",
+				"mods": {
+					"ammo": 2.0,
+					"armor_pierce": 1.0,
+					"shots": 1.0,
+					"trisected": true
+				}
+			},
+			null
+		],
+		"chest:1200,487": [
+			{
+				"id": "ultrites"
+			},
+			{
+				"id": "ultrites"
+			},
+			{
+				"id": "ultrites"
+			},
+			{
+				"id": "ultrites"
+			},
+			{
+				"id": "ultrites"
+			},
+			{
+				"id": "ultrites"
+			}
+		],
+		"chest:960,487": [
+			{
+				"id": "vitreous_skein",
+				"mods": {
+					"critical_chance": 1.0,
+					"critical_damage": 1.0,
+					"extra_hit": 1.0,
+					"leech": 1.0
+				}
+			},
+			{
+				"id": "resilient_hyrst",
+				"mods": {
+					"critical_chance": 1.0,
+					"critical_damage": 1.0,
+					"movement_speed": 1.0
+				}
+			},
+			{
+				"id": "abiding_warp",
+				"mods": {
+					"air_warps": 1.0,
+					"critical_damage": 1.0,
+					"lifetime_ms": 1.0,
+					"speed": 1.0
+				}
+			},
+			{
+				"id": "kunai",
+				"mods": {
+					"lifetime": 1.0,
+					"simultaneous": 2.0,
+					"speed": 1.0
+				}
+			},
+			{
+				"id": "kunai",
+				"mods": {
+					"ammo": 1.0,
+					"lifetime": 1.0,
+					"simultaneous": 1.0,
+					"speed": 1.0
+				}
+			},
+			{
+				"id": "kunai",
+				"mods": {
+					"bounces": 3.0
+				}
+			}
+		],
+		"chest:960,568": [
+			{
+				"id": "soidal_repeater",
+				"mods": {
+					"armor_pierce": 2.0,
+					"explosive": true,
+					"penetrating": true,
+					"shots": 1.0
+				}
+			},
+			{
+				"id": "soidal_repeater",
+				"mods": {
+					"armor_pierce": 2.0,
+					"penetrating": true,
+					"range": 5.0,
+					"shots": 1.0
+				}
+			},
+			{
+				"id": "unstable_frag",
+				"mods": {
+					"incendiary": true,
+					"trisected": true
+				}
+			},
+			{
+				"id": "bombard",
+				"mods": {
+					"armor_pierce": 2.0,
+					"explosive": true,
+					"penetrating": true,
+					"shots": 1.0
+				}
+			},
+			{
+				"id": "bombard",
+				"mods": {
+					"explosive": true,
+					"penetrating": true,
+					"quick_shot": true,
+					"shots": 1.0
+				}
+			},
+			{
+				"id": "jansky_repeater",
+				"mods": {
+					"explosive": true,
+					"penetrating": true,
+					"range": 5.0,
+					"shots": 1.0
+				}
+			}
+		]
+	},
+	"uc": 0.0,
+	"version": 1
+}

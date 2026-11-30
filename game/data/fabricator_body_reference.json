@@ -1,0 +1,267 @@
+{
+  "source": "https://github.com/yosukira/starbreak-singleplayer",
+  "commit": "13ee4aa59ec43a409557e047a30f8fda306ac6cf",
+  "items": {
+    "60": {
+      "type_": 60,
+      "name_": "Woven",
+      "build_": 0,
+      "tier_": 1,
+      "slot_": 1024,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-woven",
+      "statboosts_": [
+        {
+          "stat_": 10,
+          "val_": 3
+        },
+        {
+          "stat_": 11,
+          "val_": 3
+        }
+      ]
+    },
+    "104": {
+      "type_": 104,
+      "name_": "Durable Woven",
+      "build_": 0,
+      "tier_": 2,
+      "slot_": 1024,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-iwoven",
+      "statboosts_": [
+        {
+          "stat_": 10,
+          "val_": 6
+        },
+        {
+          "stat_": 11,
+          "val_": 4
+        }
+      ]
+    },
+    "192": {
+      "type_": 192,
+      "name_": "Enraged Blockers",
+      "build_": 1,
+      "tier_": 4,
+      "itemclass_": 20,
+      "itemsubclass_": 0,
+      "slot_": 1024,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-eblockers",
+      "numsubs_": 2,
+      "obj_": [
+        {
+          "vid_": "eblocker",
+          "w_": 20,
+          "h_": 20,
+          "mindamage_": 20,
+          "maxdamage_": 40
+        }
+      ]
+    },
+    "253": {
+      "type_": 253,
+      "name_": "Augmented Woven",
+      "build_": 0,
+      "tier_": 3,
+      "slot_": 1024,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-fbody3",
+      "statboosts_": [
+        {
+          "stat_": 10,
+          "val_": 9
+        },
+        {
+          "stat_": 11,
+          "val_": 5
+        }
+      ]
+    },
+    "254": {
+      "type_": 254,
+      "name_": "Reinforced Woven",
+      "build_": 0,
+      "tier_": 4,
+      "slot_": 1024,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-fbody4",
+      "statboosts_": [
+        {
+          "stat_": 10,
+          "val_": 12
+        },
+        {
+          "stat_": 11,
+          "val_": 6
+        }
+      ]
+    },
+    "255": {
+      "type_": 255,
+      "name_": "Resilient Woven",
+      "build_": 0,
+      "tier_": 5,
+      "slot_": 1024,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-fbody5",
+      "statboosts_": [
+        {
+          "stat_": 10,
+          "val_": 15
+        },
+        {
+          "stat_": 11,
+          "val_": 7
+        }
+      ]
+    },
+    "257": {
+      "type_": 257,
+      "name_": "Enlarged Blockers",
+      "build_": 1,
+      "tier_": 5,
+      "itemclass_": 20,
+      "itemsubclass_": 0,
+      "slot_": 1024,
+      "usableby_": [
+        5
+      ],
+      "lootvid_": "loot-blockers2",
+      "numsubs_": 2,
+      "obj_": [
+        {
+          "vid_": "blockers2",
+          "w_": 30,
+          "h_": 30
+        }
+      ]
+    }
+  },
+  "affixes": {
+    "60": {
+      "name": "Woven",
+      "family": "woven",
+      "pool": [
+        {
+          "stat": 20,
+          "defaultValue": 25
+        },
+        {
+          "stat": 23,
+          "defaultValue": 200
+        },
+        {
+          "stat": 11,
+          "defaultValue": 5
+        }
+      ]
+    },
+    "104": {
+      "name": "Durable Woven",
+      "family": "woven",
+      "pool": [
+        {
+          "stat": 20,
+          "defaultValue": 25
+        },
+        {
+          "stat": 23,
+          "defaultValue": 200
+        },
+        {
+          "stat": 11,
+          "defaultValue": 5
+        }
+      ]
+    },
+    "192": {
+      "name": "Enraged Blockers",
+      "family": "blockers",
+      "pool": [
+        {
+          "stat": 46,
+          "defaultValue": 1
+        }
+      ]
+    },
+    "253": {
+      "name": "Augmented Woven",
+      "family": "woven",
+      "pool": [
+        {
+          "stat": 20,
+          "defaultValue": 25
+        },
+        {
+          "stat": 23,
+          "defaultValue": 200
+        },
+        {
+          "stat": 11,
+          "defaultValue": 5
+        }
+      ]
+    },
+    "254": {
+      "name": "Reinforced Woven",
+      "family": "woven",
+      "pool": [
+        {
+          "stat": 20,
+          "defaultValue": 25
+        },
+        {
+          "stat": 23,
+          "defaultValue": 200
+        },
+        {
+          "stat": 11,
+          "defaultValue": 5
+        }
+      ]
+    },
+    "255": {
+      "name": "Resilient Woven",
+      "family": "woven",
+      "pool": [
+        {
+          "stat": 20,
+          "defaultValue": 25
+        },
+        {
+          "stat": 23,
+          "defaultValue": 200
+        },
+        {
+          "stat": 11,
+          "defaultValue": 5
+        }
+      ]
+    },
+    "257": {
+      "name": "Enlarged Blockers",
+      "family": "blockers",
+      "pool": [
+        {
+          "stat": 46,
+          "defaultValue": 1
+        }
+      ]
+    }
+  }
+}

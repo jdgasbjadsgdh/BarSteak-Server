@@ -1,0 +1,83 @@
+{
+  "source": "https://github.com/yosukira/starbreak-singleplayer",
+  "commit": "13ee4aa59ec43a409557e047a30f8fda306ac6cf",
+  "files": {
+    "reference.zip": {
+      "size": 7509333,
+      "sha256": "76799ad119490f291c2b6555fd8f472001e07aac98a348085987b8093ffd400b"
+    },
+    "REFERENCE_LICENSE.txt": {
+      "size": 1092,
+      "sha256": "a867a2bc7be9a3c04b8e10a8fa6af2ca79f05ab951fac103e2b46de59b7c0f43"
+    },
+    "python/libcrypto-3.dll": {
+      "size": 5191960,
+      "sha256": "05fe080eab7fc535c51e10c1bd76a2f3e6217f9c91a25034774588881c3f99de"
+    },
+    "python/LICENSE.txt": {
+      "size": 36874,
+      "sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+    },
+    "python/python.exe": {
+      "size": 103192,
+      "sha256": "624bbc0586d8855633b875e911883bbef8a0e8b8711e11126df480dd86f54181"
+    },
+    "python/python3.dll": {
+      "size": 68376,
+      "sha256": "a59487ea2c8723277f4579067248836b216a801c2152efb19afee4ac9785d6fb"
+    },
+    "python/python312.dll": {
+      "size": 7009048,
+      "sha256": "789a42ac160cef98f8925cb347473eeeb4e70f5513242e7faba5139ba06edf2d"
+    },
+    "python/python312.zip": {
+      "size": 3818941,
+      "sha256": "35645defcca3e9acd8b9b1f4ab1f2beaacc2fe5a2d39d51dfcd1276c7c81e26d"
+    },
+    "python/python312._pth": {
+      "size": 18,
+      "sha256": "3996b6e98dfa64a2a2f6e2ab3c9c4b0071ae392d352d210ad05c7839f754e568"
+    },
+    "python/select.pyd": {
+      "size": 30488,
+      "sha256": "af358285a7450de6e2e5e7ff074f964d6a257fb41d9eb750146e03c7dda503ca"
+    },
+    "python/SOURCE.txt": {
+      "size": 447,
+      "sha256": "c8fb064eb10fe98b63f0a559a26f81ae09467355d7254d64a02fca5f26c08522"
+    },
+    "python/vcruntime140.dll": {
+      "size": 119192,
+      "sha256": "4d292623516f65c80482081e62d5dadb759dc16e851de5db24c3cbb57b87db83"
+    },
+    "python/vcruntime140_1.dll": {
+      "size": 49528,
+      "sha256": "a113f192195f245f17389e6ecbed8005990bcb2476ddad33f7c4c6c86327afe5"
+    },
+    "python/_bz2.pyd": {
+      "size": 84760,
+      "sha256": "706d4a0c26dd454538926cbb2ff6c64257c3d9bd48c956f7cabd6def36ffd13e"
+    },
+    "python/_hashlib.pyd": {
+      "size": 65816,
+      "sha256": "4adfbbd6366d9b55d902fc54d2b42e7c8c989a83016ed707bd7a302fc3fc7b67"
+    },
+    "python/_lzma.pyd": {
+      "size": 159512,
+      "sha256": "6216173194b29875e84963cd4dc4752f7ca9493f5b1fd7e4130ca0e411c8ac6a"
+    },
+    "python/_socket.pyd": {
+      "size": 83224,
+      "sha256": "5cc62aac52edf87916deb4ebbad9abb58a6a3565b32e7544f672aca305c38027"
+    },
+    "sc_reference.zip": {
+      "size": 8281169,
+      "sha256": "fbffb44c105e5733352eb3245e03e3c9222840b8342c7e3104a5fc7e04cb8538"
+    }
+  },
+  "sc_source": {
+    "source": "https://github.com/yosukira/starbreak-singleplayer",
+    "commit": "651cd921f9fd194386d66609dc17895ce24887e5",
+    "release": "starbreak-singleplayer-20261103-r1"
+  }
+}

@@ -1,0 +1,468 @@
+{
+ "format": "barsteak-typed-json-1",
+ "data": {
+  "d": [
+   [
+    "efc",
+    {
+     "d": [
+      [
+       "drop_chance",
+       {
+        "d": [
+         [
+          "regular",
+          {
+           "f": 0.126
+          }
+         ],
+         [
+          "cave.drillbat",
+          {
+           "f": 0.0189
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "drop_mix",
+       {
+        "a": [
+         {
+          "a": [
+           {
+            "i": 0
+           },
+           {
+            "i": 0
+           },
+           {
+            "f": 0.3333
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 1
+           },
+           {
+            "i": 0
+           },
+           {
+            "f": 0.3191
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 2
+           },
+           {
+            "i": 1
+           },
+           {
+            "f": 0.227
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 2
+           },
+           {
+            "i": 5
+           },
+           {
+            "f": 0.0638
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 2
+           },
+           {
+            "i": 10
+           },
+           {
+            "f": 0.0567
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "king_bundle",
+       {
+        "a": [
+         {
+          "a": [
+           {
+            "i": 2
+           },
+           {
+            "i": 1
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 2
+           },
+           {
+            "i": 1
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 2
+           },
+           {
+            "i": 1
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "king_extra",
+       {
+        "a": [
+         {
+          "a": [
+           {
+            "i": 0
+           },
+           {
+            "i": 0
+           },
+           {
+            "f": 0.4
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 1
+           },
+           {
+            "i": 0
+           },
+           {
+            "f": 0.4
+           }
+          ]
+         },
+         {
+          "a": [
+           {
+            "i": 2
+           },
+           {
+            "i": 5
+           },
+           {
+            "f": 0.2
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "normal_king_gear",
+       {
+        "a": [
+         {
+          "i": 2
+         },
+         {
+          "i": 3
+         }
+        ]
+       }
+      ],
+      [
+       "normal_king_ec",
+       {
+        "d": [
+         [
+          {
+           "i": 1
+          },
+          {
+           "i": 3
+          }
+         ],
+         [
+          {
+           "i": 6
+          },
+          {
+           "i": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "normal_king_ec_mix",
+       {
+        "d": [
+         [
+          "ec1",
+          {
+           "i": 5
+          }
+         ],
+         [
+          "ec5",
+          {
+           "i": 4
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "normal_king_supply",
+       {
+        "d": [
+         [
+          "ammo",
+          {
+           "i": 3
+          }
+         ],
+         [
+          "health",
+          {
+           "i": 1
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    "king",
+    {
+     "d": [
+      [
+       "map",
+       "fc_run"
+      ],
+      [
+       "tier",
+       {
+        "i": 2
+       }
+      ],
+      [
+       "rules",
+       {
+        "d": [
+         [
+          "family",
+          "efc"
+         ],
+         [
+          "gear_tier",
+          {
+           "i": 2
+          }
+         ],
+         [
+          "loot_tier",
+          {
+           "i": 2
+          }
+         ],
+         [
+          "modifier_cap",
+          {
+           "i": 3
+          }
+         ],
+         [
+          "prototype",
+          false
+         ],
+         [
+          "standard_pool",
+          {
+           "a": [
+            "compound_repeater",
+            "contrived_frag",
+            "withering_blast",
+            "durable_talons",
+            "durable_trackers",
+            "durable_jerkin",
+            "durable_hyrst",
+            "cobalt_skein",
+            "falcate_aesc",
+            "beloid_warp",
+            "vengeful_sledge",
+            "caustic_kyeser",
+            "fortified_mantlet",
+            "durable_sabatons",
+            "durable_plating",
+            "everdawn_dancer",
+            "invidious_antiphon",
+            "recalcitant_macron",
+            "durable_valenki",
+            "durable_woven"
+           ]
+          }
+         ],
+         [
+          "upper_roll",
+          {
+           "d": [
+            [
+             {
+              "i": 4
+             },
+             {
+              "f": 0.26
+             }
+            ],
+            [
+             {
+              "i": 3
+             },
+             {
+              "f": 0.4
+             }
+            ],
+            [
+             {
+              "i": 2
+             },
+             {
+              "f": 0.33
+             }
+            ],
+            [
+             {
+              "i": 1
+             },
+             {
+              "f": 0.33
+             }
+            ]
+           ]
+          }
+         ],
+         [
+          "max_modifiers",
+          {
+           "i": 4
+          }
+         ],
+         [
+          "extra_shell_gear",
+          true
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    "loot",
+    {
+     "d": [
+      [
+       "reach",
+       {
+        "f": 48.0
+       }
+      ],
+      [
+       "chest_reach",
+       {
+        "f": 160.0
+       }
+      ],
+      [
+       "spots_max",
+       {
+        "i": 256
+       }
+      ],
+      [
+       "kit_watch",
+       {
+        "f": 64.0
+       }
+      ]
+     ]
+    }
+   ],
+   [
+    "kinds",
+    {
+     "d": [
+      [
+       "HEALTH",
+       {
+        "i": 0
+       }
+      ],
+      [
+       "AMMO",
+       {
+        "i": 1
+       }
+      ],
+      [
+       "EC",
+       {
+        "i": 2
+       }
+      ],
+      [
+       "BOOST",
+       {
+        "i": 3
+       }
+      ],
+      [
+       "UC",
+       {
+        "i": 4
+       }
+      ],
+      [
+       "KEY",
+       {
+        "i": 5
+       }
+      ],
+      [
+       "SLOT",
+       {
+        "i": 6
+       }
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

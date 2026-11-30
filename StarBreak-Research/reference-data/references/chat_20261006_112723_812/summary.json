@@ -1,0 +1,73 @@
+{
+  "reason": "recording",
+  "frames": 82,
+  "texture_images": 108,
+  "entries_recorded": 3,
+  "types_seen": {
+    "friend": 1,
+    "player": 2
+  },
+  "missing_types": [
+    "tell",
+    "enemy",
+    "announce",
+    "iannounce",
+    "zoneannounce",
+    "error",
+    "admin",
+    "faction"
+  ],
+  "observed_label_styles": {
+    "friend": [
+      {
+        "font": "TenbyFive",
+        "size": 14,
+        "argb": 4278255360,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "v_spacing": 17
+      }
+    ],
+    "player": [
+      {
+        "font": "TenbyFive",
+        "size": 14,
+        "argb": 4294967295,
+        "outline_size": 2,
+        "outline_argb": 4278190080,
+        "v_spacing": 17
+      }
+    ]
+  },
+  "errors": {},
+  "fonts": {
+    "8e90eb6fe8a066cd": {
+      "style": {
+        "font": "TenbyFive",
+        "size": 14,
+        "outline_size": 2,
+        "outline_argb": 4278190080
+      },
+      "glyphs_saved": 95,
+      "glyphs_requested": 95
+    }
+  },
+  "glyphs_remaining": 0,
+  "health_number_dictionaries_saved": true,
+  "bytes_budgeted": 2304167,
+  "draw_hooks_available": true,
+  "gl": {
+    "info": {
+      "vendor": "VMware, Inc.",
+      "renderer": "SVGA3D; build: RELEASE;  LLVM;",
+      "version": "4.3 (Compatibility Profile) Mesa 24.1.0",
+      "missing": []
+    },
+    "errors": {},
+    "stale_errors": {},
+    "reads": {
+      "glGetTexImage": 361,
+      "glReadPixels": 77
+    }
+  }
+}

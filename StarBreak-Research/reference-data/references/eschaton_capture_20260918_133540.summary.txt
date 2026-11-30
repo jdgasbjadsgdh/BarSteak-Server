@@ -1,0 +1,207 @@
+Eschaton structural capture
+===========================
+zone= music=lobby decoration=lobby floor=0 seed=1396221037
+world bounds client px: [-384, -2944, 5024, 4032] (logical px: 2512.000 x 2016.000)
+platform/terrain objects: 92
+all server objects: 258
+placed graphics: 352
+unique visuals: 32
+used visual ids: 101
+matching texture files: 16
+
+Platform table (logical px):
+  id=1 terrain=1 block=0 shape=0 rect=[-256.0, -1536.0, 64.0, 2128.0] vid=
+  id=2 terrain=1 block=0 shape=0 rect=[2320.0, -1536.0, 64.0, 2128.0] vid=
+  id=3 terrain=1 block=0 shape=0 rect=[-192.0, 528.0, 2512.0, 16.0] vid=lobby.floor
+  id=7 terrain=2 block=0 shape=0 rect=[80.0, 368.0, 144.0, 16.0] vid=lobby.roofledge288
+  id=10 terrain=2 block=0 shape=0 rect=[2048.0, 368.0, 144.0, 16.0] vid=lobby.roofledge288
+  id=13 terrain=2 block=0 shape=0 rect=[64.0, 448.0, 160.0, 16.0] vid=lobby.roofledge320
+  id=14 terrain=2 block=0 shape=0 rect=[-112.0, 400.0, 160.0, 16.0] vid=lobby.roofledge320
+  id=15 terrain=2 block=0 shape=0 rect=[-144.0, 448.0, 32.0, 16.0] vid=lobby.roofledge64
+  id=21 terrain=2 block=0 shape=0 rect=[288.0, 304.0, 272.0, 16.0] vid=lobby.ledge
+  id=22 terrain=2 block=0 shape=0 rect=[112.0, 112.0, 112.0, 16.0] vid=lobby.ledge
+  id=23 terrain=2 block=0 shape=0 rect=[288.0, 48.0, 96.0, 16.0] vid=lobby.ledge
+  id=24 terrain=2 block=0 shape=0 rect=[128.0, -16.0, 96.0, 16.0] vid=lobby.ledge
+  id=25 terrain=2 block=0 shape=0 rect=[288.0, -80.0, 80.0, 16.0] vid=lobby.ledge
+  id=26 terrain=2 block=0 shape=0 rect=[144.0, -144.0, 80.0, 16.0] vid=lobby.ledge
+  id=27 terrain=2 block=0 shape=0 rect=[288.0, -208.0, 112.0, 16.0] vid=lobby.ledge
+  id=28 terrain=2 block=0 shape=0 rect=[144.0, -272.0, 80.0, 16.0] vid=lobby.ledge
+  id=29 terrain=2 block=0 shape=0 rect=[288.0, -336.0, 80.0, 16.0] vid=lobby.ledge
+  id=30 terrain=2 block=0 shape=0 rect=[128.0, -400.0, 96.0, 16.0] vid=lobby.ledge
+  id=31 terrain=2 block=0 shape=0 rect=[624.0, 272.0, 80.0, 16.0] vid=lobby.ledge
+  id=32 terrain=2 block=0 shape=0 rect=[1584.0, 208.0, 272.0, 16.0] vid=lobby.ledge
+  id=33 terrain=2 block=0 shape=0 rect=[1408.0, 144.0, 112.0, 16.0] vid=lobby.ledge
+  id=34 terrain=2 block=0 shape=0 rect=[1584.0, 80.0, 96.0, 16.0] vid=lobby.ledge
+  id=35 terrain=2 block=0 shape=0 rect=[1760.0, 144.0, 96.0, 16.0] vid=lobby.ledge
+  id=36 terrain=2 block=0 shape=0 rect=[1776.0, 16.0, 80.0, 16.0] vid=lobby.ledge
+  id=37 terrain=2 block=0 shape=0 rect=[1920.0, -48.0, 112.0, 16.0] vid=lobby.ledge
+  id=38 terrain=2 block=0 shape=0 rect=[1760.0, -112.0, 96.0, 16.0] vid=lobby.ledge
+  id=39 terrain=2 block=0 shape=0 rect=[1920.0, -176.0, 96.0, 16.0] vid=lobby.ledge
+  id=40 terrain=2 block=0 shape=0 rect=[1776.0, -240.0, 80.0, 16.0] vid=lobby.ledge
+  id=41 terrain=2 block=0 shape=0 rect=[1920.0, -304.0, 128.0, 16.0] vid=lobby.ledge
+  id=42 terrain=2 block=0 shape=0 rect=[1760.0, -368.0, 96.0, 16.0] vid=lobby.ledge
+  id=43 terrain=2 block=0 shape=0 rect=[1920.0, -432.0, 96.0, 16.0] vid=lobby.ledge
+  id=44 terrain=2 block=0 shape=0 rect=[1760.0, -496.0, 96.0, 16.0] vid=lobby.ledge
+  id=45 terrain=2 block=0 shape=0 rect=[288.0, -464.0, 96.0, 16.0] vid=lobby.ledge
+  id=46 terrain=2 block=0 shape=0 rect=[464.0, 208.0, 96.0, 16.0] vid=lobby.ledge
+  id=47 terrain=2 block=0 shape=0 rect=[128.0, 336.0, 96.0, 16.0] vid=lobby.ledge
+  id=48 terrain=2 block=0 shape=0 rect=[1408.0, 272.0, 112.0, 16.0] vid=lobby.ledge
+  id=51 terrain=2 block=0 shape=0 rect=[1920.0, 80.0, 96.0, 16.0] vid=lobby.ledge
+  id=52 terrain=2 block=1 shape=0 rect=[2217.285156, 521.5, 20.0, 6.5] vid=lobby.roomba
+  id=62 terrain=2 block=0 shape=0 rect=[796.0, 498.0, 20.0, 30.0] vid=lobby.mailbox
+  id=65 terrain=2 block=0 shape=0 rect=[2076.5, 354.0, 18.0, 16.0] vid=
+  id=66 terrain=2 block=0 shape=0 rect=[2134.0, 354.0, 18.0, 16.0] vid=
+  id=67 terrain=2 block=0 shape=0 rect=[2097.5, 344.5, 33.0, 16.0] vid=
+  id=68 terrain=2 block=0 shape=0 rect=[784.0, 448.0, 96.0, 16.0] vid=lobby.topledge
+  id=69 terrain=2 block=0 shape=0 rect=[544.0, 160.0, 96.0, 16.0] vid=lobby.topledge
+  id=70 terrain=2 block=0 shape=0 rect=[208.0, -512.0, 96.0, 16.0] vid=lobby.topledge
+  id=71 terrain=2 block=0 shape=0 rect=[1328.0, 96.0, 96.0, 16.0] vid=lobby.topledge
+  id=72 terrain=2 block=0 shape=0 rect=[1504.0, 32.0, 96.0, 16.0] vid=lobby.topledge
+  id=73 terrain=2 block=0 shape=0 rect=[1840.0, -544.0, 96.0, 16.0] vid=lobby.topledge
+  id=77 terrain=2 block=0 shape=0 rect=[288.0, 176.0, 112.0, 16.0] vid=lobby.ledge
+  id=78 terrain=2 block=0 shape=0 rect=[144.0, 240.0, 80.0, 16.0] vid=lobby.ledge
+  id=85 terrain=2 block=0 shape=0 rect=[2032.0, 448.0, 176.0, 16.0] vid=lobby.roofledge352
+  id=92 terrain=1 block=0 shape=0 rect=[-256.0, -1536.0, 2640.0, 64.0] vid=
+  id=93 terrain=4 block=0 shape=0 rect=[-192.0, -1456.0, 0.0, 0.0] vid=
+  id=94 terrain=4 block=0 shape=0 rect=[2320.0, -1456.0, 0.0, 0.0] vid=
+  id=95 terrain=0 block=1 shape=0 rect=[2245.550781, 488.0, 30.0, 40.0] vid=lobby.oldlady
+  id=99 terrain=2 block=0 shape=0 rect=[1442.5, 358.0, 59.5, 16.0] vid=
+  id=100 terrain=2 block=0 shape=0 rect=[1525.0, 330.0, 36.0, 16.0] vid=
+  id=102 terrain=2 block=2 shape=0 rect=[2284.316406, -1472.0, 24.0, 18.0] vid=lobby.hoverbot
+  id=124 terrain=2 block=0 shape=0 rect=[656.0, 421.5, 32.0, 16.0] vid=
+  id=125 terrain=2 block=0 shape=0 rect=[-64.0, 520.0, 48.0, 8.0] vid=
+  id=126 terrain=2 block=0 shape=0 rect=[989.0, 509.5, 74.5, 8.0] vid=
+  id=128 terrain=2 block=0 shape=0 rect=[704.0, 448.0, 48.0, 16.0] vid=
+  id=131 terrain=2 block=0 shape=0 rect=[1159.0, 466.0, 20.0, 16.0] vid=
+  id=133 terrain=2 block=0 shape=0 rect=[1303.5, 473.0, 20.0, 16.0] vid=
+  id=135 terrain=2 block=0 shape=0 rect=[1188.5, 442.5, 20.0, 16.0] vid=
+  id=137 terrain=2 block=0 shape=0 rect=[1274.0, 445.0, 20.0, 16.0] vid=
+  id=139 terrain=2 block=0 shape=0 rect=[1311.0, 401.5, 20.0, 16.0] vid=
+  id=141 terrain=2 block=0 shape=0 rect=[1163.0, 375.0, 20.0, 16.0] vid=
+  id=143 terrain=2 block=0 shape=0 rect=[1186.5, 340.0, 20.0, 16.0] vid=
+  id=145 terrain=2 block=0 shape=0 rect=[1291.0, 347.0, 20.0, 16.0] vid=
+  id=148 terrain=2 block=0 shape=0 rect=[1376.0, 368.0, 240.0, 16.0] vid=lobby.shopledge
+  id=167 terrain=2 block=0 shape=0 rect=[1376.0, 448.0, 240.0, 16.0] vid=lobby.shopledge
+  id=194 terrain=2 block=0 shape=0 rect=[352.0, 447.0, 40.0, 60.0] vid=lobby.hatmerchant
+  id=197 terrain=2 block=0 shape=0 rect=[400.0, 447.0, 40.0, 60.0] vid=lobby.hatmerchant
+  id=200 terrain=2 block=0 shape=0 rect=[448.0, 447.0, 40.0, 60.0] vid=lobby.hatmerchant
+  id=203 terrain=2 block=0 shape=0 rect=[496.0, 447.0, 40.0, 60.0] vid=lobby.hatmerchant
+  id=207 terrain=2 block=0 shape=0 rect=[384.0, 368.0, 227.0, 16.0] vid=
+  id=208 terrain=2 block=0 shape=0 rect=[613.0, 521.0, 27.0, 7.0] vid=
+  id=209 terrain=2 block=0 shape=0 rect=[610.0, 509.5, 27.0, 7.0] vid=
+  id=210 terrain=2 block=0 shape=0 rect=[607.0, 498.0, 27.0, 7.0] vid=
+  id=211 terrain=2 block=0 shape=0 rect=[604.0, 486.5, 27.0, 7.0] vid=
+  id=212 terrain=2 block=0 shape=0 rect=[601.0, 475.0, 27.0, 7.0] vid=
+  id=213 terrain=2 block=0 shape=0 rect=[598.0, 463.5, 27.0, 7.0] vid=
+  id=214 terrain=2 block=0 shape=0 rect=[595.0, 452.0, 27.0, 7.0] vid=
+  id=215 terrain=2 block=0 shape=0 rect=[592.0, 440.5, 27.0, 7.0] vid=
+  id=216 terrain=2 block=0 shape=0 rect=[589.0, 429.0, 27.0, 7.0] vid=
+  id=217 terrain=2 block=0 shape=0 rect=[586.0, 417.5, 27.0, 7.0] vid=
+  id=218 terrain=2 block=0 shape=0 rect=[583.0, 406.0, 27.0, 7.0] vid=
+  id=219 terrain=2 block=0 shape=0 rect=[580.0, 394.5, 27.0, 7.0] vid=
+  id=220 terrain=2 block=0 shape=0 rect=[577.0, 383.0, 27.0, 7.0] vid=
+  id=224 terrain=2 block=0 shape=0 rect=[2263.5, 459.0, 22.5, 69.0] vid=
+  id=225 terrain=1 block=0 shape=0 rect=[-256.0, 528.0, 2640.0, 64.0] vid=
+
+Used visual ids:
+  cityportal
+  ecityportal
+  eforestportal
+  eiceportal
+  elabportal
+  hulkportal
+  iceportal
+  jungleportal
+  lobby.ai
+  lobby.aiglow
+  lobby.aura
+  lobby.aura2
+  lobby.auraleft
+  lobby.auraright
+  lobby.backpanels_center
+  lobby.backpanels_left
+  lobby.backpanels_right
+  lobby.backspire
+  lobby.backspire2
+  lobby.bench
+  lobby.bgbuildings1
+  lobby.bgbuildings2
+  lobby.bgbuildings4
+  lobby.bgbuildings5
+  lobby.branch1
+  lobby.branch1b
+  lobby.branch1c
+  lobby.branch2
+  lobby.branch2b
+  lobby.branch2c
+  lobby.building1
+  lobby.building2
+  lobby.building5
+  lobby.buildings3
+  lobby.depository
+  lobby.floor
+  lobby.fountain
+  lobby.frontpanels_left
+  lobby.frontpanels_right
+  lobby.glight
+  lobby.guildreg
+  lobby.hatmerchant
+  lobby.hatmerchantcover
+  lobby.hatsign
+  lobby.hatstore
+  lobby.homeentrance
+  lobby.hoverbot
+  lobby.hplant
+  lobby.keydrop
+  lobby.lamp
+  lobby.ledge
+  lobby.mailbox
+  lobby.merchant
+  lobby.merchantcover
+  lobby.merchantstore
+  lobby.merchanttop
+  lobby.midbuilding1
+  lobby.midbuilding4
+  lobby.midbuilding5
+  lobby.midpanels_left
+  lobby.midpanels_right
+  lobby.oldlady
+  lobby.pbooth
+  lobby.pplant
+  lobby.roofledge288
+  lobby.roofledge320
+  lobby.roofledge352
+  lobby.roofledge64
+  lobby.roomba
+  lobby.shopledge
+  lobby.space1
+  lobby.spire
+  lobby.spirebase
+  lobby.spiretop
+  lobby.tablechairs
+  lobby.tdummy
+  lobby.topledge
+  lobby.ucshop
+  loot-aesc2
+  loot-bandana2
+  loot-dancer2
+  loot-flatcap1
+  loot-helmet2
+  loot-jheight1
+  loot-mspeed1
+  loot-plating
+  loot-pmacron
+  loot-sabatons2
+  loot-scoutarmor
+  loot-skein3
+  loot-steelskull
+  loot-valenki
+  nucaveportal
+  nucityportal
+  nudumbportal
+  nuecaveportal
+  nuedumbportal
+  nueiceportal
+  nuejungleportal
+  nuiceportal
+  nulabportal

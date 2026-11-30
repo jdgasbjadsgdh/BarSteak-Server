@@ -1,0 +1,16 @@
+{
+  "vid": "barsteak.derelict:portal-derelict-v3:208:328:0",
+  "logical_canvas": [
+    104,
+    164
+  ],
+  "feet_origin": [
+    50.5,
+    131
+  ],
+  "pulse_samples": 21,
+  "period_ms": 1386,
+  "reference": "Original lobby.scportal BPB: 21 frames / 1386ms, approximately 104x164 logical bounds including glow",
+  "source": "source/portal-generated-v5.png",
+  "prompt": "research/artifacts/derelict/materials/portal-prompt-v5.json"
+}

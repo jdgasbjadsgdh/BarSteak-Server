@@ -1,0 +1,7 @@
+CPython 3.12.2 Windows x64 portable runtime.
+https://www.python.org/ftp/python/3.12.2/python-3.12.2-embed-amd64.zip
+Tkinter and Tcl/Tk 8.6.13 retained from the local singleplayer distribution.
+Tcl license: https://raw.githubusercontent.com/tcltk/tcl/core-8-6-13/license.terms
+Tk license: included tcl/tk8.6/license.terms
+Licenses: LICENSE.txt, TCL-LICENSE.txt, TK-LICENSE.txt.
+python312._pth is configured for this portable player package.

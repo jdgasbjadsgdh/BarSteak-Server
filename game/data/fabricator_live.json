@@ -1,0 +1,211 @@
+{
+ "note": "Fabricator weapons the pinned reference (fabricator_reference.json) lacks; research/docs/NEW_ITEMS_2026-11-11.md. items: MEASURED, the live catalogue rows (game/runtime/sc_reference.zip data/catalogue/item_descriptions.jsonl). affixes: INFERRED, the pool of the item the live affix guide files under this item's family (`from`): Mangonel -> family 'mangonel' (Scorpion 233); Silent Antiphon (loot-wantiphon2) -> 'whispered-antiphon' (67). Mechanized Macron (68): not in any captured catalogue; research/docs/MECHANIZED_MACRON.md and `provenance` below mark each field MEASURED or INFERRED. Its affix pool is MEASURED (all six stats, at the Skiff's values, on the six type-68 items of the recorded EFC boss chests).",
+ "items": {
+  "200": {
+   "type_": 200,
+   "name_": "Mangonel",
+   "build_": 1,
+   "tier_": 2,
+   "itemclass_": 14,
+   "itemsubclass_": 1,
+   "slot_": 512,
+   "usableby_": [
+    5
+   ],
+   "lootvid_": "loot-mangonel",
+   "anim_": 71,
+   "emitsound_": "pc.fabricator.launch",
+   "numsubs_": 0,
+   "obj_": [
+    {
+     "vid_": "mangonel",
+     "w_": 48,
+     "h_": 48,
+     "hitpoints_": 80,
+     "soundprefix_": "pc.fabricator.mangonel",
+     "cooldown_": 1250
+    },
+    {
+     "vid_": "mangonelb",
+     "w_": 16,
+     "h_": 16,
+     "mindamage_": 75,
+     "maxdamage_": 125,
+     "lifetime_": 2048,
+     "speed_": 225,
+     "createsound_": "pc.fabricator.mangonelb"
+    }
+   ]
+  },
+  "311": {
+   "type_": 311,
+   "name_": "Silent Antiphon",
+   "build_": 1,
+   "tier_": 1,
+   "itemclass_": 14,
+   "slot_": 512,
+   "usableby_": [
+    5
+   ],
+   "lootvid_": "loot-wantiphon2",
+   "anim_": 71,
+   "emitsound_": "pc.fabricator.launch",
+   "numsubs_": 0,
+   "obj_": [
+    {
+     "vid_": "wantiphon2",
+     "w_": 40,
+     "h_": 40,
+     "lifetime_": 5500,
+     "speed_": 100,
+     "accel_": 20,
+     "hitpoints_": 80,
+     "soundprefix_": "pc.fabricator.wantiphon",
+     "cooldown_": 100
+    },
+    {
+     "vid_": "wantiphon2b",
+     "w_": 16,
+     "h_": 16,
+     "mindamage_": 8,
+     "maxdamage_": 18,
+     "lifetime_": 2000,
+     "speed_": 200,
+     "createsound_": "pc.fabricator.wantiphonb"
+    }
+   ]
+  },
+  "68": {
+   "type_": 68,
+   "name_": "Mechanized Macron",
+   "build_": 1,
+   "tier_": 2,
+   "itemclass_": 12,
+   "slot_": 768,
+   "usableby_": [
+    5
+   ],
+   "lootvid_": "loot-mmacron",
+   "emitsound_": "pc.fabricator.macron",
+   "obj_": [
+    {
+     "vid_": "mmacron",
+     "w_": 60,
+     "h_": 20,
+     "lifetime_": 3000,
+     "speed_": 100,
+     "accel_": 6
+    },
+    {
+     "vid_": "macronx",
+     "w_": 30,
+     "h_": 30,
+     "mindamage_": 40,
+     "maxdamage_": 50,
+     "lifetime_": 600
+    }
+   ]
+  }
+ },
+ "affixes": {
+  "200": {
+   "name": "Mangonel",
+   "family": "mangonel",
+   "pool": [
+    {
+     "stat": 54,
+     "defaultValue": 50
+    },
+    {
+     "stat": 32,
+     "defaultValue": 0
+    },
+    {
+     "stat": 55,
+     "defaultValue": 40
+    },
+    {
+     "stat": 57,
+     "defaultValue": -200
+    }
+   ],
+   "inferred": true,
+   "from": 233,
+   "from_name": "Scorpion"
+  },
+  "311": {
+   "name": "Silent Antiphon",
+   "family": "whispered-antiphon",
+   "pool": [
+    {
+     "stat": 54,
+     "defaultValue": 50
+    },
+    {
+     "stat": 32,
+     "defaultValue": 0
+    },
+    {
+     "stat": 55,
+     "defaultValue": 40
+    },
+    {
+     "stat": 46,
+     "defaultValue": 5
+    },
+    {
+     "stat": 38,
+     "defaultValue": 2000
+    }
+   ],
+   "inferred": true,
+   "from": 67,
+   "from_name": "Whispered Antiphon"
+  },
+  "68": {
+   "name": "Mechanized Macron",
+   "family": "mechanized-macron",
+   "pool": [
+    {
+     "stat": 45,
+     "defaultValue": 1
+    },
+    {
+     "stat": 56,
+     "defaultValue": 0
+    },
+    {
+     "stat": 38,
+     "defaultValue": 1000
+    },
+    {
+     "stat": 46,
+     "defaultValue": 5
+    },
+    {
+     "stat": 43,
+     "defaultValue": 100
+    },
+    {
+     "stat": 35,
+     "defaultValue": 0
+    }
+   ],
+   "measured": "research/artifacts/boss_drops/chests.json: 6 type-68 items in 16 EFC boss chests carry stats 35, 38, 43, 45, 46, 56 at 0, 1000, 100, 1, 5, 0"
+  }
+ },
+ "provenance": {
+  "68": {
+   "type_": "MEASURED: live type 68, thrown as loot-mmacron by 5 recorded EFC boss chests (BOSS_DROPS.md)",
+   "lootvid_": "MEASURED: the CreateLoot art of each type-68 item (loot-mmacron); the clip is in the stock base pack",
+   "affix pool": "MEASURED: the six recorded type-68 items' StatBoosts = the Skiff's (mechanized-macron) pool",
+   "name_": "WIKI: Fabricator_Gear, Mechanized Macron",
+   "tier_": "INFERRED: tier 2, the Fungus Cave's gear tier (WIKI zone; every other EFC exotic is tier 2)",
+   "build_, itemclass_, slot_, usableby_, emitsound_, w_/h_": "INFERRED: the Skiff's live row (type 235), the other mechanized macron",
+   "obj_[0].vid_": "INFERRED: mmacron, the base pack clip beside loot-mmacron (the Skiff's pair is mmacron2 / loot-mmacron2)",
+   "obj_[0] lifetime_ 3000, speed_ 100, accel_ 6": "WIKI (equal to the Skiff's MEASURED row)",
+   "obj_[1] mindamage_ 40, maxdamage_ 50": "WIKI",
+   "obj_[1] vid_ macronx, w_/h_ 30, lifetime_ 600": "INFERRED: every live Macron's explosion row"
+  }
+ }
+}

@@ -1,0 +1,1122 @@
+{
+  "scene-entry-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-entry-crumpled-entry-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          484,
+          781,
+          72,
+          51
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          2
+        ],
+        "anchor": "wall",
+        "box": [
+          84,
+          574,
+          56,
+          36
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": [
+      152,
+      344,
+      448,
+      352
+    ]
+  },
+  "scene-entry-low-passage-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          484,
+          781,
+          72,
+          51
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          2
+        ],
+        "anchor": "wall",
+        "box": [
+          84,
+          574,
+          56,
+          36
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": [
+      280,
+      488,
+      320,
+      272
+    ]
+  },
+  "scene-entry-split-deck-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          2
+        ],
+        "anchor": "wall",
+        "box": [
+          76,
+          574,
+          56,
+          36
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [
+      {
+        "asset": [
+          "cargo",
+          5
+        ],
+        "anchor": "floor",
+        "reason": "no clear supporting slot"
+      }
+    ],
+    "support_posts": [
+      [
+        108,
+        767,
+        108,
+        832
+      ],
+      [
+        508,
+        767,
+        508,
+        832
+      ],
+      [
+        495,
+        710,
+        495,
+        832
+      ]
+    ],
+    "window": [
+      88,
+      264,
+      464,
+      280
+    ]
+  },
+  "scene-cargo-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-cargo-storage-bank-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          136,
+          704,
+          80,
+          64
+        ],
+        "support_y": 768,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          416,
+          640,
+          80,
+          64
+        ],
+        "support_y": 704,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          1
+        ],
+        "anchor": "ceiling",
+        "box": [
+          256,
+          96,
+          128,
+          102
+        ],
+        "support_y": 96,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-cargo-crane-bay-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          1
+        ],
+        "anchor": "ceiling",
+        "box": [
+          144,
+          160,
+          128,
+          102
+        ],
+        "support_y": 160,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          48,
+          768,
+          80,
+          64
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          524,
+          781,
+          72,
+          51
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-cargo-low-passage-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          72,
+          768,
+          80,
+          64
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          4
+        ],
+        "anchor": "floor",
+        "box": [
+          480,
+          753,
+          96,
+          79
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-reactor-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-reactor-cooling-trench-v3": {
+    "placements": [
+      {
+        "asset": [
+          "engineering",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          164,
+          702,
+          56,
+          66
+        ],
+        "support_y": 768,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          420,
+          702,
+          56,
+          66
+        ],
+        "support_y": 768,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          7
+        ],
+        "anchor": "wall",
+        "box": [
+          288,
+          458,
+          64,
+          43
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-reactor-core-tower-v3": {
+    "placements": [
+      {
+        "asset": [
+          "engineering",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          208,
+          766,
+          56,
+          66
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          7
+        ],
+        "anchor": "wall",
+        "box": [
+          120,
+          138,
+          64,
+          43
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [],
+    "support_posts": [
+      [
+        540,
+        407,
+        495,
+        407
+      ],
+      [
+        192,
+        262,
+        292,
+        262
+      ],
+      [
+        207,
+        198,
+        304,
+        198
+      ]
+    ],
+    "window": null
+  },
+  "scene-reactor-low-passage-v3": {
+    "placements": [
+      {
+        "asset": [
+          "engineering",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          84,
+          766,
+          56,
+          66
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          492,
+          766,
+          56,
+          66
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          7
+        ],
+        "anchor": "wall",
+        "box": [
+          288,
+          490,
+          64,
+          43
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-catwalks-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-catwalks-split-deck-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          1
+        ],
+        "anchor": "ceiling",
+        "box": [
+          160,
+          256,
+          128,
+          102
+        ],
+        "support_y": 256,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          2
+        ],
+        "anchor": "wall",
+        "box": [
+          564,
+          462,
+          56,
+          36
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [
+      {
+        "asset": [
+          "cargo",
+          0
+        ],
+        "anchor": "floor",
+        "reason": "no clear supporting slot"
+      }
+    ],
+    "support_posts": [
+      [
+        108,
+        767,
+        108,
+        832
+      ],
+      [
+        508,
+        767,
+        508,
+        832
+      ],
+      [
+        495,
+        710,
+        495,
+        832
+      ]
+    ],
+    "window": [
+      88,
+      264,
+      464,
+      280
+    ]
+  },
+  "scene-catwalks-broken-span-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          1
+        ],
+        "anchor": "ceiling",
+        "box": [
+          256,
+          128,
+          128,
+          102
+        ],
+        "support_y": 128,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "cargo",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          44,
+          768,
+          80,
+          64
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [
+      {
+        "asset": [
+          "cargo",
+          2
+        ],
+        "anchor": "wall",
+        "reason": "no clear supporting slot"
+      }
+    ],
+    "support_posts": [],
+    "window": [
+      40,
+      376,
+      560,
+      384
+    ]
+  },
+  "scene-assembly-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-assembly-robot-racks-v3": {
+    "placements": [
+      {
+        "asset": [
+          "engineering",
+          3
+        ],
+        "anchor": "floor",
+        "box": [
+          176,
+          259,
+          96,
+          69
+        ],
+        "support_y": 328,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          3
+        ],
+        "anchor": "floor",
+        "box": [
+          368,
+          259,
+          96,
+          69
+        ],
+        "support_y": 328,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          6
+        ],
+        "anchor": "floor",
+        "box": [
+          28,
+          731,
+          96,
+          101
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          6
+        ],
+        "anchor": "floor",
+        "box": [
+          536,
+          751,
+          77,
+          81
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [
+      [
+        239,
+        558,
+        159,
+        558
+      ],
+      [
+        200,
+        630,
+        159,
+        630
+      ]
+    ],
+    "window": null
+  },
+  "scene-assembly-press-line-v3": {
+    "placements": [
+      {
+        "asset": [
+          "engineering",
+          2
+        ],
+        "anchor": "floor",
+        "box": [
+          200,
+          713,
+          96,
+          87
+        ],
+        "support_y": 800,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "engineering",
+          6
+        ],
+        "anchor": "floor",
+        "box": [
+          312,
+          699,
+          96,
+          101
+        ],
+        "support_y": 800,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [
+      [
+        416,
+        742,
+        416,
+        800
+      ]
+    ],
+    "window": null
+  },
+  "scene-hull-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-hull-fractured-ribs-v3": {
+    "placements": [
+      {
+        "asset": [
+          "cargo",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          564,
+          791,
+          58,
+          41
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-hull-engine-nozzle-v3": {
+    "placements": [
+      {
+        "asset": [
+          "engineering",
+          4
+        ],
+        "anchor": "ceiling",
+        "box": [
+          292,
+          328,
+          114,
+          128
+        ],
+        "support_y": 328,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [
+      [
+        284,
+        631,
+        284,
+        327
+      ]
+    ],
+    "window": null
+  },
+  "scene-approach-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-approach-low-passage-v3": {
+    "placements": [
+      {
+        "asset": [
+          "interior",
+          7
+        ],
+        "anchor": "floor",
+        "box": [
+          80,
+          767,
+          64,
+          65
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          524,
+          773,
+          56,
+          59
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [
+      {
+        "asset": [
+          "interior",
+          3
+        ],
+        "anchor": "wall",
+        "reason": "no clear supporting slot"
+      }
+    ],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-approach-bulkhead-chicane-v3": {
+    "placements": [
+      {
+        "asset": [
+          "interior",
+          3
+        ],
+        "anchor": "wall",
+        "box": [
+          288,
+          418,
+          64,
+          59
+        ],
+        "support_y": null,
+        "brightness": 112
+      },
+      {
+        "asset": [
+          "interior",
+          7
+        ],
+        "anchor": "floor",
+        "box": [
+          80,
+          767,
+          64,
+          65
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          524,
+          773,
+          56,
+          59
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-approach-control-gallery-v3": {
+    "placements": [
+      {
+        "asset": [
+          "interior",
+          3
+        ],
+        "anchor": "wall",
+        "box": [
+          288,
+          354,
+          64,
+          59
+        ],
+        "support_y": null,
+        "brightness": 112
+      },
+      {
+        "asset": [
+          "interior",
+          7
+        ],
+        "anchor": "floor",
+        "box": [
+          48,
+          767,
+          64,
+          65
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          528,
+          773,
+          56,
+          59
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-boss-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-boss-open-control-v3": {
+    "placements": [
+      {
+        "asset": [
+          "interior",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          580,
+          753,
+          128,
+          79
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          736,
+          753,
+          128,
+          79
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          2208,
+          753,
+          128,
+          79
+        ],
+        "support_y": 832,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          0
+        ],
+        "anchor": "floor",
+        "box": [
+          2372,
+          769,
+          102,
+          63
+        ],
+        "support_y": 832,
+        "brightness": 142
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": [
+      360,
+      136,
+      2360,
+      648
+    ]
+  },
+  "scene-salvage-arrival-cap-v3": {
+    "placements": [],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-salvage-crew-cabins-v3": {
+    "placements": [
+      {
+        "asset": [
+          "interior",
+          4
+        ],
+        "anchor": "floor",
+        "box": [
+          152,
+          399,
+          96,
+          81
+        ],
+        "support_y": 480,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          5
+        ],
+        "anchor": "floor",
+        "box": [
+          412,
+          421,
+          56,
+          59
+        ],
+        "support_y": 480,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          2
+        ],
+        "anchor": "wall",
+        "box": [
+          276,
+          326,
+          104,
+          61
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [],
+    "support_posts": [],
+    "window": null
+  },
+  "scene-salvage-split-deck-v3": {
+    "placements": [
+      {
+        "asset": [
+          "interior",
+          4
+        ],
+        "anchor": "floor",
+        "box": [
+          148,
+          471,
+          96,
+          81
+        ],
+        "support_y": 552,
+        "brightness": 142
+      },
+      {
+        "asset": [
+          "interior",
+          3
+        ],
+        "anchor": "wall",
+        "box": [
+          496,
+          450,
+          64,
+          59
+        ],
+        "support_y": null,
+        "brightness": 112
+      }
+    ],
+    "omitted": [],
+    "support_posts": [
+      [
+        108,
+        767,
+        108,
+        832
+      ],
+      [
+        508,
+        767,
+        508,
+        832
+      ],
+      [
+        495,
+        710,
+        495,
+        832
+      ]
+    ],
+    "window": null
+  }
+}

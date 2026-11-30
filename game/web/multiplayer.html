@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play BarSteak</title>
+<!-- The BarSteak web installer. BarSteak is played in the StarBreak client:
+     the official web client at starbreak.com (or the desktop client) on the
+     BarSteak server, where Singleplayer is one of the servers in the title's
+     list.
+     USER-REQUESTED 2026-11-10: "I just want it only on the starbreak client is
+     what I mean. Launching the itch .io shuold just go to the barsteak web
+     installer." The itch.io upload is this page alone, as index.html
+     (research/tools/web_installer_package.py); the Godot web game is no longer
+     offered there.
+     Earlier: "Make the link at itch.io multiplayer download this extension, and
+     make it redirect them to starbreak.com after downloading", "make the web
+     extension easier to download ... something u run that makes it
+     automatically install in ur browser" (2026-11-09). Browsers let nothing
+     install an extension on its own, so the easy way is the Play BarSteak
+     bookmark (game/web/barsteak-web-extension/play.js, served by the BarSteak
+     server at /play/); the extension is offered for always-on play.
+     Everything that changes comes from the server, so this page never needs
+     uploading again: the bookmark loads play.js and inject.js from /play/, and
+     the extension download is /play/barsteak-web-extension.zip, which every
+     deploy rebuilds (research/tools/oracle/deploy.sh). A copy beside this page
+     is the fallback. Every link opens a new tab: the page may run inside
+     itch.io's game frame. -->
+<style>
+	:root { color-scheme: dark; }
+	body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #05070d; color: #e8ecf2;
+		font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+	main { max-width: 620px; padding: 32px 24px; }
+	h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 0.04em; color: #ff9b00; }
+	h2 { margin: 28px 0 8px; font-size: 16px; color: #e8ecf2; }
+	p { margin: 0 0 14px; color: #b9c2cf; }
+	ol { margin: 0 0 16px; padding-left: 22px; }
+	li { margin: 6px 0; }
+	code, kbd { background: #151b26; padding: 1px 6px; border-radius: 4px; color: #fff; }
+	.row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+	a.button { font: inherit; padding: 10px 16px; border-radius: 6px; border: 1px solid #2b3445; background: #151b26;
+		color: #e8ecf2; text-decoration: none; cursor: pointer; }
+	a.bookmark { background: #ff9b00; border-color: #ff9b00; color: #111; font-weight: 700; cursor: grab; }
+	a { color: #ffb84d; }
+	.small { font-size: 14px; color: #8b95a5; }
+	#status { font-size: 14px; margin: 0 0 18px; color: #8b95a5; }
+	#status.up { color: #6fd08c; }
+	#status.down { color: #ff7b72; }
+</style>
+</head>
+<body>
+<main>
+	<h1>Play BarSteak</h1>
+	<p id="status">Checking the BarSteak server...</p>
+	<p>BarSteak runs in the real StarBreak client at starbreak.com, on the BarSteak server, together with Mac and Windows players.
+		Its server list also has <b>Singleplayer</b>, a game of your own. Nothing to install:</p>
+	<ol>
+		<li>Drag this button to your bookmarks bar (show the bar with <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, on a Mac <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>):</li>
+	</ol>
+	<div class="row">
+		<a class="button bookmark" id="bookmark" href="#" title="Drag me to your bookmarks bar">Play BarSteak</a>
+	</div>
+	<ol start="2">
+		<li>Open starbreak.com:</li>
+	</ol>
+	<div class="row">
+		<a class="button" href="https://www.starbreak.com/" target="_blank" rel="noopener">Go to starbreak.com</a>
+	</div>
+	<ol start="3">
+		<li>On starbreak.com, click the <b>Play BarSteak</b> bookmark. A new tab opens on the BarSteak server: the title says
+			<b>SERVER: BarSteak</b>. Click it to switch to <b>Singleplayer</b>.</li>
+	</ol>
+	<p class="small">Works in Chrome, Edge, Brave, Opera, Firefox and Safari. If your browser does not open the new tab, the page you are on
+		switches to a StarBreak page: press <b>Play BarSteak</b> once more there. Your official StarBreak login is kept apart from your BarSteak one.</p>
+
+	<h2>SBPE plugins: WebBreak</h2>
+	<p class="small"><a href="https://github.com/pjrje4/WebBreak" target="_blank" rel="noopener">WebBreak</a>, by Dr. Jekyll, brings SBPE's plugins
+		to the StarBreak web client: zoom, a minimap, a bigger HUD, an FPS counter, a player list and more. To play BarSteak with it, drag this
+		button to your bookmarks bar as well, and click it on starbreak.com instead of <b>Play BarSteak</b>:</p>
+	<div class="row">
+		<a class="button bookmark" id="webbreak" href="#" title="Drag me to your bookmarks bar">Play BarSteak + WebBreak</a>
+	</div>
+	<p class="small">No DevTools and no download: each time you play, it loads WebBreak's newest file from its GitHub page. Keys: <kbd>Z</kbd> zoom,
+		hold <kbd>Right Ctrl</kbd> for the map, hold <kbd>V</kbd> for the player list, <kbd>B</kbd> centered camera, <kbd>X</kbd> see-through players.
+		WebBreak is not part of BarSteak: its settings and help are on its GitHub page. <b>Play BarSteak</b> still plays without it.</p>
+
+	<h2>Accounts</h2>
+	<p class="small">BarSteak accounts are BarSteak's own, apart from official StarBreak ones: an official login does not work here.
+		You start as a guest that belongs to this browser, named by your StarBreak name when this browser has played official
+		StarBreak. To make an account you can use on any device, choose <b>REGISTER</b> on the title (your StarBreak name can be
+		its name) and pick a BarSteak password, not your official one: the character you have been playing is kept.
+		Playing on desktop too? <code>/link</code> in the game gives a code that lets your other client play the same character. The <b>Email Address</b> you type is only your
+		login name here. No mail is ever sent to it and the address itself is not stored, so remember what you typed.</p>
+
+	<h2>Or install the extension (always on)</h2>
+	<p class="small">With it, starbreak.com always plays on BarSteak until you switch it off.
+		<a id="extension" href="https://193-122-239-245.sslip.io/play/barsteak-web-extension.zip" target="_blank" rel="noopener">Download the extension</a>
+		(or <a href="index.barsteak-extension.zip" target="_blank" rel="noopener" download="barsteak-web-extension.zip">this page's copy</a>),
+		unzip it, open <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>), turn on <b>Developer mode</b>,
+		click <b>Load unpacked</b> and choose the unzipped folder: the one that has <code>manifest.json</code> directly inside it.
+		For Chrome, Edge, Brave, Opera and Vivaldi (Firefox keeps an extension like this only until it restarts: use the bookmark there).
+		It keeps itself up to date. <b>Already have an older BarSteak extension?</b> You do not need to remove it: the new one takes over
+		from it. The bookmark always plays the newest version, with or without an extension.</p>
+</main>
+<script>
+	// The BarSteak server's names: its reserved address, then the old one.
+	const SERVERS = ["193-122-239-245.sslip.io", "150-136-45-125.sslip.io"];
+	// Whether the BarSteak server answers, and the BarSteak version it serves
+	// (USER-REQUESTED 2026-11-10: "I just want the itch.io link to work no
+	// matter what": when it does not, the page says why).
+	(() => {
+		const status = document.getElementById("status");
+		const done = (up, words) => { status.className = up ? "up" : "down"; status.textContent = words; };
+		const down = "The BarSteak server is not answering right now. Try again in a few minutes.";
+		const timer = setTimeout(() => done(false, down), 20000);
+		// The version needs the server to allow this page to read it (CORS);
+		// whether it answers at all does not (an opaque reply still means it is
+		// up). USER-REPORTED 2026-11-10: "it also says this even though the
+		// server is running" -- the first check read the version only.
+		// The server's reserved address first, then the old one (it moved on
+		// 2026-11-10; the old address answers for a while): the extension link
+		// goes to the one that answers.
+		const check = host => {
+			const url = "https://" + host + "/play/manifest.json?" + Date.now();
+			return fetch(url, {cache: "no-store"})
+				.then(response => response.ok ? response.json() : Promise.reject(response.status))
+				.then(manifest => "BarSteak server online · version " + manifest.version)
+				.catch(() => fetch(url, {cache: "no-store", mode: "no-cors"}).then(() => "BarSteak server online"));
+		};
+		check(SERVERS[0])
+			.catch(() => check(SERVERS[1]).then(words => {
+				document.getElementById("extension").href = "https://" + SERVERS[1] + "/play/barsteak-web-extension.zip";
+				return words;
+			}))
+			.then(words => { clearTimeout(timer); done(true, words); })
+			.catch(() => { clearTimeout(timer); done(false, down); });
+	})();
+	// The bookmark's one line: load play.js from the BarSteak server (it only
+	// does anything on starbreak.com). On a starbreak.com page other than
+	// tou.html it opens the game's tab first, during the click, so no browser
+	// counts it as a pop-up (USER-REQUESTED 2026-11-10: "It should work in any
+	// browser as well"); play.js then writes the game into it. play.js comes
+	// from the first server address that answers, and plays from that one.
+	document.getElementById("bookmark").href =
+		"javascript:(function(){var h=location.hostname,o=(h=='starbreak.com'||h=='www.starbreak.com')&&location.pathname!='/tou.html';" +
+		"if(o)window.__barsteakTab=window.open('https://www.starbreak.com/tou.html','_blank');" +
+		"var a=['" + SERVERS.join("','") + "'],i=0;" +
+		"(function n(){var s=document.createElement('script');s.src='https://'+a[i++]+'/play/play.js?'+Date.now();" +
+		"if(i<a.length)s.onerror=n;document.documentElement.appendChild(s)})()})()";
+	// The Play BarSteak + WebBreak bookmark. USER-REQUESTED 2026-11-15: "can we
+	// make the installation process easier? perhaps adding a button to the
+	// itch.io to install web sbpe?" WebBreak (github.com/pjrje4/WebBreak, by
+	// Dr. Jekyll; no license, so nothing of it is copied here or on the
+	// server) is SBPE's plugins in a patched copy of the client file, which
+	// its README has players load by hand through Chrome's DevTools overrides.
+	// This bookmark does the same in any browser: the client's download goes
+	// to WebBreak's own file on GitHub, which then gets BarSteak's edits as
+	// the stock client does (inject.js editsFor). Clicked as Play BarSteak
+	// (same tab, same fallbacks), it hooks the download in the game's tab
+	// first, then runs play.js there. When WebBreak has no file for the
+	// client starbreak.com serves, or GitHub does not answer, it offers
+	// BarSteak without it. The download is moved to WebBreak's file only when
+	// the BarSteak copy running in the tab (window.__BarSteak, which play.js or
+	// the extension has started by then) is runtime V or newer: an older one
+	// cannot edit WebBreak's client and would play it on the official servers.
+	// The client's file name is version.txt's text, line
+	// break and all (MEASURED 2026-11-15: "VR1574197275\n"; the browser drops
+	// it from the URL), so the name is matched without white space. The
+	// source is joined onto one line (a URL keeps no line breaks); every
+	// statement ends in ";" for that.
+	const webBreak = function (servers) {
+		var W = "https://raw.githubusercontent.com/pjrje4/WebBreak/main/", P = "https://www.starbreak.com/tou.html", N = "Play BarSteak + WebBreak", V = 17;
+		var h = location.hostname;
+		if (h != "starbreak.com" && h != "www.starbreak.com") {
+			if (confirm(N + " works on starbreak.com. Open starbreak.com now? Then press " + N + " again.")) location.href = P;
+			return;
+		}
+		var here = location.pathname == "/tou.html";
+		var t = here ? window : window.open(P, "_blank");
+		if (!t) {
+			alert("Your browser blocked the new tab. This tab now switches to a StarBreak page: press " + N + " once more there.");
+			location.href = P;
+			return;
+		}
+		var i = 0;
+		var play = function () {
+			if (!here) window.__barsteakTab = t;
+			(function next() {
+				var s = document.createElement("script");
+				s.src = "https://" + servers[i++] + "/play/play.js?" + Date.now();
+				if (i < servers.length) s.onerror = next;
+				document.documentElement.appendChild(s);
+			})();
+		};
+		var ready = function () {
+			try { return t.location.pathname == "/tou.html" && t.document.readyState == "complete"; } catch (e) { return false; }
+		};
+		var hook = function () {
+			t.eval("(function(){var p=XMLHttpRequest.prototype,o=p.open;if(p.__webBreak)return;p.__webBreak=1;p.open=function(m,u){" +
+				"var f=/(^|\\/)(VR[0-9]+\\.mvmmoclient\\.js)(\\?.*)?$/.exec(String(u).replace(/\\s+/g,'')),b=window.__BarSteak;" +
+				"if(f){if(b&&b.version>=" + V + ")arguments[1]='" + W + "'+f[2];" +
+				"else console.warn('[BarSteak] This BarSteak version does not take WebBreak yet: playing without WebBreak.');}" +
+				"return o.apply(this,arguments);};})();");
+			play();
+		};
+		fetch("/version.txt?t=" + Date.now(), { cache: "no-store" })
+			.then(function (r) { return r.text(); })
+			.then(function (v) {
+				v = v.trim();
+				if (!/^VR[0-9]+$/.test(v)) throw v;
+				return fetch(W + v + ".mvmmoclient.js", { method: "HEAD", cache: "no-store" }).then(function (r) { if (!r.ok) throw v; });
+			})
+			.then(function () {
+				if (ready()) return hook();
+				var started = Date.now(), timer = setInterval(function () {
+					if (ready()) { clearInterval(timer); hook(); } else if (Date.now() - started > 20000) clearInterval(timer);
+				}, 100);
+			}, function () {
+				if (confirm("WebBreak could not be loaded for this StarBreak client (no WebBreak file for it yet, or GitHub did not answer). Play BarSteak without WebBreak?")) play();
+				else if (!here) t.close();
+			});
+	};
+	document.getElementById("webbreak").href =
+		"javascript:(" + String(webBreak).replace(/\s*\n\s*/g, " ") + ")(" + JSON.stringify(SERVERS) + ");void 0";
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "created_local": "2026-10-06 11:27:23",
+  "sbpe": "v1.7.0",
+  "draw_fields": [
+    "texture",
+    "sx",
+    "sy",
+    "sw",
+    "sh",
+    "dx",
+    "dy",
+    "dw",
+    "dh",
+    "rotation_degt",
+    "rpx",
+    "rpy",
+    "flip",
+    "argb",
+    "blend"
+  ],
+  "coordinates": "native client/canvas pixels; GL crop box uses bottom-left origin",
+  "privacy": "Contains chat usernames, messages, tell targets, and typed drafts; no account IDs or clipboard.",
+  "limitations": "Observed message types only. Frames are sampled; timeline follows state changes. Background screenshots include the game behind translucent chat. Coverage and failures are in summary.json."
+}

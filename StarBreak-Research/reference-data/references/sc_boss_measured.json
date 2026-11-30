@@ -1,0 +1,1093 @@
+{
+ "_source": "nine sc_boss_recorder captures, sbpe/sc_boss_logs, 2026-09-17..2026-09-20",
+ "_units": "lpx = Godot logical px (1 lpx = 2 client px = 512 mp); positions are TOP-LEFT unless said otherwise; t in seconds since room entry",
+ "_runs": [
+  "scboss_20260917_201946",
+  "scboss_20260917_203610",
+  "scboss_20260917_233849",
+  "scboss_20260918_215714",
+  "scboss_20260918_223209",
+  "scboss_20260919_015958",
+  "scboss_20260919_021507",
+  "scboss_20260919_125952",
+  "scboss_20260920_012920"
+ ],
+ "room": {
+  "world_bounds_lpx": [
+   -256.0,
+   16.0,
+   2064.0,
+   1968.0
+  ],
+  "note_bounds": "client px in the record; /2 gives lpx. x -256..1808, y 16..1984",
+  "gravity": 100,
+  "invultime_ms": 1500,
+  "movemult": 100,
+  "music": "sc_boss",
+  "decoration": "scboss",
+  "background_rgb": [
+   108,
+   96,
+   142
+  ],
+  "tiles": {
+   "cols": 133,
+   "rows": 127,
+   "tile_px": 32,
+   "origin_client_px": [
+    -576,
+    -32
+   ],
+   "all": "interior"
+  },
+  "decor_recipe": {
+   "name": "scboss",
+   "bg": 7102606,
+   "inherit": [],
+   "externaltiles": [],
+   "transitiontiles": [],
+   "internaltiles": [],
+   "uniform": [
+    {
+     "z": 190,
+     "mingq": 1,
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": 0,
+     "yps": 0,
+     "layers": [
+      {
+       "vid": "scboss.skybottom",
+       "depthend": -1,
+       "tw": 300,
+       "th": 750,
+       "bl": 1,
+       "fh": false,
+       "fv": false
+      },
+      {
+       "vid": "scboss.skymid",
+       "depthend": 0,
+       "tw": 300,
+       "th": 200,
+       "bl": 1,
+       "fh": false,
+       "fv": false
+      },
+      {
+       "vid": "scboss.skytop",
+       "depthend": 65535,
+       "tw": 250,
+       "th": 500,
+       "bl": 1,
+       "fh": false,
+       "fv": false
+      }
+     ]
+    },
+    {
+     "z": 180,
+     "mingq": 0,
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": 0,
+     "yps": 0,
+     "layers": [
+      {
+       "vid": "scboss.bglow",
+       "depthend": 65535,
+       "tw": 900,
+       "th": 900,
+       "bl": 1,
+       "fh": false,
+       "fv": false
+      }
+     ]
+    },
+    {
+     "z": 180,
+     "mingq": 1,
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": 0,
+     "yps": 0,
+     "layers": [
+      {
+       "vid": "scboss.bglow",
+       "depthend": 65535,
+       "tw": 900,
+       "th": 900,
+       "bl": 1,
+       "fh": false,
+       "fv": false
+      }
+     ]
+    },
+    {
+     "z": 140,
+     "mingq": 1,
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": 0,
+     "yps": 0,
+     "layers": [
+      {
+       "vid": "scboss.block2b",
+       "depthend": 65535,
+       "tw": 200,
+       "th": 200,
+       "bl": 1,
+       "fh": false,
+       "fv": false
+      }
+     ]
+    }
+   ],
+   "scatter": [
+    {
+     "name": "",
+     "vid": "scboss.thunder",
+     "type": [],
+     "mingq": [],
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": -26,
+     "xpsj": 10,
+     "yps": 25,
+     "ypsj": 8,
+     "z": 155,
+     "zj": 35,
+     "freq": 100,
+     "sw": 120,
+     "sh": 120,
+     "bl": 2,
+     "fh": true,
+     "wo": 0,
+     "ho": 0
+    },
+    {
+     "name": "",
+     "vid": "scboss.backrock",
+     "type": [],
+     "mingq": [],
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": 6,
+     "xpsj": 5,
+     "yps": -6,
+     "ypsj": 5,
+     "z": 150,
+     "zj": 20,
+     "freq": 220,
+     "sw": 10,
+     "sh": 7,
+     "bl": 1,
+     "fh": true,
+     "wo": 0,
+     "ho": 0
+    },
+    {
+     "name": "",
+     "vid": "scboss.backrock",
+     "type": [],
+     "mingq": [],
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": 6,
+     "xpsj": 5,
+     "yps": -6,
+     "ypsj": 5,
+     "z": 140,
+     "zj": 20,
+     "freq": 100,
+     "sw": 10,
+     "sh": 7,
+     "bl": 1,
+     "fh": true,
+     "wo": 0,
+     "ho": 0
+    },
+    {
+     "name": "",
+     "vid": "scboss.tentacle",
+     "type": [],
+     "mingq": [],
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": 6,
+     "xpsj": 5,
+     "yps": -6,
+     "ypsj": 5,
+     "z": 170,
+     "zj": 20,
+     "freq": 10,
+     "sw": 100,
+     "sh": 100,
+     "bl": 1,
+     "fh": true,
+     "wo": 0,
+     "ho": 0
+    },
+    {
+     "name": "",
+     "vid": "scboss.cloud",
+     "type": [],
+     "mingq": [],
+     "maxgq": 4,
+     "gdv": 4294967295,
+     "xps": -6,
+     "xpsj": 5,
+     "yps": 6,
+     "ypsj": 5,
+     "z": 161,
+     "zj": 20,
+     "freq": 20,
+     "sw": 10,
+     "sh": 7,
+     "bl": 1,
+     "fh": true,
+     "wo": 0,
+     "ho": 0
+    }
+   ],
+   "edge": [],
+   "fill": []
+  },
+  "static": [
+   {
+    "x": -272.0,
+    "y": 16.0,
+    "w": 16.0,
+    "h": 1984.0,
+    "terraintype": 1,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 0
+   },
+   {
+    "x": 1808.0,
+    "y": 16.0,
+    "w": 16.0,
+    "h": 1984.0,
+    "terraintype": 1,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 0
+   },
+   {
+    "x": -272.0,
+    "y": 0.0,
+    "w": 2096.0,
+    "h": 16.0,
+    "terraintype": 1,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 0
+   },
+   {
+    "x": -256.0,
+    "y": 1984.0,
+    "w": 2064.0,
+    "h": 16.0,
+    "terraintype": 1,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 0
+   },
+   {
+    "x": -256.0,
+    "y": 1968.0,
+    "w": 2064.0,
+    "h": 16.0,
+    "terraintype": 0,
+    "blocktype": 0,
+    "damage": 1000000,
+    "z": 0
+   },
+   {
+    "x": -256.0,
+    "y": 16.0,
+    "w": 0.0,
+    "h": 0.0,
+    "terraintype": 4,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 200
+   },
+   {
+    "x": -256.0,
+    "y": 1984.0,
+    "w": 0.0,
+    "h": 0.0,
+    "terraintype": 4,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 200
+   },
+   {
+    "x": 1808.0,
+    "y": 1984.0,
+    "w": 0.0,
+    "h": 0.0,
+    "terraintype": 4,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 200
+   },
+   {
+    "x": 1808.0,
+    "y": 16.0,
+    "w": 0.0,
+    "h": 0.0,
+    "terraintype": 4,
+    "blocktype": 0,
+    "damage": 0,
+    "z": 200
+   }
+  ]
+ },
+ "boss": {
+  "head": {
+   "spawn_topleft": [
+    590.34375,
+    686.5
+   ],
+   "size": [
+    240.0,
+    420.0
+   ],
+   "z": 10,
+   "hitpoints": 1,
+   "armor": 50,
+   "contact_hitboxdamage": 40,
+   "damage_box_rel": [
+    46.0,
+    60.5,
+    149.5,
+    174.5,
+    40
+   ],
+   "sway": {
+    "centre_topleft": [
+     591.75,
+     687.75
+    ],
+    "amp_x": 56.75,
+    "amp_y": 19.75,
+    "period_x_s_P1toP4": 9.3,
+    "period_y_s_P1toP4": 4.65,
+    "period_x_s_P5": 6.28,
+    "period_y_s_P5": 3.15,
+    "shape": "figure-of-eight, x period exactly 2x y period"
+   },
+   "states": {
+    "0": "idle 2508ms",
+    "1": "shoot 1518ms ganim2",
+    "2": "ganim60 1254ms",
+    "3": "shoot2 1254ms ganim3",
+    "4": "lob 264ms ganim32",
+    "5": "launch 264ms ganim12",
+    "6": "drop 264ms ganim42"
+   }
+  },
+  "body": {
+   "spawn_topleft": [
+    392.0,
+    578.0
+   ],
+   "size": [
+    640.0,
+    1280.0
+   ],
+   "z": 70,
+   "states": {
+    "0": "idle 5808ms",
+    "1": "swing 2904ms ganim22 (phase-1 ledge break)",
+    "2": "ganim60 2508ms",
+    "4": "summon 2904ms ganim71",
+    "5": "interact 3564ms ganim55"
+   }
+  },
+  "eyes": [
+   {
+    "x": 662.34375,
+    "y": 824.5
+   },
+   {
+    "x": 742.34375,
+    "y": 824.5
+   },
+   {
+    "x": 680.34375,
+    "y": 928.5
+   },
+   {
+    "x": 726.34375,
+    "y": 928.5
+   }
+  ]
+ },
+ "phases": {
+  "intro_s": 30.0,
+  "table_community": [
+   [
+    1,
+    5000,
+    75,
+    9
+   ],
+   [
+    2,
+    15000,
+    80,
+    15
+   ],
+   [
+    3,
+    20000,
+    85,
+    21
+   ],
+   [
+    4,
+    25000,
+    90,
+    27
+   ],
+   [
+    5,
+    50000,
+    25,
+    33
+   ]
+  ],
+  "confirmed_boundaries_s": [
+   30,
+   105,
+   185,
+   270,
+   360,
+   385
+  ],
+  "platform_speed_lpx_s": {
+   "P1": 76.3,
+   "P2": 95.7,
+   "P3": 114.9,
+   "P4": 134.0,
+   "P5": 152.7
+  },
+  "platform_speed_rule": "base 76.3 lpx/s, x1.00 / x1.25 / x1.50 / x1.75 / x2.00 by phase",
+  "markers": {
+   "P1_start": "bossbody plays swing (ganim22); ~1.8 s later lrledge breaks into 2 srledge, sound scboss.fracture, screen shake",
+   "P5_start": "screen shake mag=4 dur=8150 ms, at the exact phase boundary",
+   "death": "screen shake mag=12, then the boss objects are destroyed and the world announce fires"
+  }
+ },
+ "platforms": {
+  "lrledge": {
+   "spawn_topleft": [
+    352.0,
+    1360.0
+   ],
+   "size": [
+    736,
+    64
+   ],
+   "terraintype": 1,
+   "z": 8,
+   "count": 1
+  },
+  "srledge": {
+   "size": [
+    368,
+    64
+   ],
+   "count": 2,
+   "spawn_topleft": [
+    [
+     352.0,
+     1360.0
+    ],
+    [
+     720.0,
+     1360.0
+    ]
+   ],
+   "note": "exact halves of the lrledge, same y"
+  },
+  "split1_t_s": {
+   "median": 31.656,
+   "range": [
+    31.509,
+    31.837
+   ],
+   "note": "lrledge destroyed; 2 srledge created ~0.15 s later; sound scboss.fracture"
+  },
+  "split2_t_s": {
+   "median": 48.255,
+   "range": [
+    43.921,
+    49.618
+   ],
+   "note": "each srledge shatters into a 23x4 grid of 16-lpx cells"
+  },
+  "fragment_sizes": {
+   "lfragment": [
+    48,
+    16
+   ],
+   "mfragment": [
+    32,
+    16
+   ],
+   "sfragment": [
+    16,
+    16
+   ]
+  },
+  "fragment_props": {
+   "terraintype": 2,
+   "blocktype": 0,
+   "damage": 0,
+   "z": 8
+  },
+  "split_rule": "a 368x64 srledge becomes 4 rows of 16 lpx; each row is tiled left to right with random widths from {48,32,16} that exactly fill 368 lpx (23 cells). Total 184 cells over the two ledges; typical 70-80 fragments.",
+  "resplit": "once per fight, in P3 or P4 when the formation passes below the boss, every fragment splits again into smaller ones (sound scboss.shatter, screen shake mag=10); count goes from ~75 to ~104-111",
+  "stations": {
+   "note": "the cloud travels between stations and holds a formation there",
+   "TOP_BAR": {
+    "x_span": [
+     345,
+     1050
+    ],
+    "y_span": [
+     553,
+     646
+    ]
+   },
+   "RIGHT": {
+    "x_span": [
+     897,
+     1245
+    ],
+    "y_span": [
+     650,
+     1156
+    ]
+   },
+   "BOTTOM": {
+    "y_span": [
+     1160,
+     1845
+    ]
+   },
+   "LEFT": {
+    "x_span": [
+     197,
+     562
+    ],
+    "y_span": [
+     650,
+     1158
+    ]
+   }
+  },
+  "formations": [
+   "BAR (flat line, always the first, above the boss)",
+   "CHEVRON (a V whose apex points at the boss; appears at top/right/bottom/left)",
+   "CLOUD (dense oval scatter)",
+   "RING (fragments orbit a common centre at constant linear speed; two concentric rings seen)"
+  ],
+  "hold_s": {
+   "median": 21.0,
+   "range": [
+    11.5,
+    28.0
+   ]
+  },
+  "travel_s": {
+   "range": [
+    8,
+    24
+   ]
+  },
+  "p5": {
+   "behaviour": "fragments travel down toward y~1128 and are all destroyed within ~8 s of P5 starting"
+  },
+  "station_order": "fixed clockwise circuit top -> right -> bottom -> left -> top; the SHAPE at each station is the random part, not the station",
+  "resplit_rule": {
+   "trigger": "arrival at the bottom station during phase 3 or 4",
+   "before_mean": {
+    "w48": 34.9,
+    "w32": 38.1,
+    "w16": 3.1,
+    "pieces": 76.1,
+    "cells": 183.5
+   },
+   "after_mean": {
+    "w48": 7.6,
+    "w32": 43.8,
+    "w16": 56.0,
+    "pieces": 107.4,
+    "cells": 166
+   },
+   "chance_48_splits": 0.78,
+   "chance_32_splits": 0.57,
+   "cells_destroyed": [
+    15,
+    19
+   ],
+   "note": "area is NOT conserved; about 10 per cent is lost"
+  }
+ },
+ "squids": {
+  "pipeline": "bossbody plays summon (2904 ms) -> at +0.90 s two summonsb markers appear at the boss hands -> at the animation end they become summons squids",
+  "marker": {
+   "vid": "scboss.summonsb",
+   "size": [
+    48,
+    48
+   ],
+   "blocktype": 2,
+   "z": 4,
+   "spawn_left_topleft": [
+    438,
+    975
+   ],
+   "spawn_right_topleft": [
+    931,
+    969
+   ],
+   "note": "both positions drift with the boss body; always exactly 2 per summon"
+  },
+  "marker_to_squid_s": {
+   "median": 1.976,
+   "range": [
+    1.341,
+    2.013
+   ]
+  },
+  "squid": {
+   "vid": "scboss.summons",
+   "size": [
+    48,
+    48
+   ],
+   "hitpoints": 1500,
+   "damage": 20,
+   "ownertype": 2,
+   "states": {
+    "0": "idle 1254ms",
+    "1": "interact 1254ms ganim55",
+    "2": "shoot 1254ms ganim2",
+    "3": "death 528ms ganim60"
+   },
+   "move_speed_lpx_s": {
+    "median": 67.5,
+    "p90": 81.4,
+    "max": 110.5
+   },
+   "first_shot_after_spawn_s": {
+    "median": 2.35,
+    "range": [
+     2.295,
+     14.095
+    ]
+   },
+   "shot_interval_s": {
+    "median": 5.029,
+    "p10_p90": [
+     4.994,
+     5.083
+    ]
+   },
+   "invulnerable_after_spawn": "COMMUNITY: about 0.5 s"
+  },
+  "sshot": {
+   "size": [
+    10,
+    10
+   ],
+   "damage": 20,
+   "blocktype": 4,
+   "lifetime_ms": 8000,
+   "z": 7,
+   "speed_lpx_s": {
+    "median": 152.544,
+    "range": [
+     150.073,
+     155.086
+    ]
+   }
+  },
+  "summon_interval_s": {
+   "P1": {
+    "median": 5.418,
+    "mean": 5.81,
+    "n": 106
+   },
+   "P2": {
+    "median": 5.353,
+    "mean": 5.06,
+    "n": 126
+   },
+   "P3": {
+    "median": 3.414,
+    "mean": 3.64,
+    "n": 186
+   },
+   "P4": {
+    "median": 2.957,
+    "mean": 3.42,
+    "n": 211
+   },
+   "P5": {
+    "median": 2.368,
+    "mean": 2.67,
+    "n": 76
+   }
+  },
+  "summon_interval_note": "a strong mode at 5.3-5.4 s in every phase plus extra early summons that get more frequent each phase; the median falls P1 5.4 -> P5 2.4",
+  "caps_community": {
+   "P1": 9,
+   "P2": 15,
+   "P3": 21,
+   "P4": 27,
+   "P5": 33
+  },
+  "summon_model": {
+   "base_interval_s": 5.55,
+   "base_jitter_s": 0.35,
+   "extra_chance_by_phase": [
+    0.13,
+    0.31,
+    0.7,
+    0.72,
+    0.92
+   ],
+   "extra_gap_by_phase": [
+    [
+     1.12,
+     1.92
+    ],
+    [
+     1.16,
+     4.11
+    ],
+    [
+     1.12,
+     4.57
+    ],
+    [
+     1.05,
+     4.25
+    ],
+    [
+     0.76,
+     4.46
+    ]
+   ],
+   "note": "the base timer is the same in every phase; only the extra-summon rate changes"
+  }
+ },
+ "attacks": {
+  "lob": {
+   "head_state": 4,
+   "ganim": 32,
+   "anim_ms": 264,
+   "projectile": "scboss.dshot",
+   "phases": [
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "damage": 20,
+   "blocktype": 4,
+   "z": 7,
+   "spawn_offset_from_head_topleft": [
+    112.5,
+    164.7
+   ],
+   "motion": "velocity (ballistic)",
+   "ends": "blocked"
+  },
+  "launch": {
+   "head_state": 5,
+   "ganim": 12,
+   "anim_ms": 264,
+   "projectile": "scboss.rshot",
+   "phases": [
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "size": [
+    16,
+    16
+   ],
+   "damage": 20,
+   "rotate": true,
+   "z": 7,
+   "spawn_offset_from_head_topleft": [
+    114.5,
+    170.0
+   ],
+   "speed_lpx_s": [
+    10.4,
+    26.5
+   ],
+   "note": "slow drifting orb"
+  },
+  "drop": {
+   "head_state": 6,
+   "ganim": 42,
+   "anim_ms": 264,
+   "projectile": "scboss.plinkos",
+   "phases": [
+    "P2"
+   ],
+   "size": [
+    24,
+    24
+   ],
+   "damage": 20,
+   "blocktype": 1,
+   "lifetime_ms": 12500,
+   "z": 7,
+   "spawn_offset_from_head_topleft": [
+    109.9,
+    167.1
+   ],
+   "burst": {
+    "count": [
+     15,
+     18
+    ],
+    "interval_s": [
+     0.264,
+     0.291
+    ],
+    "note": "one drop animation per ball; one burst per fight, P2 only, in 5 of 9 runs"
+   }
+  },
+  "shoot": {
+   "head_state": 1,
+   "ganim": 2,
+   "anim_ms": 1518,
+   "projectile": "scboss.gshot",
+   "phases": [
+    "P3",
+    "P4"
+   ],
+   "aimed": {
+    "size": [
+     32,
+     32
+    ],
+    "damage": 20,
+    "speed_lpx_s": 143.4,
+    "motion": "to (x,y,dt) at a player position",
+    "spawn_offset_from_head_topleft": [
+     106.0,
+     156.9
+    ]
+   },
+   "nova": {
+    "when": "about 1.0 s after the aimed shot reaches its target",
+    "rings": 4,
+    "ring_radii_lpx": [
+     16,
+     32,
+     48,
+     64
+    ],
+    "per_ring": 32,
+    "angle_step_deg": 11.25,
+    "first_angle_deg": -168.25,
+    "ring_interval_s": 0.11,
+    "bullet_life_s": [
+     1.0,
+     1.25
+    ],
+    "bullet": {
+     "size": [
+      32,
+      32
+     ],
+     "damage": 20
+    },
+    "total_bullets": 128
+   }
+  },
+  "scream": {
+   "head_state": 3,
+   "ganim": 3,
+   "anim_ms": 1254,
+   "projectile": "scboss.scream",
+   "phases": [
+    "P1",
+    "P4"
+   ],
+   "count": 2,
+   "size": [
+    64,
+    480
+   ],
+   "damage": 0,
+   "lifetime_ms": 10000,
+   "speed_lpx_s": [
+    189.5,
+    229.7
+   ],
+   "note": "one goes left, one goes right, 180 deg apart",
+   "spawn_offset_from_head_topleft": [
+    [
+     42.6,
+     -94.8
+    ],
+    [
+     130.5,
+     -94.8
+    ]
+   ]
+  },
+  "vortex": {
+   "vid": "scboss.vortex",
+   "size": [
+    48,
+    48
+   ],
+   "damage": 0,
+   "lifetime_ms": 5000,
+   "z": 7,
+   "spawns": "scboss.hopper 1.3-4.3 s after the vortex appears",
+   "batches": "11-17 at once, 1-4 times per fight, placed on the platform cloud"
+  },
+  "hopper": {
+   "size": [
+    16,
+    32
+   ],
+   "damage": 15,
+   "hitpoints": 500,
+   "blocktype": 1,
+   "z": 6
+  },
+  "p5_lava": {
+   "vortices": 6,
+   "vortex_topleft_x": [
+    480,
+    560,
+    640,
+    720,
+    800,
+    880
+   ],
+   "vortex_topleft_y": 980,
+   "bomb": {
+    "size": [
+     32,
+     32
+    ],
+    "damage": 25,
+    "blocktype": 3,
+    "z": 6,
+    "topleft_x": [
+     488,
+     568,
+     648,
+     728,
+     808,
+     888
+    ],
+    "topleft_y": 988,
+    "motion": "waypoints, falls",
+    "life_s": [
+     1.68,
+     5.37
+    ],
+    "ends": "blocked"
+   },
+   "wave_interval_s": [
+    7.7,
+    8.8
+   ],
+   "bombs_per_wave": [
+    2,
+    5
+   ],
+   "bits": {
+    "size": [
+     8,
+     8
+    ],
+    "damage": 15,
+    "lifetime_ms": 1500,
+    "blocktype": 1
+   }
+  },
+  "hxfx": {
+   "size": [
+    64,
+    64
+   ],
+   "damage": 30,
+   "lifetime_ms": 600,
+   "note": "explosion effect"
+  }
+ },
+ "sounds": [
+  "scboss.fracture (ledge splits)",
+  "scboss.shatter (fragment re-split, one per fragment)",
+  "scboss.grow",
+  "scboss.sshot",
+  "scboss.rshot",
+  "scboss.bits"
+ ],
+ "art": {
+  "rig": "game/assets/texture/scboss.m.bpb (30 clips, 198 sprites, 3 atlas pages) - everything needed is shipped",
+  "clips": [
+   "bosshead",
+   "bossbody",
+   "eye",
+   "summons",
+   "summonsb",
+   "sshot",
+   "gshot",
+   "dshot",
+   "rshot",
+   "bomb",
+   "bits",
+   "hopper",
+   "plinkos",
+   "vortex",
+   "scream",
+   "hxfx",
+   "lrledge",
+   "srledge",
+   "lfragment",
+   "mfragment",
+   "sfragment",
+   "particle",
+   "backrock",
+   "cloud",
+   "cloud2",
+   "tentacle",
+   "thunder",
+   "intro",
+   "outro",
+   "bossx"
+  ],
+  "decor_only_clips_not_in_rig": [
+   "scboss.skybottom",
+   "scboss.skymid",
+   "scboss.skytop",
+   "scboss.bglow",
+   "scboss.block2b"
+  ]
+ }
+}

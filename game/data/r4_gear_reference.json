@@ -1,0 +1,2958 @@
+{
+ "affixes": {
+  "1": {
+   "family": "aesc",
+   "name": "Aesc",
+   "pool": [
+    {
+     "defaultValue": 80,
+     "stat": 37
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    }
+   ]
+  },
+  "102": {
+   "family": "plating",
+   "name": "Durable Plating",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    }
+   ]
+  },
+  "106": {
+   "family": "gliders",
+   "name": "Volatile Gliders",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 12
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    },
+    {
+     "defaultValue": 3,
+     "stat": 10
+    }
+   ]
+  },
+  "115": {
+   "family": "hotfoot",
+   "name": "Burner",
+   "pool": [
+    {
+     "defaultValue": 2,
+     "stat": 36
+    },
+    {
+     "defaultValue": 0,
+     "stat": 48
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 40,
+     "stat": 42
+    },
+    {
+     "defaultValue": 0,
+     "stat": 39
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    }
+   ]
+  },
+  "117": {
+   "family": "baetyl",
+   "name": "Baetyl",
+   "pool": [
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 200,
+     "stat": 25
+    }
+   ]
+  },
+  "118": {
+   "family": "preceptor",
+   "name": "Preceptor",
+   "pool": [
+    {
+     "defaultValue": 1,
+     "stat": 36
+    },
+    {
+     "defaultValue": 300,
+     "stat": 38
+    },
+    {
+     "defaultValue": 20,
+     "stat": 37
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 50,
+     "stat": 22
+    }
+   ]
+  },
+  "119": {
+   "family": "lancet",
+   "name": "Baculus",
+   "pool": [
+    {
+     "defaultValue": 20,
+     "stat": 37
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 50,
+     "stat": 22
+    }
+   ]
+  },
+  "146": {
+   "family": "lightfoot",
+   "name": "Lightfoot",
+   "pool": [
+    {
+     "defaultValue": 2,
+     "stat": 10
+    },
+    {
+     "defaultValue": -10,
+     "stat": 49
+    }
+   ]
+  },
+  "160": {
+   "family": "aesc",
+   "name": "Falcate Aesc",
+   "pool": [
+    {
+     "defaultValue": 80,
+     "stat": 37
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    }
+   ]
+  },
+  "161": {
+   "family": "aesc",
+   "name": "Keen Aesc",
+   "pool": [
+    {
+     "defaultValue": 80,
+     "stat": 37
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    }
+   ]
+  },
+  "162": {
+   "family": "aesc",
+   "name": "Violet Aesc",
+   "pool": [
+    {
+     "defaultValue": 80,
+     "stat": 37
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    }
+   ]
+  },
+  "166": {
+   "family": "sledge",
+   "name": "Vengeful Sledge",
+   "pool": [
+    {
+     "defaultValue": 20,
+     "stat": 37
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 1,
+     "stat": 51
+    },
+    {
+     "defaultValue": 50,
+     "stat": 22
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 200,
+     "stat": 25
+    }
+   ]
+  },
+  "167": {
+   "family": "sledge",
+   "name": "Sinful Sledge",
+   "pool": [
+    {
+     "defaultValue": 20,
+     "stat": 37
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 1,
+     "stat": 51
+    },
+    {
+     "defaultValue": 50,
+     "stat": 22
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 200,
+     "stat": 25
+    }
+   ]
+  },
+  "168": {
+   "family": "sledge",
+   "name": "Baleful Sledge",
+   "pool": [
+    {
+     "defaultValue": 20,
+     "stat": 37
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 1,
+     "stat": 51
+    },
+    {
+     "defaultValue": 50,
+     "stat": 22
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 200,
+     "stat": 25
+    }
+   ]
+  },
+  "169": {
+   "family": "kyeser",
+   "name": "Caustic Kyeser",
+   "pool": [
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 40,
+     "stat": 42
+    },
+    {
+     "defaultValue": 0,
+     "stat": 39
+    },
+    {
+     "defaultValue": 0,
+     "stat": 48
+    }
+   ]
+  },
+  "170": {
+   "family": "kyeser",
+   "name": "Insidious Kyeser",
+   "pool": [
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 40,
+     "stat": 42
+    },
+    {
+     "defaultValue": 0,
+     "stat": 39
+    },
+    {
+     "defaultValue": 0,
+     "stat": 48
+    }
+   ]
+  },
+  "171": {
+   "family": "kyeser",
+   "name": "Nefarious Kyeser",
+   "pool": [
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 40,
+     "stat": 42
+    },
+    {
+     "defaultValue": 0,
+     "stat": 39
+    },
+    {
+     "defaultValue": 0,
+     "stat": 48
+    }
+   ]
+  },
+  "184": {
+   "family": "trackers",
+   "name": "Augmented Trackers",
+   "pool": [
+    {
+     "defaultValue": 3,
+     "stat": 18
+    },
+    {
+     "defaultValue": 5,
+     "stat": 12
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    }
+   ]
+  },
+  "185": {
+   "family": "sabatons",
+   "name": "Augmented Sabatons",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 1,
+     "stat": 12
+    },
+    {
+     "defaultValue": 3,
+     "stat": 11
+    }
+   ]
+  },
+  "186": {
+   "family": "valenki",
+   "name": "Augmented Valenki",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    },
+    {
+     "defaultValue": 4,
+     "stat": 11
+    }
+   ]
+  },
+  "218": {
+   "family": "aesc",
+   "name": "Radiant Aesc",
+   "pool": [
+    {
+     "defaultValue": 80,
+     "stat": 37
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    }
+   ]
+  },
+  "223": {
+   "family": "sledge",
+   "name": "Corrupt Sledge",
+   "pool": [
+    {
+     "defaultValue": 20,
+     "stat": 37
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 1,
+     "stat": 51
+    },
+    {
+     "defaultValue": 50,
+     "stat": 22
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 200,
+     "stat": 25
+    }
+   ]
+  },
+  "226": {
+   "family": "kyeser",
+   "name": "Diabolical Kyeser",
+   "pool": [
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 40,
+     "stat": 42
+    },
+    {
+     "defaultValue": 0,
+     "stat": 39
+    },
+    {
+     "defaultValue": 0,
+     "stat": 48
+    }
+   ]
+  },
+  "244": {
+   "family": "plating",
+   "name": "Augmented Plating",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    }
+   ]
+  },
+  "246": {
+   "family": "plating",
+   "name": "Resilient Plating",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    }
+   ]
+  },
+  "250": {
+   "family": "hyrst",
+   "name": "Augmented Hyrst",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    }
+   ]
+  },
+  "251": {
+   "family": "hyrst",
+   "name": "Reinforced Hyrst",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    }
+   ]
+  },
+  "252": {
+   "family": "hyrst",
+   "name": "Resilient Hyrst",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    }
+   ]
+  },
+  "259": {
+   "family": "trackers",
+   "name": "Reinforced Trackers",
+   "pool": [
+    {
+     "defaultValue": 3,
+     "stat": 18
+    },
+    {
+     "defaultValue": 5,
+     "stat": 12
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    }
+   ]
+  },
+  "260": {
+   "family": "trackers",
+   "name": "Resilient Trackers",
+   "pool": [
+    {
+     "defaultValue": 3,
+     "stat": 18
+    },
+    {
+     "defaultValue": 5,
+     "stat": 12
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    }
+   ]
+  },
+  "267": {
+   "family": "sabatons",
+   "name": "Durable Sabatons",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 1,
+     "stat": 12
+    },
+    {
+     "defaultValue": 3,
+     "stat": 11
+    }
+   ]
+  },
+  "268": {
+   "family": "sabatons",
+   "name": "Reinforced Sabatons",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 1,
+     "stat": 12
+    },
+    {
+     "defaultValue": 3,
+     "stat": 11
+    }
+   ]
+  },
+  "269": {
+   "family": "sabatons",
+   "name": "Resilient Sabatons",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 1,
+     "stat": 12
+    },
+    {
+     "defaultValue": 3,
+     "stat": 11
+    }
+   ]
+  },
+  "270": {
+   "family": "stompers",
+   "name": "Spiked Stompers",
+   "pool": [
+    {
+     "defaultValue": 4,
+     "stat": 10
+    },
+    {
+     "defaultValue": 20,
+     "stat": 18
+    }
+   ]
+  },
+  "271": {
+   "family": "valenki",
+   "name": "Durable Valenki",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    },
+    {
+     "defaultValue": 4,
+     "stat": 11
+    }
+   ]
+  },
+  "272": {
+   "family": "valenki",
+   "name": "Reinforced Valenki",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    },
+    {
+     "defaultValue": 4,
+     "stat": 11
+    }
+   ]
+  },
+  "273": {
+   "family": "valenki",
+   "name": "Resilient Valenki",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    },
+    {
+     "defaultValue": 4,
+     "stat": 11
+    }
+   ]
+  },
+  "33": {
+   "family": "plating",
+   "name": "Plating",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 5,
+     "stat": 11
+    }
+   ]
+  },
+  "36": {
+   "family": "sledge",
+   "name": "Cruel Sledge",
+   "pool": [
+    {
+     "defaultValue": 20,
+     "stat": 37
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 1,
+     "stat": 51
+    },
+    {
+     "defaultValue": 50,
+     "stat": 22
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 200,
+     "stat": 25
+    }
+   ]
+  },
+  "41": {
+   "family": "aesc",
+   "name": "Biting Aesc",
+   "pool": [
+    {
+     "defaultValue": 80,
+     "stat": 37
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    }
+   ]
+  },
+  "43": {
+   "family": "sabatons",
+   "name": "Sabatons",
+   "pool": [
+    {
+     "defaultValue": 5,
+     "stat": 18
+    },
+    {
+     "defaultValue": 1,
+     "stat": 12
+    },
+    {
+     "defaultValue": 3,
+     "stat": 11
+    }
+   ]
+  },
+  "44": {
+   "family": "kyeser",
+   "name": "Irascent Kyeser",
+   "pool": [
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 100,
+     "stat": 43
+    },
+    {
+     "defaultValue": 40,
+     "stat": 42
+    },
+    {
+     "defaultValue": 0,
+     "stat": 39
+    },
+    {
+     "defaultValue": 0,
+     "stat": 48
+    }
+   ]
+  },
+  "61": {
+   "family": "valenki",
+   "name": "Valenki",
+   "pool": [
+    {
+     "defaultValue": 200,
+     "stat": 23
+    },
+    {
+     "defaultValue": 50,
+     "stat": 20
+    },
+    {
+     "defaultValue": 4,
+     "stat": 11
+    }
+   ]
+  },
+  "72": {
+   "family": "haunting-aesc",
+   "name": "Gnawing Aesc",
+   "pool": [
+    {
+     "defaultValue": 80,
+     "stat": 37
+    },
+    {
+     "defaultValue": 1,
+     "stat": 45
+    },
+    {
+     "defaultValue": 2,
+     "stat": 4
+    },
+    {
+     "defaultValue": 500,
+     "stat": 24
+    },
+    {
+     "defaultValue": 100,
+     "stat": 13
+    }
+   ]
+  }
+ },
+ "items": {
+  "1": {
+   "build_": 0,
+   "itemclass_": 4,
+   "lootvid_": "loot-aesc",
+   "name_": "Aesc",
+   "obj_": [
+    {
+     "dist_": 260,
+     "h_": 20,
+     "lifetime_": 2000,
+     "maxdamage_": 25,
+     "mindamage_": 15,
+     "speed_": 260,
+     "vid_": "aesc",
+     "w_": 20
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.duskwing.throw",
+   "tier_": 0,
+   "type_": 1,
+   "usableby_": [
+    2
+   ]
+  },
+  "102": {
+   "build_": 0,
+   "lootvid_": "loot-aplating",
+   "name_": "Durable Plating",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 16
+    },
+    {
+     "stat_": 11,
+     "val_": -4
+    }
+   ],
+   "tier_": 2,
+   "type_": 102,
+   "usableby_": [
+    3
+   ]
+  },
+  "106": {
+   "aaid_": "booster",
+   "build_": 1,
+   "itemclass_": 21,
+   "lootvid_": "loot-vboosters",
+   "name_": "Volatile Gliders",
+   "obj_": [
+    {
+     "accel_": -130,
+     "lifetime_": 1800,
+     "speed_": -10
+    }
+   ],
+   "slot_": 1280,
+   "tier_": 4,
+   "type_": 106,
+   "usableby_": [
+    3,
+    5
+   ]
+  },
+  "115": {
+   "build_": 1,
+   "cooldown_": 500,
+   "itemclass_": 7,
+   "lootvid_": "loot-burner",
+   "name_": "Burner",
+   "obj_": [
+    {
+     "accel_": 40,
+     "h_": 20,
+     "lifetime_": 2000,
+     "maxdamage_": 30,
+     "mindamage_": 10,
+     "vid_": "burner",
+     "w_": 20
+    },
+    {
+     "behavior_": 1,
+     "cooldown_": 500,
+     "createsound_": "pc.ironclad.burnerb",
+     "h_": 10,
+     "lifetime_": 2000,
+     "maxdamage_": 14,
+     "mindamage_": 6,
+     "speed_": 26000,
+     "vid_": "burnerb",
+     "w_": 10
+    }
+   ],
+   "secondarysubs_": 20,
+   "slot_": 512,
+   "sound_": "pc.ironclad.launch",
+   "tier_": 4,
+   "type_": 115,
+   "usableby_": [
+    3
+   ]
+  },
+  "117": {
+   "aaid_": "baetyl",
+   "build_": 1,
+   "emitsound_": "pc.duskwing.baetyl",
+   "imagemap_": "baetyl",
+   "itemclass_": 3,
+   "lootvid_": "loot-baetyl",
+   "name_": "Baetyl",
+   "obj_": [
+    {
+     "behavior_": 2,
+     "h_": 14,
+     "lifetime_": 800,
+     "maxdamage_": 100,
+     "mindamage_": 70,
+     "radius_": 120,
+     "vid_": "baetyl",
+     "w_": 14
+    }
+   ],
+   "simultaneous_": 2,
+   "slot_": 256,
+   "tier_": 4,
+   "type_": 117,
+   "usableby_": [
+    2
+   ]
+  },
+  "118": {
+   "aaid_": "preceptor",
+   "build_": 1,
+   "imagemap_": "preceptor",
+   "itemclass_": 6,
+   "itemsubclass_": 1,
+   "lootvid_": "loot-preceptor",
+   "name_": "Preceptor",
+   "numsubs_": 2,
+   "obj_": [
+    {
+     "damagefxvid_": "preceptorfx",
+     "lifetime_": 400,
+     "maxdamage_": 80,
+     "mindamage_": 60
+    },
+    {
+     "createsound_": "pc.ironclad.preceptorsub",
+     "h_": 40,
+     "lifetime_": 500,
+     "speed_": 160,
+     "vid_": "preceptorw",
+     "w_": 32
+    }
+   ],
+   "slot_": 256,
+   "sound_": "pc.ironclad.preceptor",
+   "tier_": 4,
+   "type_": 118,
+   "usableby_": [
+    3
+   ]
+  },
+  "119": {
+   "aaid_": "baculus",
+   "build_": 1,
+   "imagemap_": "baculus",
+   "itemclass_": 6,
+   "itemsubclass_": 2,
+   "lootvid_": "loot-baculus",
+   "name_": "Baculus",
+   "obj_": [
+    {
+     "damagefxvid_": "baculusfx",
+     "maxdamage_": 70,
+     "mindamage_": 50
+    },
+    {
+     "accel_": 120,
+     "behavior_": 1,
+     "h_": 60,
+     "speed_": 240,
+     "vid_": "baculus",
+     "w_": 60
+    }
+   ],
+   "simultaneous_": 3,
+   "slot_": 256,
+   "sound_": "pc.ironclad.baculus",
+   "tier_": 3,
+   "type_": 119,
+   "usableby_": [
+    3
+   ]
+  },
+  "146": {
+   "build_": 1,
+   "lootvid_": "loot-lightfoot",
+   "name_": "Lightfoot",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 49,
+     "val_": -30
+    }
+   ],
+   "tier_": 4,
+   "type_": 146,
+   "usableby_": [
+    5
+   ]
+  },
+  "160": {
+   "build_": 0,
+   "itemclass_": 4,
+   "lootvid_": "loot-aesc2",
+   "name_": "Falcate Aesc",
+   "obj_": [
+    {
+     "dist_": 260,
+     "h_": 25,
+     "lifetime_": 2000,
+     "maxdamage_": 60,
+     "mindamage_": 40,
+     "speed_": 260,
+     "vid_": "aesc2",
+     "w_": 25
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.duskwing.throw",
+   "tier_": 2,
+   "type_": 160,
+   "usableby_": [
+    2
+   ]
+  },
+  "161": {
+   "build_": 0,
+   "itemclass_": 4,
+   "lootvid_": "loot-aesc3",
+   "name_": "Keen Aesc",
+   "obj_": [
+    {
+     "dist_": 260,
+     "h_": 25,
+     "lifetime_": 2000,
+     "maxdamage_": 75,
+     "mindamage_": 55,
+     "speed_": 260,
+     "vid_": "aesc3",
+     "w_": 25
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.duskwing.throw",
+   "tier_": 3,
+   "type_": 161,
+   "usableby_": [
+    2
+   ]
+  },
+  "162": {
+   "build_": 0,
+   "itemclass_": 4,
+   "lootvid_": "loot-aesc4",
+   "name_": "Violet Aesc",
+   "obj_": [
+    {
+     "dist_": 260,
+     "h_": 25,
+     "lifetime_": 2000,
+     "maxdamage_": 90,
+     "mindamage_": 70,
+     "speed_": 260,
+     "vid_": "aesc4",
+     "w_": 25
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.duskwing.throw",
+   "tier_": 4,
+   "type_": 162,
+   "usableby_": [
+    2
+   ]
+  },
+  "166": {
+   "aaid_": "csledge",
+   "build_": 0,
+   "imagemap_": "sledge2",
+   "itemclass_": 6,
+   "lootvid_": "loot-sledge2",
+   "name_": "Vengeful Sledge",
+   "numsubs_": 0,
+   "obj_": [
+    {
+     "damagefxvid_": "sledge2fx",
+     "maxdamage_": 130,
+     "mindamage_": 70
+    }
+   ],
+   "slot_": 256,
+   "sound_": "pc.ironclad.csledge",
+   "tier_": 2,
+   "type_": 166,
+   "usableby_": [
+    3
+   ]
+  },
+  "167": {
+   "aaid_": "csledge",
+   "build_": 0,
+   "imagemap_": "sledge3",
+   "itemclass_": 6,
+   "lootvid_": "loot-sledge3",
+   "name_": "Sinful Sledge",
+   "numsubs_": 0,
+   "obj_": [
+    {
+     "damagefxvid_": "sledge3fx",
+     "maxdamage_": 170,
+     "mindamage_": 90
+    }
+   ],
+   "slot_": 256,
+   "sound_": "pc.ironclad.csledge",
+   "tier_": 3,
+   "type_": 167,
+   "usableby_": [
+    3
+   ]
+  },
+  "168": {
+   "aaid_": "csledge",
+   "build_": 0,
+   "imagemap_": "sledge4",
+   "itemclass_": 6,
+   "lootvid_": "loot-sledge4",
+   "name_": "Baleful Sledge",
+   "numsubs_": 0,
+   "obj_": [
+    {
+     "damagefxvid_": "sledge4fx",
+     "maxdamage_": 210,
+     "mindamage_": 110
+    }
+   ],
+   "slot_": 256,
+   "sound_": "pc.ironclad.csledge",
+   "tier_": 4,
+   "type_": 168,
+   "usableby_": [
+    3
+   ]
+  },
+  "169": {
+   "build_": 0,
+   "cooldown_": 500,
+   "itemclass_": 7,
+   "lootvid_": "loot-kyeser2",
+   "name_": "Caustic Kyeser",
+   "obj_": [
+    {
+     "accel_": 40,
+     "h_": 20,
+     "lifetime_": 2000,
+     "maxdamage_": 75,
+     "mindamage_": 50,
+     "vid_": "kyeser2",
+     "w_": 20
+    },
+    {
+     "createsound_": "pc.ironclad.ikyeserx",
+     "h_": 50,
+     "lifetime_": 700,
+     "maxdamage_": 120,
+     "mindamage_": 80,
+     "vid_": "kyeser2x",
+     "w_": 50
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.ironclad.launch",
+   "tier_": 2,
+   "type_": 169,
+   "usableby_": [
+    3
+   ]
+  },
+  "170": {
+   "build_": 0,
+   "cooldown_": 500,
+   "itemclass_": 7,
+   "lootvid_": "loot-kyeser3",
+   "name_": "Insidious Kyeser",
+   "obj_": [
+    {
+     "accel_": 40,
+     "h_": 20,
+     "lifetime_": 2000,
+     "maxdamage_": 90,
+     "mindamage_": 60,
+     "vid_": "kyeser3",
+     "w_": 20
+    },
+    {
+     "createsound_": "pc.ironclad.ikyeserx",
+     "h_": 50,
+     "lifetime_": 700,
+     "maxdamage_": 140,
+     "mindamage_": 100,
+     "vid_": "kyeser3x",
+     "w_": 50
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.ironclad.launch",
+   "tier_": 3,
+   "type_": 170,
+   "usableby_": [
+    3
+   ]
+  },
+  "171": {
+   "build_": 0,
+   "cooldown_": 500,
+   "itemclass_": 7,
+   "lootvid_": "loot-kyeser4",
+   "name_": "Nefarious Kyeser",
+   "obj_": [
+    {
+     "accel_": 40,
+     "h_": 20,
+     "lifetime_": 2000,
+     "maxdamage_": 100,
+     "mindamage_": 75,
+     "vid_": "kyeser4",
+     "w_": 20
+    },
+    {
+     "createsound_": "pc.ironclad.ikyeserx",
+     "h_": 50,
+     "lifetime_": 700,
+     "maxdamage_": 160,
+     "mindamage_": 120,
+     "vid_": "kyeser4x",
+     "w_": 50
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.ironclad.launch",
+   "tier_": 4,
+   "type_": 171,
+   "usableby_": [
+    3
+   ]
+  },
+  "184": {
+   "build_": 0,
+   "lootvid_": "loot-boots3",
+   "name_": "Augmented Trackers",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 11,
+     "val_": 9
+    },
+    {
+     "stat_": 23,
+     "val_": 150
+    }
+   ],
+   "tier_": 3,
+   "type_": 184,
+   "usableby_": [
+    2
+   ]
+  },
+  "185": {
+   "build_": 0,
+   "lootvid_": "loot-sabatons3",
+   "name_": "Augmented Sabatons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 12
+    }
+   ],
+   "tier_": 3,
+   "type_": 185,
+   "usableby_": [
+    3
+   ]
+  },
+  "186": {
+   "build_": 0,
+   "lootvid_": "loot-valenki3",
+   "name_": "Augmented Valenki",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 6
+    },
+    {
+     "stat_": 11,
+     "val_": 10
+    }
+   ],
+   "tier_": 3,
+   "type_": 186,
+   "usableby_": [
+    5
+   ]
+  },
+  "218": {
+   "build_": 0,
+   "itemclass_": 4,
+   "lootvid_": "loot-aesc5",
+   "name_": "Radiant Aesc",
+   "obj_": [
+    {
+     "dist_": 260,
+     "h_": 25,
+     "lifetime_": 2000,
+     "maxdamage_": 105,
+     "mindamage_": 85,
+     "speed_": 260,
+     "vid_": "aesc5",
+     "w_": 25
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.duskwing.throw",
+   "tier_": 5,
+   "type_": 218,
+   "usableby_": [
+    2
+   ]
+  },
+  "223": {
+   "aaid_": "csledge",
+   "build_": 0,
+   "imagemap_": "sledge5",
+   "itemclass_": 6,
+   "lootvid_": "loot-sledge5",
+   "name_": "Corrupt Sledge",
+   "numsubs_": 0,
+   "obj_": [
+    {
+     "damagefxvid_": "sledge5fx",
+     "maxdamage_": 250,
+     "mindamage_": 130
+    }
+   ],
+   "slot_": 256,
+   "sound_": "pc.ironclad.csledge",
+   "tier_": 5,
+   "type_": 223,
+   "usableby_": [
+    3
+   ]
+  },
+  "226": {
+   "build_": 0,
+   "cooldown_": 500,
+   "itemclass_": 7,
+   "lootvid_": "loot-kyeser5",
+   "name_": "Diabolical Kyeser",
+   "obj_": [
+    {
+     "accel_": 40,
+     "h_": 20,
+     "lifetime_": 2000,
+     "maxdamage_": 110,
+     "mindamage_": 85,
+     "vid_": "kyeser5",
+     "w_": 20
+    },
+    {
+     "createsound_": "pc.ironclad.ikyeserx",
+     "h_": 50,
+     "lifetime_": 700,
+     "maxdamage_": 180,
+     "mindamage_": 140,
+     "vid_": "kyeser5x",
+     "w_": 50
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.ironclad.launch",
+   "tier_": 5,
+   "type_": 226,
+   "usableby_": [
+    3
+   ]
+  },
+  "244": {
+   "build_": 0,
+   "lootvid_": "loot-icbody3",
+   "name_": "Augmented Plating",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 24
+    },
+    {
+     "stat_": 11,
+     "val_": -4
+    }
+   ],
+   "tier_": 3,
+   "type_": 244,
+   "usableby_": [
+    3
+   ]
+  },
+  "246": {
+   "build_": 0,
+   "lootvid_": "loot-icbody5",
+   "name_": "Resilient Plating",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 40
+    },
+    {
+     "stat_": 11,
+     "val_": -4
+    }
+   ],
+   "tier_": 5,
+   "type_": 246,
+   "usableby_": [
+    3
+   ]
+  },
+  "250": {
+   "build_": 0,
+   "lootvid_": "loot-dwbody3",
+   "name_": "Augmented Hyrst",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 6
+    },
+    {
+     "stat_": 11,
+     "val_": 5
+    }
+   ],
+   "tier_": 3,
+   "type_": 250,
+   "usableby_": [
+    2
+   ]
+  },
+  "251": {
+   "build_": 0,
+   "lootvid_": "loot-dwbody4",
+   "name_": "Reinforced Hyrst",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 8
+    },
+    {
+     "stat_": 11,
+     "val_": 6
+    }
+   ],
+   "tier_": 4,
+   "type_": 251,
+   "usableby_": [
+    2
+   ]
+  },
+  "252": {
+   "build_": 0,
+   "lootvid_": "loot-dwbody5",
+   "name_": "Resilient Hyrst",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 10
+    },
+    {
+     "stat_": 11,
+     "val_": 7
+    }
+   ],
+   "tier_": 5,
+   "type_": 252,
+   "usableby_": [
+    2
+   ]
+  },
+  "259": {
+   "build_": 0,
+   "lootvid_": "loot-boots4",
+   "name_": "Reinforced Trackers",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 11,
+     "val_": 12
+    },
+    {
+     "stat_": 23,
+     "val_": 200
+    }
+   ],
+   "tier_": 4,
+   "type_": 259,
+   "usableby_": [
+    2
+   ]
+  },
+  "260": {
+   "build_": 0,
+   "lootvid_": "loot-boots5",
+   "name_": "Resilient Trackers",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 11,
+     "val_": 15
+    },
+    {
+     "stat_": 23,
+     "val_": 250
+    }
+   ],
+   "tier_": 5,
+   "type_": 260,
+   "usableby_": [
+    2
+   ]
+  },
+  "267": {
+   "build_": 0,
+   "lootvid_": "loot-sabatons2",
+   "name_": "Durable Sabatons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 8
+    }
+   ],
+   "tier_": 2,
+   "type_": 267,
+   "usableby_": [
+    3
+   ]
+  },
+  "268": {
+   "build_": 0,
+   "lootvid_": "loot-sabatons4",
+   "name_": "Reinforced Sabatons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 16
+    }
+   ],
+   "tier_": 4,
+   "type_": 268,
+   "usableby_": [
+    3
+   ]
+  },
+  "269": {
+   "build_": 0,
+   "lootvid_": "loot-sabatons5",
+   "name_": "Resilient Sabatons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 20
+    }
+   ],
+   "tier_": 5,
+   "type_": 269,
+   "usableby_": [
+    3
+   ]
+  },
+  "270": {
+   "build_": 1,
+   "lootvid_": "loot-stompers2",
+   "name_": "Spiked Stompers",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 18,
+     "val_": 30
+    },
+    {
+     "stat_": 10,
+     "val_": 4
+    },
+    {
+     "stat_": 23,
+     "val_": 100
+    },
+    {
+     "stat_": 20,
+     "val_": 25
+    }
+   ],
+   "tier_": 5,
+   "type_": 270,
+   "usableby_": [
+    3
+   ]
+  },
+  "271": {
+   "build_": 0,
+   "lootvid_": "loot-valenki2",
+   "name_": "Durable Valenki",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 4
+    },
+    {
+     "stat_": 11,
+     "val_": 7
+    }
+   ],
+   "tier_": 2,
+   "type_": 271,
+   "usableby_": [
+    5
+   ]
+  },
+  "272": {
+   "build_": 0,
+   "lootvid_": "loot-valenki4",
+   "name_": "Reinforced Valenki",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 8
+    },
+    {
+     "stat_": 11,
+     "val_": 13
+    }
+   ],
+   "tier_": 4,
+   "type_": 272,
+   "usableby_": [
+    5
+   ]
+  },
+  "273": {
+   "build_": 0,
+   "lootvid_": "loot-valenki5",
+   "name_": "Resilient Valenki",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 10
+    },
+    {
+     "stat_": 11,
+     "val_": 16
+    }
+   ],
+   "tier_": 5,
+   "type_": 273,
+   "usableby_": [
+    5
+   ]
+  },
+  "33": {
+   "build_": 0,
+   "lootvid_": "loot-plating",
+   "name_": "Plating",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 8
+    },
+    {
+     "stat_": 11,
+     "val_": -4
+    }
+   ],
+   "tier_": 1,
+   "type_": 33,
+   "usableby_": [
+    3
+   ]
+  },
+  "36": {
+   "aaid_": "csledge",
+   "build_": 0,
+   "imagemap_": "csledge",
+   "itemclass_": 6,
+   "lootvid_": "loot-csledge",
+   "name_": "Cruel Sledge",
+   "numsubs_": 0,
+   "obj_": [
+    {
+     "damagefxvid_": "csledgefx",
+     "maxdamage_": 90,
+     "mindamage_": 50
+    }
+   ],
+   "slot_": 256,
+   "sound_": "pc.ironclad.csledge",
+   "tier_": 1,
+   "type_": 36,
+   "usableby_": [
+    3
+   ]
+  },
+  "41": {
+   "build_": 0,
+   "itemclass_": 4,
+   "lootvid_": "loot-baesc",
+   "name_": "Biting Aesc",
+   "obj_": [
+    {
+     "dist_": 260,
+     "h_": 25,
+     "lifetime_": 2000,
+     "maxdamage_": 40,
+     "mindamage_": 30,
+     "speed_": 260,
+     "vid_": "baesc",
+     "w_": 25
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.duskwing.throw",
+   "tier_": 1,
+   "type_": 41,
+   "usableby_": [
+    2
+   ]
+  },
+  "43": {
+   "build_": 0,
+   "lootvid_": "loot-sabatons",
+   "name_": "Sabatons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 4
+    }
+   ],
+   "tier_": 1,
+   "type_": 43,
+   "usableby_": [
+    3
+   ]
+  },
+  "44": {
+   "build_": 0,
+   "cooldown_": 500,
+   "itemclass_": 7,
+   "lootvid_": "loot-ikyeser",
+   "name_": "Irascent Kyeser",
+   "obj_": [
+    {
+     "accel_": 40,
+     "h_": 20,
+     "lifetime_": 2000,
+     "maxdamage_": 60,
+     "mindamage_": 40,
+     "vid_": "ikyeser",
+     "w_": 20
+    },
+    {
+     "createsound_": "pc.ironclad.ikyeserx",
+     "h_": 50,
+     "lifetime_": 700,
+     "maxdamage_": 100,
+     "mindamage_": 60,
+     "vid_": "ikyeserx",
+     "w_": 50
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.ironclad.launch",
+   "tier_": 1,
+   "type_": 44,
+   "usableby_": [
+    3
+   ]
+  },
+  "61": {
+   "build_": 0,
+   "lootvid_": "loot-valenki",
+   "name_": "Valenki",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 2
+    },
+    {
+     "stat_": 11,
+     "val_": 4
+    }
+   ],
+   "tier_": 1,
+   "type_": 61,
+   "usableby_": [
+    5
+   ]
+  },
+  "72": {
+   "build_": 1,
+   "itemclass_": 4,
+   "itemsubclass_": 1,
+   "lootvid_": "loot-gaesc",
+   "name_": "Gnawing Aesc",
+   "obj_": [
+    {
+     "dist_": 260,
+     "h_": 25,
+     "lifetime_": 2000,
+     "maxdamage_": 35,
+     "mindamage_": 25,
+     "speed_": 260,
+     "vid_": "gaesc",
+     "w_": 25
+    }
+   ],
+   "slot_": 512,
+   "sound_": "pc.duskwing.throw",
+   "tier_": 3,
+   "type_": 72,
+   "usableby_": [
+    2
+   ]
+  }
+ },
+ "source": "yosukira/starbreak-singleplayer r4 data/catalogue/item_descriptions.jsonl, data/mechanics/item-affix-guide.json (MIT)",
+ "upgrades": {
+  "aeonic_empyreals": {
+   "build_": 1,
+   "lootvid_": "loot-emboots2",
+   "name_": "Aeonic Empyreals",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 8,
+     "val_": 2
+    }
+   ],
+   "tier_": 5,
+   "type_": 266,
+   "usableby_": [
+    1,
+    2
+   ]
+  },
+  "aerolith_repeater": {
+   "aaid_": "krepeater",
+   "build_": 0,
+   "emitsound_": "pc.wildfire.krepeater",
+   "imagemap_": "repeater5",
+   "itemclass_": 3,
+   "jitter_": 12,
+   "lootvid_": "loot-repeater5",
+   "maxheat_": 5000,
+   "name_": "Aerolith Repeater",
+   "obj_": [
+    {
+     "angle_": 24,
+     "h_": 14,
+     "lifetime_": 256,
+     "maxdamage_": 16,
+     "mindamage_": 14,
+     "speed_": 300,
+     "vid_": "repeater5",
+     "w_": 14
+    }
+   ],
+   "slot_": 256,
+   "tier_": 5,
+   "type_": 207,
+   "unhitcancel_": true,
+   "usableby_": [
+    1
+   ]
+  },
+  "augmented_jerkin": {
+   "build_": 0,
+   "lootvid_": "loot-wfbody3",
+   "name_": "Augmented Jerkin",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 15
+    },
+    {
+     "stat_": 11,
+     "val_": -2
+    }
+   ],
+   "tier_": 3,
+   "type_": 247,
+   "usableby_": [
+    1
+   ]
+  },
+  "augmented_talons": {
+   "build_": 0,
+   "lootvid_": "loot-wfboot3",
+   "name_": "Augmented Talons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 9
+    }
+   ],
+   "tier_": 3,
+   "type_": 263,
+   "usableby_": [
+    1
+   ]
+  },
+  "berserker": {
+   "build_": 1,
+   "lootvid_": "loot-berserker",
+   "name_": "Berserker",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 18,
+     "val_": 40
+    },
+    {
+     "stat_": 10,
+     "val_": -20
+    }
+   ],
+   "tier_": 3,
+   "type_": 190,
+   "usableby_": [
+    1,
+    2,
+    3
+   ]
+  },
+  "bolt_thrower": {
+   "aaid_": "bthrower",
+   "build_": 1,
+   "emitsound_": "pc.wildfire.bthrower",
+   "imagemap_": "bthrower",
+   "itemclass_": 3,
+   "lootvid_": "loot-bthrower",
+   "name_": "Bolt Thrower",
+   "obj_": [
+    {
+     "behavior_": 3,
+     "h_": 18,
+     "lifetime_": 640,
+     "maxdamage_": 80,
+     "mindamage_": 60,
+     "speed_": 140,
+     "vid_": "bthrower",
+     "w_": 18
+    },
+    {
+     "h_": 64,
+     "lifetime_": 600,
+     "maxdamage_": 40,
+     "mindamage_": 20,
+     "vid_": "boltx",
+     "w_": 64
+    }
+   ],
+   "slot_": 256,
+   "tier_": 4,
+   "type_": 109,
+   "usableby_": [
+    1
+   ]
+  },
+  "cluster": {
+   "build_": 1,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-cluster",
+   "name_": "Cluster",
+   "numsubs_": 3,
+   "obj_": [
+    {
+     "h_": 20,
+     "lifetime_": 1000,
+     "speed_": 156,
+     "vid_": "cluster",
+     "w_": 20
+    },
+    {
+     "behavior_": 2,
+     "h_": 10,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "ifrag",
+     "w_": 10
+    },
+    {
+     "createsound_": "pc.wildfire.ifragx",
+     "h_": 50,
+     "lifetime_": 300,
+     "maxdamage_": 75,
+     "mindamage_": 50,
+     "vid_": "ifragx",
+     "w_": 50
+    }
+   ],
+   "slot_": 512,
+   "tier_": 2,
+   "type_": 39,
+   "usableby_": [
+    1
+   ]
+  },
+  "compound_repeater": {
+   "aaid_": "krepeater",
+   "build_": 0,
+   "emitsound_": "pc.wildfire.krepeater",
+   "imagemap_": "repeater2",
+   "itemclass_": 3,
+   "jitter_": 12,
+   "lootvid_": "loot-repeater2",
+   "maxheat_": 5000,
+   "name_": "Compound Repeater",
+   "obj_": [
+    {
+     "angle_": 24,
+     "h_": 14,
+     "lifetime_": 256,
+     "maxdamage_": 10,
+     "mindamage_": 8,
+     "speed_": 300,
+     "vid_": "repeater2",
+     "w_": 14
+    }
+   ],
+   "slot_": 256,
+   "tier_": 2,
+   "type_": 147,
+   "unhitcancel_": true,
+   "usableby_": [
+    1
+   ]
+  },
+  "contrived_frag": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-frag2",
+   "name_": "Contrived Frag",
+   "obj_": [
+    {
+     "h_": 10,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "frag2",
+     "w_": 10
+    },
+    {
+     "createsound_": "pc.wildfire.ifragx",
+     "h_": 60,
+     "lifetime_": 300,
+     "maxdamage_": 120,
+     "mindamage_": 80,
+     "vid_": "frag2x",
+     "w_": 60
+    }
+   ],
+   "slot_": 512,
+   "tier_": 2,
+   "type_": 151,
+   "usableby_": [
+    1
+   ]
+  },
+  "durable_hyrst": {
+   "build_": 0,
+   "lootvid_": "loot-wyhyrst",
+   "name_": "Durable Hyrst",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 4
+    },
+    {
+     "stat_": 11,
+     "val_": 4
+    }
+   ],
+   "tier_": 2,
+   "type_": 103,
+   "usableby_": [
+    2,
+    1
+   ]
+  },
+  "durable_jerkin": {
+   "build_": 0,
+   "lootvid_": "loot-brigandine",
+   "name_": "Durable Jerkin",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 10
+    },
+    {
+     "stat_": 11,
+     "val_": -2
+    }
+   ],
+   "tier_": 2,
+   "type_": 55,
+   "usableby_": [
+    1
+   ]
+  },
+  "durable_talons": {
+   "build_": 0,
+   "lootvid_": "loot-wfboot2",
+   "name_": "Durable Talons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 6
+    }
+   ],
+   "tier_": 2,
+   "type_": 262,
+   "usableby_": [
+    1
+   ]
+  },
+  "durable_trackers": {
+   "build_": 0,
+   "lootvid_": "loot-boots2",
+   "name_": "Durable Trackers",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 11,
+     "val_": 6
+    },
+    {
+     "stat_": 23,
+     "val_": 100
+    }
+   ],
+   "tier_": 2,
+   "type_": 258,
+   "usableby_": [
+    1,
+    2
+   ]
+  },
+  "empowered_blast": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.eblast",
+   "itemclass_": 16,
+   "lootvid_": "loot-eblast",
+   "name_": "Empowered Blast",
+   "numsubs_": 3,
+   "obj_": [
+    {
+     "h_": 50,
+     "lifetime_": 500,
+     "maxdamage_": 20,
+     "mindamage_": 10,
+     "vid_": "eblastx",
+     "w_": 50
+    }
+   ],
+   "slot_": 768,
+   "speed_": 175,
+   "tier_": 1,
+   "type_": 69,
+   "usableby_": [
+    1
+   ]
+  },
+  "frenzied_berserker": {
+   "build_": 1,
+   "lootvid_": "loot-berserker2",
+   "name_": "Frenzied Berserker",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 18,
+     "val_": 60
+    },
+    {
+     "stat_": 10,
+     "val_": -30
+    },
+    {
+     "stat_": 23,
+     "val_": 300
+    },
+    {
+     "stat_": 20,
+     "val_": 100
+    }
+   ],
+   "tier_": 5,
+   "type_": 256,
+   "usableby_": [
+    1,
+    2,
+    3
+   ]
+  },
+  "furious_blast": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.eblast",
+   "itemclass_": 16,
+   "lootvid_": "loot-blast5",
+   "name_": "Furious Blast",
+   "numsubs_": 3,
+   "obj_": [
+    {
+     "h_": 60,
+     "lifetime_": 500,
+     "maxdamage_": 40,
+     "mindamage_": 30,
+     "vid_": "blast5x",
+     "w_": 60
+    }
+   ],
+   "slot_": 768,
+   "speed_": 175,
+   "tier_": 5,
+   "type_": 213,
+   "usableby_": [
+    1
+   ]
+  },
+  "hydra": {
+   "build_": 1,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-scluster2",
+   "name_": "Hydra",
+   "numsubs_": 12,
+   "obj_": [
+    {
+     "h_": 20,
+     "lifetime_": 1000,
+     "speed_": 156,
+     "vid_": "scluster2",
+     "w_": 20
+    },
+    {
+     "behavior_": 2,
+     "h_": 6,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "swarm2",
+     "w_": 6
+    },
+    {
+     "createsound_": "pc.wildfire.swarmx",
+     "h_": 35,
+     "lifetime_": 300,
+     "maxdamage_": 28,
+     "mindamage_": 22,
+     "vid_": "swarm2x",
+     "w_": 35
+    }
+   ],
+   "slot_": 512,
+   "tier_": 5,
+   "type_": 212,
+   "usableby_": [
+    1
+   ]
+  },
+  "hyrst": {
+   "build_": 0,
+   "lootvid_": "loot-hyrst",
+   "name_": "Hyrst",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 2
+    },
+    {
+     "stat_": 11,
+     "val_": 3
+    }
+   ],
+   "tier_": 1,
+   "type_": 34,
+   "usableby_": [
+    1,
+    2
+   ]
+  },
+  "improved_frag": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-ifrag",
+   "name_": "Improved Frag",
+   "obj_": [
+    {
+     "h_": 10,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "ifrag",
+     "w_": 10
+    },
+    {
+     "createsound_": "pc.wildfire.ifragx",
+     "h_": 50,
+     "lifetime_": 300,
+     "maxdamage_": 100,
+     "mindamage_": 60,
+     "vid_": "ifragx",
+     "w_": 50
+    }
+   ],
+   "slot_": 512,
+   "tier_": 1,
+   "type_": 38,
+   "usableby_": [
+    1
+   ]
+  },
+  "jerkin": {
+   "build_": 0,
+   "lootvid_": "loot-scoutarmor",
+   "name_": "Jerkin",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 5
+    },
+    {
+     "stat_": 11,
+     "val_": -2
+    }
+   ],
+   "tier_": 1,
+   "type_": 14,
+   "usableby_": [
+    1
+   ]
+  },
+  "kantikoy_repeater": {
+   "aaid_": "krepeater",
+   "build_": 0,
+   "emitsound_": "pc.wildfire.krepeater",
+   "imagemap_": "krepeater",
+   "itemclass_": 3,
+   "jitter_": 12,
+   "lootvid_": "loot-krepeater",
+   "maxheat_": 5000,
+   "name_": "Kantikoy Repeater",
+   "obj_": [
+    {
+     "angle_": 24,
+     "h_": 14,
+     "lifetime_": 256,
+     "maxdamage_": 8,
+     "mindamage_": 6,
+     "speed_": 300,
+     "vid_": "krepeater",
+     "w_": 14
+    }
+   ],
+   "slot_": 256,
+   "tier_": 1,
+   "type_": 31,
+   "unhitcancel_": true,
+   "usableby_": [
+    1
+   ]
+  },
+  "redshift_repeater": {
+   "aaid_": "krepeater",
+   "build_": 0,
+   "emitsound_": "pc.wildfire.krepeater",
+   "imagemap_": "repeater3",
+   "itemclass_": 3,
+   "jitter_": 12,
+   "lootvid_": "loot-repeater3",
+   "maxheat_": 5000,
+   "name_": "Redshift Repeater",
+   "obj_": [
+    {
+     "angle_": 24,
+     "h_": 14,
+     "lifetime_": 256,
+     "maxdamage_": 12,
+     "mindamage_": 10,
+     "speed_": 300,
+     "vid_": "repeater3",
+     "w_": 14
+    }
+   ],
+   "slot_": 256,
+   "tier_": 3,
+   "type_": 148,
+   "unhitcancel_": true,
+   "usableby_": [
+    1
+   ]
+  },
+  "reforged_frag": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-frag4",
+   "name_": "Reforged Frag",
+   "obj_": [
+    {
+     "h_": 10,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "frag4",
+     "w_": 10
+    },
+    {
+     "createsound_": "pc.wildfire.ifragx",
+     "h_": 80,
+     "lifetime_": 300,
+     "maxdamage_": 160,
+     "mindamage_": 120,
+     "vid_": "frag4x",
+     "w_": 80
+    }
+   ],
+   "slot_": 512,
+   "tier_": 4,
+   "type_": 153,
+   "usableby_": [
+    1
+   ]
+  },
+  "reinforced_jerkin": {
+   "build_": 0,
+   "lootvid_": "loot-wfbody4",
+   "name_": "Reinforced Jerkin",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 20
+    },
+    {
+     "stat_": 11,
+     "val_": -2
+    }
+   ],
+   "tier_": 4,
+   "type_": 248,
+   "usableby_": [
+    1
+   ]
+  },
+  "reinforced_talons": {
+   "build_": 0,
+   "lootvid_": "loot-wfboot4",
+   "name_": "Reinforced Talons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 12
+    }
+   ],
+   "tier_": 4,
+   "type_": 264,
+   "usableby_": [
+    1
+   ]
+  },
+  "resilient_jerkin": {
+   "build_": 0,
+   "lootvid_": "loot-wfbody5",
+   "name_": "Resilient Jerkin",
+   "slot_": 1024,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 25
+    },
+    {
+     "stat_": 11,
+     "val_": -2
+    }
+   ],
+   "tier_": 5,
+   "type_": 249,
+   "usableby_": [
+    1
+   ]
+  },
+  "resilient_talons": {
+   "build_": 0,
+   "lootvid_": "loot-wfboot5",
+   "name_": "Resilient Talons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 15
+    }
+   ],
+   "tier_": 5,
+   "type_": 265,
+   "usableby_": [
+    1
+   ]
+  },
+  "scattered_blast": {
+   "build_": 1,
+   "emitsound_": "pc.wildfire.sblast",
+   "itemclass_": 16,
+   "lootvid_": "loot-sblast",
+   "name_": "Scattered Blast",
+   "numsubs_": 10,
+   "obj_": [
+    {
+     "angle_": 120,
+     "h_": 30,
+     "jitter_": 30,
+     "lifetime_": 800,
+     "maxdamage_": 15,
+     "mindamage_": 5,
+     "speed_": 30,
+     "vid_": "sblastx",
+     "w_": 30
+    }
+   ],
+   "slot_": 768,
+   "speed_": 180,
+   "tier_": 4,
+   "type_": 71,
+   "usableby_": [
+    1
+   ]
+  },
+  "swarm_cluster": {
+   "build_": 1,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-scluster",
+   "name_": "Swarm Cluster",
+   "numsubs_": 10,
+   "obj_": [
+    {
+     "h_": 20,
+     "lifetime_": 1000,
+     "speed_": 156,
+     "vid_": "scluster",
+     "w_": 20
+    },
+    {
+     "behavior_": 2,
+     "h_": 6,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "swarm",
+     "w_": 6
+    },
+    {
+     "createsound_": "pc.wildfire.swarmx",
+     "h_": 25,
+     "lifetime_": 300,
+     "maxdamage_": 24,
+     "mindamage_": 18,
+     "vid_": "swarmx",
+     "w_": 25
+    }
+   ],
+   "slot_": 512,
+   "tier_": 3,
+   "type_": 40,
+   "usableby_": [
+    1
+   ]
+  },
+  "synthetic_frag": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-frag3",
+   "name_": "Synthetic Frag",
+   "obj_": [
+    {
+     "h_": 10,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "frag3",
+     "w_": 10
+    },
+    {
+     "createsound_": "pc.wildfire.ifragx",
+     "h_": 70,
+     "lifetime_": 300,
+     "maxdamage_": 140,
+     "mindamage_": 100,
+     "vid_": "frag3x",
+     "w_": 70
+    }
+   ],
+   "slot_": 512,
+   "tier_": 3,
+   "type_": 152,
+   "usableby_": [
+    1
+   ]
+  },
+  "talons": {
+   "build_": 0,
+   "lootvid_": "loot-wfboot1",
+   "name_": "Talons",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 10,
+     "val_": 3
+    }
+   ],
+   "tier_": 1,
+   "type_": 261,
+   "usableby_": [
+    1
+   ]
+  },
+  "tektite_repeater": {
+   "aaid_": "krepeater",
+   "build_": 0,
+   "emitsound_": "pc.wildfire.krepeater",
+   "imagemap_": "repeater4",
+   "itemclass_": 3,
+   "jitter_": 12,
+   "lootvid_": "loot-repeater4",
+   "maxheat_": 5000,
+   "name_": "Tektite Repeater",
+   "obj_": [
+    {
+     "angle_": 24,
+     "h_": 14,
+     "lifetime_": 256,
+     "maxdamage_": 14,
+     "mindamage_": 12,
+     "speed_": 300,
+     "vid_": "repeater4",
+     "w_": 14
+    }
+   ],
+   "slot_": 256,
+   "tier_": 4,
+   "type_": 149,
+   "unhitcancel_": true,
+   "usableby_": [
+    1
+   ]
+  },
+  "trackers": {
+   "build_": 0,
+   "lootvid_": "loot-eqboots",
+   "name_": "Trackers",
+   "slot_": 1280,
+   "statboosts_": [
+    {
+     "stat_": 11,
+     "val_": 3
+    },
+    {
+     "stat_": 23,
+     "val_": 50
+    }
+   ],
+   "tier_": 1,
+   "type_": 15,
+   "usableby_": [
+    1,
+    2
+   ]
+  },
+  "unstable_frag": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.kick",
+   "itemclass_": 5,
+   "lootvid_": "loot-frag5",
+   "name_": "Unstable Frag",
+   "obj_": [
+    {
+     "h_": 10,
+     "lifetime_": 2000,
+     "speed_": 156,
+     "vid_": "frag5",
+     "w_": 10
+    },
+    {
+     "createsound_": "pc.wildfire.ifragx",
+     "h_": 90,
+     "lifetime_": 300,
+     "maxdamage_": 180,
+     "mindamage_": 140,
+     "vid_": "frag5x",
+     "w_": 90
+    }
+   ],
+   "slot_": 512,
+   "tier_": 5,
+   "type_": 210,
+   "usableby_": [
+    1
+   ]
+  },
+  "voracious_blast": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.eblast",
+   "itemclass_": 16,
+   "lootvid_": "loot-blast3",
+   "name_": "Voracious Blast",
+   "numsubs_": 3,
+   "obj_": [
+    {
+     "h_": 50,
+     "lifetime_": 500,
+     "maxdamage_": 30,
+     "mindamage_": 20,
+     "vid_": "blast3x",
+     "w_": 50
+    }
+   ],
+   "slot_": 768,
+   "speed_": 175,
+   "tier_": 3,
+   "type_": 155,
+   "usableby_": [
+    1
+   ]
+  },
+  "withering_blast": {
+   "build_": 0,
+   "emitsound_": "pc.wildfire.eblast",
+   "itemclass_": 16,
+   "lootvid_": "loot-blast2",
+   "name_": "Withering Blast",
+   "numsubs_": 3,
+   "obj_": [
+    {
+     "h_": 50,
+     "lifetime_": 500,
+     "maxdamage_": 25,
+     "mindamage_": 15,
+     "vid_": "blast2x",
+     "w_": 50
+    }
+   ],
+   "slot_": 768,
+   "speed_": 175,
+   "tier_": 2,
+   "type_": 154,
+   "usableby_": [
+    1
+   ]
+  }
+ }
+}

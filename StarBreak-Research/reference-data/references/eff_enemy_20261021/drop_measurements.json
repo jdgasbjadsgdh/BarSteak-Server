@@ -1,0 +1,944 @@
+{
+  "kills": 1164,
+  "matched_drops": 535,
+  "unmatched_drops": 27,
+  "classes": {
+    "bug": {
+      "kills": 185,
+      "supply_items": 31,
+      "chance": 0.1676,
+      "ci95": [
+        0.1206,
+        0.228
+      ]
+    },
+    "frog": {
+      "kills": 88,
+      "supply_items": 1,
+      "chance": 0.0114,
+      "ci95": [
+        0.002,
+        0.0616
+      ]
+    },
+    "hive": {
+      "kills": 10,
+      "supply_items": 10,
+      "chance": 1.0,
+      "ci95": [
+        0.7225,
+        1.0
+      ]
+    },
+    "large": {
+      "kills": 106,
+      "supply_items": 65,
+      "chance": 0.6132,
+      "ci95": [
+        0.5181,
+        0.7004
+      ]
+    },
+    "regular": {
+      "kills": 768,
+      "supply_items": 188,
+      "chance": 0.2448,
+      "ci95": [
+        0.2157,
+        0.2764
+      ]
+    }
+  },
+  "mix": {
+    "health": 0.2881,
+    "ammo": 0.3254,
+    "ec1": 0.2678,
+    "ec5": 0.0678,
+    "ec10": 0.0508,
+    "ec25": 0.0
+  },
+  "boss_bundles": {
+    "midboss": [
+      [
+        21
+      ],
+      [
+        49
+      ],
+      [
+        50
+      ],
+      [
+        21
+      ],
+      [
+        49
+      ],
+      [
+        18
+      ],
+      [
+        21
+      ],
+      [
+        18
+      ]
+    ],
+    "boss": [
+      [
+        18,
+        49,
+        50,
+        49,
+        49,
+        49
+      ],
+      [
+        96,
+        49,
+        49,
+        49,
+        49,
+        49
+      ],
+      [
+        21,
+        49,
+        50,
+        49,
+        50,
+        50
+      ],
+      [
+        21,
+        49,
+        49,
+        50,
+        96
+      ],
+      [
+        21,
+        49,
+        49,
+        49,
+        96,
+        49
+      ]
+    ]
+  },
+  "multi_item_drops": 41,
+  "rates": {
+    "health": {
+      "drops": 87,
+      "per_kill": 0.0747,
+      "ci95": [
+        0.061,
+        0.0913
+      ]
+    },
+    "ammo": {
+      "drops": 98,
+      "per_kill": 0.0842,
+      "ci95": [
+        0.0696,
+        0.1015
+      ]
+    },
+    "equipment": {
+      "drops": 338,
+      "per_kill": 0.2904,
+      "ci95": [
+        0.265,
+        0.3171
+      ]
+    },
+    "ec": {
+      "drops": 117,
+      "per_kill": 0.1005,
+      "ci95": [
+        0.0845,
+        0.1191
+      ],
+      "denominations": {
+        "1": 81,
+        "5": 20,
+        "10": 16,
+        "25": 0
+      }
+    },
+    "any": {
+      "drops": 535,
+      "per_kill": 0.4596,
+      "ci95": [
+        0.4312,
+        0.4883
+      ]
+    }
+  },
+  "rooms": [
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0001",
+      "zone": "forestHard",
+      "floor": 0,
+      "ammo": 4,
+      "equipment": 12,
+      "health": 1,
+      "items": 17,
+      "kills": 12,
+      "kills_with_drop": 12,
+      "multi_item_drops": 2,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0002",
+      "zone": "forestHard",
+      "floor": 1,
+      "ammo": 2,
+      "ec1": 3,
+      "ec10": 1,
+      "ec5": 4,
+      "equipment": 10,
+      "health": 2,
+      "items": 22,
+      "kills": 41,
+      "kills_with_drop": 22,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0003",
+      "zone": "forestHard",
+      "floor": 2,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0004",
+      "zone": "forestHard",
+      "floor": 3,
+      "ammo": 8,
+      "ec1": 8,
+      "ec5": 2,
+      "equipment": 19,
+      "health": 2,
+      "items": 39,
+      "kills": 66,
+      "kills_with_drop": 35,
+      "multi_item_drops": 2,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0005",
+      "zone": "forestHard",
+      "floor": 4,
+      "kills": 6,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0006",
+      "zone": "forestHard",
+      "floor": 5,
+      "ammo": 1,
+      "ec1": 3,
+      "equipment": 13,
+      "health": 3,
+      "items": 20,
+      "kills": 46,
+      "kills_with_drop": 17,
+      "multi_item_drops": 2,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0007",
+      "zone": "forestHard",
+      "floor": 6,
+      "ammo": 1,
+      "ec1": 2,
+      "equipment": 2,
+      "health": 2,
+      "items": 7,
+      "kills": 7,
+      "kills_with_drop": 7,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210128-840894000-51017",
+      "room": "room-0008",
+      "zone": "",
+      "floor": 0,
+      "health": 1,
+      "items": 1,
+      "kills": 6,
+      "kills_with_drop": 1,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0001",
+      "zone": "forestHard",
+      "floor": 0,
+      "ammo": 1,
+      "ec1": 1,
+      "ec5": 2,
+      "equipment": 2,
+      "health": 3,
+      "items": 9,
+      "kills": 19,
+      "kills_with_drop": 9,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0002",
+      "zone": "forestHard",
+      "floor": 1,
+      "equipment": 4,
+      "health": 2,
+      "items": 6,
+      "kills": 11,
+      "kills_with_drop": 6,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0003",
+      "zone": "forestHard",
+      "floor": 2,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0004",
+      "zone": "forestHard",
+      "floor": 3,
+      "ec1": 3,
+      "equipment": 11,
+      "health": 1,
+      "items": 15,
+      "kills": 23,
+      "kills_with_drop": 15,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0005",
+      "zone": "forestHard",
+      "floor": 4,
+      "ec1": 1,
+      "equipment": 7,
+      "items": 8,
+      "kills": 3,
+      "kills_with_drop": 1,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0006",
+      "zone": "forestHard",
+      "floor": 5,
+      "ammo": 2,
+      "ec10": 1,
+      "equipment": 5,
+      "health": 2,
+      "items": 10,
+      "kills": 30,
+      "kills_with_drop": 10,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0007",
+      "zone": "forestHard",
+      "floor": 6,
+      "ec5": 1,
+      "equipment": 6,
+      "health": 1,
+      "items": 8,
+      "kills": 5,
+      "kills_with_drop": 5,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-210728-516658000-51017",
+      "room": "room-0008",
+      "zone": "",
+      "floor": 0,
+      "kills": 6,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0001",
+      "zone": "forestHard",
+      "floor": 0,
+      "ammo": 2,
+      "ec1": 1,
+      "ec5": 1,
+      "equipment": 10,
+      "items": 14,
+      "kills": 24,
+      "kills_with_drop": 12,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0002",
+      "zone": "forestHard",
+      "floor": 1,
+      "ammo": 2,
+      "ec1": 3,
+      "equipment": 11,
+      "health": 7,
+      "items": 23,
+      "kills": 38,
+      "kills_with_drop": 23,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0003",
+      "zone": "forestHard",
+      "floor": 2,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0004",
+      "zone": "forestHard",
+      "floor": 3,
+      "ammo": 1,
+      "ec5": 1,
+      "equipment": 6,
+      "health": 1,
+      "items": 9,
+      "kills": 12,
+      "kills_with_drop": 6,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0005",
+      "zone": "forestHard",
+      "floor": 4,
+      "ec10": 1,
+      "equipment": 6,
+      "items": 7,
+      "kills": 16,
+      "kills_with_drop": 1,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0006",
+      "zone": "forestHard",
+      "floor": 5,
+      "ammo": 1,
+      "equipment": 4,
+      "health": 1,
+      "items": 6,
+      "kills": 10,
+      "kills_with_drop": 6,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0007",
+      "zone": "forestHard",
+      "floor": 6,
+      "ammo": 3,
+      "ec1": 1,
+      "ec10": 1,
+      "equipment": 5,
+      "items": 10,
+      "kills": 10,
+      "kills_with_drop": 10,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261020-212616-599898000-52924",
+      "room": "room-0008",
+      "zone": "",
+      "floor": 0,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-135053-548890000-2272",
+      "room": "room-0001",
+      "zone": "forestHard",
+      "floor": 0,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0001",
+      "zone": "forestHard",
+      "floor": 0,
+      "ammo": 7,
+      "ec1": 2,
+      "ec5": 1,
+      "equipment": 11,
+      "health": 2,
+      "items": 23,
+      "kills": 45,
+      "kills_with_drop": 23,
+      "unmatched_drops": 3
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0002",
+      "zone": "forestHard",
+      "floor": 1,
+      "ammo": 3,
+      "ec1": 3,
+      "equipment": 18,
+      "health": 5,
+      "items": 29,
+      "kills": 61,
+      "kills_with_drop": 25,
+      "multi_item_drops": 2,
+      "unmatched_drops": 2
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0003",
+      "zone": "forestHard",
+      "floor": 2,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0004",
+      "zone": "forestHard",
+      "floor": 3,
+      "ammo": 2,
+      "ec1": 1,
+      "equipment": 14,
+      "health": 4,
+      "items": 21,
+      "kills": 24,
+      "kills_with_drop": 13,
+      "multi_item_drops": 3,
+      "unmatched_drops": 2
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0005",
+      "zone": "forestHard",
+      "floor": 4,
+      "ammo": 1,
+      "equipment": 5,
+      "items": 6,
+      "kills": 16,
+      "kills_with_drop": 1,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0006",
+      "zone": "forestHard",
+      "floor": 5,
+      "ammo": 5,
+      "ec1": 5,
+      "ec10": 1,
+      "equipment": 17,
+      "health": 4,
+      "items": 32,
+      "kills": 70,
+      "kills_with_drop": 26,
+      "multi_item_drops": 5,
+      "unmatched_drops": 2
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0007",
+      "zone": "forestHard",
+      "floor": 6,
+      "ammo": 4,
+      "ec1": 4,
+      "ec10": 2,
+      "ec5": 2,
+      "equipment": 9,
+      "health": 4,
+      "items": 25,
+      "kills": 22,
+      "kills_with_drop": 21,
+      "multi_item_drops": 1,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-160346-111403000-12739",
+      "room": "room-0008",
+      "zone": "",
+      "floor": 0,
+      "ammo": 6,
+      "ec1": 4,
+      "ec5": 2,
+      "health": 1,
+      "items": 13,
+      "kills": 65,
+      "kills_with_drop": 13,
+      "unmatched_drops": 2
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0001",
+      "zone": "forestHard",
+      "floor": 0,
+      "ammo": 7,
+      "ec1": 7,
+      "ec10": 1,
+      "ec5": 1,
+      "equipment": 19,
+      "health": 6,
+      "items": 41,
+      "kills": 67,
+      "kills_with_drop": 36,
+      "multi_item_drops": 2,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0002",
+      "zone": "forestHard",
+      "floor": 1,
+      "ammo": 6,
+      "ec1": 8,
+      "ec10": 2,
+      "ec5": 1,
+      "equipment": 22,
+      "health": 4,
+      "items": 43,
+      "kills": 55,
+      "kills_with_drop": 33,
+      "multi_item_drops": 3,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0003",
+      "zone": "forestHard",
+      "floor": 2,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0004",
+      "zone": "forestHard",
+      "floor": 3,
+      "ammo": 1,
+      "equipment": 7,
+      "health": 1,
+      "items": 9,
+      "kills": 25,
+      "kills_with_drop": 4,
+      "multi_item_drops": 2,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0005",
+      "zone": "forestHard",
+      "floor": 4,
+      "ammo": 1,
+      "equipment": 6,
+      "items": 7,
+      "kills": 8,
+      "kills_with_drop": 1,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0006",
+      "zone": "forestHard",
+      "floor": 5,
+      "ammo": 4,
+      "ec1": 1,
+      "equipment": 6,
+      "health": 1,
+      "items": 12,
+      "kills": 20,
+      "kills_with_drop": 12,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0007",
+      "zone": "forestHard",
+      "floor": 6,
+      "ammo": 3,
+      "equipment": 14,
+      "health": 3,
+      "items": 20,
+      "kills": 23,
+      "kills_with_drop": 17,
+      "multi_item_drops": 1,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-161014-666458000-12739",
+      "room": "room-0008",
+      "zone": "",
+      "floor": 0,
+      "ammo": 3,
+      "ec1": 2,
+      "health": 2,
+      "items": 7,
+      "kills": 23,
+      "kills_with_drop": 7,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0001",
+      "zone": "forestHard",
+      "floor": 0,
+      "ammo": 4,
+      "ec1": 3,
+      "ec10": 1,
+      "equipment": 10,
+      "health": 2,
+      "items": 20,
+      "kills": 38,
+      "kills_with_drop": 20,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0002",
+      "zone": "forestHard",
+      "floor": 1,
+      "ammo": 5,
+      "ec1": 4,
+      "ec10": 2,
+      "ec5": 1,
+      "equipment": 17,
+      "health": 4,
+      "items": 33,
+      "kills": 55,
+      "kills_with_drop": 30,
+      "multi_item_drops": 1,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0003",
+      "zone": "forestHard",
+      "floor": 2,
+      "kills": 0,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0004",
+      "zone": "forestHard",
+      "floor": 3,
+      "ammo": 2,
+      "ec1": 3,
+      "ec10": 1,
+      "equipment": 2,
+      "health": 2,
+      "items": 10,
+      "kills": 12,
+      "kills_with_drop": 8,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0005",
+      "zone": "forestHard",
+      "floor": 4,
+      "equipment": 5,
+      "health": 1,
+      "items": 6,
+      "kills": 12,
+      "kills_with_drop": 1,
+      "multi_item_drops": 1,
+      "unmatched_drops": 0
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0006",
+      "zone": "forestHard",
+      "floor": 5,
+      "ammo": 3,
+      "ec1": 3,
+      "ec5": 1,
+      "equipment": 16,
+      "health": 3,
+      "items": 26,
+      "kills": 63,
+      "kills_with_drop": 20,
+      "multi_item_drops": 6,
+      "unmatched_drops": 1
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0007",
+      "zone": "forestHard",
+      "floor": 6,
+      "ammo": 2,
+      "ec1": 1,
+      "ec10": 2,
+      "equipment": 7,
+      "health": 5,
+      "items": 17,
+      "kills": 20,
+      "kills_with_drop": 17,
+      "unmatched_drops": 3
+    },
+    {
+      "session": "20261021-161627-520550000-12739",
+      "room": "room-0008",
+      "zone": "",
+      "floor": 0,
+      "ammo": 1,
+      "ec1": 4,
+      "health": 4,
+      "items": 9,
+      "kills": 49,
+      "kills_with_drop": 9,
+      "unmatched_drops": 2
+    }
+  ],
+  "by_enemy": {
+    "forest.bombcrawler": {
+      "kills": 43,
+      "equipment": 15,
+      "ec10": 2,
+      "ammo": 6,
+      "health": 2,
+      "ec5": 1,
+      "ec1": 3
+    },
+    "forest.bombdropper": {
+      "kills": 68,
+      "equipment": 22,
+      "ec5": 2,
+      "health": 4,
+      "ec1": 3,
+      "ammo": 2
+    },
+    "forest.egoblinmaster": {
+      "kills": 5,
+      "equipment": 29,
+      "ec1": 1,
+      "ec10": 1,
+      "ammo": 2,
+      "health": 1
+    },
+    "forest.goblinfirethrower": {
+      "kills": 192,
+      "equipment": 71,
+      "ammo": 19,
+      "ec5": 2,
+      "health": 17,
+      "ec1": 12,
+      "ec10": 3
+    },
+    "forest.gobling": {
+      "kills": 185,
+      "health": 9,
+      "ammo": 10,
+      "ec1": 10,
+      "ec5": 2,
+      "equipment": 3
+    },
+    "forest.goblinhive": {
+      "kills": 10,
+      "equipment": 10,
+      "ec1": 4,
+      "health": 3,
+      "ammo": 3
+    },
+    "forest.goblinhopling": {
+      "kills": 123,
+      "equipment": 25,
+      "health": 10,
+      "ec1": 9,
+      "ec5": 3,
+      "ammo": 10
+    },
+    "forest.goblinmaster": {
+      "kills": 2,
+      "equipment": 2,
+      "ec1": 1,
+      "health": 1
+    },
+    "forest.goblinsworder": {
+      "kills": 90,
+      "ec5": 3,
+      "ammo": 8,
+      "equipment": 24,
+      "health": 7,
+      "ec1": 5,
+      "ec10": 1
+    },
+    "forest.goblinthrower": {
+      "kills": 135,
+      "ammo": 10,
+      "equipment": 31,
+      "ec1": 10,
+      "ec5": 2,
+      "health": 7
+    },
+    "forest.gsshield": {
+      "kills": 46,
+      "equipment": 14,
+      "health": 4,
+      "ammo": 2,
+      "ec1": 3,
+      "ec10": 1
+    },
+    "forest.jumper": {
+      "kills": 71,
+      "ammo": 6,
+      "equipment": 31,
+      "ec1": 4,
+      "health": 3,
+      "ec10": 1,
+      "ec5": 1
+    },
+    "forest.largeplant": {
+      "kills": 42,
+      "ammo": 9,
+      "health": 7,
+      "equipment": 32,
+      "ec1": 8,
+      "ec5": 1,
+      "ec10": 2
+    },
+    "forest.trooper": {
+      "kills": 64,
+      "equipment": 29,
+      "health": 12,
+      "ec1": 8,
+      "ammo": 10,
+      "ec5": 3,
+      "ec10": 5
+    },
+    "forest.yjball": {
+      "kills": 88,
+      "ammo": 1
+    }
+  }
+}
