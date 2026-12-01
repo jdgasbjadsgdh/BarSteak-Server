@@ -63,6 +63,17 @@ public:
 	godot::PackedByteArray encode(const std::string &type_name, const Variant &values, std::string *error) const;
 	Dictionary decode(const std::string &type_name, const godot::PackedByteArray &data, bool raw_strings,
 			std::string *error) const;
+	// A repeated message field's elements by their bytes (heavy-rooms,
+	// 2026-11-30): decode_rows looks each element of the fields named
+	// `field` up in `previous` (the same bytes decode to the same value, so
+	// a row a client sends again unchanged is not decoded again) and keeps
+	// every one in `next`. The result equals decode's; a reused row is the
+	// same Dictionary as before, so it must not be changed in place.
+	struct RowCache {
+		std::unordered_map<std::string, Variant> rows;
+	};
+	Dictionary decode_rows(const std::string &type_name, const godot::PackedByteArray &data, bool raw_strings, std::string *error,
+			const RowCache *previous, RowCache *next, const godot::String &field) const;
 
 private:
 	std::unordered_map<std::string, Type> type_map;

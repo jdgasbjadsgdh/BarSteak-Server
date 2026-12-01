@@ -11,11 +11,15 @@
 
 #include <godot_cpp/core/class_db.hpp>
 
+#include <algorithm>
+#include <string>
+#include <vector>
+
 using namespace godot;
 
 namespace {
 
-constexpr int64_t CHAT_FACTION = 9;
+constexpr int64_t CHAT_PLAYER = 0, CHAT_FACTION = 9;
 constexpr int64_t MAX_CHAT = 300;
 
 String num(int64_t n) { return String::num_int64(n); }
@@ -132,10 +136,117 @@ struct Hub {
 			else if (what == String("save")) actions.append(Array::make(String("save_friends")));
 		}
 	}
+	// /ignore: does `who` ignore `speaker`
+	bool ignores(const Variant &who, const Variant &speaker) {
+		return FriendBook::ignoring(book(social, "friends"), name(who), name(speaker));
+	}
+	// a tell or a faction line: an ignoring player hears nothing from the
+	// speaker (INFERRED: the speaker is not told); `dropped` gets their ids
+	Array heard(const Array &sent, Array *dropped = nullptr) {
+		Array out;
+		for (int64_t i = 0; i < sent.size(); ++i) {
+			if (is_list(sent[i])) {
+				const Array e = sent[i];
+				if (e.size() >= 2 && String(e[0]) == String("entry") && int64_t(e[1]) != id && ignores(e[1], id)) {
+					if (dropped) dropped->append(e[1]);
+					continue;
+				}
+			}
+			out.append(sent[i]);
+		}
+		return out;
+	}
+	// a tell: an ignoring target's /reply keeps the target it had
+	void told(const Array &sent, const Dictionary &replies_before) {
+		Array dropped;
+		const Array kept = heard(sent, &dropped);
+		Dictionary replies = reply_to();
+		for (int64_t i = 0; i < dropped.size(); ++i) {
+			if (replies_before.has(dropped[i])) replies[dropped[i]] = replies_before[dropped[i]];
+			else replies.erase(dropped[i]);
+		}
+		effects(kept);
+	}
+	void tell_command(const String &rest) {
+		const Dictionary before = reply_to().duplicate();
+		told(SocialChat::tell_command(id, name(id), rest, online_list(), reply_to()), before);
+	}
 	void tell(const String &target, const String &message) {
-		effects(SocialChat::tell(id, name(id), target, message, online_list(), reply_to()));
+		const Dictionary before = reply_to().duplicate();
+		told(SocialChat::tell(id, name(id), target, message, online_list(), reply_to()), before);
+	}
+	// located, without the invisible admins (but the speaker)
+	Array visible_located() const {
+		const Dictionary hidden = dict(ctx, "hidden");
+		Array out;
+		const Array all = located_list();
+		for (int64_t i = 0; i < all.size(); ++i) {
+			const Array row = all[i];
+			if (int64_t(row[0]) == id || !hidden.has(row[0])) out.append(row);
+		}
+		return out;
 	}
 };
+
+// /help: the original game's list (MEASURED 2026-11-30: the user's
+// screenshot of the official client after /help). One chat entry: its 20
+// rows are evenly spaced, with no entry gap between them, and the live chat
+// shows them with 3 earlier entries though it shows 10 entries at most
+// (ChatWindow::redraw), so the server sent one message with its lines
+// separated by newlines. Its body is white, as a player's line (types 0 and
+// 2 are white in the client's colour table; 0 is INFERRED), with no name.
+void retail_help(Hub &h) {
+	const Array rows = list(h.tables, "retail_help");
+	PackedStringArray lines;
+	for (int64_t i = 0; i < rows.size(); ++i) lines.append(String(rows[i]));
+	Dictionary line;
+	line["message"] = String("\n").join(lines);
+	line["chattype"] = CHAT_PLAYER;
+	h.actions.append(Array::make(String("entry"), h.id, line));
+}
+
+// /who ("List players on this map", the original /help), as retail answers it
+// (MEASURED 2026-11-30, the user's screenshot of the official client):
+// "32 other players on this map: 20xs, ArthurLu, ..., thenoobs21 and 5 New
+// Sparks". One white line, no name; the count leaves the asker out; the
+// names in byte order (digits, then capitals, then lower case); the players
+// with no name of their own counted at the end as New Sparks. "This map" is
+// the asker's room, the room chat's listeners; invisible admins are left out.
+// Nobody else: "No other players on this map" (MEASURED 2026-11-30, a second
+// screenshot: no count, no full stop). INFERRED: "1 other player" / "1 New
+// Spark" in the singular; with no Sparks the last name joined by " and "
+// too; no cap.
+void who(Hub &h) {
+	const Dictionary locations = dict(h.ctx, "locations");
+	const Dictionary hidden = dict(h.ctx, "hidden");
+	const String here = text_of(locations.get(h.id, String()));
+	const Array ids = h.located_ids();
+	std::vector<std::string> names;
+	int64_t sparks = 0;
+	for (int64_t i = 0; i < ids.size(); ++i) {
+		if (int64_t(ids[i]) == h.id || text_of(locations[ids[i]]) != here || hidden.has(ids[i])) continue;
+		const String name = h.name(ids[i]).strip_edges();
+		if (FriendBook::default_player_name(name)) ++sparks;
+		else names.push_back(name.bs_utf8());
+	}
+	std::sort(names.begin(), names.end()); // UTF-8 bytes: code point order
+	PackedStringArray parts;
+	for (const std::string &name : names) parts.append(String::bs_from_utf8(name));
+	if (sparks > 0) parts.append(num(sparks) + (sparks == 1 ? String(" New Spark") : String(" New Sparks")));
+	const int64_t others = int64_t(names.size()) + sparks;
+	String text = num(others) + (others == 1 ? String(" other player on this map") : String(" other players on this map"));
+	if (parts.is_empty()) text = "No other players on this map";
+	else if (parts.size() == 1) text += String(": ") + parts[0];
+	else {
+		PackedStringArray first;
+		for (int64_t i = 0; i + 1 < parts.size(); ++i) first.append(parts[i]);
+		text += String(": ") + String(", ").join(first) + String(" and ") + parts[parts.size() - 1];
+	}
+	Dictionary line;
+	line["message"] = text;
+	line["chattype"] = CHAT_PLAYER;
+	h.actions.append(Array::make(String("entry"), h.id, line));
+}
 
 String unknown(const String &command) { return String("Unknown command '/") + command + String("'. Type /help."); }
 
@@ -187,25 +298,19 @@ bool handle_text(Hub &h, const String &text) {
 	const int64_t id = h.id;
 	const String me = h.name(id);
 	if (command == String("score")) h.actions.append(Array::make(String("show_score"), id));
-	else if (command == String("help") || command == String("?")) {
-		// a shared server: the singleplayer /bot lines go (the owner's own are not here)
-		PackedStringArray lines;
-		const Array player_help = list(h.tables, "player_help");
-		for (int64_t i = 0; i < player_help.size(); ++i)
-			if (!String(player_help[i]).begins_with("/bot")) lines.append(String(player_help[i]));
-		const Array social_help = list(h.tables, "social_help");
-		for (int64_t i = 0; i < social_help.size(); ++i) lines.append(String(social_help[i]));
-		h.info(id, lines);
-	} else if (command == String("announce") || command == String("broadcast")) h.chat(id, unknown("announce"), true);
+	else if (command == String("help") || command == String("?")) retail_help(h);
+	else if (command == String("who")) who(h);
+	else if (command == String("announce") || command == String("broadcast")) h.chat(id, unknown("announce"), true);
 	else if (command == String("semiadmin")) h.chat(id, unknown("semiadmin"), true);
 	else if (command == String("owner")) h.actions.append(Array::make(String("owner"), id, rest));
-	else if (command == String("t") || command == String("tell")) h.effects(SocialChat::tell_command(id, me, rest, h.online_list(), h.reply_to()));
+	else if (command == String("t") || command == String("tell")) h.tell_command(rest);
 	else if (command == String("r") || command == String("reply")) {
-		if (!h.reply_to().has(id)) h.chat(id, "Nobody to reply to yet. Use /t <name> <message>.", true);
+		if (!h.reply_to().has(id)) h.chat(id, "Nobody to reply to yet. Use /tell <name> <message>.", true);
 		else h.tell(String(h.reply_to()[id]), rest);
-	} else if (command == String("f")) h.effects(SocialChat::faction_chat(id, me, rest, h.factions(), h.located_list()));
-	else if (command == String("faction"))
-		h.effects(SocialChat::faction_summary(id, me, h.factions(), h.invites(), h.located_list(), list(h.tables, "faction_help")));
+	} else if (command == String("f")) h.effects(h.heard(SocialChat::faction_chat(id, me, rest, h.factions(), h.located_list())));
+	else if (command == String("faction")) h.effects(SocialChat::online_faction(id, me, h.factions(), h.invites(), h.visible_located()));
+	else if (command == String("fjoin")) h.effects(FactionBook::join(h.factions(), h.invites(), id, me, rest));
+	else if (command == String("flogin")) h.effects(FactionBook::set_login(h.factions(), id, me, rest));
 	else if (command == String("froster")) h.info(id, SocialChat::roster_lines(h.faction_of(me), h.factions(), h.online_list()));
 	else if (command == String("finvite")) h.effects(FactionBook::invite(h.factions(), h.invites(), id, me, rest, h.online_list()));
 	else if (command == String("faccept")) h.effects(FactionBook::accept(h.factions(), h.invites(), id, me));
@@ -217,7 +322,8 @@ bool handle_text(Hub &h, const String &text) {
 	else if (command == String("fpromote")) h.effects(FactionBook::set_rank(h.factions(), id, me, rest, FactionBook::RANK_OFFICER));
 	else if (command == String("fdemote")) h.effects(FactionBook::set_rank(h.factions(), id, me, rest, FactionBook::RANK_MEMBER));
 	else if (command == String("fowner")) h.effects(FactionBook::set_owner(h.factions(), id, me, rest));
-	else if (command == String("friend") || command == String("friends") || command == String("unfriend")) {
+	else if (command == String("friend") || command == String("friends") || command == String("unfriend") || command == String("ignore") ||
+			command == String("unignore")) {
 		const Array done = FriendBook::command(book(h.social, "friends"), dict(h.ctx, "names"), h.online_ids(), dict(h.social, "profiles"), id, command, rest);
 		if (done.size() >= 2) h.friend_messages(done[1]);
 	} else if (command == String("link")) h.actions.append(Array::make(String("link"), id, rest));
@@ -423,7 +529,8 @@ Variant SocialPlay::text(Dictionary social, const Dictionary &tables, const Dict
 	const Variant listeners = TextRoute::chat_targets(dict(ctx, "locations"), ctx["id"]);
 	if (!is_list(listeners)) return Variant();
 	const Array to = listeners;
-	for (int64_t i = 0; i < to.size(); ++i) h.actions.append(Array::make(String("player_chat"), to[i], h.id, text.left(MAX_CHAT)));
+	for (int64_t i = 0; i < to.size(); ++i)
+		if (!h.ignores(to[i], h.id)) h.actions.append(Array::make(String("player_chat"), to[i], h.id, text.left(MAX_CHAT)));
 	return h.actions;
 }
 
@@ -462,8 +569,21 @@ Variant SocialPlay::tick(Dictionary social, const Dictionary &tables, const Dict
 		if (!is_list(steps[i])) continue;
 		const Array step = steps[i];
 		const String what = step[0];
-		if (what == String("friends_online"))
+		if (what == String("friends_online")) {
 			h.friend_messages(FriendBook::online(book(social, "friends"), dict(ctx, "names"), h.online_ids(), int64_t(step[1]), text_of(step[2])));
+			// a login (not a rename): the faction's /flogin message, in
+			// faction chat (USER-STATED: "shows up in blue whenever u log
+			// in"; the faction colour #00ffec is INFERRED as that blue)
+			if (FriendBook::default_player_name(text_of(step[2]))) {
+				const String login = FactionBook::login_message(h.factions(), h.name(step[1]));
+				if (!login.is_empty()) {
+					Dictionary line;
+					line["message"] = login;
+					line["chattype"] = CHAT_FACTION;
+					h.actions.append(Array::make(String("entry"), step[1], line));
+				}
+			}
+		}
 		else if (what == String("chatname")) h.actions.append(Array::make(String("control"), step[1], String("chatname"), step[2]));
 		else if (what == String("save_factions")) h.actions.append(Array::make(String("save_factions")));
 		else if (what == String("faction_check")) {
@@ -515,6 +635,8 @@ Dictionary SocialPlay::load_factions(const Variant &parsed) {
 		Dictionary row;
 		row["name"] = name;
 		row["members"] = members;
+		const Variant login = faction.get("login", String());
+		if (login.get_type() == Variant::STRING && !String(login).strip_edges().is_empty()) row["login"] = String(login);
 		factions[name.to_lower()] = row;
 	}
 	return factions;

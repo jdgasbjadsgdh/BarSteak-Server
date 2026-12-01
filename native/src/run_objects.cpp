@@ -95,6 +95,9 @@ void object_set_props(const Dictionary &store, int64_t id, const Dictionary &val
 	if (!objects.has(id)) return;
 	Dictionary props = objects[id];
 	Dictionary meta = meta_of(store, id);
+	// its props' revision: a publication may reuse a row built at the same
+	// one (run_room.cpp object_rows: the Temple mid's steered zombies)
+	meta["rev"] = int_of(meta.get("rev", int64_t(0))) + 1;
 	if (values.has("hitpoints")) meta["most_hitpoints"] = std::max<int64_t>(int_of(meta.get("most_hitpoints", int64_t(0))), int_of(values["hitpoints"]));
 	bool new_clip = false, vid_changed = false;
 	const Array keys = values.keys();
@@ -704,6 +707,7 @@ Dictionary RunObjects::apply_events(Dictionary store, const Variant &raw, const 
 				Array fell;
 				fell.append(*id);
 				fell.append(objects.has(*id) ? Variant(Dictionary(objects[*id]).duplicate(true)) : Variant());
+				fell.append(*reason); // [id, props, reason]
 				destroyed.append(fell);
 				destroy(store, *id, *reason);
 			}

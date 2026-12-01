@@ -110,6 +110,9 @@ public:
 
 	const godot::Dictionary &store() const { return objects_store; }
 	godot::Dictionary record() { return retail_record; }
+	// the rows only the CreateWorld carries (Hub::send_run_world leaves them
+	// out of the client's view, so the publications' diffs never see them)
+	const godot::Dictionary &fixed() const { return fixed_ids; }
 	int64_t clock() const { return int64_t(clock_ms); }
 	const godot::Dictionary &recipe() const { return room_recipe; }
 	godot::String map_id() const { return map; }
@@ -162,6 +165,21 @@ private:
 	std::map<int64_t, godot::String> hurtbox_vid; // small -> vid (HURTBOX_VID meta)
 	std::map<int64_t, double> kill_latency_of; // player objid -> seconds (set_kill_latency)
 	godot::Dictionary views; // oid -> the receiver's view (record.receivers)
+	// The arena's unchanging rows, one copy each, the same Dictionary every
+	// publication (the scene's 6000000s, the bodies' 5000000s, the spawn):
+	// the diff passes a row it published before by identity. Rebuilt every
+	// publication they were ~1,300 deep copies and deep compares a step.
+	godot::Dictionary kept_rows; // oid -> its copy
+	// the scene's rows (6000000s: the arena's 1,247 art tiles) go out in the
+	// CreateWorld only; no publication carries them, so no diff walks them
+	godot::Dictionary fixed_ids; // oid -> true
+	godot::Dictionary spawn_source, spawn_copy;
+	godot::Dictionary kept_row(int64_t oid, const godot::Dictionary &source);
+	// a retired walk id's books (its hurtbox's revisions and VID, its art's
+	// flash and turn, its slow death, its credit): ids never come back
+	void retire(const std::string &key, int64_t id);
+	uint64_t walks = 0;
+	void forget_gone_clocks();
 	godot::Dictionary interact_keys; // oid -> node key
 
 	int64_t of(const std::string &key);
@@ -169,7 +187,7 @@ private:
 	Clock &part_clock(const std::string &key, const maegy::Sprite &s);
 	void tick_clocks(double delta);
 	void sync_clocks();
-	godot::Dictionary objects_rows(int64_t now_ms);
+	godot::Dictionary objects_rows(int64_t now_ms, bool with_fixed);
 	void walk(godot::Dictionary &out);
 	void sprite_row(godot::Dictionary &out, const std::string &key, const godot::String &anim, const Clock *clock, const egymob::Art *art,
 			const godot::Vector2 &at, int64_t z, double rotation, double facing, bool attack, int64_t receiver_small, double level,

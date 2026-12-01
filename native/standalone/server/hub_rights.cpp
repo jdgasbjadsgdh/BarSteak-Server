@@ -447,7 +447,7 @@ Array HubRights::semiadmin_command(const RightsClient &c, const String &rest, co
 	out.append(log_line("RETAIL_SEMI_ADMIN " + String(remove ? "removed" : "given") + " " + printed(keys) + " by " + String::num_int64(c.id)));
 	out.append(chat(c.id, who + " " + (remove ? "is no longer a" : "is now a") + " semi-admin" + (them ? "" : " (not online: by that save name)") + ".", false));
 	if (them && target != c.id)
-		out.append(chat(target, remove ? "Your semi-admin commands were taken away." : "You are now a semi-admin. Type /help for your commands.", false));
+		out.append(chat(target, remove ? "Your semi-admin commands were taken away." : "You are now a semi-admin. Type /adminhelp for your commands.", false));
 	return out;
 }
 

@@ -538,6 +538,16 @@ Variant text_value(const uint8_t *data, size_t size, bool raw) {
 
 } // namespace
 
+// decode_rows' element cache for this thread's decode (none: decode)
+namespace {
+struct RowLookup {
+	const Layouts::RowCache *previous = nullptr;
+	Layouts::RowCache *next = nullptr;
+	const String *field = nullptr;
+};
+thread_local RowLookup row_lookup;
+} // namespace
+
 Dictionary Layouts::decode_bytes(const std::string &type_name, const uint8_t *data, size_t size, bool raw_strings,
 		std::string *error) const {
 	Dictionary result;
@@ -630,6 +640,18 @@ Dictionary Layouts::decode_bytes(const std::string &type_name, const uint8_t *da
 			offset += length;
 			if (kind == STRING_POINTER || kind == REPEATED_STRING) {
 				value = text_value(raw, length, raw_strings);
+			} else if (kind == REPEATED_MESSAGE && row_lookup.next != nullptr && spec.name == *row_lookup.field) {
+				std::string bytes(reinterpret_cast<const char *>(raw), length);
+				bool known = false;
+				if (row_lookup.previous != nullptr) {
+					const auto found_row = row_lookup.previous->rows.find(bytes);
+					if (found_row != row_lookup.previous->rows.end()) {
+						value = found_row->second;
+						known = true;
+					}
+				}
+				if (!known) value = decode_bytes(spec.item, raw, length, raw_strings, error);
+				row_lookup.next->rows.emplace(std::move(bytes), value);
 			} else if (kind == MESSAGE_POINTER || kind == REPEATED_MESSAGE) {
 				value = decode_bytes(spec.item, raw, length, raw_strings, error);
 			} else if (kind == REPEATED_SCALAR) {
@@ -706,6 +728,15 @@ Dictionary Layouts::decode_bytes(const std::string &type_name, const uint8_t *da
 
 Dictionary Layouts::decode(const std::string &type_name, const PackedByteArray &data, bool raw_strings, std::string *error) const {
 	return decode_bytes(type_name, data.ptr(), (size_t)data.size(), raw_strings, error);
+}
+
+Dictionary Layouts::decode_rows(const std::string &type_name, const PackedByteArray &data, bool raw_strings, std::string *error,
+		const RowCache *previous, RowCache *next, const String &field) const {
+	const RowLookup outer = row_lookup;
+	row_lookup = { previous, next, &field };
+	Dictionary out = decode_bytes(type_name, data.ptr(), (size_t)data.size(), raw_strings, error);
+	row_lookup = outer;
+	return out;
 }
 
 } // namespace fullrun

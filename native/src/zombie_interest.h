@@ -107,9 +107,24 @@ godot::Dictionary law_after(const godot::Dictionary &law, const godot::Vector2 &
 // LAB_MID_ZOMBIE_LOAD_2026-11-22.md): with the server's copy running laws on
 // its own frames, a law went out up to ~200 ms after the copy took it up, and
 // the client was corrected by up to 88 px (p95 7.6 px with 1000 zombies).
+//
+// A row that comes in as the same Dictionary as last time (its room reused
+// it: nothing about it changed) goes out as its last published row while its
+// law runs on (2026-11-30: 1,300 zombie rows rewritten and diffed every
+// publication were most of a Temple mid publication). Its xmp/ymp then lag
+// where the law has carried it, which no client reads (each runs the law
+// itself; property_changes sends only a new law_origin). They are brought up
+// to date when the law changes or a path ends, and every REFRESH_EVERY
+// publications in turn (a crowd's distances); a create (a CreateWorld, a
+// zombie coming into a client's view) takes current() instead.
 class Steering {
 public:
+	static constexpr uint64_t REFRESH_EVERY = 10;
 	godot::Dictionary publish(const godot::Dictionary &objects, int64_t dt);
+	// the steered row `id` as of the last publication's moment, made now
+	// (empty: not steered here)
+	godot::Dictionary current(int64_t id) const;
+	bool has(int64_t id) const { return steer_.count(id) > 0; }
 
 private:
 	struct Steer {
@@ -118,8 +133,13 @@ private:
 		double start = 0;
 		godot::Array origin;
 		godot::Variant last_taken; // the newest law it took from the queue
+		godot::Variant input; // the room's row it was last made from
+		godot::Dictionary published; // what went out for it
+		double end_at = 0; // where its path ends (a vel: never)
+		uint64_t seen = 0;
 	};
-	double clock_ = 0;
+	double clock_ = 0, at_ = 0;
+	uint64_t publication_ = 0;
 	std::map<int64_t, Steer> steer_;
 };
 

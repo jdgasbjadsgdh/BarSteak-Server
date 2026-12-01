@@ -153,6 +153,21 @@ Dictionary StarBreakProtocol::decode(const String &type, const PackedByteArray &
 	return error.is_empty() ? out : Dictionary();
 }
 
+Dictionary StarBreakProtocol::decode_rows(const String &type, const PackedByteArray &value, const fullrun::Layouts::RowCache *previous,
+		fullrun::Layouts::RowCache *next, const String &field) {
+	if (!error.is_empty()) return {};
+	if (!layouts) { error = "Protocol is not open"; return {}; }
+	size_t budget = 65536;
+	if (size_t(value.size()) > MAX_FRAME_BYTES || !validate(*layouts, fullrun::py::utf8(type), value.ptr(), size_t(value.size()), 0, budget)) {
+		error = "Malformed or oversized " + type + " message";
+		return {};
+	}
+	std::string err;
+	auto out = layouts->decode_rows(fullrun::py::utf8(type), value, false, &err, previous, next, field);
+	if (!err.empty()) error = fullrun::py::str(err);
+	return error.is_empty() ? out : Dictionary();
+}
+
 void StarBreakProtocol::Cipher::start(const PackedByteArray &key) {
 	for (unsigned k = 0; k < 256; ++k) s[k] = uint8_t(k);
 	uint8_t sum = 0;

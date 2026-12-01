@@ -1,4 +1,5 @@
 #include "session.hpp"
+#include "room_books.hpp"
 #include "shield_play.h"
 
 #include <admin_model.h>
@@ -21,6 +22,7 @@
 #include <elite_key.h>
 #include <key_depository_rules.h>
 #include <key_master.h>
+#include <mission_score_native.h>
 #include <social_play.h>
 #include <friend_book.h>
 #include <login_catalogue.h>
@@ -77,6 +79,8 @@ constexpr int64_t STASH_CHESTS = 0x3FF;
 constexpr int64_t CHAR_SLOTS = 0x1F;
 constexpr int64_t EMPTY_ROOM_MS = 1000; // retail_game.gd _close_empty_rooms
 uint64_t now_ms() { return Time::get_singleton()->get_ticks_msec(); }
+// the wall clock (the client module's trace lines use it too)
+uint64_t wall_ms_now() { return uint64_t(Time::get_singleton()->get_unix_time_from_system() * 1000.0); }
 
 Dictionary press_position(const Rect2 &body) {
 	auto mp = [](real_t v) { return int64_t(UtilityFunctions::roundi(double(v) * 512.0)); };
@@ -1197,6 +1201,7 @@ void Hub::player_input(Session &s, const PackedByteArray &payload) {
 		codec->reset();
 		return fail(s, error);
 	}
+	idle_kick.note_input(s.id, input, int64_t(now_ms())); // retail_game.gd _player_input: _idle.note_input
 	if (!s.pending_pose.is_empty()) {
 		input["_pose"] = s.pending_pose;
 		s.pending_pose = Dictionary();
@@ -1367,8 +1372,12 @@ void apply_play(Room &room, const Array &actions) {
 		const Array a = actions[i];
 		if (a.is_empty()) continue;
 		const String kind = a[0];
-		if (kind == "damage" && a.size() >= 4) room.damage(int64_t(a[1]), int64_t(a[2]), int64_t(a[3]));
-		else if (kind == "destroyed" && a.size() >= 3) room.destroyed(int64_t(a[1]), int64_t(a[2]));
+		if (kind == "damage" && a.size() >= 4) {
+			// test only (est_boss_check.py): each hit the play loop credits
+			static const bool log_credit = OS::get_singleton()->get_environment("BARSTEAK_LOG_CREDIT") == "1";
+			if (log_credit) UtilityFunctions::print("RETAIL_HIT_CREDIT ", a[1], " ", a[2], " ", a[3]);
+			room.damage(int64_t(a[1]), int64_t(a[2]), int64_t(a[3]));
+		} else if (kind == "destroyed" && a.size() >= 3) room.destroyed(int64_t(a[1]), int64_t(a[2]));
 		else if (kind == "interact" && a.size() >= 3) room.interact(int64_t(a[1]), int64_t(a[2]));
 	}
 }
@@ -1453,24 +1462,31 @@ void Hub::player_text(Session &s, const String &text) {
 	const String line = text.strip_edges();
 	const String word = line.get_slice(" ", 0).to_lower();
 	UtilityFunctions::print("RETAIL_TEXT ", s.id, " ", word == "/owner" ? String("/owner") : text.substr(0, 120));
+	// the replies to a typed command are white (send_chat) until it is done
+	struct Replying {
+		int64_t &slot, before;
+		~Replying() { slot = before; }
+	} replying{ replying_to, replying_to };
+	if (line.begins_with("/")) replying_to = s.id;
 	if (hub_shops && s.in_hub && s.run_key.empty()) {
 		bool handled = false;
 		const Array actions = hub_shops->text(hub_client(s), text, &handled);
 		shop_actions(actions);
 		if (handled) return;
 	}
-	if (!social_loaded) {
-		social_loaded = true;
-		load_social_stores();
-		std::string error;
-		social_tables = standalone::RetailPlay::load_social_tables(bs::compat::project_dir() + "/../native/standalone/data/social_tables.json", &error);
-		if (!error.empty()) UtilityFunctions::print("RETAIL_SOCIAL_TABLES unavailable: ", String::bs_from_utf8(error));
-	}
+	ensure_social();
 	if (social_tables.is_empty()) return;
 	const auto client = rights_client(s);
 	const String rest = line.contains(" ") ? line.substr(line.find(" ") + 1).strip_edges() : String();
-	if (word == "/help" || word == "/?") {
-		for (const String &help : rights.help(client)) send_chat(s, help);
+	// /help is the original game's list for everyone (SocialPlay). The owner's,
+	// admins' and semi-admins' lists, which /help showed until 2026-11-30,
+	// are /adminhelp's; a player without rights is answered as for any
+	// command of theirs
+	if (word == "/adminhelp") {
+		if (!rights.is_admin(client) && !rights.is_semi_admin(client) && !rights.is_owner(client))
+			send_chat(s, "Unknown command '/adminhelp'. Type /help.", true);
+		else
+			for (const String &help : rights.help(client)) send_chat(s, help);
 		return;
 	}
 	if (word == "/semiadmin") {
@@ -1501,15 +1517,31 @@ void Hub::faction_message(Session &s, int64_t action, const String &name) {
 	if (result.ok) social_actions(result.actions);
 }
 
+// the faction and friend stores and the social tables, read once: at the
+// first typed line, social tick or boss callout
+void Hub::ensure_social() {
+	if (social_loaded) return;
+	social_loaded = true;
+	load_social_stores();
+	std::string error;
+	social_tables = standalone::RetailPlay::load_social_tables(bs::compat::project_dir() + "/../native/standalone/data/social_tables.json", &error);
+	if (!error.empty()) UtilityFunctions::print("RETAIL_SOCIAL_TABLES unavailable: ", String::bs_from_utf8(error));
+}
+
 // SocialPlay's ctx: who is online and where (social_play.h)
 Dictionary Hub::social_ctx(Session *s) {
 	Dictionary names, characters, maps, locations;
 	Array online, located, stats_rows;
 	for (Session *p : sessions_by_id()) {
+		// online: every connected player, mid-trip too. USER-REPORTED
+		// 2026-11-30: a friend's "is online" (and the faction's login line)
+		// came again whenever they entered Eschaton; "it should only show
+		// that message when they log in". A trip's loading phase dropped them
+		// from online, so SocialTick forgot their name and re-announced it.
+		if (p->phase != CLOSED) online.append(p->id);
 		if (p->phase != PLAYING) continue;
 		const String name = p->character.get("username", "");
 		names[p->id] = name;
-		online.append(p->id);
 		located.append(p->id);
 		characters[p->id] = p->character;
 		String map = p->home_owner > 0 ? String("home") : String("eschaton");
@@ -1631,13 +1663,7 @@ void Hub::poll_announcement() {
 // RetailSocial._process once a second (_name_check): SocialPlay.tick
 void Hub::social_tick() {
 	name_hues();
-	if (!social_loaded) {
-		social_loaded = true;
-		load_social_stores();
-		std::string error;
-		social_tables = standalone::RetailPlay::load_social_tables(bs::compat::project_dir() + "/../native/standalone/data/social_tables.json", &error);
-		if (!error.empty()) UtilityFunctions::print("RETAIL_SOCIAL_TABLES unavailable: ", String::bs_from_utf8(error));
-	}
+	ensure_social();
 	if (social_tables.is_empty()) return;
 	const standalone::RetailPlay::Result result = standalone::RetailPlay::social_tick(social_books, social_tables, social_ctx(nullptr));
 	if (result.ok) social_actions(result.actions);
@@ -1739,7 +1765,26 @@ bool Hub::command_travel(Session &s, const String &destination) {
 	if (destination == "home") return s.home_owner == s.id || enter_home(s);
 	// _instance_for shares the mission's open instance, if any. Admin trips
 	// use the same policy as a destination typed in the Godot hub.
+	// A portal this trip opens shows in no hub gate: nobody reaches its
+	// instance without a command, so it is marked and keeps no empty room
+	// (close_empty_rooms; USER-STATED 2026-11-30: after "/map tl mid" and
+	// leaving, "/map tl mid" again must not reach that same room)
+	Dictionary opened;
+	const Dictionary portals = portal_book.get("portals", Dictionary());
+	const Array keys = portals.keys();
+	for (int64_t i = 0; i < keys.size(); ++i) opened[keys[i]] = Dictionary(portals[keys[i]]).get("opened_at", Variant());
+	command_trip = true;
 	portal_press(s, Array::make(String("travel"), destination, String(), false));
+	command_trip = false;
+	const Dictionary now_portals = portal_book.get("portals", Dictionary());
+	const Array now_keys = now_portals.keys();
+	for (int64_t i = 0; i < now_keys.size(); ++i) {
+		Dictionary portal = now_portals[now_keys[i]];
+		if (opened.has(now_keys[i]) && opened[now_keys[i]] == portal.get("opened_at", Variant())) continue;
+		portal["command"] = true;
+		UtilityFunctions::print("RETAIL_PORTAL_COMMAND ", now_keys[i], " #", int64_t(portal.get("instance", (int64_t)0)), " by ", s.id,
+				" (no hub gate shows it)");
+	}
 	return true;
 }
 
@@ -2041,6 +2086,82 @@ void Hub::publish_placed_chests(const String &key, Dictionary objects) {
 	send_chest_loot(chests, key);
 }
 
+// Eschaton's permanent perf chest (retail_game.gd _offer_perf_chest;
+// USER-REQUESTED 2026-11-09: "can u just make it so that there's permnantly a
+// perf chest in ecschaotn so players can always get a perf shell wehenver").
+// USER-REPORTED 2026-11-30 on the standalone: "the perf chest no longer spawns
+// in eschaton" (never ported; only /spawn chest perf was). Each player playing
+// in the hub gets their own chest once per visit -- the client's own Chest, one
+// multi-item CreateLoot as a boss chest is sent -- holding the perf kit for the
+// shell they wear (AdminModel::perf_chest_items, as /spawn chest perf). The next
+// one comes when they leave the hub and come back (USER-REPORTED 2026-11-10:
+// "only when u leaeve and come back in the room"). Sent only once the server has
+// their own character (_perf_chest_ready): their account name reported, or
+// PERF_CHEST_NAME_WAIT_MS of this visit without one. A kit is split evenly over
+// chests of at most 30 items, side by side leftwards from (1160, 2000), 30 px
+// apart (perf_chest.gd AT, PERF_CHEST_MAX_ITEMS, PERF_CHEST_STEP_PX).
+void Hub::offer_perf_chests() {
+	constexpr double NAME_WAIT_MS = 5000.0;
+	constexpr int64_t MAX_ITEMS = 30;
+	constexpr double STEP_PX = 30.0;
+	const Vector2 spot(1160.0, 2000.0);
+	const double now = double(now_ms());
+	std::vector<Session *> ready;
+	std::set<int64_t> live;
+	for (Session *p : sessions_by_id()) {
+		live.insert(p->id);
+		if (!p->in_hub || p->home_owner > 0 || p->phase != PLAYING) continue;
+		// this visit's: sent on an earlier visit (or never) is not sent now
+		const int64_t visit = int64_t(p->arrivals);
+		auto sent = perf_chest_sent.find(p->id);
+		if (sent != perf_chest_sent.end() && sent->second == visit) continue;
+		if (get_player(*p).is_empty()) continue;
+		if (p->account_name.is_empty()) {
+			auto waiting = perf_chest_wait.find(p->id);
+			if (waiting == perf_chest_wait.end() || waiting->second.first != visit) {
+				perf_chest_wait[p->id] = { visit, now };
+				continue;
+			}
+			if (now - waiting->second.second < NAME_WAIT_MS) continue;
+		}
+		ready.push_back(p);
+	}
+	// clients gone from the server
+	for (auto it = perf_chest_sent.begin(); it != perf_chest_sent.end();) it = live.count(it->first) ? std::next(it) : perf_chest_sent.erase(it);
+	for (auto it = perf_chest_wait.begin(); it != perf_chest_wait.end();) it = live.count(it->first) ? std::next(it) : perf_chest_wait.erase(it);
+	if (ready.empty()) return;
+	if (!standalone::RunChests::data_loaded()) {
+		std::string error;
+		const String path = String::bs_from_utf8(bs::compat::project_dir()) + "/../native/standalone/data/run_chests.json";
+		if (!standalone::RunChests::load_data(path, &error)) return;
+		standalone::RunChests::set_catalogue(admin_catalogue);
+	}
+	const standalone::RunChests items_of("eschaton", String());
+	const Dictionary kit = AdminModel::perf_chest_items(admin_tables, admin_catalogue, admin_roll_steps);
+	Array sends;
+	for (Session *p : ready) {
+		perf_chest_sent[p->id] = int64_t(p->arrivals);
+		perf_chest_wait.erase(p->id);
+		const standalone::ChestClient client = chest_client(*p);
+		const Array own = Array(kit.get(client.shell_type, kit.get(int64_t(0), Array()))).duplicate();
+		const Array items = items_of.client_items(client.mark, own);
+		if (items.is_empty()) continue;
+		const int64_t count = std::max<int64_t>(1, (items.size() + MAX_ITEMS - 1) / MAX_ITEMS);
+		const int64_t per = (items.size() + count - 1) / count;
+		for (int64_t c = 0; c < count; ++c) {
+			const Vector2 at = spot - Vector2(float(STEP_PX * double(c)), 0.0f);
+			const Array part = items.slice(c * per, std::min<int64_t>((c + 1) * per, items.size()));
+			if (part.is_empty()) continue;
+			const Dictionary delta = object({ { "createloot", object({ { "props", object({ { "xmp", int64_t(UtilityFunctions::roundi(double(at.x) * 512.0)) }, { "ymp", int64_t(UtilityFunctions::roundi(double(at.y) * 512.0)) } }) },
+					{ "itemprops", part } }) } });
+			send_message(*p, 12, "Delta", delta);
+			sends.append(Array::make(p->id, delta));
+		}
+		UtilityFunctions::print("RETAIL_PERF_CHEST ", p->id, " shell=", client.shell_type, " items=", items.size(), " chests=", count);
+	}
+	loot_book.note_sends("eschaton", sends);
+}
+
 void Hub::set_room_mode(Session &s, const String &mode, bool on) {
 	Dictionary record = room_record(s);
 	if (record.is_empty()) return;
@@ -2190,6 +2311,52 @@ void Hub::command_actions(const Array &actions) {
 		} else if (kind == "spawn_toaster") spawn_dispenser(*p);
 		else if (kind == "command_model") model_command(*p, a[2]);
 	}
+}
+
+// retail_game.gd _announce_portal_open (PortalAnnounce, removed with the
+// GDExtension build; USER-REPORTED 2026-11-30: "the server no longer sends a
+// message whenever a map is opened", 5390704e6's inline copy folded in
+// here): a new opening's line,
+// MEASURED (27 live lines): "<name> has opened a portal to the <zone>", no
+// full stop and no faction, CHAT_ANNOUNCE with no name, to everyone online;
+// <zone> the client's own zone name, Elite included; "A New Spark" for a
+// player with no name (INFERRED). None for the Star Cathedral (its own line)
+// or a join; a faction-key portal's to that faction's members only (ours).
+// A command's trip (/map) is announced too (tools/quick_fixes_check.py).
+void Hub::announce_portal_open(Session &s, const Array &action) {
+	if (action.size() < 4) return;
+	const String mission = action[1];
+	const String destination = action[2];
+	const Dictionary portal = action[3].get_type() == Variant::DICTIONARY ? Dictionary(action[3]) : Dictionary();
+	const String base = mission.get_slice("@", 0).get_slice("#", 0);
+	if (base.is_empty() || base == "sc" || base == "sc_run" || base == "sc_boss_elite" || base == "esc_run") return;
+	const bool derelict = DerelictPortal::is_mission(mission);
+	if (derelict && !DerelictPortal::announced()) return;
+	ensure_boss_tables();
+	String zone;
+	if (derelict) zone = DerelictPortal::zone_name();
+	else {
+		const String key = MissionScoreNative::mission_key(destination, boss_tables.get("map_mission", Dictionary()));
+		const Dictionary missions = boss_tables.get("score_missions", Dictionary());
+		const Array row = missions.get(key, Array());
+		if (!row.is_empty()) zone = String(row[0]);
+	}
+	if (zone.strip_edges().is_empty()) {
+		UtilityFunctions::print("RETAIL_PORTAL_ANNOUNCED ", mission, " none: no zone name for ", destination);
+		return;
+	}
+	String who = String(s.character.get("username", "")).strip_edges();
+	if (FriendBook::default_player_name(who)) who = "A New Spark";
+	const String text = who + " has opened a portal to the " + zone.strip_edges();
+	const String locked = portal.get("faction", "");
+	Array to;
+	for (Session *p : sessions_by_id()) {
+		if (p->phase != PLAYING) continue;
+		if (!locked.is_empty() && !KeyMaster::may_enter(locked, faction_name(*p))) continue;
+		send_message(*p, 20, "Chat", object({ { "message", text }, { "chattype", (int64_t)3 } }));
+		to.append(p->id);
+	}
+	UtilityFunctions::print("RETAIL_PORTAL_ANNOUNCED ", mission, " #", int64_t(portal.get("instance", (int64_t)0)), " to=", to, " : ", text);
 }
 
 // retail_game.gd _faction_name: the faction the player belongs to, its
@@ -2415,6 +2582,7 @@ void Hub::boss_win(RunStream &stream, const std::string &key, const Dictionary &
 		ensure_boss_tables();
 	}
 	if (boss_tables.is_empty()) return;
+	ensure_social();
 	const String room_key = String::bs_from_utf8(key);
 	Dictionary locations, tallies, characters, names;
 	for (Session *p : sessions_by_id()) {
@@ -2432,7 +2600,11 @@ void Hub::boss_win(RunStream &stream, const std::string &key, const Dictionary &
 	if (map.ends_with("_run")) map += "@" + stream.role + "@" + stream.entry;
 	const Dictionary ctx = object({ { "map_id", map }, { "mission_name", String(note.get("mission_name", "")) },
 			{ "key", room_key }, { "now", int64_t(now_ms()) }, { "locations", locations }, { "tallies", tallies }, { "hidden", Dictionary() },
-			{ "bots", Dictionary() }, { "downed", Dictionary() }, { "characters", characters }, { "names", names }, { "factions", Dictionary() },
+			{ "bots", Dictionary() }, { "downed", Dictionary() }, { "characters", characters }, { "names", names },
+			// the callout's "<name> of <faction>" (MEASURED, CALLOUT_TRACKER.md); an
+			// empty table here left every faction off (USER-REPORTED 2026-11-30:
+			// "my callout didnt show my faction name")
+			{ "factions", social_books.get("factions", Dictionary()) },
 			{ "remote_locations", Dictionary() }, { "host_mode", false }, { "rapid", record.get("rapid", false) }, { "gates_on", !gates.is_null() },
 			{ "callout_roll", hub_rng->randf() }, { "key_seed", int64_t(hub_rng->randi()) } });
 	const standalone::RetailPlay::Result result = standalone::RetailPlay::boss_defeated(hub, boss_tables, ctx);
@@ -2732,7 +2904,8 @@ void Hub::portal_press(Session &s, const Array &press) {
 			else if (kind == "gate_closes") gates->set_closes(oid, int64_t(action[2]));
 			else if (kind == "gate_close") gates->close(oid, action[2], int64_t(action[3]));
 			UtilityFunctions::print("RETAIL_TRIP_GATE ", s.id, " ", kind, " ", oid);
-		} else UtilityFunctions::print("RETAIL_TRIP_ACTION ", s.id, " ", kind);
+		} else if (kind == "announce_portal_open") announce_portal_open(s, action);
+		else UtilityFunctions::print("RETAIL_TRIP_ACTION ", s.id, " ", kind);
 	}
 	const Array result = trip.result;
 	if (result.size() < 3 || String(result[0]) != "travel") {
@@ -2741,6 +2914,16 @@ void Hub::portal_press(Session &s, const Array &press) {
 	}
 	const String destination = result[1];
 	const int64_t instance = result[2];
+	if (!command_trip && here == "eschaton" && instance > 0) {
+		// a hub gate or portal pressed into an instance a command opened: the
+		// hub reaches it now, so its portal holds it as any other's
+		const Dictionary portals = portal_book.get("portals", Dictionary());
+		const Array keys = portals.keys();
+		for (int64_t i = 0; i < keys.size(); ++i) {
+			Dictionary portal = portals[keys[i]];
+			if (int64_t(portal.get("instance", (int64_t)0)) == instance && portal.has("command")) portal.erase("command");
+		}
+	}
 	if (destination == "eschaton" || destination == "lobby") {
 		if (!s.run_key.empty() || s.home_owner > 0) exit_run(s);
 		return;
@@ -3030,7 +3213,12 @@ void Hub::offer_derelict_art(const Vector2 &feet, bool open) {
 
 // StarBreakServer::send_chat: a reply line with no sender name
 void Hub::send_chat(Session &s, const String &text, bool error) {
-	if (s.phase == PLAYING) send_message(s, 20, "Chat", object({ { "message", text }, { "chattype", (int64_t)(error ? 6 : 3) } }));
+	// a reply to the command this player typed is white, as retail's (chattype
+	// 0, no name; USER-STATED 2026-11-30: "make all 'command returns' white
+	// like in the game", with a screenshot of /who); the server's other lines
+	// keep the announcement orange and the error red
+	const int64_t chattype = s.id == replying_to ? 0 : error ? 6 : 3;
+	if (s.phase == PLAYING) send_message(s, 20, "Chat", object({ { "message", text }, { "chattype", chattype } }));
 }
 
 // retail_game.gd _process for the hub: one publication every 50 ms, on the
@@ -3065,6 +3253,32 @@ void Hub::hub_tick() {
 		for (auto &other : by_id) count += other.second->phase != CLOSED && other.second->in_hub ? 1 : 0;
 		send_chat(s, "Players online: " + String::num_int64(count));
 		UtilityFunctions::print("RETAIL_PLAYERS_ONLINE ", s.id, " ", count);
+		// USER-REQUESTED 2026-11-30: "whenever the server restarts, barsteak
+		// sends a message saying what changed. Basically just ur list of what
+		// goes live": the install's CHANGES.txt (the deploy writes it beside
+		// bin/ and game/), each line a BarSteak announcement, once per account
+		// per server run, at a login's first arrival in Eschaton
+		static const PackedStringArray changes = [] {
+			PackedStringArray lines;
+			const String path = String::bs_from_utf8(bs::compat::project_dir()) + "/../CHANGES.txt";
+			if (!FileAccess::file_exists(path)) return lines;
+			const PackedStringArray raw = FileAccess::get_file_as_string(path).split("\n", false);
+			for (int64_t i = 0; i < raw.size() && lines.size() < 20; ++i) {
+				const String line = raw[i].strip_edges();
+				if (!line.is_empty()) lines.push_back(line.substr(0, 200));
+			}
+			UtilityFunctions::print("RETAIL_CHANGES ", lines.size(), " lines from ", path);
+			return lines;
+		}();
+		static std::set<std::string> told;
+		if (!changes.is_empty()) {
+			const String who = s.account_name.is_empty() ? String("#") + String::num_int64(s.id) : s.account_name.to_lower();
+			if (told.insert(who.bs_utf8()).second) {
+				for (int64_t i = 0; i < changes.size(); ++i)
+					send_message(s, 20, "Chat", object({ { "username", "BarSteak" }, { "message", changes[i] }, { "chattype", (int64_t)3 } }));
+				UtilityFunctions::print("RETAIL_CHANGES_SHOWN ", s.id, " ", changes.size());
+			}
+		}
 	}
 	const int64_t credit = int64_t(std::llround(hub_clock * 1000.0));
 	hub_clock -= double(credit) / 1000.0;
@@ -3094,6 +3308,7 @@ void Hub::hub_tick() {
 		shop_actions(hub_shops->tick(double(Time::get_singleton()->get_unix_time_from_system()), int64_t(now_ms()), online));
 	}
 	Dictionary objects = hub_objects(false, credit);
+	offer_perf_chests();
 	publish_placed_chests("eschaton", objects);
 	publish_hub(objects, credit);
 	// "slowdeath !": on every arrival, once the room has published to it
@@ -3531,7 +3746,7 @@ void Hub::publish_home(HomeStream &home, Session &s, const Dictionary &objects, 
 	s.environment_epoch = home.publications + 1;
 	const uint64_t at = now_ms();
 	if (!s.state_requests.empty() && at - s.state_requests.front().sent > 3000) s.state_requests.clear();
-	if (s.state_requests.size() < 6) {
+	if (s.state_request_open(6)) {
 		payload.append(0x80);
 		payload.append(0x02);
 		payload.append(0x01);
@@ -3564,6 +3779,7 @@ void Hub::return_to_hub(Session &s) {
 // StarBreakServer::enter_world: a new world, with the same session and kit.
 void Hub::reset_world_client(Session &s) {
 	++s.world_arrival;
+	s.reply_rows.rows.clear();
 	s.environment = Dictionary();
 	s.shared_stream = false;
 	s.state_requests.clear();
@@ -3601,13 +3817,22 @@ void Hub::send_run_world(Session &s) {
 	Dictionary server = Dictionary(document.get("worldstate", Dictionary())).get("serverworld", Dictionary());
 	const Array rows = server.get("obj", Array());
 	Dictionary known;
+	// the room's CreateWorld-only rows (the Graveyard arena's scene): in the
+	// client's world, never in its view, so no publication's diff walks them
+	const Dictionary fixed = stream != run_streams.end() && stream->second.egy_boss ? stream->second.egy_boss->fixed() : Dictionary();
 	if (stream != run_streams.end()) {
 		Dictionary by_id;
 		for (int64_t i = 0; i < rows.size(); ++i) {
 			Dictionary row = rows[i];
 			const Variant id = row["objid"];
 			const Dictionary props = row["props"];
-			if (props.has("steered") && stream->second.previous.has(id)) row["props"] = stream->second.previous[id];
+			// a steered zombie where its law has it now (Steering::current: the
+			// room's last row may lag its place while its law runs on)
+			if (props.has("steered")) {
+				const Dictionary now = stream->second.steering.current(int64_t(id));
+				if (!now.is_empty()) row["props"] = now;
+				else if (stream->second.previous.has(id)) row["props"] = stream->second.previous[id];
+			}
 			by_id[id] = row["props"];
 		}
 		const zombie_interest::Crowd crowd(by_id, zombie_interest::budget(), s.compact_rows);
@@ -3632,6 +3857,7 @@ void Hub::send_run_world(Session &s) {
 			wire = wire.duplicate();
 			wire["law_origin"] = props["law_origin"];
 		}
+		if (!fixed.is_empty() && fixed.has(row["objid"])) continue;
 		known[row["objid"]] = wire;
 	}
 	PackedByteArray protobuf = codec->encode("CreateWorld", document);
@@ -3655,10 +3881,16 @@ void Hub::send_run_world(Session &s) {
 // retail_game.gd _close_empty_rooms: an art/world handshake occupies its
 // destination immediately. Other rooms in that instance, and empty rooms
 // whose timed portal still takes players, stay cached but frozen.
+// USER-STATED 2026-11-30: a room with no players that players cannot reach
+// without commands is deleted. Reachable: a player in another room of the
+// same instance (its doors and portals), or an open hub portal into it. A
+// portal a command opened (/map: command_travel) shows in no hub gate, so it
+// keeps nothing; once the instance is empty its rooms close and the next
+// /map builds a fresh one.
 void Hub::close_empty_rooms(int64_t now) {
 	const Dictionary portals = portal_book.get("portals", Dictionary());
 	const Array portal_keys = portals.keys();
-	std::map<std::string, Dictionary> by_instance;
+	std::map<std::string, Dictionary> by_instance, reachable_by_instance;
 	for (int64_t i = 0; i < portal_keys.size(); ++i) {
 		const String key = portal_keys[i];
 		const Dictionary portal = portals[key];
@@ -3666,6 +3898,7 @@ void Hub::close_empty_rooms(int64_t now) {
 		const std::string instance = entrance.get_slice("@", 0).bs_utf8() + "#" +
 				std::to_string(int64_t(portal.get("instance", int64_t(0))));
 		by_instance[instance][key] = portal;
+		if (!bool(portal.get("command", false))) reachable_by_instance[instance][key] = portal;
 	}
 	std::set<std::string> occupied;
 	std::set<int64_t> occupied_homes;
@@ -3680,15 +3913,20 @@ void Hub::close_empty_rooms(int64_t now) {
 	std::set<std::string> closed;
 	for (auto it = run_streams.begin(); it != run_streams.end();) {
 		RunStream &stream = it->second;
-		const auto doors = by_instance.find(stream.instance);
 		const String key = String::bs_from_utf8(it->first);
-		const bool held = options.max_clients > 1 && doors != by_instance.end() &&
-				PortalBook::portal_holds(doors->second, PortalBook::instance_of(key), now, 0).booleanize();
+		auto holds = [&](const std::map<std::string, Dictionary> &book) {
+			const auto doors = book.find(stream.instance);
+			return options.max_clients > 1 && doors != book.end() &&
+					PortalBook::portal_holds(doors->second, PortalBook::instance_of(key), now, 0).booleanize();
+		};
+		const bool held = holds(reachable_by_instance);
 		if (occupied.count(stream.instance) || held) stream.empty_since = -1;
 		else if (stream.empty_since < 0) stream.empty_since = now;
 		if (stream.empty_since >= 0 && now - stream.empty_since >= EMPTY_ROOM_MS) {
 			closed.insert(stream.instance);
-			UtilityFunctions::print("RETAIL_ROOM_CLOSED ", key);
+			// (a command's portal would have held it before 2026-11-30)
+			if (holds(by_instance)) UtilityFunctions::print("RETAIL_ROOM_CLOSED ", key, " (empty; only a command reaches it)");
+			else UtilityFunctions::print("RETAIL_ROOM_CLOSED ", key);
 			close_room_commands(key);
 			it = run_streams.erase(it);
 		} else {
@@ -3918,10 +4156,21 @@ void Hub::run_tick() {
 		}
 		run_messages(stream, key);
 		run_notes(stream, key);
-		const uint64_t usec = Time::get_singleton()->get_ticks_usec();
-		const double dt = stream.frame_usec == 0 ? 0.0 : double(usec - stream.frame_usec) / 1e6;
-		stream.frame_usec = usec;
-		stream.clock += dt;
+		// The publication's credit is the room's own time: the world_dt it
+		// stepped this tick (above), not the wall clock. The client runs the
+		// room's laws and move-tos on the Deltas' credited dt, so the two
+		// clocks must be one: on a loaded server (ticks over their budget, the
+		// world loop dropping what it cannot catch up) wall-time credit ran the
+		// clients ahead of the room. MEASURED 2026-11-30 (lab_mid_motion_check
+		// --tick-extra-ms=25, 37 ms ticks at 60 Hz): the room at 0.41 of wall
+		// time, the client at 1.0; 1,033 of 1,300 Temple-mid zombies drawn
+		// inside the map, landings arriving up to 320 px below their floor
+		// (USER-REPORTED 2026-11-30: "a column of them pours out below the
+		// room", live, 41 ms ticks). Live StarBreak credits its own server
+		// time too (Delta dt 50-56 ms, research/docs/NET_SMOOTHNESS.md). A
+		// loaded room now plays slower on its clients instead.
+		stream.frame_usec = Time::get_singleton()->get_ticks_usec();
+		stream.clock += world_dt();
 		if (stream.clock < publish_s - 0.0085 && !stream.publish_now) continue;
 		stream.publish_now = false;
 		const int64_t credit = int64_t(std::llround(stream.clock * 1000.0));
@@ -4205,6 +4454,14 @@ void Hub::publish_run(RunStream &stream, const std::string &key, int64_t dt) {
 			if (limited) {
 				view = zombie_interest::without(objects, omitted);
 				s.shared_stream = false;
+				// a zombie coming into this view is created where its law has it
+				// now (Steering::current: the published row may lag its place)
+				const Array ids = view.keys();
+				for (int64_t i = 0; i < ids.size(); ++i) {
+					if (ids[i].get_type() != Variant::INT || s.environment.has(ids[i]) || !stream.steering.has(int64_t(ids[i]))) continue;
+					const Dictionary now = stream.steering.current(int64_t(ids[i]));
+					if (!now.is_empty()) view[ids[i]] = now;
+				}
 			}
 		}
 		PackedByteArray payload;
@@ -4231,7 +4488,7 @@ void Hub::publish_run(RunStream &stream, const std::string &key, int64_t dt) {
 		s.environment_epoch = stream.publications + 1;
 		const uint64_t at = now_ms();
 		if (!s.state_requests.empty() && at - s.state_requests.front().sent > 3000) s.state_requests.clear();
-		if (int64_t(s.state_requests.size()) < state_outstanding) {
+		if (s.state_request_open(state_outstanding)) {
 			payload.append(0x80);
 			payload.append(0x02);
 			payload.append(0x01);
@@ -4244,6 +4501,16 @@ void Hub::publish_run(RunStream &stream, const std::string &key, int64_t dt) {
 	}
 	stream.previous = objects;
 	++stream.publications;
+	if (standalone::room_books_every() > 0 && stream.publications % uint64_t(standalone::room_books_every()) == 0) {
+		std::string line = "ROOM_BOOKS hub " + key + " pub=" + std::to_string(stream.publications) + " previous=" + std::to_string(objects.size()) +
+				" personal_pass=" + std::to_string(stream.personal_pass.size()) + " mission_damage=" + std::to_string(stream.mission_damage.size()) + " shield_book{" +
+				standalone::record_sizes(stream.shield_book) + " }";
+		for (Session *sp : here)
+			line += " client" + std::to_string(sp->id) + "{ env=" + std::to_string(sp->environment.size()) + " requests=" + std::to_string(sp->state_requests.size()) +
+					" peer_states=" + std::to_string(sp->peer_states.size()) + " peer_shots=" + std::to_string(sp->peer_shots.size()) + " native_state=" +
+					std::to_string(sp->native_state.size()) + standalone::record_sizes(sp->play_books) + " }";
+		UtilityFunctions::print(String::utf8(line.c_str()));
+	}
 	// retail_game.gd _flush_host_sounds: the room's sounds since the last
 	if (stream.room) {
 		const Dictionary sounds = stream.room->sound_update(objects);
@@ -4332,7 +4599,7 @@ void Hub::publish_hub(const Dictionary &objects, int64_t dt) {
 		s.environment_epoch = hub_publications + 1;
 		const uint64_t at = now_ms();
 		if (!s.state_requests.empty() && at - s.state_requests.front().sent > 3000) s.state_requests.clear();
-		if (int64_t(s.state_requests.size()) < state_outstanding) {
+		if (s.state_request_open(state_outstanding)) {
 			// Delta.staterequested (field 32, varint true), appended
 			payload.append(0x80);
 			payload.append(0x02);
@@ -4672,7 +4939,8 @@ void Hub::shutdown() {
 		const Session &s = *entry.second;
 		if (s.phase != CLOSED && s.state_replies > 0)
 			UtilityFunctions::print("STARBREAK_STATE_SIZES ", s.id, " replies=", s.state_replies, " max=", s.state_bytes_max,
-					" mean=", s.state_bytes / s.state_replies, " us_mean=", s.state_us / s.state_replies, " compact=", s.compact_rows, " crowd_max=", s.crowd_max, " left_out_max=", s.crowd_left_out_max);
+					" mean=", s.state_bytes / s.state_replies, " us_mean=", s.state_us / s.state_replies, " compact=", s.compact_rows, " crowd_max=", s.crowd_max, " left_out_max=", s.crowd_left_out_max,
+					standalone::RetailPlay::credit_check() ? String(" CREDIT_CHECK ") + standalone::RetailPlay::credit_check_line() : String());
 	}
 }
 
@@ -5093,6 +5361,38 @@ void Hub::save_profile(Session &s) {
 	s.profile_saved_at = now_ms();
 }
 
+// retail_game.gd _idle_sweep: each playing client's room (its map, whether
+// it is safe), resting (downed or a Spark: never kicked, clock held), then
+// the notice and the trip to Eschaton (as its exit: shell and kit kept)
+void Hub::idle_sweep() {
+	static const String IDLE_TEXT = "You were idle too long and were sent back to Eschaton.";
+	const int64_t now = int64_t(now_ms());
+	Array online;
+	std::vector<Session *> kick;
+	for (Session *p : sessions_by_id()) {
+		if (p->phase != PLAYING) continue;
+		online.append(p->id);
+		String map = "eschaton";
+		bool safe = true;
+		if (p->home_owner > 0) map = "home";
+		else if (!p->run_key.empty()) {
+			auto stream = run_streams.find(p->run_key);
+			if (stream == run_streams.end()) continue;
+			map = stream->second.map_id;
+			safe = false;
+		}
+		const bool spark = int64_t(Dictionary(p->character.get("charprops", Dictionary())).get("type", (int64_t)0)) == 0;
+		const bool resting = p->downed || death_downed.has(p->id) || spark;
+		if (idle_kick.due(p->id, map, safe, resting, now)) kick.push_back(p);
+	}
+	idle_kick.keep_only(online);
+	for (Session *p : kick) {
+		UtilityFunctions::print("RETAIL_IDLE_KICK ", p->id, " ", String::bs_from_utf8(p->run_key), " limit_ms=", idle_kick.get_limit_ms());
+		send_chat(*p, IDLE_TEXT, false);
+		return_to_hub(*p);
+	}
+}
+
 void Hub::tick() {
 	// a dirty save, one a tick: 1 s after the last for a heavy change, else
 	// 5 s (BARSTEAK_SAVE_INTERVAL_MS), as StarBreakServer::poll_once
@@ -5118,6 +5418,10 @@ void Hub::tick() {
 	if (!options.announce_file.empty() && now_ms() - announce_checked >= 1000) {
 		announce_checked = now_ms();
 		poll_announcement();
+	}
+	if (!run && options.max_clients > 1 && now_ms() - idle_checked >= 1000) {
+		idle_checked = now_ms();
+		idle_sweep();
 	}
 	if (!run) {
 		const uint64_t a = Time::get_singleton()->get_ticks_usec();
@@ -5162,6 +5466,7 @@ void Hub::attach(net::EventLoop &p_loop) {
 		s.ip.ended = true;
 		save_profile(s);
 		death_downed.erase(s.id);
+		idle_kick.forget(s.id);
 		player_quick.erase(s.id);
 		if (admin_books.has("models")) Dictionary(admin_books["models"]).erase(s.id);
 		hidden_players.erase(s.id);
@@ -5169,7 +5474,8 @@ void Hub::attach(net::EventLoop &p_loop) {
 		closed_sessions.push_back(s.id);
 		if (s.state_replies > 0)
 			UtilityFunctions::print("STARBREAK_STATE_SIZES ", s.id, " replies=", s.state_replies, " max=", s.state_bytes_max,
-					" mean=", s.state_bytes / s.state_replies, " us_mean=", s.state_us / s.state_replies, " compact=", s.compact_rows, " crowd_max=", s.crowd_max, " left_out_max=", s.crowd_left_out_max);
+					" mean=", s.state_bytes / s.state_replies, " us_mean=", s.state_us / s.state_replies, " compact=", s.compact_rows, " crowd_max=", s.crowd_max, " left_out_max=", s.crowd_left_out_max,
+					standalone::RetailPlay::credit_check() ? String(" CREDIT_CHECK ") + standalone::RetailPlay::credit_check_line() : String());
 		UtilityFunctions::print("STARBREAK_DISCONNECT ", s.id, " closed");
 		last_disconnect = "closed";
 	};
@@ -5340,7 +5646,15 @@ void Hub::message(Session &s, int type, const PackedByteArray &payload) {
 	// (StarBreakServer::message); input is not ported yet
 	if (type == 134) {
 		// StarBreakServer's player_died: no payload
-		if (payload.is_empty()) player_died(s);
+		if (payload.is_empty()) {
+			// the death's line: its wall ms (the client module's DAMAGE trace is
+			// on the same clock) and the state replies still in its uplink then
+			const uint64_t at = now_ms();
+			UtilityFunctions::print("RETAIL_DEATH_REPORT ", s.id, " wall=", int64_t(wall_ms_now()), " state_in_flight=",
+					int64_t(s.state_requests.size()), " oldest_ms=", s.state_requests.empty() ? int64_t(0) : int64_t(at - s.state_requests.front().sent),
+					" reply_bytes=", s.state_bytes_last);
+			player_died(s);
+		}
 		return;
 	}
 	if (type == 128 || type == 129) {
@@ -5398,11 +5712,21 @@ void Hub::message(Session &s, int type, const PackedByteArray &payload) {
 		++s.state_replies;
 		s.state_bytes += payload.size();
 		s.state_bytes_max = std::max<int64_t>(s.state_bytes_max, payload.size());
-		Dictionary ack = codec->decode("ServerDeltaAck", payload);
+		s.state_bytes_last = payload.size();
+		// the rows it sends again unchanged are last reply's (the same bytes
+		// decode the same): in a 1,300-zombie Temple mid, nearly all of them
+		fullrun::Layouts::RowCache rows;
+		Dictionary ack = codec->decode_rows("ServerDeltaAck", payload, &s.reply_rows, &rows, "obj_");
 		if (!codec->get_error().is_empty()) {
 			String error = codec->get_error();
 			codec->reset();
 			return fail(s, error);
+		}
+		s.reply_rows = std::move(rows);
+		if (standalone::RetailPlay::credit_check()) {
+			const Dictionary fresh = codec->decode("ServerDeltaAck", payload);
+			standalone::RetailPlay::credit_check_decode(codec->get_error().is_empty() && fresh == ack, String::num_int64(s.id));
+			codec->reset();
 		}
 		s.native_state = ack.get("worldstate_", Dictionary());
 		{

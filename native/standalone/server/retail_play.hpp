@@ -87,6 +87,15 @@ public:
 	// credits_below_zero, below_zero_credit, buffer_ms, portal_keys,
 	// mission_damage, population} (play_rules.h)
 	static Result state_reply(godot::Dictionary record, godot::Dictionary client, const godot::Dictionary &snapshot, const godot::Dictionary &ctx);
+	// BARSTEAK_CREDIT_CHECK=1: each state reply also credited the whole way
+	// (PlayRules::fast_rows off) on deep copies of the record, the client's
+	// books, the snapshot and ctx, and everything compared: the actions,
+	// kill_pending, credit_local, the record, the client's books, the
+	// mission tally. CREDIT_CHECK_MISMATCH lines for the first differences;
+	// the counts by credit_check_line (and Hub's decode comparison).
+	static bool credit_check();
+	static godot::String credit_check_line();
+	static void credit_check_decode(bool same, const godot::String &detail);
 	// ctx: {id, player_objid, now, blast, homing, blocks_interact, feet_box,
 	// buffer_ms, press_now_only, pickup_hold, loot_spot, kit, room_key,
 	// exit_rapid_names, eschaton, rapid, run_maps} (play_rules.h)

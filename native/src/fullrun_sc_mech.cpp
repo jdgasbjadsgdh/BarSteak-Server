@@ -322,6 +322,9 @@ public:
 	// the players' paths since the last step: a warp through a wall's trap
 	// box drops it (fullrun_trap_triggers.h PlayerSweep)
 	PlayerSweep player_paths;
+	// left_room: the recipe's metadata.bounds, read once
+	bool room_bounds_read = false;
+	std::optional<std::array<double, 4>> room_bounds;
 
 	explicit ScMechanics(ActorSession *p_host) : host(p_host), now(p_host->room_time) {
 		config = defaults();
@@ -1177,6 +1180,9 @@ public:
 		Actor *owner = is_nil(owner_v) ? nullptr : host->actor(py::to_int(owner_v));
 		Terrain terrain = geometry(host);
 		double w = row->w(), h = row->h();
+		if (trace_on()) {
+			UtilityFunctions::print("STANDALONE_SC_TSHOT_UNSTICK ", oid, " ", py::round(row->pos[0]), " ", py::round(row->pos[1]));
+		}
 		std::vector<std::array<double, 2>> seeds;
 		if (owner != nullptr) {
 			seeds.push_back({ owner->pos[0], owner->pos[1] });
@@ -1209,10 +1215,27 @@ public:
 			auto c = center(target);
 			s["target_center"] = arr({ c[0], c[1] });
 		}
+		// A meatball with no way out (the reference unsticks it, below) is
+		// only stuck when it is inside a wall. Boxed in by the maze and
+		// another meatball (they are solid: terraintype 1), or meeting one
+		// head-on, it waits a turn pause and chooses again, as at a
+		// corridor's end. USER-REPORTED 2026-11-30 ("in the ball maze in sc,
+		// the balls behave strangely, flying around and such"); MEASURED
+		// (sc_maze_motion_check.py, scmid03, 40 s): 32 unsticks, 31 of them
+		// a meatball in a jam, not in a wall; each put it back beside its
+		// nest, up to 1,000 px away, which the client drew as a 50 ms
+		// move-to across the maze. The reference's unstick
+		// (mechanics.py _tshot_unstick: "must never stay inside a wall")
+		// stays for a meatball that is.
 		if (is_nil(pget(s, "heading"))) {
 			Variant heading = tshot_heading(oid, s, terrain);
 			if (is_nil(heading)) {
-				tshot_unstick(oid, s);
+				if (tshot_inside(oid, s, terrain)) {
+					tshot_unstick(oid, s);
+				} else {
+					s["speed"] = 0.;
+					s["wait_until"] = now + range("tshot_turn_pause_s");
+				}
 				return;
 			}
 			s["heading"] = heading;
@@ -1235,12 +1258,20 @@ public:
 			s["speed"] = 0.;
 			s["heading"] = Variant();
 			s["wait_until"] = now + range("tshot_turn_pause_s");
-			if (f <= 0.) {
+			if (f <= 0. && tshot_inside(oid, s, terrain)) {
 				tshot_unstick(oid, s);
 				return;
 			}
 		}
 		move(host, oid, ex, ey, dt, hit ? (int64_t)1 : py::mod(heading, (int64_t)180) == 0 ? (int64_t)2 : (int64_t)3, heading, true);
+	}
+
+	// a meatball overlapping solid terrain (not its own nest): a zero-length
+	// sweep finds only a real overlap, not a wall it touches
+	bool tshot_inside(int64_t oid, Dictionary s, const Terrain &terrain) {
+		Actor *row = host->actor(oid);
+		return bool(sweep(terrain, row->pos[0], row->pos[1], row->pos[0], row->pos[1], row->w(), row->h(),
+				{ oid, py::truthy(pget(s, "owner")) ? py::to_int(s["owner"]) : 0 }));
 	}
 
 	// ----------------------------------------------------------- library
@@ -1522,8 +1553,32 @@ public:
 			return;
 		}
 		Box b = rect(*row);
-		std::array<double, 2> base{ py::eq(row->props.get("facing", Variant()), (int64_t)180) ? b.x - 48 * 256 : b.x + b.w, b.y + b.h - 48 * 256 };
+		// A hive's vermin come out of its open side: the one away from its
+		// facing. INFERRED from the recorded room (sc_reference.zip
+		// maps/sc_run/rooms/scmid11.json, the only room with hives): all 8
+		// hives are mounted on a wall, and each one's facing points into that
+		// wall (facing 180: a wall on its left, the corridor on its right;
+		// facing 0, the other way round). The reference births them on the
+		// facing side (mechanics.py _hive, a FIT: no birth was recorded), in
+		// the wall, and its opening search then found the first free spot
+		// past the wall: for the two hives on the room's outer left wall
+		// (scmid11 291 and 226) that is outside the maze, where they walked
+		// off the top of the outer wall and fell forever. USER-REPORTED
+		// 2026-11-30: "In the small maze, the enemies somehow get outside of
+		// the playable area." MEASURED (sc_maze_motion_check.py --room=hive,
+		// 30 s): 8 of 64 vermin outside the room, up to 7,000 px below it.
+		std::array<double, 2> base{ py::eq(row->props.get("facing", Variant()), (int64_t)180) ? b.x + b.w : b.x - 48 * 256, b.y + b.h - 48 * 256 };
 		auto point = vermin_opening(base, { 48 * 256, 48 * 256 }, { oid }, std::array<double, 2>{ 64 * 256, 32 * 256 });
+		// and never through a wall: the opening is one a vermin reaches from
+		// the hive's mouth (the foot of its own box: a hive is no terrain)
+		std::array<double, 2> mouth{ b.x + b.w / 2 - 24 * 256, b.y + b.h - 48 * 256 };
+		Terrain terrain = geometry(host);
+		if (point && sweep(terrain, mouth[0], mouth[1], (*point)[0], (*point)[1], 48 * 256, 48 * 256, { oid })) {
+			point = std::nullopt;
+		}
+		if (!point && !sweep(terrain, mouth[0], mouth[1], mouth[0], mouth[1], 48 * 256, 48 * 256, { oid })) {
+			point = mouth;
+		}
 		if (!point) {
 			s["next"] = now + range("hive_spawn_s");
 			return;
@@ -2026,12 +2081,14 @@ public:
 				}
 			} else if (vid == "sc.tshot") {
 				tshot(oid, s, dt, target);
+				left_room(oid);
 			} else if (in(WORKERS, vid)) {
 				worker(oid, s, dt);
 			} else if (vid == "sc.hive") {
 				hive(oid, s, target);
 			} else if (vid == "sc.vermin") {
 				vermin(oid, s, dt, target, terrain);
+				left_room(oid);
 			} else if (vid.begins_with("sc.mledge")) {
 				mledge(oid, s, dt);
 			} else if ((vid == "sc.switch" || vid == "sc.switchdone") && !tracks.has(oid)) {
@@ -2042,6 +2099,65 @@ public:
 		}
 		if (guardian_row && guardian_killed) {
 			guardian_defeated(guardian);
+		}
+		trace_maze();
+	}
+
+	// The room's bounds (its recipe's metadata.bounds: the generator's box
+	// around every piece of it). A maze enemy whose middle leaves them has
+	// left the maze (no SC enemy flies): it is retired, with a line in the
+	// log, instead of being stepped, sent and drawn falling forever. A
+	// safety net only: hive births (above) and the meatballs' unstick keep
+	// them in, and sc_maze_motion_check.py fails on any such line.
+	bool left_room(int64_t oid) {
+		Actor *row = host->actor(oid);
+		if (row == nullptr || row->dead || retired.count(oid)) {
+			return false;
+		}
+		if (!room_bounds_read) {
+			room_bounds_read = true;
+			Dictionary meta = host->recipe.get("metadata", Dictionary());
+			Variant b = pget(meta, "bounds", Variant());
+			if (b.get_type() == Variant::ARRAY && ((Array)b).size() == 4) {
+				Array a = b;
+				room_bounds = { num(a[0]), num(a[1]), num(a[2]), num(a[3]) };
+			}
+		}
+		if (!room_bounds) {
+			return false;
+		}
+		const auto &r = *room_bounds;
+		double cx = row->pos[0] + row->w() / 2, cy = row->pos[1] + row->h() / 2;
+		if (r[0] <= cx && cx <= r[2] && r[1] <= cy && cy <= r[3]) {
+			return false;
+		}
+		UtilityFunctions::print("STANDALONE_SC_MAZE_ESCAPE ", oid, " ", row->vid, " ", py::round(row->pos[0]), " ", py::round(row->pos[1]));
+		retire(oid, "INTERNAL");
+		return true;
+	}
+
+	// Test only (sc_maze_motion_check.py): BARSTEAK_SC_MAZE_TRACE=1 prints the
+	// maze enemies' own positions (meatballs, vermin) each step:
+	// "STANDALONE_SC_MAZE_TRACE oid vid x y w h;..."
+	static bool trace_on() {
+		static const bool on = OS::get_singleton()->get_environment("BARSTEAK_SC_MAZE_TRACE") == "1";
+		return on;
+	}
+	void trace_maze() {
+		if (!trace_on()) {
+			return;
+		}
+		String line;
+		for (int64_t oid : host->actors.order) {
+			const Actor *row = host->actor(oid);
+			if (row == nullptr || row->dead || (row->vid != "sc.tshot" && row->vid != "sc.vermin")) {
+				continue;
+			}
+			line += (line.is_empty() ? "" : ";") + String::num_int64(oid) + " " + row->vid + " " + String::num_int64(py::round(row->pos[0])) + " " +
+					String::num_int64(py::round(row->pos[1])) + " " + String::num_int64(py::round(row->w())) + " " + String::num_int64(py::round(row->h()));
+		}
+		if (!line.is_empty()) {
+			UtilityFunctions::print("STANDALONE_SC_MAZE_TRACE ", line);
 		}
 	}
 

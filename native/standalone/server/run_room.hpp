@@ -273,6 +273,8 @@ public:
 	// hub's)
 	ChestRoomView chest_view() const;
 	void destroyed(int64_t id, int64_t reason);
+	void vine_chest(int64_t id, const godot::Dictionary &props);
+	std::set<int64_t> vine_chests; // the vines that left their chest (once each)
 	void interact(int64_t id, int64_t player_objid);
 
 	// since the last call: the replies' effects (RunDriver's ops that change

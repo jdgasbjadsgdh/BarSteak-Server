@@ -218,3 +218,4 @@ sc_arena_shots.cpp       # SCShot and the captured motion commands
 sc_arena_fight.cpp       # SCFight orchestration
 sc_shot_kernel.cpp       # shared SC shot collision and plinko math
 client_anim_rules.cpp    # BPB pose lookup for the SC arena shots
+idle_kick.cpp            # IdleKick: idle players in missions go back to Eschaton (125 s)

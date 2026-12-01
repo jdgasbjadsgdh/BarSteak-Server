@@ -900,6 +900,102 @@ public:
 	OrderedMap<int64_t, Seeker> seekers;
 	Terrain ground;
 	OrderedMap<int64_t, double> component_deaths;
+	// The game's vine (lab.vcritspot with its two flaps and spines). MEASURED
+	// from the user's ETL recordings (~/Downloads/SBPE-Mac-Windows-Parity/
+	// etl_captures: 20261105-222012 visits 3 and 4, vines 263 and 615, the
+	// cleanest fits; 20261104-155256 visit 3, vines 23 and 207, the armour
+	// cycle and the one death). USER-REPORTED 2026-11-30 (via the main
+	// session): "It didn't seem to move at all and it didn't look right".
+	// - It sleeps (nothing sent) until a player is near: moves were seen with
+	//   the nearest player 139-829 px away (VINE_AWAKE, INFERRED 900 px).
+	// - Awake, the crit spot loops around its spawn point, a 50 ms move-to a
+	//   step: x 42.6-42.9 px at 1.78-1.80 rad/s, y 34.2-34.5 px at
+	//   1.83-1.86 rad/s, about 87 degrees apart, centred 43.5 px left of and
+	//   18 px below the spawn point (fits within 2.2-3.2 px rms). Two of five
+	//   vines drew a wider figure eight (x at half the rate); not modelled.
+	// - Its flaps follow it (MOVE relative to the crit spot, every step), at
+	//   rest 17.5 px above and 7 px below it, opened to 55 px above and
+	//   44.5 px below while it is vulnerable.
+	// - Its armour cycles: 90 for 2.53 s, then 25 with the mouth open for
+	//   2.03 s, then 0.745 s at rest (medians of 5-6); first armour 1.3 s
+	//   after it wakes (1.14 and 1.53 s).
+	struct VineState {
+		bool awake = false, woke = false;
+		double t = 0, phase_end = 0;
+		std::string phase = "rest";
+		int64_t up = -1, down = -1;
+	};
+	std::map<int64_t, VineState> vines;
+	static constexpr double VINE_AWAKE = 900. * 512, VINE_CX = -43.5 * 512, VINE_CY = 18. * 512, VINE_AX = 42.7 * 512, VINE_AY = 34.4 * 512,
+							VINE_WX = 1.79, VINE_WY = 1.845, VINE_PX = 1.370, VINE_PY = 2.854, VINE_FIRST_REST_S = 1.3, VINE_ARMORED_S = 2.53,
+							VINE_OPEN_S = 2.03, VINE_REST_S = .745, VINE_FLAP_X = -17152, VINE_FLAP_UP_REST = -8960, VINE_FLAP_DOWN_REST = 3584,
+							VINE_FLAP_UP_OPEN = -28160, VINE_FLAP_DOWN_OPEN = 22784;
+	void vine_flap(int64_t flap, int64_t crit, double y) {
+		Actor *row = host->actor(flap), *c = host->actor(crit);
+		if (row == nullptr || c == nullptr) {
+			return;
+		}
+		Dictionary movement = dict({ { "relativeto", dict({ { "objid", crit } }) }, { "to", dict({ { "xmp", (int64_t)VINE_FLAP_X }, { "ymp", (int64_t)y } }) } });
+		row->props["move"] = movement;
+		host->batch.modify(flap, "MOVE", Variant(), Variant(), Variant(), "Properties_Move", host->normalize("Properties_Move", movement), 0);
+		row->pos[0] = c->pos[0] + VINE_FLAP_X;
+		row->pos[1] = c->pos[1] + y;
+		row->pos_int[0] = row->pos_int[1] = false;
+	}
+	void retail_vine(int64_t oid, Unit &u, double dt, double distance) {
+		VineState &v = vines[oid];
+		if (v.up < 0 && v.down < 0) {
+			for (int64_t child : components.order) {
+				Actor *row = host->actor(child);
+				Variant parent = row != nullptr ? parent_of(child) : Variant();
+				if (row == nullptr || parent.get_type() == Variant::NIL || py::to_int(parent) != oid) {
+					continue;
+				}
+				if (row->vid == "lab.vflapup") {
+					v.up = child;
+				} else if (row->vid == "lab.vflapdown") {
+					v.down = child;
+				}
+			}
+			component_parent.erase(v.up);
+			component_parent.erase(v.down);
+		}
+		if (distance > VINE_AWAKE) {
+			v.awake = false;
+			return;
+		}
+		if (!v.awake) {
+			v.awake = true;
+			if (!v.woke) {
+				v.woke = true;
+				v.phase = "rest";
+				v.phase_end = VINE_FIRST_REST_S;
+			}
+		}
+		v.t += dt;
+		while (v.t >= v.phase_end) {
+			if (v.phase == "rest") {
+				v.phase = "armored";
+				v.phase_end += VINE_ARMORED_S;
+				set_prop(host, oid, "armor", (int64_t)90);
+			} else if (v.phase == "armored") {
+				v.phase = "open";
+				v.phase_end += VINE_OPEN_S;
+				set_prop(host, oid, "armor", (int64_t)25);
+			} else {
+				v.phase = "rest";
+				v.phase_end += VINE_REST_S;
+			}
+		}
+		double x = u.home[0] + VINE_CX + VINE_AX * std::sin(VINE_WX * v.t + VINE_PX);
+		double y = u.home[1] + VINE_CY + VINE_AY * std::sin(VINE_WY * v.t + VINE_PY);
+		u.body.x = x;
+		u.body.y = y;
+		move(host, oid, { x, y }, dt);
+		bool open = v.phase == "open";
+		vine_flap(v.up, oid, open ? VINE_FLAP_UP_OPEN : VINE_FLAP_UP_REST);
+		vine_flap(v.down, oid, open ? VINE_FLAP_DOWN_OPEN : VINE_FLAP_DOWN_REST);
+	}
 	std::map<int64_t, std::pair<int64_t, std::array<double, 2>>> component_parent; // _etl_component_parent / _offset
 
 	Projectiles *shots() override { return &projectiles; }
@@ -1445,6 +1541,10 @@ public:
 			const PlayerState *target = nearest(host, body_center(u.body));
 			Policy p = policy(u.family);
 			double distance = target != nullptr ? dist(center(target), body_center(u.body)) : INF;
+			if (u.family == "vine" && retail_game()) {
+				retail_vine(oid, u, dt, target != nullptr ? dist(center(target), { u.home[0] + u.body.w / 2, u.home[1] + u.body.h / 2 }) : INF);
+				continue;
+			}
 			if (!u.active && distance <= retail_wake(u.family, p.wake * 256)) {
 				u.active = true;
 				count("activations");
@@ -1578,8 +1678,27 @@ public:
 			Variant lerp_target = dict_or_empty(dict_or_empty(dict_or_empty(row->props.get("move", Variant())).get("lerp", Variant())).get("target", Variant()))
 										  .get("objid", Variant());
 			bool referenced = lerp_target.get_type() != Variant::NIL && py::eq(lerp_target, oid);
-			if (((parent.get_type() != Variant::NIL && py::eq(parent, oid)) || referenced) && mine) {
-				if (row->vid == "lab.vflapup" || row->vid == "lab.vflapdown") {
+			// game runs: the vine's moving spines (lerped toward its crit spot)
+			// go with it, INTERNAL (MEASURED: the recorded vine death); they are
+			// no unit or component of this kernel's
+			const bool vine_spine = retail_game() && referenced && row->vid == "lab.vspines";
+			if (((parent.get_type() != Variant::NIL && py::eq(parent, oid)) || referenced) && (mine || vine_spine)) {
+				if ((row->vid == "lab.vflapup" || row->vid == "lab.vflapdown") && retail_game() && source != nullptr) {
+					// MEASURED (the recorded vine death, 20261104-155256 visit 3,
+					// vine 23): the flaps lose their contact damage, become
+					// platforms (TERRAINTYPE 2) and spread apart over 250 ms (the
+					// upper to 40 px left / 86.5 px above the crit spot, the lower
+					// to 101 px below it); they turn into the dead flaps
+					// (lab.dflapup/down) and stay. The spines go (below).
+					bool up = row->vid.ends_with("up");
+					set_prop(host, child, "damage", (int64_t)0);
+					set_prop(host, child, "terraintype", (int64_t)2);
+					component_parent.erase(child);
+					row->props["move"] = dict({ { "to", dict({ { "xmp", py::round(source->pos[0] - 20480) },
+																 { "ymp", py::round(source->pos[1] + (up ? -44288 : 51712)) }, { "dt", (int64_t)250 } }) } });
+					host->batch.modify(child, "MOVE", Variant(), Variant(), Variant(), "Properties_Move", host->normalize("Properties_Move", row->props["move"]), 0);
+					set_prop(host, child, "vid", up ? "lab.dflapup" : "lab.dflapdown");
+				} else if (row->vid == "lab.vflapup" || row->vid == "lab.vflapdown") {
 					set_prop(host, child, "vid", row->vid.ends_with("up") ? "lab.dflapup" : "lab.dflapdown");
 					set_prop(host, child, "damage", (int64_t)0);
 					component_parent.erase(child);

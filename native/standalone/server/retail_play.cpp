@@ -10,6 +10,7 @@
 #include <trip_facts.h>
 #include <world_json.h>
 
+#include <cstdlib>
 #include <cstring>
 #include <fstream>
 #include <sstream>
@@ -76,8 +77,83 @@ static RetailPlay::Result result_of(const Variant &out, bool reply) {
 	return r;
 }
 
+namespace {
+struct CreditCheck {
+	int64_t replies = 0, mismatches = 0, decodes = 0, decode_mismatches = 0, told = 0;
+};
+CreditCheck &credit_counts() {
+	static CreditCheck counts;
+	return counts;
+}
+// the first key path where two values differ ("" when equal)
+String first_difference(const Variant &a, const Variant &b, const String &at, int depth = 0) {
+	if (a.get_type() != b.get_type()) return at + " (type " + String::num_int64(a.get_type()) + " vs " + String::num_int64(b.get_type()) + ")";
+	if (a.get_type() == Variant::DICTIONARY && depth < 12) {
+		const Dictionary x = a, y = b;
+		const Array keys = x.keys();
+		for (int64_t i = 0; i < keys.size(); ++i) {
+			if (!y.has(keys[i])) return at + "/" + String(Variant(keys[i])) + " (only before)";
+			const String d = first_difference(x[keys[i]], y[keys[i]], at + "/" + String(Variant(keys[i])), depth + 1);
+			if (!d.is_empty()) return d;
+		}
+		const Array others = y.keys();
+		for (int64_t i = 0; i < others.size(); ++i)
+			if (!x.has(others[i])) return at + "/" + String(Variant(others[i])) + " (only after)";
+		return String();
+	}
+	if (a.get_type() == Variant::ARRAY && depth < 12) {
+		const Array x = a, y = b;
+		if (x.size() != y.size()) return at + " (size " + String::num_int64(x.size()) + " vs " + String::num_int64(y.size()) + ")";
+		for (int64_t i = 0; i < x.size(); ++i) {
+			const String d = first_difference(x[i], y[i], at + "[" + String::num_int64(i) + "]", depth + 1);
+			if (!d.is_empty()) return d;
+		}
+		return String();
+	}
+	return a == b ? String() : at + " (" + a.stringify().substr(0, 80) + " vs " + b.stringify().substr(0, 80) + ")";
+}
+} // namespace
+
+bool RetailPlay::credit_check() {
+	static const bool on = std::getenv("BARSTEAK_CREDIT_CHECK") != nullptr;
+	return on;
+}
+
+String RetailPlay::credit_check_line() {
+	const CreditCheck &c = credit_counts();
+	return "replies=" + String::num_int64(c.replies) + " mismatches=" + String::num_int64(c.mismatches) + " decodes=" + String::num_int64(c.decodes) +
+			" decode_mismatches=" + String::num_int64(c.decode_mismatches) + " rows_passed=" + String::num_int64(PlayRules::rows_passed()) +
+			" rows_whole=" + String::num_int64(PlayRules::rows_whole());
+}
+
+void RetailPlay::credit_check_decode(bool same, const String &detail) {
+	CreditCheck &c = credit_counts();
+	++c.decodes;
+	if (same) return;
+	++c.decode_mismatches;
+	if (c.told++ < 10) UtilityFunctions::print("CREDIT_CHECK_MISMATCH decode ", detail);
+}
+
 RetailPlay::Result RetailPlay::state_reply(Dictionary record, Dictionary client, const Dictionary &snapshot, const Dictionary &ctx) {
-	return result_of(PlayRules::state_reply(record, client, snapshot, ctx), true);
+	if (!credit_check()) return result_of(PlayRules::state_reply(record, client, snapshot, ctx), true);
+	// the whole way, on copies (the rows as a fresh decode would make them)
+	Dictionary record_was = record.duplicate(true), client_was = client.duplicate(true), ctx_was = ctx.duplicate(true);
+	const bool fast = PlayRules::fast_rows();
+	PlayRules::fast_rows() = false;
+	const Variant whole = PlayRules::state_reply(record_was, client_was, snapshot.duplicate(true), ctx_was);
+	PlayRules::fast_rows() = fast;
+	const Variant made = PlayRules::state_reply(record, client, snapshot, ctx);
+	CreditCheck &c = credit_counts();
+	++c.replies;
+	String diff = first_difference(whole, made, "result");
+	if (diff.is_empty()) diff = first_difference(record_was, record, "record");
+	if (diff.is_empty()) diff = first_difference(client_was, client, "client");
+	if (diff.is_empty()) diff = first_difference(ctx_was.get("mission_damage", Variant()), ctx.get("mission_damage", Variant()), "mission_damage");
+	if (!diff.is_empty()) {
+		++c.mismatches;
+		if (c.told++ < 10) UtilityFunctions::print("CREDIT_CHECK_MISMATCH ", ctx.get("id", Variant()), " ", diff);
+	}
+	return result_of(made, true);
 }
 
 RetailPlay::Result RetailPlay::input(Dictionary record, Dictionary client, const Dictionary &input, const Dictionary &ctx) {

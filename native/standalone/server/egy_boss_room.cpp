@@ -2,6 +2,7 @@
 // egy_boss_room.hpp).
 
 #include "egy_boss_room.hpp"
+#include "room_books.hpp"
 
 #include <capture_rows.h>
 #include <fullrun_step60.h>
@@ -255,6 +256,12 @@ bool EgyBossRoom::open(const String &map_id, int64_t seed, const String &role, s
 	const Array e = A(v.get("entrance", Array()));
 	arrival = e.size() >= 2 ? Vector2(real_t(F(e[0])), real_t(F(e[1]))) : Vector2();
 	next_small = I(v.get("ids_next", int64_t(1)));
+	fixed_ids = Dictionary();
+	{
+		const Array rows = A(v.get("rows", Array()));
+		for (int64_t i = 0; i < rows.size(); ++i)
+			if (I(Array(rows[i])[0]) >= 6000000) fixed_ids[I(Array(rows[i])[0])] = true;
+	}
 	geometry_next = I(v.get("geometry_next", int64_t(5000000)));
 	// the decor's sprites keep their walk ids (the export's 1..6)
 	const Array entries = A(v.get("entries", Array()));
@@ -309,10 +316,42 @@ int64_t EgyBossRoom::of(const std::string &key) {
 
 void EgyBossRoom::end_pass() {
 	for (auto it = small.begin(); it != small.end();) {
-		if (!seen.count(it->first)) it = small.erase(it);
-		else ++it;
+		if (!seen.count(it->first)) {
+			retire(it->first, it->second);
+			it = small.erase(it);
+		} else ++it;
 	}
 	seen.clear();
+}
+
+// NetCapture.Ids hands a new id to a key it sees again, so what a retired
+// id's books held is never read again. Kept, they grew with every mech,
+// drone and shot of the room's life. (A node's own clock and turn are kept
+// while the node lives: forget_gone_clocks.)
+void EgyBossRoom::retire(const std::string &key, int64_t id) {
+	hurtbox_vid.erase(id);
+	const int64_t oid = HURTBOX_BASE + id, art = CaptureRows::ART_BASE + id;
+	for (const char *name : { "receiver_revisions", "own_credit", "rearm" }) {
+		if (!retail_record.has(name)) continue;
+		Dictionary book = retail_record[name];
+		if (book.has(oid)) book.erase(oid);
+	}
+	if (retail_record.has("sprite_flash")) {
+		Dictionary flashes = retail_record["sprite_flash"];
+		if (flashes.has(art)) flashes.erase(art);
+	}
+	if (retail_record.has("slow_deaths")) {
+		Dictionary slow = retail_record["slow_deaths"];
+		if (slow.has(id)) slow.erase(id);
+	}
+}
+
+Dictionary EgyBossRoom::kept_row(int64_t oid, const Dictionary &source) {
+	const Variant kept = kept_rows.get(oid, Variant());
+	if (kept.get_type() == Variant::DICTIONARY) return kept;
+	const Dictionary copy = source.duplicate(true);
+	kept_rows[oid] = copy;
+	return copy;
 }
 
 // a part's BpbSprite clock, kept in step with lane MA's Sprite (its clip, the
@@ -508,7 +547,7 @@ void EgyBossRoom::drain() {
 
 Dictionary EgyBossRoom::create_world(int64_t world_id, const Vector2 &spawn, bool quick, int64_t, int64_t now_ms) {
 	retail_record.erase("own_credit");
-	Dictionary objects = objects_rows(now_ms < 0 ? clock() : now_ms);
+	Dictionary objects = objects_rows(now_ms < 0 ? clock() : now_ms, true);
 	retail_record["objects"] = objects;
 	objects[SPAWN_ID] = obj({ { "xmp", int64_t(UtilityFunctions::roundi(double(spawn.x) * 512)) }, { "ymp", int64_t(UtilityFunctions::roundi(double(spawn.y) * 512)) },
 			{ "wmp", int64_t(0) }, { "hmp", int64_t(0) }, { "draw", false }, { "spawn", true }, { "invulnerable", true }, { "removetype", int64_t(0) } });
@@ -531,25 +570,32 @@ Dictionary EgyBossRoom::create_world(int64_t world_id, const Vector2 &spawn, boo
 }
 
 Dictionary EgyBossRoom::publish(int64_t, int64_t now_ms) {
-	Dictionary objects = objects_rows(now_ms < 0 ? clock() : now_ms);
+	Dictionary objects = objects_rows(now_ms < 0 ? clock() : now_ms, false);
 	retail_record["objects"] = objects;
 	return objects;
 }
 
 // retail_game.gd _objects for this room, then _cap_hp_objects (nothing to cap)
-Dictionary EgyBossRoom::objects_rows(int64_t now_ms) {
+Dictionary EgyBossRoom::objects_rows(int64_t now_ms, bool with_fixed) {
 	Dictionary out;
 	if (!fight) return out;
 	pub_seq += 1;
 	retail_record["pub_seq"] = pub_seq;
 	const Dictionary v = data().variants[variant_of(map)];
 	const Array rows = A(v.get("rows", Array()));
-	// the scene's rows (record.scene), the spawn
-	for (int64_t i = 0; i < rows.size(); ++i) {
+	// the scene's rows (record.scene: the CreateWorld's only), the spawn
+	for (int64_t i = 0; with_fixed && i < rows.size(); ++i) {
 		const Array r = rows[i];
-		if (I(r[0]) >= 6000000) out[I(r[0])] = Dictionary(r[1]).duplicate(true);
+		if (I(r[0]) >= 6000000) out[I(r[0])] = kept_row(I(r[0]), r[1]);
 	}
-	if (retail_record.has("spawn")) out[SPAWN_ID] = Dictionary(retail_record["spawn"]).duplicate(true);
+	if (retail_record.has("spawn")) {
+		const Dictionary spawn = retail_record["spawn"];
+		if (!UtilityFunctions::is_same(spawn, spawn_source)) {
+			spawn_source = spawn;
+			spawn_copy = spawn.duplicate(true);
+		}
+		out[SPAWN_ID] = spawn_copy;
+	}
 	RunRows::keep_target_boxes(retail_record, now_ms, 2000); // retail_game.gd PRESS_HISTORY_MS
 	retail_record["targets"] = Dictionary();
 	retail_record["targets_at"] = now_ms;
@@ -587,6 +633,13 @@ Dictionary EgyBossRoom::objects_rows(int64_t now_ms) {
 	const Array hit_keys = hits.keys();
 	for (int64_t i = 0; i < hit_keys.size(); ++i)
 		if (I(hits[hit_keys[i]]) < frames - 1) hits.erase(hit_keys[i]);
+	if (room_books_every() > 0 && pub_seq % room_books_every() == 0)
+		UtilityFunctions::print(String::utf8(("ROOM_BOOKS egy_boss " + std::string(String(retail_record.get("key", "")).utf8().get_data()) + " pub=" + std::to_string(pub_seq) +
+				" out=" + std::to_string(out.size()) + " clocks=" + std::to_string(clocks.size()) + " hurtbox_vid=" + std::to_string(hurtbox_vid.size()) +
+				" small=" + std::to_string(small.size()) + " next_small=" + std::to_string(next_small) + " geometry=" + std::to_string(geometry_ids.size()) +
+				" layer=" + std::to_string(fight->layer.size()) + " ghosts=" + std::to_string(fight->ghosts.size()) + " shots=" + std::to_string(fight->shots.size()) +
+				" actors=" + std::to_string(fight->actors.size()) + " mob_store=" + std::to_string(fight->mob_store.size()) + " history=" + std::to_string(fight->history.size()) +
+				" store=" + std::to_string(Dictionary(objects_store.get("objects", Dictionary())).size()) + " |" + record_sizes(retail_record)).c_str()));
 	return out;
 }
 
@@ -763,7 +816,7 @@ void EgyBossRoom::walk(Dictionary &out) {
 		const int64_t oid = I(r[0]);
 		if (oid >= 5000000 && oid < 6000000) {
 			const Dictionary props = r[1];
-			out[oid] = props.duplicate(true);
+			out[oid] = kept_row(oid, props);
 			if (I(props.get("terraintype", int64_t(0))) > 0) sub_of(objects_store, "objects")[oid] = props;
 		}
 	}
@@ -959,7 +1012,44 @@ void EgyBossRoom::walk(Dictionary &out) {
 		sprite_row(out, "vpa", ps.animation_name, &c, nullptr, at, I(art.get("z", int64_t(0))), 0.0, F(art.get("facing", 1.0)), false, 0, 0.0,
 				art.get("set", "base"));
 	}
+	if (++walks % 100 == 0) forget_gone_clocks();
 	end_pass();
+}
+
+// The clocks (and net_rotates turns) of the fight's nodes that are gone: a
+// mech's art (a<id>), a drone's (da<id>), a shot's (sa<id>), a bay spawn's
+// cover and ghost (c<id>, g<id>), a barrel's (ba<id>). Kept, tick_clocks
+// walked every one the room ever had, each frame.
+void EgyBossRoom::forget_gone_clocks() {
+	std::set<std::string> live;
+	for (const egymob::Room::Actor &a : fight->actors) {
+		if (a.mob != nullptr && !a.mob->freed) live.insert("a" + std::to_string(a.mob->id));
+		if (a.drone != nullptr && !a.drone->freed) live.insert("da" + std::to_string(a.drone->id));
+	}
+	for (const auto &s : fight->shots)
+		if (!s->freed) live.insert("sa" + std::to_string(s->id));
+	for (const maegy::BossFight::Ghost &g : fight->ghosts) {
+		live.insert("c" + std::to_string(g.id));
+		live.insert("g" + std::to_string(g.id));
+	}
+#ifdef MB_EGY_BARREL
+	for (const maegy::BossFight::Child &child : fight->layer) {
+		if (child.kind != maegy::BossFight::BARREL) continue;
+		const egybarrel::Barrel *b = fight->barrel(child.id);
+		if (b != nullptr && !b->freed) live.insert("ba" + std::to_string(b->id));
+	}
+#endif
+	auto dynamic = [](const std::string &key) {
+		size_t digits = key.find_first_of("0123456789");
+		if (digits == std::string::npos || digits == 0 || key.find_first_not_of("0123456789", digits) != std::string::npos) return false;
+		const std::string prefix = key.substr(0, digits);
+		return prefix == "a" || prefix == "da" || prefix == "sa" || prefix == "c" || prefix == "g" || prefix == "ba";
+	};
+	for (auto it = clocks.begin(); it != clocks.end();) {
+		const std::string node = it->first.rfind("turns:", 0) == 0 ? it->first.substr(6) : it->first;
+		if (dynamic(node) && !live.count(node)) it = clocks.erase(it);
+		else ++it;
+	}
 }
 
 void EgyBossRoom::arrived(int64_t) { arriving = true; }

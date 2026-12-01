@@ -30,9 +30,23 @@ int64_t find_online(const World &w, const String &name) {
 	return -1;
 }
 
-Array friends_of(const World &w, const String &name) {
+Array list_of(const World &w, const String &name, const char *key) {
 	if (name.is_empty() || !w.players.has(name.to_lower())) return Array();
-	return Dictionary(w.players[name.to_lower()]).get("friends", Array());
+	return Dictionary(w.players[name.to_lower()]).get(key, Array());
+}
+Array friends_of(const World &w, const String &name) { return list_of(w, name, "friends"); }
+Array ignores_of(const World &w, const String &name) { return list_of(w, name, "ignores"); }
+
+// the owner's entry with `key` (friends or ignores) set to `list`; an entry
+// with neither list left goes from the store
+void set_list(World &w, const String &owner, const char *key, const Array &list) {
+	const String lower = owner.to_lower();
+	Dictionary entry = w.players.has(lower) ? Dictionary(w.players[lower]) : Dictionary();
+	entry["name"] = owner;
+	if (list.is_empty()) entry.erase(key);
+	else entry[key] = list;
+	if (Array(entry.get("friends", Array())).is_empty() && Array(entry.get("ignores", Array())).is_empty()) w.players.erase(lower);
+	else w.players[lower] = entry;
 }
 
 int64_t index_of(const Array &list, const String &name) {
@@ -61,18 +75,41 @@ void friend_line(World &w, int64_t id, const String &text) {
 
 void save(World &w) { w.out.append(Array::make(String("save"))); }
 
-// UserLinksMessage (0x2B): the whole list, online friends' account ids
-void send_links(World &w, int64_t id) {
-	const Array list = friends_of(w, name_of(w, id));
+// the online account ids of a list's players
+Array online_accounts(const World &w, const Array &list) {
 	Array accounts;
 	for (int64_t i = 0; i < list.size(); ++i) {
 		const int64_t other = find_online(w, list[i]);
 		if (other >= 0) accounts.append(String("barsteak-dev-") + num(other));
 	}
+	return accounts;
+}
+
+// UserLinksMessage (0x2B): the whole lists, online friends' and ignored
+// players' account ids (MEASURED: UserLinks::update ORs ignoreid 1 and
+// friendid 2 into each account's bits)
+void send_links(World &w, int64_t id) {
+	const String me = name_of(w, id);
 	Dictionary links;
-	links["friendid"] = accounts;
-	links["ignoreid"] = Array();
+	links["friendid"] = online_accounts(w, friends_of(w, me));
+	links["ignoreid"] = online_accounts(w, ignores_of(w, me));
 	w.out.append(Array::make(String("links"), id, links));
+}
+
+// the online friends' names (not the player)
+PackedStringArray friends_awake(const World &w, int64_t id) {
+	const Array list = friends_of(w, name_of(w, id));
+	PackedStringArray awake;
+	for (int64_t i = 0; i < list.size(); ++i) {
+		const int64_t other = find_online(w, list[i]);
+		if (other >= 0 && other != id) awake.append(name_of(w, other));
+	}
+	return awake;
+}
+
+// MEASURED for one ("1 friend online: Venum", CHAT_FRIEND, no username)
+String awake_line(const PackedStringArray &awake) {
+	return num(awake.size()) + (awake.size() == 1 ? String(" friend online: ") : String(" friends online: ")) + String(", ").join(awake);
 }
 
 void add(World &w, int64_t id, const String &p_name) {
@@ -110,10 +147,7 @@ void add(World &w, int64_t id, const String &p_name) {
 		return;
 	}
 	list.append(name);
-	Dictionary entry;
-	entry["name"] = owner;
-	entry["friends"] = list;
-	w.players[owner.to_lower()] = entry;
+	set_list(w, owner, "friends", list);
 	save(w);
 	info(w, id, name + String(" is now your friend."));
 	send_links(w, id);
@@ -135,11 +169,7 @@ void remove(World &w, int64_t id, const String &p_name) {
 	}
 	name = String(list[at]);
 	list.remove_at(at);
-	if (list.is_empty()) w.players.erase(owner.to_lower());
-	else {
-		Dictionary entry = w.players[owner.to_lower()];
-		entry["friends"] = list;
-	}
+	set_list(w, owner, "friends", list);
 	save(w);
 	info(w, id, name + String(" is no longer your friend."));
 	send_links(w, id);
@@ -162,15 +192,98 @@ void list(World &w, int64_t id) {
 	info(w, id, "/friend <name> adds, /unfriend <name> removes.");
 }
 
+// /friends ("List online friends", the original /help): the login line's
+// words (INFERRED for the command; none online: INFERRED), as a command's
+// reply (white since 2026-11-30, not the login line's friend green)
+void online_friends(World &w, int64_t id) {
+	const PackedStringArray awake = friends_awake(w, id);
+	info(w, id, awake.is_empty() ? String("No friends online.") : awake_line(awake));
+}
+
+// /ignore <name> ("Ignore a player", the original /help). The replies'
+// words are INFERRED; the client's ResponseCode enum has RC_UNKNOWN_USERNAME,
+// RC_IS_ALREADY, RC_IS_NOT and RC_IS_SELF (MEASURED that they existed)
+void list_ignores(World &w, int64_t id) {
+	const Array list = ignores_of(w, name_of(w, id));
+	if (list.is_empty()) {
+		info(w, id, "You are not ignoring anyone. /ignore <name> ignores a player.");
+		return;
+	}
+	PackedStringArray shown;
+	for (int64_t i = 0; i < list.size(); ++i) shown.append(String(list[i]));
+	info(w, id, String("Ignoring (") + num(list.size()) + String("): ") + String(", ").join(shown));
+}
+
+void ignore(World &w, int64_t id, const String &p_name) {
+	const String owner = name_of(w, id);
+	String name = p_name.strip_edges();
+	if (owner.is_empty()) {
+		info(w, id, "Your name is not known yet; try again in a moment.", true);
+		return;
+	}
+	if (name.is_empty()) {
+		list_ignores(w, id);
+		return;
+	}
+	if (name.to_lower() == owner.to_lower()) {
+		info(w, id, "You can not ignore yourself.", true);
+		return;
+	}
+	const int64_t target = find_online(w, name);
+	if (target >= 0) name = name_of(w, target);
+	else if (!known_offline(w, name)) {
+		info(w, id, String("No player named ") + name + String("."), true);
+		return;
+	}
+	Array list = ignores_of(w, owner);
+	const int64_t at = index_of(list, name);
+	if (at >= 0) {
+		info(w, id, String("You are already ignoring ") + String(list[at]) + String("."), true);
+		return;
+	}
+	if (list.size() >= FriendBook::MAX_IGNORES) {
+		info(w, id, String("You are ignoring ") + num(FriendBook::MAX_IGNORES) + String(" players already."), true);
+		return;
+	}
+	list.append(name);
+	set_list(w, owner, "ignores", list);
+	save(w);
+	info(w, id, String("You are now ignoring ") + name + String("."));
+	send_links(w, id);
+}
+
+void unignore(World &w, int64_t id, const String &p_name) {
+	const String owner = name_of(w, id);
+	String name = p_name.strip_edges();
+	if (name.is_empty()) {
+		info(w, id, "Usage: /unignore <name>", true);
+		return;
+	}
+	Array list = ignores_of(w, owner);
+	const int64_t at = index_of(list, name);
+	if (at < 0) {
+		info(w, id, String("You are not ignoring ") + name + String("."), true);
+		return;
+	}
+	name = String(list[at]);
+	list.remove_at(at);
+	set_list(w, owner, "ignores", list);
+	save(w);
+	info(w, id, String("You are no longer ignoring ") + name + String("."));
+	send_links(w, id);
+}
+
 bool world_ok(const Dictionary &players, const Dictionary &names, const Array &online) {
 	const Array rows = players.values();
 	for (int64_t i = 0; i < rows.size(); ++i) {
 		if (rows[i].get_type() != Variant::DICTIONARY) return false;
-		const Variant friends = Dictionary(rows[i]).get("friends", Array());
-		if (friends.get_type() != Variant::ARRAY) return false;
-		const Array list = friends;
-		for (int64_t j = 0; j < list.size(); ++j)
-			if (!str_ok(list[j])) return false;
+		for (const char *key : { "friends", "ignores" }) {
+			const Variant listed = Dictionary(rows[i]).get(key, Array());
+			if (listed.get_type() != Variant::ARRAY) return false;
+			const Array list = listed;
+			for (int64_t j = 0; j < list.size(); ++j)
+				if (!str_ok(list[j])) return false;
+		}
 	}
 	const Array ids = names.values();
 	for (int64_t i = 0; i < ids.size(); ++i)
@@ -209,8 +322,10 @@ Array FriendBook::command(Dictionary players, const Dictionary &names, const Arr
 	const String word = rest.get_slice(" ", 0).to_lower();
 	const String after = rest.contains(" ") ? rest.substr(rest.find(" ") + 1).strip_edges() : String();
 	bool handled = true;
-	if (command == String("friends")) list(w, id);
+	if (command == String("friends")) online_friends(w, id);
 	else if (command == String("unfriend")) remove(w, id, rest);
+	else if (command == String("ignore")) ignore(w, id, rest);
+	else if (command == String("unignore")) unignore(w, id, rest);
 	else if (command != String("friend")) handled = false;
 	else if (rest.is_empty() || word == String("list")) list(w, id);
 	else if (word == String("add") && !after.is_empty()) add(w, id, after);
@@ -239,34 +354,39 @@ Array FriendBook::online(Dictionary players, const Dictionary &names, const Arra
 		const Array keys = players.keys();
 		for (int64_t i = 0; i < keys.size(); ++i) {
 			Dictionary entry = players[keys[i]];
-			Array list = entry.get("friends", Array());
-			const int64_t at = index_of(list, previous);
-			if (at < 0 || index_of(list, name) >= 0) continue;
-			list[at] = name;
-			entry["friends"] = list;
+			for (const char *field : { "friends", "ignores" }) {
+				Array list = entry.get(field, Array());
+				const int64_t at = index_of(list, previous);
+				if (at < 0 || index_of(list, name) >= 0) continue;
+				list[at] = name;
+				entry[field] = list;
+				changed = true;
+			}
 			players[keys[i]] = entry;
-			changed = true;
 		}
 		if (changed) save(w);
 	}
 	// MEASURED for one ("1 friend online: Venum", CHAT_FRIEND, no username)
-	const Array list = friends_of(w, name);
-	PackedStringArray awake;
-	for (int64_t i = 0; i < list.size(); ++i) {
-		const int64_t other = find_online(w, list[i]);
-		if (other >= 0 && other != id) awake.append(name_of(w, other));
-	}
-	if (!awake.is_empty())
-		friend_line(w, id, num(awake.size()) + (awake.size() == 1 ? String(" friend online: ") : String(" friends online: ")) + String(", ").join(awake));
+	const PackedStringArray awake = friends_awake(w, id);
+	if (!awake.is_empty()) friend_line(w, id, awake_line(awake));
 	send_links(w, id);
-	// those who marked this player: a notice and the new account id
+	// those who marked this player: a notice and the new account id; those
+	// ignoring them: the new account id
 	for (int64_t i = 0; i < p_online.size(); ++i) {
 		const int64_t other = as_int(p_online[i]);
-		if (other == id || index_of(friends_of(w, name_of(w, other)), name) < 0) continue;
-		friend_line(w, other, name + String(" is online."));
-		send_links(w, other);
+		if (other == id) continue;
+		const bool marked = index_of(friends_of(w, name_of(w, other)), name) >= 0;
+		const bool ignoring = index_of(ignores_of(w, name_of(w, other)), name) >= 0;
+		if (marked) friend_line(w, other, name + String(" is online."));
+		if (marked || ignoring) send_links(w, other);
 	}
 	return w.out;
+}
+
+bool FriendBook::ignoring(const Dictionary &players, const String &who, const String &speaker) {
+	if (who.is_empty() || speaker.is_empty() || !players.has(who.to_lower())) return false;
+	const Variant listed = Dictionary(players[who.to_lower()]).get("ignores", Array());
+	return listed.get_type() == Variant::ARRAY && index_of(Array(listed), speaker) >= 0;
 }
 
 Dictionary FriendBook::lists(const Dictionary &players) {
@@ -302,10 +422,16 @@ Dictionary FriendBook::load_data(const Variant &parsed) {
 		const Array stored = stored_v.get_type() == Variant::ARRAY ? Array(stored_v) : Array();
 		for (int64_t j = 0; j < stored.size(); ++j)
 			if (!String(stored[j]).strip_edges().is_empty() && index_of(list, stored[j]) < 0) list.append(String(stored[j]).strip_edges());
-		if (name.strip_edges().is_empty() || list.is_empty()) continue;
+		Array ignores;
+		const Variant ignored_v = row.get("ignores", Array());
+		const Array ignored = ignored_v.get_type() == Variant::ARRAY ? Array(ignored_v) : Array();
+		for (int64_t j = 0; j < ignored.size(); ++j)
+			if (!String(ignored[j]).strip_edges().is_empty() && index_of(ignores, ignored[j]) < 0) ignores.append(String(ignored[j]).strip_edges());
+		if (name.strip_edges().is_empty() || (list.is_empty() && ignores.is_empty())) continue;
 		Dictionary entry;
 		entry["name"] = name.strip_edges();
-		entry["friends"] = list;
+		if (!list.is_empty()) entry["friends"] = list;
+		if (!ignores.is_empty()) entry["ignores"] = ignores;
 		players[name.strip_edges().to_lower()] = entry;
 	}
 	return players;

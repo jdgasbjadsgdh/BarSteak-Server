@@ -1,6 +1,7 @@
 // The standalone server's run room (lane W): see run_room.hpp. Each function
 // names the GDScript it follows; that script is the reference.
 #include "run_room.hpp"
+#include "room_books.hpp"
 #include "room_targets.hpp"
 
 #include "egy_room.h"
@@ -811,6 +812,17 @@ Dictionary RetailRunRoom::objects_rows(bool fresh, int64_t population, int64_t n
 	// _cap_hp_objects
 	HpObjectCap::cap(out, d.hp_budget);
 	(void)fresh;
+	if (room_books_every() > 0 && I(retail_record["pub_seq"]) % room_books_every() == 0) {
+		std::string line = "ROOM_BOOKS run " + std::string(String(retail_record.get("key", "")).utf8().get_data()) + " pub=" + std::to_string(I(retail_record["pub_seq"])) +
+				" out=" + std::to_string(out.size());
+		if (egy)
+			line += " egy_small=" + std::to_string(egy_small.size()) + " egy_next=" + std::to_string(egy_next) + " egy_hurtbox_vid=" + std::to_string(egy_hurtbox_vid.size()) +
+					" egy_rotates=" + std::to_string(egy_rotates.size()) + " actors=" + std::to_string(egy->actors.size()) + " shots=" + std::to_string(egy->shots.size()) +
+					" mob_store=" + std::to_string(egy->mob_store.size());
+		line += " store=" + std::to_string(Dictionary(objects_store.get("objects", Dictionary())).size()) + " meta=" +
+				std::to_string(Dictionary(objects_store.get("meta", Dictionary())).size()) + " |" + record_sizes(retail_record);
+		UtilityFunctions::print(String::utf8(line.c_str()));
+	}
 	return out;
 }
 
@@ -881,6 +893,15 @@ bool hidden_hp_vid(const String &vid) {
 	// GDScript; their damage still reaches the mid's encounter
 	// (fullrun_lab_mid.cpp), credited from the client's number below 0.
 	if (vid == "lab.zshield") return true;
+	// USER-REPORTED 2026-11-30 (relayed): "est boss dont report its health".
+	// The Strands boss's parts, as retail sends them: MEASURED in the
+	// reference's recorded templates (game/runtime/reference.zip
+	// maps/jungle_boss/templates.json, the Elite boss room): the head, its 14
+	// segments and the tail all at hitpoints 1, no MAXHITPOINTS, removetype
+	// 0. The kernel publishes its real pool (41,300 and its max); hidden, the
+	// client runs its own number below 0 and its hits are credited from it.
+	// (st_run's normal boss is the same room and vids: INFERRED the same.)
+	if (vid == "jungle.bosshead" || vid == "jungle.bosssegment" || vid == "jungle.bosstail") return true;
 	return false;
 }
 // retail_game.gd BARRICADE_TURRET_VIDS: the Temple of the Lost barricades'
@@ -1068,6 +1089,10 @@ void RetailRunRoom::object_rows(Dictionary &out, const Dictionary &pools, bool s
 		for (int64_t i = 0; i < keys.size(); ++i)
 			if (!objects.has(keys[i])) laws.erase(keys[i]);
 	}
+	// the objects a hit-point rule touches this publication (a reused row
+	// must not be one of them), looked up once
+	Dictionary hp_rules;
+	for (const char *table : { "own_credit", "rearm", "refusing", "floors", "ungated" }) hp_rules.merge(sub(retail_record, table), true);
 	const Array oids = objects.keys();
 	for (int64_t i = 0; i < oids.size(); ++i) {
 		const Variant oid = I(oids[i]);
@@ -1078,6 +1103,22 @@ void RetailRunRoom::object_rows(Dictionary &out, const Dictionary &pools, bool s
 		const bool hide = hidden_mode && props.has("hitpoints") &&
 				(hidden_hp_vid(vid) || (barricade_turret_vid(vid) && I(props.get("removetype", int64_t(1))) == 0));
 		const bool refusing = !hide && bool(meta.get("refusing", false));
+		// A steered zombie (zombie_interest.h) whose props and queued laws are
+		// as for its last row (RunObjects' revision, bumped by every change
+		// of its props), and that no hit-point rule of this room touches now:
+		// that same row again, which Steering, the crowd and the diff then
+		// pass by. Its place is the client's to run (its law), not the row's.
+		// MEASURED 2026-11-30 (Temple mid, 1,300 zombies, 3 clients): rows
+		// rebuilt each publication were 43 % of its 8.5 ms publication.
+		const bool reusable = !hide && !refusing && meta.has("law_queue") && !meta.has("credited_at") && !pools.has(oid) && !hp_rules.has(oid);
+		const int64_t revision = I(meta.get("rev", int64_t(0)));
+		if (reusable) {
+			const Array cached = A(meta.get("row_cache", Variant()));
+			if (cached.size() == 2 && I(cached[0]) == revision) {
+				out[oid] = cached[1];
+				continue;
+			}
+		}
 		// _refused: the server's own credit (credited_at, store meta, on the
 		// clock publish() is given) that the encounter has not taken within
 		// REFUSED_MS: the object's hit points go back to the encounter's
@@ -1119,6 +1160,14 @@ void RetailRunRoom::object_rows(Dictionary &out, const Dictionary &pools, bool s
 		row.erase("interactlabel");
 		// _object_rows_script: an interactable object is a press target
 		RunRows::press_target(retail_record, I(oid), props);
+		if (reusable && row.has("steered") && !sub(retail_record, "damage_pools").has(oid)) {
+			Array cached;
+			cached.push_back(revision);
+			cached.push_back(row);
+			meta["row_cache"] = cached;
+		} else if (meta.has("row_cache")) {
+			meta.erase("row_cache");
+		}
 	}
 }
 
@@ -1275,6 +1324,8 @@ void RetailRunRoom::poll() {
 			for (int64_t j = 0; j < fallen.size(); ++j) {
 				const Array entry = fallen[j];
 				if (entry.size() < 2 || entry[1].get_type() != Variant::DICTIONARY) continue;
+				// a vine the kernel itself took to 0 (its own kill, /kill)
+				if (entry.size() > 2 && I(entry[2]) == 2 && String(Dictionary(entry[1]).get("vid", "")) == "lab.vcritspot") vine_chest(I(entry[0]), entry[1]);
 				notes.append(object({ { "kind", "boss_fall" }, { "id", entry[0] }, { "props", entry[1] } }));
 			}
 		}
@@ -1327,7 +1378,11 @@ void RetailRunRoom::apply_ops(const Array &ops, bool through_host) {
 		} else if (kind == "create") {
 			RunObjects::create(objects_store, I(op[1]), op[2]);
 		} else if (kind == "destroy") {
-			RunObjects::destroy(objects_store, I(op[1]), op.size() > 2 ? I(op[2]) : int64_t(1)); // WorldObject.REASON_INTERNAL
+			// a vine the kernel itself took to 0 (its own kill, /kill's strike)
+			const int64_t reason = op.size() > 2 ? I(op[2]) : int64_t(1);
+			const Dictionary objects = objects_store["objects"];
+			if (reason == 2 && objects.has(I(op[1])) && String(Dictionary(objects[I(op[1])]).get("vid", "")) == "lab.vcritspot") vine_chest(I(op[1]), objects[I(op[1])]);
+			RunObjects::destroy(objects_store, I(op[1]), reason); // WorldObject.REASON_INTERNAL by default
 		} else if (kind == "friendly") {
 			// (FullRun._friendly_environment: the Graveyard's only)
 		} else if (kind == "boss_fall") {
@@ -1580,6 +1635,15 @@ ChestRoomView RetailRunRoom::chest_view() const {
 	view.defeated = run && run->defeated_roles().has(room_role);
 	view.early_win = early_win;
 	view.bounds = map_rect;
+	// the room's own way home (exit_id: a boss room's lobbyportal), its feet
+	const int64_t exit = exit_id();
+	const Dictionary objects = objects_store.get("objects", Dictionary());
+	if (exit >= 0 && objects.has(exit)) {
+		const Dictionary p = objects[exit];
+		const double x = double(I(p.get("xmp", int64_t(0)))) / 512.0, y = double(I(p.get("ymp", int64_t(0)))) / 512.0;
+		const double w = double(I(p.get("wmp", int64_t(0)))) / 512.0, h = double(I(p.get("hmp", int64_t(0)))) / 512.0;
+		view.portal_feet = Vector2(real_t(x + w * 0.5), real_t(y + h));
+	}
 	return view;
 }
 
@@ -1712,8 +1776,49 @@ void RetailRunRoom::destroyed(int64_t id, int64_t reason) {
 	if (egy && id >= 3500000 && id < 4000000) return;
 	// FullRun.on_native_destroy: a mini-Seeker's own first
 	if (egy && egy->minis != nullptr) egy->minis->on_destroy(id, reason);
+	if (reason == 2) {
+		const Dictionary objects = objects_store["objects"];
+		if (objects.has(id) && String(Dictionary(objects[id]).get("vid", "")) == "lab.vcritspot") vine_chest(id, objects[id]);
+	}
 	RunObjects::destroy(objects_store, id, reason);
 	feedback.append(object({ { "kind", "destroy" }, { "ownerid", int64_t(1) }, { "victim", id }, { "objid", id }, { "reason", reason } }));
+}
+
+// The Temple's vine leaves a chest of trash loot where it dies.
+// MEASURED (the one recorded vine death, ~/Downloads/SBPE-Mac-Windows-Parity/
+// etl_captures 20261104-155256 visit 3, vine 23): one 3-item CreateLoot (a
+// client Chest) at the crit spot's centre 0.26 s before it went: a T4 Blast
+// with one modifier, a Reinforced Hyrst with one modifier, a Health Boost 1.
+// USER-REPORTED 2026-11-30 (via the main session): "it also drops a chest with
+// some trash loot when it dies. Like a stock regular item in tl and a regular
+// item with one modifier in etl, or some ec." So (INFERRED from one death and
+// the user's words): ETL two standard pieces of the map's mid-chest pool with
+// one modifier each, TL one stock piece (no modifiers), and a health pack, an
+// ammo pack or an EC piece; each player is offered it as every mini chest.
+void RetailRunRoom::vine_chest(int64_t id, const Dictionary &props) {
+	const String base = map.get_slice("@", 0);
+	if ((base != "etl_run" && base != "tl_run") || vine_chests.count(id)) return;
+	vine_chests.insert(id);
+	Dictionary rules = standalone::RunChests::chest_rules(base, false).duplicate();
+	if (!Array(rules.get("standard_pool", Array())).size()) return;
+	const bool elite = base == "etl_run";
+	rules["modifier_cap"] = int64_t(elite ? 1 : 0);
+	rules["prototype"] = false;
+	rules["extra_shell_gear"] = false;
+	Ref<RandomNumberGenerator> rng;
+	rng.instantiate();
+	rng->set_seed(uint64_t(run_seed ^ id ^ int64_t(0x71E)));
+	Array contents;
+	for (int64_t i = 0; i < (elite ? 2 : 1); ++i) ChestRolls::add_standard(contents, rng, rules);
+	const Dictionary tables = standalone::RunChests::shared("roll_tables");
+	const Array ec = Dictionary(tables.get("ec", Dictionary())).keys();
+	const int64_t pick = rng->randi_range(0, ec.is_empty() ? 1 : 2);
+	const String supply = pick == 0 ? String("health") : pick == 1 ? String("ammo") : String(ec[rng->randi_range(0, ec.size() - 1)]);
+	contents.append(KillDrops::pickup_spec(supply, int64_t(rules.get("loot_tier", int64_t(1))), tables));
+	const double x = double(props.get("xmp", 0)) / 512.0, y = double(props.get("ymp", 0)) / 512.0;
+	const double w = double(props.get("wmp", 0)) / 512.0, h = double(props.get("hmp", 0)) / 512.0;
+	notes.append(object({ { "kind", "mini_chest" }, { "feet", Vector2(real_t(x + w * 0.5), real_t(y + h)) }, { "contents", contents } }));
+	UtilityFunctions::print("RETAIL_VINE_CHEST ", map, " vine=", id, " items=", contents.size());
 }
 
 // FullRun._on_interact_script (the kernel's rooms)
@@ -2190,10 +2295,28 @@ void RetailRunRoom::egy_rows(Dictionary &out) {
 			sprite_row("sa" + std::to_string(s.id), s.art, at, s.kind == ::egymob::consts().kind("BOSSX") ? -40 : 0, s.art_rotation, attack_ctx, 0, 0, 0.0);
 		}
 	}
-	// NetCapture.Ids.end_pass: forget what this picture did not name
+	// NetCapture.Ids.end_pass: forget what this picture did not name, and
+	// the books of each id it retires (a key seen again gets a new id, so
+	// they are never read again; kept, they grew with every mech, drone and
+	// shot of the room's life)
 	for (auto it = egy_small.begin(); it != egy_small.end();) {
-		if (!egy_seen.count(it->first)) it = egy_small.erase(it);
-		else ++it;
+		if (!egy_seen.count(it->first)) {
+			const int64_t id = it->second;
+			egy_hurtbox_vid.erase(id);
+			egy_rotates.erase(id);
+			if (bodies.has(id)) bodies.erase(id);
+			if (slow.has(id)) slow.erase(id);
+			for (const char *name : { "receiver_revisions", "own_credit", "rearm" }) {
+				if (!retail_record.has(name)) continue;
+				Dictionary book = retail_record[name];
+				if (book.has(HURTBOX_BASE + id)) book.erase(HURTBOX_BASE + id);
+			}
+			if (retail_record.has("sprite_flash")) {
+				Dictionary flashes = retail_record["sprite_flash"];
+				if (flashes.has(CaptureRows::ART_BASE + id)) flashes.erase(CaptureRows::ART_BASE + id);
+			}
+			it = egy_small.erase(it);
+		} else ++it;
 	}
 	egy_seen.clear();
 	// the hit receivers older than the last frame forgotten (after the walk)

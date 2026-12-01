@@ -141,6 +141,14 @@ protected:
 
 public:
 	static godot::Variant state_reply(godot::Dictionary record, godot::Dictionary client, const godot::Dictionary &snapshot, const godot::Dictionary &ctx);
+	// the credit loop passes by, in a few plain tests, every row it would
+	// leave as it is (BARSTEAK_CREDIT_FAST=0: every row the whole way, as
+	// before; the standalone's BARSTEAK_CREDIT_CHECK runs both and compares)
+	static bool &fast_rows();
+	// rows passed by and rows that took the whole way since the start
+	// (the fast path only; for the checks)
+	static int64_t &rows_passed();
+	static int64_t &rows_whole();
 	static godot::Variant input(godot::Dictionary record, godot::Dictionary client, const godot::Dictionary &input, const godot::Dictionary &ctx);
 	static godot::Variant held_replies(godot::Dictionary client, const godot::Dictionary &snapshot, int64_t now);
 	static godot::Variant settle(const godot::Dictionary &record, godot::Dictionary client, const godot::Dictionary &ctx);

@@ -79,6 +79,7 @@ struct ChestRoomView {
 	bool early_win = false;
 	godot::Rect2 bounds;                                     // Room.map_bounds
 	godot::Vector2 player_feet = godot::Vector2(INFINITY, INFINITY); // WorldHost.room_player_feet
+	godot::Vector2 portal_feet = godot::Vector2(INFINITY, INFINITY); // the room's way home (RetailRunRoom::exit_id), its feet
 };
 
 // A client in the room, as retail_game.gd's chest functions read it.
@@ -122,6 +123,9 @@ public:
 	// what run_loot.cpp shares of these: "roll_tables" (MissionDrops.
 	// ROLL_TABLES), "names", "clips", "super" (the catalogue's)
 	static godot::Dictionary shared(const godot::String &name);
+	// A map's chest rules (rule sets resolved): "boss" or "mid"; empty when
+	// the map has none
+	static godot::Dictionary chest_rules(const godot::String &map_id, bool boss);
 
 	// `map_id`: the run ("eff_run"), `role`: the room ("boss", "mid", ...)
 	RunChests(const godot::String &map_id, const godot::String &role);
@@ -167,6 +171,10 @@ public:
 
 	// since the last call: [[client id, Delta], ...] in the order sent
 	godot::Array take_sends();
+
+	// _items_for for a caller outside the chests (Eschaton's perf chest):
+	// each Super Stat as the client's MK's, the next MK after it
+	godot::Array client_items(int64_t mark, const godot::Array &own) const { return items_for(mark, own); }
 
 	// for checks: a chest's state ({"n", "feet", "landed", "frames", "age",
 	// "contents", "items", "sent", "opened_by", "not_for", "ids"}), or {}

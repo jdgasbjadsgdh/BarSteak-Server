@@ -624,7 +624,7 @@ const double SEED_HMP = 8192, ZOMBIE_WMP = 16384, ZOMBIE_HMP = 24576, ZOMBIE_AGG
 			 ZOMBIE_HOP_MIN_ABOVE_MP = 25600, ZOMBIE_HOP_MAX_DX_MP = 307200, ZOMBIE_HOP_BELOW_MIN_DX_MP = 204800.0, ZOMBIE_CONTACT_RANGE = 40 * 256,
 			 ZOMBIE_RAM_VGAP_MP = 64 * 256, ZOMBIE_DROP_NUDGE_MP = 4.0, ZOMBIE_PACE_MP = 280 * 256, ZOMBIE_LIFETIME = 1800.0, ZOMBIE_STAND_S = 0.3,
 			 ZOMBIE_FALL_STAND_S = 0.08, ZOMBIE_LAND_STEP_MP = 20 * 256, ZOMBIE_HOP_LAUNCH_MP_S = 198000.0, ZOMBIE_HOP_GRAVITY_MP_S2 = 352000.0,
-			 SEED_DEATH_JITTER_MP = 8192, BULLET_MOVE_STEP = 0.05, DEATH_END_EXTRA = 2.0, ZOMBIE_REFERENCE_HZ = 20.0,
+			 SEED_DEATH_JITTER_MP = 8192, BULLET_MOVE_STEP = 0.05, DEATH_END_EXTRA = 2.0, GONE_AFTER_DONE_S = 0.15, ZOMBIE_REFERENCE_HZ = 20.0,
 			 ZOMBIE_TERMINAL_MP_S = 160000.0, // etl_motion.Terrain.step's terminal speed
 			 // INFERRED: how long a zombie turned back from a wall keeps going
 			 // before it faces a player behind that wall again. Without it, a
@@ -730,7 +730,36 @@ public:
 	// The game's own run (Pack::game). It once capped the seeds; kept for
 	// mid_session's callers.
 	bool live_population = false;
-	bool corpse_done = false, loot_done = false, door_open = false;
+	bool loot_done = false, door_open = false;
+	// The run's snapshot holds at most WorldSnapshot's 16,000 objects
+	// (fullrun_snapshot.h max_objects); one more fails the room
+	// (STANDALONE_RUN_ROOM_ERROR SnapshotObjectLimit) and it stops. MEASURED
+	// 2026-11-30: the admin /kill in the mid reached it (every strike on the
+	// blocks seeds zombies, and a zombie lives 30 minutes); the stress spawn
+	// held 15,109. Asked (main session, 2026-11-30): a long fight must never
+	// reach it. In the game's runs a new zombie or seed first retires the
+	// oldest zombie (LIFETIME, as its own expiry does) while the room's objects
+	// are at LIVE_OBJECT_BUDGET; the rest of the snapshot's room is left for
+	// the boss's bursts, the bullets and the players. Retail never despawns a
+	// zombie, but its rooms held at most 974 (LAB_MID_ZOMBIE_LOAD_2026-11-22).
+	static constexpr int64_t LIVE_OBJECT_BUDGET = 14000;
+	int64_t static_objects = 0; // the recipe's (terrain, doors, blocks, boss)
+	int64_t retired_for_room = 0;
+	bool make_room() {
+		if (!live_population) {
+			return true;
+		}
+		while (static_objects + (int64_t)(zombies.size() + seeds.size() + bullets.size()) >= LIVE_OBJECT_BUDGET) {
+			if (zombies.order.empty()) {
+				return false;
+			}
+			int64_t oldest = zombies.order.front();
+			batch.destroy(oldest, 1, "LIFETIME");
+			zombies.pop(oldest);
+			retired_for_room += 1;
+		}
+		return true;
+	}
 	double total_block_damage = 0., total_boss_damage = 0.;
 	int64_t next_objid = 9000;
 	double wire_time_ms = 0.;
@@ -1023,8 +1052,17 @@ public:
 		(*b)["alive"] = false;
 	}
 
+	// At most this many seeds from one block's event in the game's runs.
+	// MEASURED 2026-11-30: the admin /kill's strike made one event of
+	// thousands of seeds, and the step's Delta passed the client's 16-bit
+	// frame ("Delta not encodable: Encoded message exceeds frame limit"; the
+	// player was dropped). A player's hits seed a few a step.
+	static constexpr int64_t SEEDS_PER_EVENT_MAX = 40;
 	void emit_seeds(const Dictionary &event) {
 		int64_t count = py::to_int(event.get("count", (int64_t)0));
+		if (live_population) {
+			count = std::min(count, SEEDS_PER_EVENT_MAX);
+		}
 		Dictionary *bp = blocks.find(py::to_int(event.get("objid", (int64_t)0)));
 		Dictionary block = bp ? *bp : Dictionary();
 		int64_t bx = (int64_t)pnum(block, "xmp"), by = (int64_t)pnum(block, "ymp");
@@ -1039,6 +1077,9 @@ public:
 		double kx = pnum(physics, "kx", 3.93), ky = pnum(physics, "ky", 4.66);
 		bool death = event.get("source", Variant()) == Variant("death");
 		for (int64_t i = 0; i < count; i++) {
+			if (!make_room()) {
+				break;
+			}
 			int64_t x = cx, y = cy;
 			if (!death) {
 				x = cx + rng.randint(-jitter, jitter);
@@ -1307,6 +1348,7 @@ public:
 		return facing;
 	}
 	int64_t spawn_zombie(double x, double y) {
+		make_room();
 		int64_t objid = alloc();
 		Dictionary props = pack.wire_props(*layouts, "lab.pogozombie");
 		props["xmp_"] = (int64_t)x;
@@ -2030,7 +2072,7 @@ public:
 		phase_time = 0.0;
 		death_time = 0.0;
 		death_bursts = 0;
-		corpse_done = loot_done = false;
+		loot_done = false;
 		Dictionary rule = sub(sub(pack.timegates, "rules"), "death");
 		Variant tv = rule.get("exit_target_mp", Variant());
 		Array target = py::truthy(tv) ? (Array)tv : Array();
@@ -2060,15 +2102,25 @@ public:
 		batch.sound(objid, sound_name("death_burst", "lab.bossx"));
 	}
 
+	// The way on opens and the boss goes, together, as the room is won (its
+	// chest: the run's chest_due on this encounter's done()). USER-REPORTED
+	// 2026-11-30 (via the main session): "the midboss needs to disappear once
+	// it spawns the chest, and the doors should only open at that time as
+	// well". MEASURED, retail ETL captures (3 midboss kills, ~/Downloads/
+	// SBPE-Mac-Windows-Parity/etl_captures 20261103-185404, 20261104-155256,
+	// 20261105-222012): the chest's CreateLoot, then in the next Delta (+2 ms)
+	// destroys of the false wall (obj 12) and the midboss (obj 3), both
+	// DESTROYREASON_INTERNAL; frames last show them 0.07-0.18 s after the
+	// chest (here GONE_AFTER_DONE_S after done(), the chest two publications
+	// after it). The closed previous door (obj 49) stays lab.closedprevdoor until
+	// the players leave. (This opened both doors 0.5 s into the death and
+	// never removed the boss.)
 	void open_door() {
-		Array doors = pack.object_ids("lab.closedprevdoor");
-		for (int64_t i = 0; i < doors.size(); i++) {
-			batch.modify(py::to_int(doors[i]), "VID", Variant(), Variant(), "lab.prevdoor");
-		}
 		Array walls = pack.object_ids("lab.falsewall");
 		for (int64_t i = 0; i < walls.size(); i++) {
 			batch.destroy(py::to_int(walls[i]), 1, "INTERNAL");
 		}
+		batch.destroy(pack.boss_objid(), 1, "INTERNAL");
 		door_open = true;
 	}
 
@@ -2085,11 +2137,13 @@ public:
 			}
 			death_wave_index += 1;
 		}
-		if (!corpse_done && death_time >= 0.5) {
-			corpse_done = true;
-			open_door();
-		}
-		if (!loot_done && death_time >= loot_delay) {
+		// (not in the game's runs: retail midbosses drop no loose items of
+		// their own, only the chest; research/docs/BOSS_DROPS.md, 22 midboss
+		// chests. Asked by the main session 2026-11-30. MEASURED: the
+		// standalone's run rooms never sent these to clients anyway, since an
+		// encounter's own CreateLoot is not forwarded (Transport's wire_sink is
+		// the --map practice room's only); this keeps it so if that changes.)
+		if (!loot_done && death_time >= loot_delay && !live_population) {
 			loot_done = true;
 			int64_t placed = 0;
 			for (int64_t item : { 206, 18, 21 }) {
@@ -2234,6 +2288,14 @@ public:
 		}
 	}
 
+	// Test only: BARSTEAK_LAB_MID_DEATH_AT=<s> starts the boss's death that
+	// many seconds into the fight, as its last hit would (the room's end:
+	// native/standalone/tools/lab_mid_death_check.py). -1: off.
+	double death_at = []() {
+		const char *env = std::getenv("BARSTEAK_LAB_MID_DEATH_AT");
+		return env != nullptr ? std::atof(env) : -1.0;
+	}();
+
 	void step(double dt) override {
 		auto step_started = std::chrono::steady_clock::now();
 		sync_player();
@@ -2246,6 +2308,9 @@ public:
 			boss_phase2 = false;
 			patrol_next_at = room_time + pnum(sub(sub(pack.mechanics, "boss_motion"), "patrol"), "first_patrol_s", 20.5);
 			stress_spawn();
+		}
+		if (phase == "fighting" && death_at >= 0 && phase_time >= death_at) {
+			begin_death();
 		}
 		if (phase == "fighting") {
 			Array events = controller->step(dt);
@@ -2270,6 +2335,12 @@ public:
 			step_seeds(dt);
 			step_zombies(dt);
 			step_bullets(dt);
+			// the run drops the chest on done() (its chest_due), two
+			// publications on; the boss and the false wall go just after it
+			death_time += dt;
+			if (!door_open && death_time >= death_duration + DEATH_END_EXTRA + GONE_AFTER_DONE_S) {
+				open_door();
+			}
 		}
 		std::string err;
 		if (!pending_loot.empty()) {
@@ -2335,6 +2406,7 @@ public:
 std::unique_ptr<Runtime> mid_session(Transport *server, Bridge *bridge, Archive &archive, const Dictionary &recipe, int64_t seed, std::string *error, bool live) {
 	auto session = std::make_unique<Session>(server, bridge, archive, recipe, seed);
 	session->live_population = live;
+	session->static_objects = recipe.get("objects", Variant()).get_type() == Variant::DICTIONARY ? Dictionary(recipe["objects"]).size() : 0;
 	if (session->pack.boss_objid() != 3 || session->pack.block_ids() != std::vector<int64_t>{ 4, 5, 6, 7, 8, 9, 10, 11 }) {
 		*error = "ETL compiled Mid no longer matches the measured controller";
 	}

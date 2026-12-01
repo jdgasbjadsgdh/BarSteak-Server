@@ -293,7 +293,22 @@ const RunChests::Chest *RunChests::find(int64_t n) const {
 	return nullptr;
 }
 
+Dictionary RunChests::chest_rules(const String &map_id, bool boss) {
+	const Variant by_map = per_map(data().rules, map_id);
+	if (by_map.get_type() != Variant::DICTIONARY) return Dictionary();
+	const Variant rules = Dictionary(by_map).get(boss ? "boss" : "mid", Variant());
+	return rules.get_type() == Variant::DICTIONARY ? Dictionary(rules) : Dictionary();
+}
+
 void RunChests::note(const Dictionary &room_note) {
+	// a big enemy's own chest (the Temple's vine: RetailRunRoom::vine_chest),
+	// offered to each player as every mini chest is
+	if (String(room_note.get("kind", "")) == "mini_chest") {
+		const Variant feet = room_note.get("feet", Variant());
+		const Variant contents = room_note.get("contents", Variant());
+		if (feet.get_type() == Variant::VECTOR2 && contents.get_type() == Variant::ARRAY && !Array(contents).is_empty()) place(feet, contents);
+		return;
+	}
 	if (String(room_note.get("kind", "")) != "boss_fall") return;
 	// _note_boss_fall: the fallen boss's rect_logical, its bottom centre
 	const Dictionary props = room_note.get("props", Dictionary());
@@ -313,6 +328,18 @@ int64_t RunChests::maybe_drop(const ChestRoomView &view, int64_t seed, int64_t u
 	const Vector2 recorded = recorded_spot(map, boss);
 	const Variant placed = RunRewards::chest_feet(map, room_role, view.status, recorded, boss_feet);
 	Vector2 feet = placed.get_type() == Variant::VECTOR2 ? Vector2(placed) : Vector2(INFINITY, INFINITY);
+	// The Strands boss's chest beside the room's portal home, wherever the
+	// boss died. USER-STATED 2026-11-30 (relayed): "the chest for est should
+	// spawn next to the portal everytime". Before, it fell where the room's
+	// last destroyed object was (every kernel destroy is a boss_fall note: a
+	// head hitbox, a snake, an explosion particle), anywhere along the
+	// boss's sweep. No capture recorded the Strands chest (RunChests spots:
+	// none for est_run / st_run), so its spot is INFERRED: 96 px right of
+	// the portal's feet, as the Graveyard Dropship's (ma_egy_fight.cpp
+	// crashed: chest_feet = portal + (96, 0)). On the recorded room (est_run
+	// boss.json) that is on the ledge the portal stands on (jungle.ledge 112,
+	// x 80..320 px, top 592; the portal's middle 129 px, its foot 592).
+	if ((map == "est_run" || map == "st_run") && boss && view.portal_feet.is_finite()) feet = view.portal_feet + Vector2(96, 0);
 	// outside the room (WorldHost.holds_point: the host stands at the origin)
 	// (WorldRules.holds: no bounds hold every point)
 	const bool holds = !view.bounds.has_area() || view.bounds.has_point(feet);

@@ -64,7 +64,7 @@ Array members_online(const Dictionary &factions, const String &key, const Array 
 
 Array SocialChat::tell_command(int64_t id, const String &me, const String &rest, const Array &online, const Dictionary &reply_to) {
 	const int64_t target = online_prefix(online, rest);
-	if (target < 0) return Array::make(error(id, "Usage: /t <name> <message> (the player must be online)."));
+	if (target < 0) return Array::make(error(id, "Usage: /tell <name> <message> (the player must be online)."));
 	const String target_name = name_for(online, target);
 	return tell(id, me, target_name, rest.substr(target_name.length()).strip_edges(), online, reply_to);
 }
@@ -91,9 +91,9 @@ Array SocialChat::tell(int64_t id, const String &me, const String &target_name, 
 
 Array SocialChat::faction_chat(int64_t id, const String &me, const String &message_in, const Dictionary &factions, const Array &located) {
 	const String key = FactionBook::faction_of(factions, me);
-	if (key.is_empty()) return Array::make(error(id, "You are not in a faction. Type /faction."));
+	if (key.is_empty()) return Array::make(error(id, "You are not in a faction."));
 	const String message = message_in.strip_edges().left(MAX_MESSAGE);
-	if (message.is_empty()) return Array::make(error(id, "Usage: /f <message>"));
+	if (message.is_empty()) return Array::make(error(id, "Usage: /fchat <message>"));
 	Dictionary line;
 	line["username"] = me;
 	line["accountid"] = account(id);
@@ -119,6 +119,27 @@ Array SocialChat::faction_summary(int64_t id, const String &me, const Dictionary
 	if (invites.has(id) && factions.has(invites[id]))
 		lines.append(String("Invite pending from ") + String(Dictionary(factions[invites[id]])["name"]) + String(": /accept or /decline."));
 	lines.append_array(help);
+	return Array::make(Array::make(String("info"), id, lines));
+}
+
+// /faction ("List online faction members", the original /help); the words
+// are INFERRED. `located` without the invisible admins
+Array SocialChat::online_faction(int64_t id, const String &me, const Dictionary &factions, const Dictionary &invites, const Array &located) {
+	const String key = FactionBook::faction_of(factions, me);
+	Array lines;
+	if (key.is_empty()) lines.append(String("You are not in a faction."));
+	else {
+		const Dictionary faction = factions[key];
+		const Array members = members_online(factions, key, located);
+		PackedStringArray names;
+		for (int64_t i = 0; i < members.size(); ++i) names.append(name_for(located, members[i]));
+		lines.append(String(faction["name"]) + String(": ") + String::num_int64(names.size()) +
+				(names.size() == 1 ? String(" member online: ") : String(" members online: ")) + String(", ").join(names));
+	}
+	if (invites.has(id) && factions.has(invites[id])) {
+		const String invited = Dictionary(factions[invites[id]])["name"];
+		lines.append(String("Invite pending from ") + invited + String(": /join ") + invited);
+	}
 	return Array::make(Array::make(String("info"), id, lines));
 }
 
@@ -176,5 +197,6 @@ void SocialChat::_bind_methods() {
 	ClassDB::bind_static_method("SocialChat", D_METHOD("faction_chat", "id", "me", "message", "factions", "located"), &SocialChat::faction_chat);
 	ClassDB::bind_static_method("SocialChat", D_METHOD("faction_summary", "id", "me", "factions", "invites", "located", "help"), &SocialChat::faction_summary);
 	ClassDB::bind_static_method("SocialChat", D_METHOD("roster_lines", "key", "factions", "online"), &SocialChat::roster_lines);
+	ClassDB::bind_static_method("SocialChat", D_METHOD("online_faction", "id", "me", "factions", "invites", "located"), &SocialChat::online_faction);
 	ClassDB::bind_static_method("SocialChat", D_METHOD("roster", "id", "me", "factions", "online", "hidden", "admin"), &SocialChat::roster);
 }

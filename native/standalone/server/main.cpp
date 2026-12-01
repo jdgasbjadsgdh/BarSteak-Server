@@ -154,6 +154,16 @@ int main(int argc, char **argv) {
 	const double load_every = load_env != nullptr ? std::max(1.0, std::atof(load_env)) : 0.0;
 	auto load_at = clock::now();
 	auto status_at = clock::now();
+	// Test only: BARSTEAK_TICK_EXTRA_MS=<ms> adds that much to every tick, to
+	// play a loaded server (the A1's 41 ms ticks, 2026-11-30) on a fast machine
+	// (native/standalone/tools/lab_mid_motion_check.py --tick-extra-ms).
+	const char *extra_env = std::getenv("BARSTEAK_TICK_EXTRA_MS");
+	const auto tick_extra = std::chrono::microseconds(extra_env != nullptr ? int64_t(std::atof(extra_env) * 1000.0) : 0);
+	// and BARSTEAK_TICK_SPIKE_MS=<ms> every BARSTEAK_TICK_SPIKE_EVERY=<n>th tick
+	// on top (the occasional late tick: live's 158 ms max at 20 Hz)
+	const char *spike_env = std::getenv("BARSTEAK_TICK_SPIKE_MS"), *spike_every_env = std::getenv("BARSTEAK_TICK_SPIKE_EVERY");
+	const auto tick_spike = std::chrono::microseconds(spike_env != nullptr ? int64_t(std::atof(spike_env) * 1000.0) : 0);
+	const uint64_t spike_every = spike_every_env != nullptr ? uint64_t(std::max(0, std::atoi(spike_every_env))) : 0;
 	auto parent_at = clock::now();
 	while (!stopping && clock::now() < stop_at) {
 		if (parent_pid > 0 && seconds_since(parent_at) >= 1.0) {
@@ -173,6 +183,8 @@ int main(int argc, char **argv) {
 			const auto tick_started = clock::now();
 			hub.tick();
 			hub.sweep_closed();
+			if (tick_extra.count() > 0) std::this_thread::sleep_for(tick_extra);
+			if (tick_spike.count() > 0 && spike_every > 0 && ticks % spike_every == 0) std::this_thread::sleep_for(tick_spike);
 			const double ms = std::chrono::duration<double, std::milli>(clock::now() - tick_started).count();
 			load_sum += ms;
 			window_sum += ms;

@@ -7,7 +7,7 @@
 // in and messages out.
 //
 // FriendBook: `players` is the store (lowercase player name -> {name,
-// friends}), `names` the online players' names (id -> name, social._name),
+// friends, ignores}; a list only when not empty), `names` the online players' names (id -> name, social._name),
 // `online` the online ids in order (game.online_ids()), `profiles` the save
 // stems present in --profiles (stem -> true; profile_stem(name) names one).
 // Messages: ["chat", id, text, error] (server.send_chat), ["friend_line", id,
@@ -15,7 +15,8 @@
 // ignoreid}] (send_user_links: UserLinks 0x2B), ["save"] (the store changed:
 // write store_data(players)).
 //  * command(players, names, online, profiles, id, command, rest)
-//      /friend, /friends, /unfriend: [handled, messages]
+//      /friend, /friends (the online ones), /unfriend, /ignore, /unignore:
+//      [handled, messages]
 //  * online(players, names, online, id, previous)   a login or rename:
 //      the list moves with a rename, others' lists follow it, the friends
 //      online line, the links, "<name> is online." to those who marked them
@@ -48,10 +49,13 @@ protected:
 public:
 	static constexpr int64_t CHAT_FRIEND = 8;
 	static constexpr int64_t MAX_FRIENDS = 100;
+	static constexpr int64_t MAX_IGNORES = 100; // ours, as MAX_FRIENDS
 	static godot::Array command(godot::Dictionary players, const godot::Dictionary &names, const godot::Array &online, const godot::Dictionary &profiles,
 			int64_t id, const godot::String &command, const godot::String &rest);
 	static godot::Array online(godot::Dictionary players, const godot::Dictionary &names, const godot::Array &online, int64_t id,
 			const godot::String &previous);
+	// does `who` ignore `speaker` (/ignore)
+	static bool ignoring(const godot::Dictionary &players, const godot::String &who, const godot::String &speaker);
 	static godot::Dictionary lists(const godot::Dictionary &players);
 	static godot::Dictionary store_data(const godot::Dictionary &players);
 	static godot::Dictionary load_data(const godot::Variant &parsed);

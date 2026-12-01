@@ -148,7 +148,7 @@ Array FactionBook::invite(const Dictionary &factions, const Dictionary &invites,
 		return Array::make(error(id, name_of(faction) + String(" is full (") + String::num_int64(MAX_MEMBERS) + String(" members).")));
 	inv[target] = key;
 	Array out;
-	out.append(info(target, me + String(" invited you to the faction ") + name_of(faction) + String(". Type /accept to join or /decline.")));
+	out.append(info(target, me + String(" invited you to the faction ") + name_of(faction) + String(". Type /join ") + name_of(faction) + String(" to join.")));
 	out.append(info(id, "Invited " + target_name + String(" to ") + name_of(faction) + String(".")));
 	return out;
 }
@@ -165,6 +165,45 @@ Array FactionBook::accept(const Dictionary &factions, const Dictionary &invites,
 	m["rank"] = RANK_MEMBER;
 	members_of(factions, key).append(m);
 	return Array::make(effect("save"), apply(id), notice(key, me + String(" joined the faction.")));
+}
+
+// /join <faction name> ("Join a faction", the original /help): the faction
+// that invited you (INFERRED: an invite is needed, as /accept; the replies
+// are ours)
+Array FactionBook::join(const Dictionary &factions, const Dictionary &invites, int64_t id, const String &me, const String &rest) {
+	const String wanted = rest.strip_edges();
+	if (wanted.is_empty()) return Array::make(error(id, "Usage: /join <faction name>"));
+	if (!faction_of(factions, me).is_empty()) return Array::make(error(id, "You are already in a faction. /leave first."));
+	const String key = wanted.to_lower();
+	if (!factions.has(key)) return Array::make(error(id, "No faction is named " + wanted + String(".")));
+	if (String(invites.get(id, "")) != key) return Array::make(error(id, "You have not been invited to " + name_of(factions[key]) + String(".")));
+	return accept(factions, invites, id, me);
+}
+
+// /flogin <message> ("Set login message for faction", the original /help):
+// each member sees it in faction chat when they log in (USER-STATED
+// 2026-11-30: "a message that shows up in blue whenever u log in"). Who may
+// set it, the limit and that an empty one clears it: INFERRED
+Array FactionBook::set_login(const Dictionary &factions, int64_t id, const String &me, const String &rest) {
+	const String key = faction_of(factions, me);
+	if (key.is_empty()) return Array::make(error(id, "You are not in a faction."));
+	if (rank(factions, key, me) < RANK_OFFICER) return Array::make(error(id, "Only the owner and officers can set the login message."));
+	Dictionary faction = factions[key];
+	const String message = rest.strip_edges().left(MAX_LOGIN);
+	if (message.is_empty()) {
+		if (!faction.has("login")) return Array::make(error(id, "Usage: /flogin <message>"));
+		faction.erase("login");
+		return Array::make(effect("save"), notice(key, me + String(" cleared the faction login message.")));
+	}
+	faction["login"] = message;
+	return Array::make(effect("save"), notice(key, me + String(" set the faction login message: ") + message));
+}
+
+String FactionBook::login_message(const Dictionary &factions, const String &name) {
+	const String key = faction_of(factions, name);
+	if (key.is_empty()) return "";
+	const Variant login = Dictionary(factions[key]).get("login", String());
+	return login.get_type() == Variant::STRING ? String(login) : String();
 }
 
 Array FactionBook::leave(const Dictionary &factions, int64_t id, const String &me) {
@@ -203,7 +242,7 @@ Array FactionBook::kick(const Dictionary &factions, int64_t id, const String &me
 	const String key = faction_of(factions, me);
 	if (key.is_empty()) return Array::make(error(id, "You are not in a faction."));
 	const Dictionary m = member(factions, key, rest);
-	if (m.is_empty()) return Array::make(error(id, "Usage: /kick <member name>"));
+	if (m.is_empty()) return Array::make(error(id, "Usage: /remove <member name>"));
 	if (String(m["name"]) == me) return Array::make(error(id, "Use /leave to leave."));
 	const int64_t mine = rank(factions, key, me);
 	if (mine < RANK_OFFICER || int64_t(m["rank"]) >= mine) return Array::make(error(id, "You can only remove lower-ranked members."));
@@ -252,6 +291,9 @@ void FactionBook::_bind_methods() {
 	ClassDB::bind_static_method("FactionBook", D_METHOD("register_faction", "factions", "invites", "id", "me", "requested", "character", "price"), &FactionBook::register_faction);
 	ClassDB::bind_static_method("FactionBook", D_METHOD("invite", "factions", "invites", "id", "me", "rest", "online"), &FactionBook::invite);
 	ClassDB::bind_static_method("FactionBook", D_METHOD("accept", "factions", "invites", "id", "me"), &FactionBook::accept);
+	ClassDB::bind_static_method("FactionBook", D_METHOD("join", "factions", "invites", "id", "me", "rest"), &FactionBook::join);
+	ClassDB::bind_static_method("FactionBook", D_METHOD("set_login", "factions", "id", "me", "rest"), &FactionBook::set_login);
+	ClassDB::bind_static_method("FactionBook", D_METHOD("login_message", "factions", "name"), &FactionBook::login_message);
 	ClassDB::bind_static_method("FactionBook", D_METHOD("leave", "factions", "id", "me"), &FactionBook::leave);
 	ClassDB::bind_static_method("FactionBook", D_METHOD("kick", "factions", "id", "me", "rest", "online"), &FactionBook::kick);
 	ClassDB::bind_static_method("FactionBook", D_METHOD("set_rank", "factions", "id", "me", "rest", "to_rank"), &FactionBook::set_rank);

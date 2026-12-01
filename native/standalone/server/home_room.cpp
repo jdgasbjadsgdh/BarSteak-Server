@@ -139,37 +139,42 @@ void HomeRoom::sync(const Dictionary &character, const String &module_info) {
 	const Dictionary shells = dict(tables, "shells");
 	const Dictionary types = dict(shells, "types");
 	const Dictionary items = dict(tables, "items");
-	// the command model's read (retail_character.gd _read_native_script): each
-	// class's gear and skin from its last record (the active shell, then the
-	// bays'), the bays by charslotid
-	Dictionary main_of, cosmetic_of;
-	Array records = Array::make(charprops);
+	// Each bay's figure from its own stored character (by charslotid): its
+	// main weapon and its skin. The live client draws a bay this way
+	// (foreignclass 5 SlottedChar, 0x1000308a0: vid and
+	// characterUtil::getDrawMods of that stored character's own
+	// description; DECOMPILED Steam Mac 1.14.6, 2026-11-10).
+	// Until 2026-11-30 this followed the Godot command model's read
+	// (retail_character.gd _read_native_script), which kept one loadout per
+	// shell class: the last record of a class gave every bay of that class
+	// its look. USER-REPORTED 2026-11-30: with two Wildfires stored, "one of
+	// the storage will show the wrong one ... it shows two of the same
+	// wildfire even though one is different". The standalone keeps every
+	// stored character whole (ShellStationNative::switch_bay swaps records),
+	// so its own record is the truth.
 	const Array slotted = list(character, "slottedcharprops");
-	records.append_array(slotted);
-	for (int64_t r = 0; r < records.size(); ++r) {
-		if (!is_dict(records[r])) continue;
-		const Dictionary props = records[r];
-		const String name = types.get(I(props.get("type", (int64_t)1)), String("Wildfire"));
-		Variant main;
-		const Array gear = list(props, "items");
-		for (int64_t i = 0; i < gear.size(); ++i) {
-			if (!is_dict(gear[i])) continue;
-			const Dictionary entry = gear[i];
-			if (I(entry.get("slotpos", (int64_t)-1)) != MAIN_SLOT) continue;
-			const int64_t type = I(entry.get("type", (int64_t)0));
-			main = items.has(type) ? Variant(type) : Variant(); // godot_item: null for a type the model lacks
-		}
-		main_of[name] = main;
-		cosmetic_of[name] = String(props.get("imagemap", String()));
-	}
 	std::vector<String> storage(BAYS, String());
+	std::vector<Variant> main_of(BAYS);
+	std::vector<String> cosmetic_of(BAYS);
 	Dictionary charids;
 	for (int64_t i = 0; i < slotted.size(); ++i) {
 		if (!is_dict(slotted[i])) continue;
 		const Dictionary stored = slotted[i];
 		const int64_t index = I(stored.get("charslotid", (int64_t)-1));
 		charids[index] = I(stored.get("charid", (int64_t)0));
-		if (index >= 0 && index < BAYS) storage[index] = types.get(I(stored.get("type", (int64_t)0)), String());
+		if (index < 0 || index >= BAYS) continue;
+		storage[index] = types.get(I(stored.get("type", (int64_t)0)), String());
+		Variant main;
+		const Array gear = list(stored, "items");
+		for (int64_t g = 0; g < gear.size(); ++g) {
+			if (!is_dict(gear[g])) continue;
+			const Dictionary entry = gear[g];
+			if (I(entry.get("slotpos", (int64_t)-1)) != MAIN_SLOT) continue;
+			const int64_t type = I(entry.get("type", (int64_t)0));
+			main = items.has(type) ? Variant(type) : Variant(); // godot_item: null for a type the model lacks
+		}
+		main_of[index] = main;
+		cosmetic_of[index] = String(stored.get("imagemap", String()));
 	}
 	const Dictionary animations = dict(shells, "animations");
 	const Array combat = list(shells, "combat");
@@ -179,6 +184,8 @@ void HomeRoom::sync(const Dictionary &character, const String &module_info) {
 		// ShellStorage._refresh
 		const String stored = storage[b];
 		const bool occupied = !stored.is_empty();
+		// content_key (charid meta or class): what makes the case flash. The
+		// look (gear, skin) is refreshed below whether or not this changes.
 		const String content = (charids.has(b) ? String::num_int64(I(charids[b])) : String()) + String("|") + stored;
 		const bool changed = !bay.first && content != bay.shown_key;
 		const bool first = bay.first;
@@ -213,14 +220,14 @@ void HomeRoom::sync(const Dictionary &character, const String &module_info) {
 			continue;
 		}
 		String loadout = "empty";
-		const Variant main = main_of.get(stored, Variant());
+		const Variant main = main_of[b];
 		if (main.get_type() != Variant::NIL) {
 			const Array known = items[main];
 			if (Array(known[1]).has(stored) && !String(known[0]).is_empty()) loadout = known[0];
 		}
 		bay.preview_variants = Array::make(loadout);
 		bay.toaster = stored == String("Toaster");
-		const String cosmetic = cosmetic_of.get(stored, String());
+		const String cosmetic = cosmetic_of[b];
 		if ((combat.has(stored) || bay.toaster) && !cosmetic.is_empty()) bay.preview_variants.append(cosmetic);
 		bay.preview_started = clock_ms;
 	}

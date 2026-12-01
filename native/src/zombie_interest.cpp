@@ -9,6 +9,7 @@
 #include <algorithm>
 #include <cmath>
 #include <iterator>
+#include <limits>
 #include <utility>
 
 using namespace godot;
@@ -208,10 +209,11 @@ Dictionary Steering::publish(const Dictionary &objects, int64_t dt) {
 	// start, and a row (a create) is the state there; the client then runs
 	// it for the window's dt.
 	const double at = clock_;
+	at_ = at;
 	clock_ += double(std::max<int64_t>(0, dt));
+	++publication_;
 	Dictionary out;
 	bool any = false;
-	std::map<int64_t, bool> seen;
 	const Array keys = objects.keys();
 	const Array values = objects.values();
 	for (int64_t i = 0; i < keys.size(); ++i) {
@@ -223,15 +225,21 @@ Dictionary Steering::publish(const Dictionary &objects, int64_t dt) {
 			any = true;
 		}
 		const int64_t id = keys[i];
-		seen[id] = true;
 		auto found = steer_.find(id);
 		if (found == steer_.end()) {
 			Steer fresh;
 			fresh.from = Vector2(real_t(ival(row, "xmp")), real_t(ival(row, "ymp")));
 			fresh.start = at;
+			fresh.end_at = std::numeric_limits<double>::infinity();
 			found = steer_.emplace(id, fresh).first;
 		}
 		Steer &s = found->second;
+		s.seen = publication_;
+		// unchanged, its law running on: the row that went out last time
+		if (UtilityFunctions::is_same(row, s.input) && at < s.end_at && (uint64_t(id) + publication_) % REFRESH_EVERY != 0) {
+			out[keys[i]] = s.published;
+			continue;
+		}
 		bool ended = false;
 		Vector2 now = s.law.is_empty() ? s.from : law_position(s.law, s.from, at - s.start, &ended);
 		if (ended) {
@@ -268,6 +276,14 @@ Dictionary Steering::publish(const Dictionary &objects, int64_t dt) {
 			s.origin.push_back(int64_t(std::llround(double(now.y))));
 			s.origin.push_back(law);
 		}
+		// where its path ends (a vel runs on until the next law)
+		s.end_at = std::numeric_limits<double>::infinity();
+		const Array points = s.law.is_empty() ? Array() : path_points(s.law);
+		if (!points.is_empty()) {
+			double total = 0;
+			for (int64_t j = 0; j < points.size(); ++j) total += double(std::max<int64_t>(1, ival(Dictionary(points[j]), "dt", 1)));
+			s.end_at = s.start + total;
+		}
 		Dictionary next = row.duplicate(false);
 		next.erase("law_taken");
 		next.erase("steered");
@@ -281,10 +297,32 @@ Dictionary Steering::publish(const Dictionary &objects, int64_t dt) {
 			next["move"] = running;
 			next["law_origin"] = s.origin;
 		}
+		s.input = row;
+		s.published = next;
 		out[keys[i]] = next;
 	}
-	for (auto it = steer_.begin(); it != steer_.end();) it = seen.count(it->first) ? std::next(it) : steer_.erase(it);
+	for (auto it = steer_.begin(); it != steer_.end();) it = it->second.seen == publication_ ? std::next(it) : steer_.erase(it);
 	return any ? out : objects;
+}
+
+Dictionary Steering::current(int64_t id) const {
+	const auto found = steer_.find(id);
+	if (found == steer_.end() || found->second.published.is_empty()) return Dictionary();
+	const Steer &s = found->second;
+	bool ended = false;
+	const Vector2 now = s.law.is_empty() ? s.from : law_position(s.law, s.from, at_ - s.start, &ended);
+	Dictionary row = s.published.duplicate(false);
+	row["xmp"] = int64_t(std::llround(double(now.x)));
+	row["ymp"] = int64_t(std::llround(double(now.y)));
+	const Dictionary running = s.law.is_empty() || ended ? Dictionary() : law_after(s.law, s.from, at_ - s.start);
+	if (running.is_empty()) {
+		row.erase("move");
+		row.erase("law_origin");
+	} else {
+		row["move"] = running;
+		row["law_origin"] = s.origin;
+	}
+	return row;
 }
 
 } // namespace zombie_interest

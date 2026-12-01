@@ -13,6 +13,7 @@
 		"numbers",
 		"number",
 		"players",
+		"where",
 		"who",
 		"version",
 		"build",
@@ -51,7 +52,14 @@
 		"friends",
 		"unfriend",
 		"link",
-		"unlink"
+		"unlink",
+		"fchat",
+		"fjoin",
+		"flogin",
+		"join",
+		"remove",
+		"ignore",
+		"unignore"
 	],
 	"faction_aliases": {
 		"invite": "finvite",
@@ -62,7 +70,10 @@
 		"demote": "fdemote",
 		"roster": "froster",
 		"members": "froster",
-		"leave": "fleave"
+		"leave": "fleave",
+		"join": "fjoin",
+		"remove": "fkick",
+		"fchat": "f"
 	},
 	"faction_subcommands": {
 		"invite": "finvite",
@@ -74,10 +85,35 @@
 		"demote": "fdemote",
 		"owner": "fowner",
 		"roster": "froster",
-		"members": "froster"
+		"members": "froster",
+		"join": "fjoin",
+		"remove": "fkick",
+		"login": "flogin"
 	},
+	"retail_help": [
+		"Commands:",
+		" /help: List all commands",
+		" /friend <name>: Friend a player",
+		" /unfriend <name>: Unfriend a player",
+		" /friends: List online friends",
+		" /ignore <name>: Ignore a player",
+		" /unignore <name>: Unignore a player",
+		" /tell <name> <message>: Send a private message",
+		" /reply <message>: Reply to last private message",
+		" /who: List players on this map",
+		" /invite <name>: Invite player to your faction",
+		" /join <faction name>: Join a faction",
+		" /leave: Leave your current faction",
+		" /remove <name>: Remove a player from your faction",
+		" /promote <name>: Promote a faction member",
+		" /demote <name>: Demote a faction officer",
+		" /faction: List online faction members",
+		" /fchat <message>: Send a message to faction",
+		" /flogin <message>: Set login message for faction",
+		" /score: Show current score"
+	],
 	"player_help": [
-		"/players  - who is online (alias: /who)",
+		"/players  - who is online;  /who  - who is on this map",
 		"/items [slot], /item <item>, /wildfire|duskwing|ironclad|fabricator|toaster items [slot]",
 		"/lobby  - go to Eschaton;  [H]  - return Home (10 s; moving or damage cancels it)",
 		"/clear  - clear visible chat;  /disconnect  - leave the game"
@@ -87,8 +123,8 @@
 		"/t <name> <message>  - private message (alias: /tell)",
 		"/r <message>  - reply to your last private message",
 		"/f <message>  - talk to everyone online in your faction",
-		"/invite <name>, /accept, /decline  - faction invites;  /leave  - leave your faction",
-		"/faction  - your faction and all its commands",
+		"/invite <name>, /join <faction> (/accept), /decline  - faction invites;  /leave  - leave your faction",
+		"/faction  - your faction's members online;  /fchat (/f)  - faction chat",
 		"/friend <name>  - mark a friend (their name shows green); /friend lists yours,",
 		"  /unfriend <name> removes one",
 		"/link  - a code to play this character on your other client (desktop or web);",
@@ -143,9 +179,17 @@
 		"bring",
 		"bot",
 		"players",
+		"where",
 		"who",
 		"tpall",
-		"quickserv"
+		"quickserv",
+		"fchat",
+		"fjoin",
+		"flogin",
+		"join",
+		"remove",
+		"ignore",
+		"unignore"
 	],
 	"hub_only": [
 		"opensc",

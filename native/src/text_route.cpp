@@ -50,7 +50,7 @@ String TextRoute::run_route(const String &text, bool portal_keys, bool remote, c
 	const PackedStringArray spawn = lower.split(" ", false);
 	if (spawn.size() == 2 && spawn[0] == String("/spawn") && spawn[1] == String("toaster")) return "spawn_toaster";
 	if (remote && hub_only.has(word)) return "hub_only";
-	if (word == String("players") || word == String("who")) return "players";
+	if (word == String("players") || word == String("who") || word == String("where")) return "players"; // /where: USER-REQUESTED 2026-11-30, "make it function like how /who worked earlier" (everyone online and where)
 	return "commands";
 }
 

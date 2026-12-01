@@ -35,6 +35,8 @@ public:
 			const godot::Array &located);
 	static godot::Array faction_summary(int64_t id, const godot::String &me, const godot::Dictionary &factions, const godot::Dictionary &invites,
 			const godot::Array &located, const godot::Array &help);
+	static godot::Array online_faction(int64_t id, const godot::String &me, const godot::Dictionary &factions, const godot::Dictionary &invites,
+			const godot::Array &located);
 	static godot::PackedStringArray roster_lines(const godot::String &key, const godot::Dictionary &factions, const godot::Array &online);
 	static godot::Array roster(int64_t id, const godot::String &me, const godot::Dictionary &factions, const godot::Array &online,
 			const godot::Dictionary &hidden, bool admin);

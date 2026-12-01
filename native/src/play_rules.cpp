@@ -22,6 +22,9 @@
 #include "trip_facts.h"
 
 #include <godot_cpp/core/class_db.hpp>
+
+#include <cstdlib>
+#include <string>
 #include <godot_cpp/variant/rect2.hpp>
 #include <godot_cpp/variant/rect2i.hpp>
 #include <godot_cpp/variant/string.hpp>
@@ -217,8 +220,50 @@ void credit_loop(Loop &L, const Variant &positive_hp_keys) {
 	// and replies. A hidden receiver may have had nonpositive HP at send time.
 	const Array keys = L.hidden_now.is_empty() && positive_hp_keys.get_type() == Variant::ARRAY ?
 			Array(positive_hp_keys) : L.expected.keys();
+	// The rows the loop leaves as they are, passed by in plain tests
+	// (heavy-rooms, 2026-11-30: in a 1,300-zombie Temple mid nearly every
+	// row, every reply). A row is passed only when the loop below would do
+	// nothing with it: not hidden, no refusal or pool, a row in the reply,
+	// none of this client's absent, missing or stuck books naming it, not a
+	// co-op room; and then its maximum differs from the request's, or it is
+	// no receiver, or the client reports no damage on it. The books are read
+	// once, and again after any row that took the whole way.
+	const bool fast = PlayRules::fast_rows() && !L.coop;
+	static const Variant HP = "hitpoints", MAXHP = "maxhitpoints", OWNER = "ownertype", INVULNERABLE = "invulnerable";
+	static const Variant HP_ = "hitpoints_", MAXHP_ = "maxhitpoints_";
+	Dictionary refusing, refusal_end, pools, receivers;
+	auto read_books = [&]() {
+		refusing = book(record, "refusing");
+		refusal_end = book(record, "refusal_end");
+		pools = book(record, "damage_pools");
+		receivers = book(record, "receivers");
+	};
+	bool books_stale = fast;
 	for (int64_t i = 0; i < keys.size(); ++i) {
 		const Variant oid_v = keys[i];
+		if (fast) {
+			if (books_stale) {
+				read_books();
+				books_stale = false;
+			}
+			const Variant asked = L.expected.get(oid_v, Variant());
+			if (!is_dict(asked)) continue;
+			const Dictionary before = asked;
+			const int64_t hp = I(before.get(HP, (int64_t)-1));
+			const bool hidden = L.hidden_now.has(oid_v);
+			if ((hp <= 0 && !hidden) || I(before.get(OWNER, (int64_t)0)) == 1 || Variant(before.get(INVULNERABLE, false)).booleanize()) continue;
+			const Variant reported = L.observed.get(oid_v, Variant());
+			if (!hidden && is_dict(reported) && !Dictionary(reported).is_empty() && !refusing.has(oid_v) && !refusal_end.has(oid_v) && !pools.has(oid_v) &&
+					!L.absent.has(oid_v) && !L.missing.has(oid_v) && !L.stuck.has(oid_v)) {
+				const Dictionary after = reported;
+				if ((before.has(MAXHP) && I(after.get(MAXHP_, (int64_t)-1)) != I(before[MAXHP])) || !receivers.has(oid_v) || I(after.get(HP_, (int64_t)0)) >= hp) {
+					++PlayRules::rows_passed();
+					continue;
+				}
+			}
+			++PlayRules::rows_whole();
+		}
+		books_stale = true; // (the whole way may change the books: read them again)
 		if (!is_dict(L.expected[oid_v])) continue;
 		const Dictionary before = L.expected[oid_v];
 		const int64_t oid = I(oid_v);
@@ -482,6 +527,24 @@ int64_t PlayRules::press_span(int64_t rtt_ms, int64_t buffer_ms, bool press_now_
 	if (press_now_only) return -1;
 	const int64_t span = rtt_ms + buffer_ms + 75 + PRESS_SLACK_MS;
 	return span < PRESS_HISTORY_MS ? span : PRESS_HISTORY_MS;
+}
+
+bool &PlayRules::fast_rows() {
+	static bool on = []() {
+		const char *v = std::getenv("BARSTEAK_CREDIT_FAST");
+		return v == nullptr || std::string(v) != "0";
+	}();
+	return on;
+}
+
+int64_t &PlayRules::rows_passed() {
+	static int64_t n = 0;
+	return n;
+}
+
+int64_t &PlayRules::rows_whole() {
+	static int64_t n = 0;
+	return n;
 }
 
 Variant PlayRules::state_reply(Dictionary record, Dictionary client, const Dictionary &snapshot, const Dictionary &ctx) {

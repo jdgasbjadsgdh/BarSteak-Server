@@ -27,7 +27,7 @@
   "/bot [list]  - your AI teammates: where they are, health, what they are doing"
  ],
  "command_help": [
-  "/help  - show all commands (alias: /?)",
+  "/adminhelp  - this list (/help shows the original game's commands)",
   "/give [shell] <item> [modifiers]",
   "Example: /give soidal penetrating 2 shots",
   "Example: /give acrotic warp speed time air warp",
@@ -115,6 +115,7 @@
   "bring",
   "bot",
   "players",
+  "where",
   "who",
   "tpall",
   "quickserv"
@@ -232,6 +233,7 @@
   "numbers",
   "number",
   "players",
+  "where",
   "who",
   "version",
   "build",
@@ -242,7 +244,7 @@
   "skin"
  ],
  "player_help": [
-  "/players  - who is online (alias: /who)",
+  "/players  - who is online;  /who  - who is on this map",
   "/items [slot], /item <item>, /wildfire|duskwing|ironclad|fabricator|toaster items [slot]",
   "/lobby  - go to Eschaton;  [H]  - return Home (10 s; moving or damage cancels it)",
   "/clear  - clear visible chat;  /disconnect  - leave the game"
@@ -348,15 +350,22 @@
   "friends",
   "unfriend",
   "link",
-  "unlink"
+  "unlink",
+  "fchat",
+  "fjoin",
+  "flogin",
+  "join",
+  "remove",
+  "ignore",
+  "unignore"
  ],
  "social_help": [
   "Type to chat with players in the same room.",
   "/t <name> <message>  - private message (alias: /tell)",
   "/r <message>  - reply to your last private message",
   "/f <message>  - talk to everyone online in your faction",
-  "/invite <name>, /accept, /decline  - faction invites;  /leave  - leave your faction",
-  "/faction  - your faction and all its commands",
+  "/invite <name>, /join <faction> (/accept), /decline  - faction invites;  /leave  - leave your faction",
+  "/faction  - your faction's members online;  /fchat (/f)  - faction chat",
   "/friend <name>  - mark a friend (their name shows green); /friend lists yours,",
   "  /unfriend <name> removes one",
   "/link  - a code to play this character on your other client (desktop or web);",

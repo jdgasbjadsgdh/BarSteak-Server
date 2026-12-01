@@ -14,6 +14,7 @@
 // (prepare_room, send_world, send_player, step_room, broadcast_wire there).
 // tools/world_check.py compares the two servers' streams.
 
+#include <idle_kick.h>
 #include "event_loop.hpp"
 
 #include "godot_run_room.hpp"
@@ -139,6 +140,25 @@ public:
 		};
 		std::deque<StateRequest> state_requests;
 		int64_t state_requested = 0;
+		// Its replies wait in the client's uplink ahead of everything else it
+		// sends, its death report (MT134) too. USER-REPORTED 2026-11-30 (via
+		// the main session): "after I lose all my health, it takes a while for
+		// my character to actually die", the HUD gone in between (the client
+		// removes its avatar and HUD as it sends MT134). MEASURED
+		// (native/standalone/tools/death_timing_check.py, the Temple mid with
+		// 1,300 zombies, 13 KB replies, 6 in flight): the report came 622 ms
+		// after 0 HP over a 1 Mbit/s uplink, 1,583 ms over 400 kbit/s; 6 ms
+		// direct. So a new request goes out only while the replies in flight,
+		// each counted at the client's last reply size, stay within
+		// STATE_BYTES_IN_FLIGHT; one may always be in flight. Small replies
+		// keep the cap's depth (6 at up to 2.7 KB).
+		static constexpr int64_t STATE_BYTES_IN_FLIGHT = 16 * 1024;
+		int64_t state_bytes_last = 0;
+		bool state_request_open(int64_t cap) const {
+			const int64_t n = int64_t(state_requests.size());
+			if (n >= cap) return false;
+			return n == 0 || (n + 1) * state_bytes_last <= STATE_BYTES_IN_FLIGHT;
+		}
 		// retail_game.gd: told once a login (_km_ask_pending, _online_pending,
 		// the slow_deaths_told meta)
 		bool km_ask_pending = false, online_pending = false, slowdeath_told = false;
@@ -157,6 +177,9 @@ public:
 		uint64_t arrivals = 0; // hub arrivals (Godot: a new player node each)
 		godot::Array derelict_art_mark; // record.derelict_art_sent[id]
 		godot::Dictionary native_state; // the client's last ServerDeltaAck.worldstate
+		// its last state reply's rows by their bytes: a row sent again
+		// unchanged is the same decoded row, not decoded again
+		fullrun::Layouts::RowCache reply_rows;
 		int64_t state_updates = 0;
 		godot::String account_name;
 		bool profile_dirty = false, profile_heavy = false;
@@ -223,6 +246,18 @@ private:
 	bool spawn_chest(Session &s, const godot::Array &contents, const godot::String &preset);
 	void publish_placed_chests(const godot::String &key, godot::Dictionary objects);
 	void frame_placed_chests();
+	// Eschaton's permanent perf chest (retail_game.gd _offer_perf_chest):
+	// each player's own, once per visit (a visit: Session::arrivals, counted
+	// by send_hub_world); perf_chest_sent: client id -> the visit it was sent
+	// on, perf_chest_wait: client id -> {visit, when it was first seen here
+	// without an account name}. USER-REPORTED 2026-11-30: "if I leave and
+	// come back, it doesnt respawn, like it should" -- the old per-id flag
+	// was only cleared by Eschaton's publication, which never saw a player
+	// who left and came back between two of them (or while no one else was
+	// there).
+	std::map<int64_t, int64_t> perf_chest_sent;
+	std::map<int64_t, std::pair<int64_t, double>> perf_chest_wait;
+	void offer_perf_chests();
 	standalone::ChestClient chest_client(const Session &s) const;
 	void set_room_mode(Session &s, const godot::String &mode, bool on);
 	void process_rapid_restarts();
@@ -339,6 +374,10 @@ private:
 	// answered as one without rights), trip facts (TripFacts)
 	godot::Dictionary social_books, social_tables, trip_tables;
 	bool social_loaded = false, trip_loaded = false;
+	bool command_trip = false; // command_travel's portal_press
+	int64_t replying_to = -1; // player_text: the player whose typed command is being answered
+	void announce_portal_open(Session &s, const godot::Array &action);
+	void ensure_social();
 	uint64_t social_tick_at = 0;
 	uint64_t announce_checked = 0;
 	void poll_announcement();
@@ -453,6 +492,12 @@ private:
 	// HOME's countdowns (retail_game.gd _homing: id -> {due, key, spark, hp})
 	// and the players' own /quick (player_quick; /quickserv's server_quick)
 	godot::Dictionary homing;
+	// retail_game.gd _idle / _idle_sweep (native/src/idle_kick.cpp): a player
+	// idle in a mission for IdleKick::LIMIT_MS (125 s) goes back to Eschaton;
+	// shared servers only (portal_keys)
+	IdleKick idle_kick;
+	uint64_t idle_checked = 0;
+	void idle_sweep();
 	// a player's death (lane R's R38 DeathPlay): the death book's kept parts
 	// (downed), rebuilt around them per call (death_hub), and the catalogue's
 	// item tiers for the score overlay

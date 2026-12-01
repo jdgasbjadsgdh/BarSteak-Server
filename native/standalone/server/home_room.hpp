@@ -10,8 +10,10 @@
 //     item the command model knows; RetailCharacter's stash: slotpos >> 8 -
 //     16 the chest, & 255 the slot),
 //   * the five bays (ShellStorage._refresh: an occupied bay's stored-shell
-//     preview -- its class's clip, its main weapon's character map or
-//     "empty", its skin -- and the glass case, an empty bay's empty case; a
+//     preview -- its class's clip, then that bay's own stored character's
+//     main weapon map or "empty" and its skin (not one look per class:
+//     2026-11-30, two stored Wildfires) -- and the glass case, an empty
+//     bay's empty case; a
 //     bay whose content changed plays the case's "used" clip once,
 //     HomeDecor.play_once),
 //   * the Toaster station's screen (the owner's client reports the add-on

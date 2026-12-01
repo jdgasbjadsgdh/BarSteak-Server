@@ -40,6 +40,10 @@ public:
 	godot::String get_error() const { return error; }
 	bool is_encrypted() const { return encrypted; }
 	godot::PackedByteArray encode(const godot::String &type, const godot::Dictionary &value);
+	// decode, with the repeated `field`'s elements looked up by their bytes
+	// in `previous` and kept in `next` (fullrun::Layouts::decode_rows)
+	godot::Dictionary decode_rows(const godot::String &type, const godot::PackedByteArray &value, const fullrun::Layouts::RowCache *previous,
+			fullrun::Layouts::RowCache *next, const godot::String &field);
 	godot::Dictionary decode(const godot::String &type, const godot::PackedByteArray &value, bool raw_strings = false);
 	godot::PackedByteArray frame(int64_t type, const godot::PackedByteArray &payload);
 	bool feed(const godot::PackedByteArray &bytes);

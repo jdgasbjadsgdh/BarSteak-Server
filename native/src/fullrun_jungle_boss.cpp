@@ -1005,6 +1005,9 @@ public:
 	}
 
 	void boss_defeated(double at) {
+		// one line a fight: the parts explode from here for BOSS_DEATH_S
+		// (est_boss_check.py times the hits it credits after it)
+		UtilityFunctions::print("FULLRUN_JUNGLE_BOSS_DEATH ", at);
 		phase = "defeated";
 		if (controller) {
 			controller->state = "defeated";
